@@ -89,6 +89,9 @@
         answers: rawSubj.activeSession.answers && typeof rawSubj.activeSession.answers === "object"
           ? rawSubj.activeSession.answers
           : {},
+        guesses: rawSubj.activeSession.guesses && typeof rawSubj.activeSession.guesses === "object"
+          ? rawSubj.activeSession.guesses
+          : {},
         instantOutcomes: rawSubj.activeSession.instantOutcomes && typeof rawSubj.activeSession.instantOutcomes === "object"
           ? rawSubj.activeSession.instantOutcomes
           : {},
@@ -406,6 +409,7 @@
       mode,
       items,
       answers: {},
+      guesses: {},
       instantOutcomes: {},
       currentIndex: 0,
       startedAt: Date.now(),
@@ -520,19 +524,40 @@
       optionsEl.appendChild(btn);
     });
 
+    // Guess toggle button
+    const isGuessed = Boolean(session.guesses && session.guesses[idx]);
+    const guessBtn = document.getElementById("btn-toggle-guess");
+    const guessCheck = guessBtn.querySelector(".guess-check");
+    const guessLabel = document.getElementById("guess-btn-label");
+    guessBtn.classList.toggle("active", isGuessed);
+    guessBtn.setAttribute("aria-pressed", String(isGuessed));
+    if (guessCheck) guessCheck.textContent = isGuessed ? "☑" : "☐";
+    guessLabel.textContent = isGuessed
+      ? "已標註：這題是用猜的（猜對歸入未完成區與錯題）"
+      : "這題是用猜的（猜對也歸未完成區與錯題）";
+
     // Instant feedback banner
     const fbEl = document.getElementById("instant-feedback");
     if (!isMock && isInstantLocked) {
-      const isCorrect = chosenOriginal === q.answer;
+      const rawCorrect = chosenOriginal === q.answer;
       const correctDisplayIdx = item.optionOrder.indexOf(q.answer);
       const correctDisplayLetter = DISPLAY_LETTERS[correctDisplayIdx];
-      fbEl.classList.remove("hidden", "is-correct", "is-wrong");
-      fbEl.classList.add(isCorrect ? "is-correct" : "is-wrong");
-      if (isCorrect) {
+      fbEl.classList.remove("hidden", "is-correct", "is-wrong", "is-guessed");
+      if (rawCorrect && !isGuessed) {
+        fbEl.classList.add("is-correct");
         document.getElementById("feedback-title").textContent = "答對了！已放入「已完成區」";
         document.getElementById("feedback-detail").textContent =
           `正解為 ${correctDisplayLetter}. ${q.options[q.answer]}`;
+      } else if (rawCorrect && isGuessed) {
+        fbEl.classList.add("is-guessed");
+        const guessTitle = item.fromPool === "completed"
+          ? "補抽題猜對！已退回「未完成區」並計入錯題"
+          : "猜對了！但已標註為「用猜的」，歸入未完成區並計入錯題";
+        document.getElementById("feedback-title").textContent = guessTitle;
+        document.getElementById("feedback-detail").textContent =
+          `正解為 ${correctDisplayLetter}. ${q.options[q.answer]}（下次抽題仍會出現）`;
       } else {
+        fbEl.classList.add("is-wrong");
         const demoteText = item.fromPool === "completed"
           ? "補抽題答錯，已退回「未完成區」"
           : "答錯了，已保留在「未完成區」";
@@ -569,6 +594,60 @@
     }
   }
 
+  function toggleCurrentGuess() {
+    const subjState = getSubjState();
+    const session = subjState.activeSession;
+    if (!session) return;
+    const idx = session.currentIndex;
+    const item = session.items[idx];
+    const q = getQuestionMap().get(item.id);
+    if (!q) return;
+
+    if (!session.guesses || typeof session.guesses !== "object") {
+      session.guesses = {};
+    }
+    const prevGuessed = Boolean(session.guesses[idx]);
+    const nextGuessed = !prevGuessed;
+    if (nextGuessed) {
+      session.guesses[idx] = true;
+    } else {
+      delete session.guesses[idx];
+    }
+
+    const chosenOrig = session.answers[idx];
+    if (chosenOrig) {
+      const rawCorrect = chosenOrig === q.answer;
+      const prevOutcome = session.instantOutcomes && session.instantOutcomes[idx];
+      const prevPassed = prevOutcome ? Boolean(prevOutcome.passed) : (rawCorrect && !prevGuessed);
+      const nextPassed = rawCorrect && !nextGuessed;
+
+      if (prevPassed !== nextPassed) {
+        if (!subjState.stats[item.id]) {
+          subjState.stats[item.id] = { correct: 0, wrong: 0 };
+        }
+        const st = subjState.stats[item.id];
+        if (prevPassed && !nextPassed) {
+          st.correct = Math.max(0, (st.correct || 0) - 1);
+          st.wrong = (st.wrong || 0) + 1;
+          setQuestionCompleted(item.id, false);
+          showToast("已標註用猜的：移至未完成區並計入錯題");
+        } else if (!prevPassed && nextPassed) {
+          st.wrong = Math.max(0, (st.wrong || 0) - 1);
+          st.correct = (st.correct || 0) + 1;
+          setQuestionCompleted(item.id, true);
+          showToast("已取消標註：移回已完成區");
+        }
+      }
+      if (!session.instantOutcomes || typeof session.instantOutcomes !== "object") {
+        session.instantOutcomes = {};
+      }
+      session.instantOutcomes[idx] = { rawCorrect, isGuessed: nextGuessed, passed: nextPassed };
+    }
+
+    saveState();
+    renderQuiz();
+  }
+
   function handleSelectOption(origKey) {
     const subjState = getSubjState();
     const session = subjState.activeSession;
@@ -581,10 +660,15 @@
     if (session.mode === "instant") {
       if (session.answers[idx]) return;
       session.answers[idx] = origKey;
-      const isCorrect = origKey === q.answer;
-      setQuestionCompleted(item.id, isCorrect);
-      bumpStat(item.id, isCorrect);
-      session.instantOutcomes[idx] = { isCorrect };
+      const rawCorrect = origKey === q.answer;
+      const isGuessed = Boolean(session.guesses && session.guesses[idx]);
+      const passed = rawCorrect && !isGuessed;
+      setQuestionCompleted(item.id, passed);
+      bumpStat(item.id, passed);
+      if (!session.instantOutcomes || typeof session.instantOutcomes !== "object") {
+        session.instantOutcomes = {};
+      }
+      session.instantOutcomes[idx] = { rawCorrect, isGuessed, passed };
       saveState();
       renderQuiz();
     } else {
@@ -638,12 +722,14 @@
     const results = session.items.map((item, idx) => {
       const q = qMap.get(item.id);
       const chosenOrig = session.answers[idx] || null;
-      const isCorrect = chosenOrig === q.answer;
+      const rawCorrect = chosenOrig === q.answer;
+      const isGuessed = Boolean(session.guesses && session.guesses[idx]);
+      const isCorrect = rawCorrect && !isGuessed;
       if (!chosenOrig) {
         setQuestionCompleted(item.id, false);
         bumpStat(item.id, false);
       }
-      return { index: idx, item, question: q, chosenOrig, isCorrect };
+      return { index: idx, item, question: q, chosenOrig, rawCorrect, isGuessed, isCorrect };
     });
 
     buildAndShowResult(session, results);
@@ -680,6 +766,7 @@
     const durationMs = Date.now() - (session.startedAt || Date.now());
     const correctCount = results.filter((r) => r.isCorrect).length;
     const wrongCount = results.length - correctCount;
+    const guessedCorrectCount = results.filter((r) => r.rawCorrect && r.isGuessed).length;
     const demotedCount = results.filter((r) => !r.isCorrect && r.item.fromPool === "completed").length;
     const promotedCount = results.filter((r) => r.isCorrect && r.item.fromPool === "unfinished").length;
 
@@ -692,6 +779,7 @@
       total: results.length,
       correctCount,
       wrongCount,
+      guessedCorrectCount,
       demotedCount,
       promotedCount,
       results,
@@ -726,6 +814,9 @@
     const badges = [];
     badges.push(`<span class="pill pill-success">答對（已完成區）：${r.correctCount} 題</span>`);
     badges.push(`<span class="pill pill-danger">答錯／未答（未完成區）：${r.wrongCount} 題</span>`);
+    if (r.guessedCorrectCount > 0) {
+      badges.push(`<span class="pill pill-amber">猜對歸未完成與錯題：${r.guessedCorrectCount} 題</span>`);
+    }
     if (r.promotedCount > 0) {
       badges.push(`<span class="pill pill-teal">本次新完成：+${r.promotedCount} 題</span>`);
     }
@@ -758,20 +849,40 @@
     listEl.innerHTML = filtered
       .map((entry) => {
         const q = entry.question;
-        const { item, chosenOrig, isCorrect, index } = entry;
+        const { item, chosenOrig, rawCorrect, isGuessed, isCorrect, index } = entry;
+        const isGuessedRight = Boolean(rawCorrect && isGuessed);
         const poolMsg = isCorrect
           ? "已放入已完成區"
+          : isGuessedRight
+          ? item.fromPool === "completed"
+            ? "補抽猜對・退回未完成區"
+            : "用猜的・歸入未完成區"
           : item.fromPool === "completed"
           ? "補抽答錯・已退回未完成區"
           : "留在未完成區";
+
+        const statusLabel = isCorrect
+          ? "答對"
+          : isGuessedRight
+          ? "猜對（算錯題）"
+          : chosenOrig
+          ? "答錯"
+          : "未作答";
+        const statusCls = isCorrect ? "pill-success" : isGuessedRight ? "pill-amber" : "pill-danger";
 
         const optsHtml = item.optionOrder
           .map((origKey, oIdx) => {
             const letter = DISPLAY_LETTERS[oIdx];
             const isAns = origKey === q.answer;
-            const isUserWrong = !isCorrect && chosenOrig === origKey;
+            const isUserWrong = !isCorrect && !isGuessedRight && chosenOrig === origKey;
             const cls = isAns ? "is-ans" : isUserWrong ? "is-user-wrong" : "";
-            const marker = isAns ? " ✓ 正解" : isUserWrong ? " ✗ 你的選擇" : "";
+            const marker = isAns
+              ? isGuessedRight
+                ? " ✓ 正解（你用猜的選中）"
+                : " ✓ 正解"
+              : isUserWrong
+              ? " ✗ 你的選擇"
+              : "";
             return (
               `<div class="review-opt ${cls}">` +
               `<div><strong>${letter}.</strong> ${escapeHtml(q.options[origKey])}${marker}</div>` +
@@ -784,7 +895,7 @@
         return (
           `<article class="review-item ${isCorrect ? "is-correct" : "is-wrong"}">` +
           `<div class="review-head">` +
-          `<span class="pill ${isCorrect ? "pill-success" : "pill-danger"}">#${index + 1} ${isCorrect ? "答對" : chosenOrig ? "答錯" : "未作答"}</span>` +
+          `<span class="pill ${statusCls}">#${index + 1} ${statusLabel}</span>` +
           `<span class="pill pill-neutral">Week ${q.week}・Q${q.num}</span>` +
           `<span class="pill ${isCorrect ? "pill-teal" : "pill-amber"}">${poolMsg}</span>` +
           `</div>` +
@@ -822,7 +933,8 @@
         if (isMock) {
           cell.classList.add("is-answered");
         } else {
-          cell.classList.add(ans === q.answer ? "is-correct" : "is-wrong");
+          const passed = ans === q.answer && !(session.guesses && session.guesses[i]);
+          cell.classList.add(passed ? "is-correct" : "is-wrong");
         }
       }
       cell.addEventListener("click", () => {
@@ -1308,6 +1420,7 @@
       showCurrentQuestionZh = !showCurrentQuestionZh;
       renderQuiz();
     });
+    document.getElementById("btn-toggle-guess").addEventListener("click", toggleCurrentGuess);
     document.getElementById("btn-prev-q").addEventListener("click", () => {
       const s = getSubjState().activeSession;
       if (s) goToQuestion(s.currentIndex - 1);
@@ -1425,6 +1538,8 @@
       } else if (e.key.toLowerCase() === "t" && !state.prefs.globalShowZh) {
         showCurrentQuestionZh = !showCurrentQuestionZh;
         renderQuiz();
+      } else if (e.key.toLowerCase() === "g") {
+        toggleCurrentGuess();
       }
     });
   }

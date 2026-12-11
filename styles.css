@@ -740,6 +740,40 @@ button.stat-box:hover {
   border: 1px solid transparent;
 }
 
+.guess-row {
+  margin-top: 14px;
+  display: flex;
+}
+
+.guess-toggle-btn {
+  width: 100%;
+  justify-content: flex-start;
+  text-align: left;
+  white-space: normal;
+  border-style: dashed;
+  border-color: #cbd5cf;
+  color: var(--text-muted);
+  background: #fafcfb;
+}
+
+.guess-toggle-btn:hover:not(:disabled) {
+  border-color: #d97706;
+  color: #92400e;
+  background: #fffbeb;
+}
+
+.guess-toggle-btn.active {
+  background: var(--amber-soft);
+  border: 2px solid #f59e0b;
+  color: #92400e;
+}
+
+.guess-check {
+  font-size: 1.05rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
 .feedback-banner.is-correct {
   background: var(--success-soft);
   border-color: #b7e4c7;
@@ -750,6 +784,12 @@ button.stat-box:hover {
   background: var(--danger-soft);
   border-color: #f5c2c2;
   color: #7f1d1d;
+}
+
+.feedback-banner.is-guessed {
+  background: var(--amber-soft);
+  border-color: #f2cf94;
+  color: #78350f;
 }
 
 .feedback-title {
