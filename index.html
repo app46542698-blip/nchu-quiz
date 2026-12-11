@@ -22,9 +22,14 @@
             <p class="brand-sub">營養與保健（250 題）・印度傳統保健法（225 題）</p>
           </div>
         </div>
-        <button id="btn-open-pool" class="btn btn-outline btn-sm" type="button">
-          題庫分區管理
-        </button>
+        <div class="top-bar-actions">
+          <button id="btn-open-study" class="btn btn-primary-soft btn-sm" type="button">
+            題庫複習區
+          </button>
+          <button id="btn-open-pool" class="btn btn-outline btn-sm" type="button">
+            題庫分區管理
+          </button>
+        </div>
       </header>
 
       <main class="container home-layout">
@@ -129,6 +134,10 @@
 
           <button id="btn-start-quiz" class="btn btn-primary btn-lg btn-block" type="button">
             開始 50 題測驗
+          </button>
+
+          <button id="btn-open-study-cta" class="btn btn-outline btn-block study-cta-btn" type="button">
+            先看題庫複習（含正解與中譯）
           </button>
 
           <ul class="rule-notes">
@@ -297,6 +306,52 @@
 
         <div id="pool-list" class="pool-list"></div>
       </main>
+    </section>
+
+    <!-- ==================== VIEW: STUDY / REVIEW ==================== -->
+    <section id="view-study" class="view hidden" aria-label="考前題庫複習區">
+      <header class="top-bar">
+        <button id="btn-study-home" class="btn btn-ghost btn-sm" type="button">← 返回首頁</button>
+        <h1 class="top-bar-title">題庫複習區</h1>
+        <button id="btn-study-start-quiz" class="btn btn-primary btn-xs" type="button">開始 50 題測驗</button>
+      </header>
+
+      <main class="container study-layout">
+        <div class="pool-tabs card" id="study-subject-switch" role="tablist" aria-label="切換複習科目">
+          <button id="study-subj-nutrition" class="pool-tab active" data-subject="nutrition" type="button">營養與保健 (250)</button>
+          <button id="study-subj-indian" class="pool-tab" data-subject="indian" type="button">印度傳統保健法 (225)</button>
+        </div>
+
+        <div class="card study-controls">
+          <input id="study-search" class="input" type="search" placeholder="搜尋英文、中文或題號...">
+          <div class="filter-row">
+            <select id="study-week-filter" class="select" aria-label="篩選複習週次">
+              <option value="all">全部週次</option>
+            </select>
+            <select id="study-scope-filter" class="select" aria-label="篩選複習範圍">
+              <option value="all">全部題目</option>
+              <option value="unfinished">只看未完成區</option>
+              <option value="wrong">只看曾答錯題</option>
+            </select>
+          </div>
+          <div class="study-toggles">
+            <button id="btn-study-show-ans" class="btn btn-outline btn-xs study-toggle-btn active" type="button" aria-pressed="true">
+              顯示正解：開
+            </button>
+            <button id="btn-study-only-ans" class="btn btn-outline btn-xs study-toggle-btn" type="button" aria-pressed="false">
+              只看正解：關
+            </button>
+            <button id="btn-study-show-zh" class="btn btn-outline btn-xs study-toggle-btn active" type="button" aria-pressed="true">
+              中文翻譯：開
+            </button>
+          </div>
+          <div id="study-count-info" class="study-count-info"></div>
+        </div>
+
+        <div id="study-list" class="study-list"></div>
+      </main>
+
+      <button id="btn-study-top" class="btn btn-primary btn-sm fab-top hidden" type="button">↑ 回到頂部</button>
     </section>
 
     <!-- ==================== MODAL: QUESTION NAVIGATOR ==================== -->

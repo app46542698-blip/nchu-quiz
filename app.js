@@ -25,6 +25,10 @@
   let reviewFilter = "all";
   let reviewShowAllZh = false;
   let poolTab = "unfinished";
+  let studyShowAns = true;
+  let studyOnlyAns = false;
+  let studyShowZh = true;
+  let studyRevealedIds = new Set();
   let toastTimer = null;
 
   function defaultSubjectState() {
@@ -188,8 +192,11 @@
     state.currentSubject = subjId;
     saveState();
     initPoolWeekOptions();
+    initStudyWeekOptions();
     if (currentView === "pool") {
       renderPool();
+    } else if (currentView === "study") {
+      renderStudy();
     } else {
       renderHome();
     }
@@ -984,6 +991,175 @@
     });
   }
 
+  // ==================== STUDY / REVIEW VIEW ====================
+  function initStudyWeekOptions() {
+    const subj = getSubject();
+    const sel = document.getElementById("study-week-filter");
+    if (!sel) return;
+    sel.innerHTML = `<option value="all">全部週次 (共 ${subj.totalQuestions || 0} 題)</option>`;
+    (subj.weeks || []).forEach((w) => {
+      const opt = document.createElement("option");
+      opt.value = String(w.week);
+      opt.textContent = `Week ${w.week}・${w.titleZh} (${w.count} 題)`;
+      sel.appendChild(opt);
+    });
+  }
+
+  function openStudy() {
+    initStudyWeekOptions();
+    switchView("study");
+    renderStudy();
+    updateStudyTopBtn();
+  }
+
+  function updateStudyTopBtn() {
+    const btn = document.getElementById("btn-study-top");
+    if (!btn) return;
+    const show = currentView === "study" && window.scrollY > 360;
+    btn.classList.toggle("hidden", !show);
+  }
+
+  function renderStudy() {
+    const activeId = getSubjectId();
+    const subj = getSubject();
+    const subjState = getSubjState();
+    const quizData = getQuizData();
+    const doneSet = getCompletedSet();
+
+    SUBJECT_ORDER.forEach((id) => {
+      const btn = document.getElementById(`study-subj-${id}`);
+      if (btn) btn.classList.toggle("active", id === activeId);
+    });
+
+    const showAnsBtn = document.getElementById("btn-study-show-ans");
+    showAnsBtn.textContent = studyShowAns ? "顯示正解：開" : "顯示正解：關";
+    showAnsBtn.classList.toggle("active", studyShowAns);
+    showAnsBtn.setAttribute("aria-pressed", String(studyShowAns));
+
+    const onlyAnsBtn = document.getElementById("btn-study-only-ans");
+    onlyAnsBtn.textContent = studyOnlyAns ? "只看正解：開" : "只看正解：關";
+    onlyAnsBtn.classList.toggle("active", studyOnlyAns);
+    onlyAnsBtn.setAttribute("aria-pressed", String(studyOnlyAns));
+
+    const showZhBtn = document.getElementById("btn-study-show-zh");
+    showZhBtn.textContent = studyShowZh ? "中文翻譯：開" : "中文翻譯：關";
+    showZhBtn.classList.toggle("active", studyShowZh);
+    showZhBtn.setAttribute("aria-pressed", String(studyShowZh));
+
+    const keyword = document.getElementById("study-search").value.trim().toLowerCase();
+    const weekFilter = document.getElementById("study-week-filter").value;
+    const scopeFilter = document.getElementById("study-scope-filter").value;
+
+    let items = quizData.slice();
+    if (weekFilter !== "all") {
+      const targetWeek = Number(weekFilter);
+      items = items.filter((q) => q.week === targetWeek);
+    }
+
+    if (scopeFilter === "unfinished") {
+      items = items.filter((q) => !doneSet.has(q.id));
+    } else if (scopeFilter === "wrong") {
+      items = items.filter((q) => ((subjState.stats[q.id] && subjState.stats[q.id].wrong) || 0) > 0);
+    }
+
+    if (keyword) {
+      items = items.filter((q) => {
+        const hay = [
+          q.id,
+          `week ${q.week}`,
+          `q${q.num}`,
+          q.weekTitleEn,
+          q.weekTitleZh,
+          q.question,
+          q.questionZh,
+          ...Object.values(q.options),
+          ...Object.values(q.optionsZh),
+        ]
+          .join(" ")
+          .toLowerCase();
+        return hay.includes(keyword);
+      });
+    }
+
+    items.sort((a, b) => a.week - b.week || a.num - b.num);
+
+    const weekLabel = weekFilter === "all" ? "全部週次" : `Week ${weekFilter}`;
+    document.getElementById("study-count-info").textContent =
+      `目前顯示：【${subj.nameZh}・${weekLabel}】共 ${items.length} 題（純複習瀏覽不會改動已完成／未完成區進度）`;
+
+    const listEl = document.getElementById("study-list");
+    if (items.length === 0) {
+      listEl.innerHTML = `<div class="card empty-state">沒有符合篩選條件的題目。</div>`;
+      return;
+    }
+
+    listEl.innerHTML = "";
+    items.forEach((q) => {
+      const isDone = doneSet.has(q.id);
+      const st = subjState.stats[q.id] || { correct: 0, wrong: 0 };
+      const isRevealed = studyShowAns || studyRevealedIds.has(q.id);
+
+      const card = document.createElement("article");
+      card.className = "study-item";
+
+      let bodyHtml = "";
+      if (studyOnlyAns) {
+        if (isRevealed) {
+          bodyHtml =
+            `<div class="study-answer-box">` +
+            `<div><strong>正解 (${q.answer})：</strong>${escapeHtml(q.options[q.answer])}</div>` +
+            `<div class="option-zh ${studyShowZh ? "" : "hidden"}">${escapeHtml(q.optionsZh[q.answer])}</div>` +
+            `</div>`;
+        }
+      } else {
+        const optsHtml = DISPLAY_LETTERS.map((letter) => {
+          const isAns = isRevealed && letter === q.answer;
+          return (
+            `<div class="study-opt ${isAns ? "is-answer" : ""}">` +
+            `<div><strong>${letter}.</strong> ${escapeHtml(q.options[letter])}${isAns ? " ✓ 正解" : ""}</div>` +
+            `<div class="option-zh ${studyShowZh ? "" : "hidden"}">${escapeHtml(q.optionsZh[letter])}</div>` +
+            `</div>`
+          );
+        }).join("");
+        bodyHtml = `<div class="study-opts">${optsHtml}</div>`;
+      }
+
+      const toggleAnsHtml = !studyShowAns
+        ? `<div class="study-item-actions"><button class="btn btn-outline btn-xs js-study-reveal" type="button">${
+            isRevealed ? "隱藏正解" : "顯示正解"
+          }</button></div>`
+        : "";
+
+      card.innerHTML =
+        `<div class="study-item-head">` +
+        `<div class="study-item-meta">` +
+        `<span class="pill pill-neutral">Week ${q.week}・Q${q.num}</span>` +
+        `<span class="pill ${isDone ? "pill-success" : "pill-amber"}">${isDone ? "已完成" : "未完成"}</span>` +
+        (st.wrong > 0 ? `<span class="pill pill-danger">曾錯 ${st.wrong} 次</span>` : "") +
+        `</div>` +
+        `<span class="section-sub">${escapeHtml(q.weekTitleZh)}</span>` +
+        `</div>` +
+        `<p class="review-q-en">${escapeHtml(q.question)}</p>` +
+        `<p class="review-q-zh ${studyShowZh ? "" : "hidden"}">${escapeHtml(q.questionZh)}</p>` +
+        bodyHtml +
+        toggleAnsHtml;
+
+      const revealBtn = card.querySelector(".js-study-reveal");
+      if (revealBtn) {
+        revealBtn.addEventListener("click", () => {
+          if (studyRevealedIds.has(q.id)) {
+            studyRevealedIds.delete(q.id);
+          } else {
+            studyRevealedIds.add(q.id);
+          }
+          renderStudy();
+        });
+      }
+
+      listEl.appendChild(card);
+    });
+  }
+
   // ==================== BACKUP & RESET ====================
   function exportProgress() {
     const subjectsExport = {};
@@ -1041,6 +1217,7 @@
           }
           saveState();
           initPoolWeekOptions();
+          initStudyWeekOptions();
           renderHome();
           showToast(`匯入成功：兩科合計已還原 ${totalDone} 題已完成紀錄`);
           return;
@@ -1052,6 +1229,7 @@
           state.subjects.nutrition.activeSession = null;
           saveState();
           initPoolWeekOptions();
+          initStudyWeekOptions();
           renderHome();
           showToast(`匯入成功：營養與保健已還原 ${state.subjects.nutrition.completedIds.length} 題`);
           return;
@@ -1094,6 +1272,10 @@
       if (pBtn) {
         pBtn.addEventListener("click", () => switchSubject(id));
       }
+      const sBtn = document.getElementById(`study-subj-${id}`);
+      if (sBtn) {
+        sBtn.addEventListener("click", () => switchSubject(id));
+      }
     });
 
     // Home
@@ -1116,6 +1298,8 @@
       showToast("已清除未完成測驗草稿");
     });
 
+    document.getElementById("btn-open-study").addEventListener("click", openStudy);
+    document.getElementById("btn-open-study-cta").addEventListener("click", openStudy);
     document.getElementById("btn-open-pool").addEventListener("click", () => openPool("unfinished"));
     document.getElementById("stat-unfinished-btn").addEventListener("click", () => openPool("unfinished"));
     document.getElementById("stat-completed-btn").addEventListener("click", () => openPool("completed"));
@@ -1210,6 +1394,33 @@
     document.getElementById("pool-week-filter").addEventListener("change", renderPool);
     document.getElementById("pool-sort").addEventListener("change", renderPool);
 
+    // Study
+    document.getElementById("btn-study-home").addEventListener("click", () => {
+      switchView("home");
+      renderHome();
+    });
+    document.getElementById("btn-study-start-quiz").addEventListener("click", startNewQuiz);
+    document.getElementById("study-search").addEventListener("input", renderStudy);
+    document.getElementById("study-week-filter").addEventListener("change", renderStudy);
+    document.getElementById("study-scope-filter").addEventListener("change", renderStudy);
+    document.getElementById("btn-study-show-ans").addEventListener("click", () => {
+      studyShowAns = !studyShowAns;
+      studyRevealedIds.clear();
+      renderStudy();
+    });
+    document.getElementById("btn-study-only-ans").addEventListener("click", () => {
+      studyOnlyAns = !studyOnlyAns;
+      renderStudy();
+    });
+    document.getElementById("btn-study-show-zh").addEventListener("click", () => {
+      studyShowZh = !studyShowZh;
+      renderStudy();
+    });
+    document.getElementById("btn-study-top").addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    window.addEventListener("scroll", updateStudyTopBtn, { passive: true });
+
     // Desktop keyboard shortcuts while in Quiz view
     document.addEventListener("keydown", (e) => {
       const session = getSubjState().activeSession;
@@ -1244,6 +1455,7 @@
 
   // ==================== INIT ====================
   initPoolWeekOptions();
+  initStudyWeekOptions();
   bindEvents();
   renderHome();
 })();
