@@ -121,6 +121,7 @@
 
           <ul class="rule-notes">
             <li>每次出題皆會隨機打亂 A–D 選項順序，避免死背字母位置。</li>
+            <li>作答時可勾選「這題是用猜的」，猜對的題目會自動歸入未完成區並計入錯題。</li>
             <li>題目與選項預設以英文呈現，作答時可隨時展開內建繁體中文翻譯對照。</li>
           </ul>
         </section>
@@ -186,6 +187,13 @@
 
           <div id="options-list" class="options-list" role="radiogroup" aria-label="題目選項">
             <!-- 4 option buttons rendered dynamically -->
+          </div>
+
+          <div class="guess-row">
+            <button id="btn-toggle-guess" class="btn btn-outline btn-sm guess-toggle-btn" type="button" aria-pressed="false">
+              <span class="guess-check" aria-hidden="true">☐</span>
+              <span id="guess-btn-label">這題是用猜的（猜對也歸未完成區與錯題）</span>
+            </button>
           </div>
 
           <div id="instant-feedback" class="feedback-banner hidden" role="status" aria-live="polite">
