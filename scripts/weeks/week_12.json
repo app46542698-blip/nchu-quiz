@@ -1,0 +1,377 @@
+[
+  {
+    "id": "w12_q01",
+    "week": 12,
+    "num": 1,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which pair of factors is explicitly identified as influencing aging?",
+    "options": {
+      "A": "Endogenous and exogenous factors",
+      "B": "Only genetic factors",
+      "C": "Only infectious factors",
+      "D": "Only dietary factors"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w12_q02",
+    "week": 12,
+    "num": 2,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which topic in the lecture addresses age-related changes in body systems?",
+    "options": {
+      "A": "Food preservation",
+      "B": "Physiological changes",
+      "C": "Food packaging",
+      "D": "Drug manufacturing"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w12_q03",
+    "week": 12,
+    "num": 3,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which historical figure is described as the oldest fully documented human?",
+    "options": {
+      "A": "Kane Tanaka",
+      "B": "Methuselah",
+      "C": "Jeanne Calment",
+      "D": "Li Ching-Yun"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w12_q04",
+    "week": 12,
+    "num": 4,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "What age did Jeanne Calment reach according to the lecture?",
+    "options": {
+      "A": "116 years, 54 days",
+      "B": "117 years, 10 months",
+      "C": "969 years",
+      "D": "122 years, 164 days"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w12_q05",
+    "week": 12,
+    "num": 5,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Who is described as the oldest verified man in the lecture?",
+    "options": {
+      "A": "Jiroemon Kimura",
+      "B": "Li Ching-Yun",
+      "C": "McCay",
+      "D": "Methuselah"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w12_q06",
+    "week": 12,
+    "num": 6,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "What approximate life expectancy at birth is reported for the 1800s?",
+    "options": {
+      "A": "20 years",
+      "B": "40 years",
+      "C": "60 years",
+      "D": "80 years"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w12_q07",
+    "week": 12,
+    "num": 7,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which developments are credited with much of the increase in life expectancy over 200 years?",
+    "options": {
+      "A": "Reduced physical activity",
+      "B": "More calorie consumption",
+      "C": "Healthcare, sanitation, and medical practices",
+      "D": "Less access to healthcare"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w12_q08",
+    "week": 12,
+    "num": 8,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "According to the lecture, women live approximately how many years longer than men worldwide on average?",
+    "options": {
+      "A": "1.4 years",
+      "B": "3.0 years",
+      "C": "10.4 years",
+      "D": "5.4 years"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w12_q09",
+    "week": 12,
+    "num": 9,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "What does the lecture describe as caloric restriction (CR)?",
+    "options": {
+      "A": "Reducing ad libitum calorie intake by 20–40% while maintaining adequate nutrients and vitamins",
+      "B": "Eliminating all dietary fats",
+      "C": "Fasting without water",
+      "D": "Increasing calories by 20–40%"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w12_q10",
+    "week": 12,
+    "num": 10,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Who conducted the early mouse studies of caloric restriction in the 1930s?",
+    "options": {
+      "A": "Kimura and colleagues",
+      "B": "McCay and colleagues",
+      "C": "Calment and colleagues",
+      "D": "Tanaka and colleagues"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w12_q11",
+    "week": 12,
+    "num": 11,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "What outcome was reported in the early caloric-restriction studies?",
+    "options": {
+      "A": "Only weight gain",
+      "B": "Reduced maximum lifespan",
+      "C": "Increased mean and maximal lifespan",
+      "D": "No change in lifespan"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w12_q12",
+    "week": 12,
+    "num": 12,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which set contains organisms the lecture says can live longer on a low-calorie diet?",
+    "options": {
+      "A": "Dogs, cats, cattle, horses",
+      "B": "Only humans",
+      "C": "Only fish",
+      "D": "Mice, rats, worms, flies, and yeast"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w12_q13",
+    "week": 12,
+    "num": 13,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which protein family is discussed in connection with aging and calorie-restriction mimicking?",
+    "options": {
+      "A": "Sirtuins",
+      "B": "Hemoglobins",
+      "C": "Collagens",
+      "D": "Immunoglobulins"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w12_q14",
+    "week": 12,
+    "num": 14,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "What is the primary structural role of telomeres?",
+    "options": {
+      "A": "Digest dietary proteins",
+      "B": "Protect chromosome ends and maintain chromosome structure",
+      "C": "Transport oxygen",
+      "D": "Produce insulin"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w12_q15",
+    "week": 12,
+    "num": 15,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "What can happen to chromosomes when protective telomere caps are absent?",
+    "options": {
+      "A": "They become mitochondria",
+      "B": "They stop containing DNA",
+      "C": "They can stick together and undergo structural changes",
+      "D": "They become immune cells"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w12_q16",
+    "week": 12,
+    "num": 16,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which enzyme is described as helping address the chromosome end-replication problem?",
+    "options": {
+      "A": "Amylase",
+      "B": "Pepsin",
+      "C": "Lipase",
+      "D": "Telomerase"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w12_q17",
+    "week": 12,
+    "num": 17,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "What approximate telomere length in newborn humans is given in the slides?",
+    "options": {
+      "A": "15–20 kb",
+      "B": "1–2 kb",
+      "C": "50–60 kb",
+      "D": "100–120 kb"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w12_q18",
+    "week": 12,
+    "num": 18,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Why is telomere length discussed as a surrogate marker of aging?",
+    "options": {
+      "A": "It always increases with age",
+      "B": "It generally shortens throughout life",
+      "C": "It is unrelated to cell division",
+      "D": "It measures blood glucose"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w12_q19",
+    "week": 12,
+    "num": 19,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which herb is also called Indian ginseng and is discussed for stress and skin rejuvenation?",
+    "options": {
+      "A": "Ginkgo biloba",
+      "B": "Fo-ti",
+      "C": "Ashwagandha",
+      "D": "Green tea"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w12_q20",
+    "week": 12,
+    "num": 20,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which concept is explicitly presented as an anti-aging target alongside telomeres?",
+    "options": {
+      "A": "Food fermentation",
+      "B": "Blood typing",
+      "C": "Photosynthesis",
+      "D": "Cellular senescence"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w12_q21",
+    "week": 12,
+    "num": 21,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which food/herb is described as a source of vitamin C and antioxidants with relevance to eye health?",
+    "options": {
+      "A": "Indian gooseberry (Amla)",
+      "B": "Ginseng",
+      "C": "Fo-ti",
+      "D": "Cordyceps"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w12_q22",
+    "week": 12,
+    "num": 22,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which herb is highlighted as a memory enhancer for age-related memory loss?",
+    "options": {
+      "A": "Giloy",
+      "B": "Brahmi (Bacopa)",
+      "C": "Ashwagandha",
+      "D": "Amla"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w12_q23",
+    "week": 12,
+    "num": 23,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which organism is also called caterpillar mushroom and is discussed for immune and energy-related effects?",
+    "options": {
+      "A": "Ginkgo biloba",
+      "B": "Green tea",
+      "C": "Cordyceps",
+      "D": "Fo-ti"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w12_q24",
+    "week": 12,
+    "num": 24,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which pairing correctly matches the lecture’s descriptions?",
+    "options": {
+      "A": "Ginkgo—vitamin C source; Ginseng—telomere enzyme",
+      "B": "Green tea—qi tonic; Amla—hair darkening",
+      "C": "Giloy—caterpillar mushroom; Bacopa—circulation",
+      "D": "Ginkgo—circulation and cognition; Ginseng—energy and vitality"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w12_q25",
+    "week": 12,
+    "num": 25,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which statement correctly matches the remaining anti-aging foods/herbs discussed?",
+    "options": {
+      "A": "Green tea—polyphenols and skin protection; Giloy—anti-inflammatory skin effects; Fo-ti—traditional association with premature greying",
+      "B": "Green tea—telomere enzyme; Giloy—caterpillar mushroom; Fo-ti—vitamin C",
+      "C": "Green tea—qi tonic; Giloy—oldest verified man; Fo-ti—caloric restriction",
+      "D": "Green tea—memory herb Bacopa; Giloy—fish oil; Fo-ti—vitamin D"
+    },
+    "answer": "A"
+  }
+]

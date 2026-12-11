@@ -1,0 +1,377 @@
+[
+  {
+    "id": "w04_q01",
+    "week": 4,
+    "num": 1,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which statement best reflects the lecture’s definition of nutrition?",
+    "options": {
+      "A": "The study of calories only",
+      "B": "The science of foods, nutrients, and other substances and their actions, interactions, and balance in relation to health and disease",
+      "C": "The study of food preservation and processing",
+      "D": "The science of exercise and body composition only"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q02",
+    "week": 4,
+    "num": 2,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "According to the historical milestones, wild grains were collected and eaten by humans from at least approximately:",
+    "options": {
+      "A": "10,500 years ago",
+      "B": "50,000 years ago",
+      "C": "105,000 years ago",
+      "D": "9500 BC"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w04_q03",
+    "week": 4,
+    "num": 3,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which development is associated with human settlement and agricultural practice around 9500 BC in the lecture?",
+    "options": {
+      "A": "The Columbian exchange",
+      "B": "Agriculture and animal domestication",
+      "C": "Industrial food processing",
+      "D": "Modern supermarkets"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q04",
+    "week": 4,
+    "num": 4,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which combination correctly matches the domestication information shown in the lecture?",
+    "options": {
+      "A": "Rice–Andes; potato–China",
+      "B": "Rice–China; potato–Andes of South America",
+      "C": "Rice–Levant; potato–Europe",
+      "D": "Rice–Americas; potato–Fertile Crescent"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q05",
+    "week": 4,
+    "num": 5,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Following Columbus’s voyages in 1492, which group represents New World crops introduced to Europe?",
+    "options": {
+      "A": "Wheat, barley, rice, turnips",
+      "B": "Maize, potatoes, sweet potatoes, manioc",
+      "C": "Horses, cattle, sheep, goats",
+      "D": "Emmer wheat, barley, peas, flax"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q06",
+    "week": 4,
+    "num": 6,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "The maize-evolution infographic identifies the wild ancestor of modern maize as:",
+    "options": {
+      "A": "Emmer",
+      "B": "Teosinte",
+      "C": "Manioc",
+      "D": "Amaranth"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q07",
+    "week": 4,
+    "num": 7,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "The 'nutrition transition' described in the lecture primarily refers to a shift:",
+    "options": {
+      "A": "From fats and sugars toward only fiber",
+      "B": "From complex-carbohydrate- and fiber-rich diets toward more varied diets with more fats, saturated fats, and sugar",
+      "C": "From plant foods toward complete fasting",
+      "D": "From supermarkets toward hunter-gatherer diets"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q08",
+    "week": 4,
+    "num": 8,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Based on chemical nature, which pair is classified as inorganic nutrients?",
+    "options": {
+      "A": "Protein and vitamins",
+      "B": "Carbohydrates and lipids",
+      "C": "Minerals and water",
+      "D": "Dietary fiber and antioxidants"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w04_q09",
+    "week": 4,
+    "num": 9,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which set contains only organic nutrients as presented in the lecture?",
+    "options": {
+      "A": "Water, minerals, vitamins",
+      "B": "Carbohydrates, proteins, lipids, vitamins",
+      "C": "Minerals, water, dietary fiber",
+      "D": "Water, antioxidants, minerals"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q10",
+    "week": 4,
+    "num": 10,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "The functional classification diagram divides nutrients into which three broad roles?",
+    "options": {
+      "A": "Digestion, absorption, excretion",
+      "B": "Energy giving, body building, physical regulation",
+      "C": "Growth, reproduction, locomotion",
+      "D": "Organic, inorganic, essential"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q11",
+    "week": 4,
+    "num": 11,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which statement best distinguishes essential from nonessential nutrients according to the lecture infographic?",
+    "options": {
+      "A": "Essential nutrients are needed only during childhood",
+      "B": "Essential nutrients cannot be synthesized adequately by the body and therefore must be included in the diet",
+      "C": "Nonessential nutrients have no effect on health",
+      "D": "Nonessential nutrients are always minerals"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q12",
+    "week": 4,
+    "num": 12,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Macronutrients and micronutrients are distinguished primarily by:",
+    "options": {
+      "A": "Their food source",
+      "B": "The amounts required by the body",
+      "C": "Whether they contain carbon",
+      "D": "Whether they supply ATP directly"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q13",
+    "week": 4,
+    "num": 13,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "According to the macronutrient infographic for a 2,000-kcal diet, carbohydrates are recommended at approximately:",
+    "options": {
+      "A": "10–20% of energy; 50–100 g/day",
+      "B": "20–30% of energy; 44–67 g/day",
+      "C": "50–60% of energy; 250–300 g/day",
+      "D": "70–80% of energy; 350–400 g/day"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w04_q14",
+    "week": 4,
+    "num": 14,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which macronutrient provides approximately 9 kcal per gram in the lecture infographic?",
+    "options": {
+      "A": "Carbohydrate",
+      "B": "Protein",
+      "C": "Fat",
+      "D": "Water"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w04_q15",
+    "week": 4,
+    "num": 15,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Why are carbohydrates described as an important source of quick energy?",
+    "options": {
+      "A": "They are stored only in bones",
+      "B": "They are easily broken down into glucose used by muscles and the brain",
+      "C": "They contain more energy per gram than fat",
+      "D": "They are converted directly into vitamins"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q16",
+    "week": 4,
+    "num": 16,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "According to the carbohydrate intake chart, which life stage has the highest displayed recommended carbohydrate intake?",
+    "options": {
+      "A": "0–6 months",
+      "B": "1–3 years",
+      "C": "19+ years",
+      "D": "Pregnancy"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w04_q17",
+    "week": 4,
+    "num": 17,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "In the complex-versus-simple carbohydrate infographic, which is presented as a characteristic of complex 'good' carbohydrates?",
+    "options": {
+      "A": "High in refined sugars",
+      "B": "Low in nutrients",
+      "C": "High in naturally occurring fiber",
+      "D": "High in saturated fat"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w04_q18",
+    "week": 4,
+    "num": 18,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "The free-sugars infographic gives a daily free-sugar limit of approximately:",
+    "options": {
+      "A": "2% of energy or 10 g",
+      "B": "5% of energy or about 30 g",
+      "C": "15% of energy or 60 g",
+      "D": "25% of energy or 100 g"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q19",
+    "week": 4,
+    "num": 19,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which statement about proteins is consistent with the lecture?",
+    "options": {
+      "A": "Proteins are composed of amino acids and contribute to hormones, enzymes, antibodies, and body structures",
+      "B": "Proteins are the body’s only direct source of energy",
+      "C": "Protein quality is determined only by its fat content",
+      "D": "Proteins do not occur in plant foods"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w04_q20",
+    "week": 4,
+    "num": 20,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which plant foods are specifically identified as large protein sources in the lecture?",
+    "options": {
+      "A": "Rice, potato, and maize",
+      "B": "Soy, quinoa, and amaranth",
+      "C": "Apple, banana, and orange",
+      "D": "Olive, avocado, and coconut"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q21",
+    "week": 4,
+    "num": 21,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which pairing correctly reflects the saturated-versus-unsaturated fat comparison shown in the lecture?",
+    "options": {
+      "A": "Saturated fat–usually solid at room temperature; unsaturated fat–usually liquid at room temperature",
+      "B": "Saturated fat–contains double bonds; unsaturated fat–contains no double bonds",
+      "C": "Saturated fat–mainly plant oils; unsaturated fat–mainly animal fats",
+      "D": "Saturated fat–always lowers LDL; unsaturated fat–always raises LDL"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w04_q22",
+    "week": 4,
+    "num": 22,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which group contains the fat-soluble vitamins specifically mentioned in the lecture?",
+    "options": {
+      "A": "B1, B6, B12, C",
+      "B": "A, D, E, K",
+      "C": "A, B, C, D",
+      "D": "C, D, E, B12"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q23",
+    "week": 4,
+    "num": 23,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which of the following is NOT listed as a role of water in the lecture?",
+    "options": {
+      "A": "Serving as a medium for chemical reactions",
+      "B": "Helping maintain body temperature",
+      "C": "Replacing fluid lost in urine and sweat",
+      "D": "Providing 9 kcal of energy per gram"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w04_q24",
+    "week": 4,
+    "num": 24,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Dietary fiber is described in the lecture as:",
+    "options": {
+      "A": "Simple sugars completely absorbed in the stomach",
+      "B": "Complex carbohydrates not digested by human enzymes, including cellulose, hemicellulose, pectin, lignin, gums, and mucilage",
+      "C": "A group of amino acids digested only in the liver",
+      "D": "Minerals that regulate intestinal bacteria"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q25",
+    "week": 4,
+    "num": 25,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which statement best explains the antioxidant mechanism shown in the lecture?",
+    "options": {
+      "A": "Antioxidants generate additional free radicals to stimulate cells",
+      "B": "Antioxidants neutralize free radicals, including by providing a missing electron, thereby interrupting chain reactions that can damage cells",
+      "C": "Antioxidants remove all oxygen from tissues",
+      "D": "Antioxidants act only as structural components of bone"
+    },
+    "answer": "B"
+  }
+]

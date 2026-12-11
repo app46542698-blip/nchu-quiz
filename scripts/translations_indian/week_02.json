@@ -1,0 +1,227 @@
+{
+  "ind_w02_q01": {
+    "questionZh": "印度的國土面積大約位居世界第幾名？",
+    "optionsZh": {
+      "A": "第 5 名",
+      "B": "第 6 名",
+      "C": "第 7 名",
+      "D": "第 8 名"
+    }
+  },
+  "ind_w02_q02": {
+    "questionZh": "課程資料中所示的吠陀時代（Vedic Age）大約為：",
+    "optionsZh": {
+      "A": "西元前 2500–1500 年",
+      "B": "西元前 1500–500 年",
+      "C": "西元前 500 年–西元 500 年",
+      "D": "西元 1000–1500 年"
+    }
+  },
+  "ind_w02_q03": {
+    "questionZh": "擊敗德里蘇丹國（Delhi Sultanate）並在印度建立蒙兀兒帝國（Mughal Empire）的是誰？",
+    "optionsZh": {
+      "A": "阿克巴（Akbar）",
+      "B": "沙賈汗（Shah Jahan）",
+      "C": "巴布爾（Babur）",
+      "D": "奧朗則布（Aurangzeb）"
+    }
+  },
+  "ind_w02_q04": {
+    "questionZh": "資料中哪一位蒙兀兒帝國統治者被稱為「大帝（The Great）」？",
+    "optionsZh": {
+      "A": "胡馬雍（Humayun）",
+      "B": "阿克巴（Akbar）",
+      "C": "賈漢吉爾（Jehangir）",
+      "D": "沙賈汗（Shah Jahan）"
+    }
+  },
+  "ind_w02_q05": {
+    "questionZh": "瓦斯科·達伽馬（Vasco da Gama）於何時抵達印度？",
+    "optionsZh": {
+      "A": "1498 年 5 月 20 日",
+      "B": "1608 年 8 月 24 日",
+      "C": "1947 年 8 月 15 日",
+      "D": "1950 年 1 月 26 日"
+    }
+  },
+  "ind_w02_q06": {
+    "questionZh": "英屬印度時期（British Raj）的統治期間為：",
+    "optionsZh": {
+      "A": "1612–1757 年",
+      "B": "1757–1858 年",
+      "C": "1858–1947 年",
+      "D": "1824–1948 年"
+    }
+  },
+  "ind_w02_q07": {
+    "questionZh": "根據資料，印度的醫療衛生體系主要在哪三個層級運作？",
+    "optionsZh": {
+      "A": "聯邦、省與村級",
+      "B": "中央、邦與地方／基層（Central, state and local/peripheral）",
+      "C": "公立、私立與慈善機構",
+      "D": "都市、鄉村與部落"
+    }
+  },
+  "ind_w02_q08": {
+    "questionZh": "在印度醫療衛生體系中，中央政府（Central Government）的主要職責之一為何？",
+    "optionsZh": {
+      "A": "直接管理所有邦立醫院",
+      "B": "政策制定、規劃與協調",
+      "C": "僅營運私立醫院",
+      "D": "僅提供傳統醫學服務"
+    }
+  },
+  "ind_w02_q09": {
+    "questionZh": "哪一個醫療部門涵蓋營利性綜合專科醫院、專科醫院、護理之家（nursing homes）與私人診所？",
+    "optionsZh": {
+      "A": "公立部門（Public sector）",
+      "B": "私立部門（Private sector）",
+      "C": "國防部門（Defence sector）",
+      "D": "鐵路部門（Railway sector）"
+    }
+  },
+  "ind_w02_q10": {
+    "questionZh": "在 2025 年住院治療統計圖表中，印度都市地區較常使用哪一類型的醫院？",
+    "optionsZh": {
+      "A": "公立／政府醫院",
+      "B": "私立醫院",
+      "C": "軍方醫院",
+      "D": "鐵路醫院"
+    }
+  },
+  "ind_w02_q11": {
+    "questionZh": "根據選定國家的比較圖表，印度每萬人口大約擁有多少張病床？",
+    "optionsZh": {
+      "A": "9 張",
+      "B": "16 張",
+      "C": "24 張",
+      "D": "42 張"
+    }
+  },
+  "ind_w02_q12": {
+    "questionZh": "根據同一份比較圖表，印度每萬人口大約擁有多少位醫師？",
+    "optionsZh": {
+      "A": "5 位",
+      "B": "7 位",
+      "C": "14 位",
+      "D": "20 位"
+    }
+  },
+  "ind_w02_q13": {
+    "questionZh": "哪兩種醫學體系被描述為真正源自印度本土？",
+    "optionsZh": {
+      "A": "尤那尼醫學（Unani）與順勢療法（Homeopathy）",
+      "B": "阿育吠陀（Ayurveda）與悉達醫學（Siddha）",
+      "C": "自然療法（Naturopathy）與對抗療法（Allopathy）",
+      "D": "順勢療法（Homeopathy）與悉達醫學（Siddha）"
+    }
+  },
+  "ind_w02_q14": {
+    "questionZh": "阿育吠陀（Ayurveda）的實踐與流傳地區為：",
+    "optionsZh": {
+      "A": "僅限於坦米爾納德邦（Tamil Nadu）",
+      "B": "僅限於北印度",
+      "C": "遍及印度各地",
+      "D": "僅限於印度境外"
+    }
+  },
+  "ind_w02_q15": {
+    "questionZh": "「阿育吠陀（Ayurveda）」一詞的字面意義是指：",
+    "optionsZh": {
+      "A": "外科手術的知識",
+      "B": "生命的知識／生命科學（Knowledge of life）",
+      "C": "僅指草藥的知識",
+      "D": "宗教的知識"
+    }
+  },
+  "ind_w02_q16": {
+    "questionZh": "在梵語（Sanskrit）中，「Ayu」的意思是：",
+    "optionsZh": {
+      "A": "知識",
+      "B": "醫學／藥物",
+      "C": "生命",
+      "D": "身體"
+    }
+  },
+  "ind_w02_q17": {
+    "questionZh": "在「Ayurveda」一詞中，「Veda」的意思是：",
+    "optionsZh": {
+      "A": "知識或科學",
+      "B": "長壽",
+      "C": "肉體",
+      "D": "療癒草藥"
+    }
+  },
+  "ind_w02_q18": {
+    "questionZh": "資料中將阿育吠陀（Ayurveda）的起源追溯至大約：",
+    "optionsZh": {
+      "A": "西元前 5000 年",
+      "B": "西元前 1500 年",
+      "C": "西元前 500 年",
+      "D": "西元 500 年"
+    }
+  },
+  "ind_w02_q19": {
+    "questionZh": "下列何者為阿育吠陀生命理論（Ayu）中所示的組成要素之一？",
+    "optionsZh": {
+      "A": "肉體（Sharira）",
+      "B": "抗生素（Antibiotic）",
+      "C": "疫苗（Vaccine）",
+      "D": "外科手術（Surgery）"
+    }
+  },
+  "ind_w02_q20": {
+    "questionZh": "哪一種醫學體系被描述為植根於達羅毗荼文化（Dravidian culture），並起源於前吠陀時期（pre-Vedic period）？",
+    "optionsZh": {
+      "A": "尤那尼醫學（Unani）",
+      "B": "順勢療法（Homeopathy）",
+      "C": "悉達醫學（Siddha）",
+      "D": "對抗療法（Allopathy）"
+    }
+  },
+  "ind_w02_q21": {
+    "questionZh": "「悉達（Siddha）」一詞與下列何者相關？",
+    "optionsZh": {
+      "A": "成就／圓滿（Achievements）",
+      "B": "農業（Agriculture）",
+      "C": "僅指天文學（Astronomy only）",
+      "D": "貿易（Trade）"
+    }
+  },
+  "ind_w02_q22": {
+    "questionZh": "資料中指出悉達醫學（Siddha medicine）主要與下列哪種文化相關？",
+    "optionsZh": {
+      "A": "孟加拉文化（Bengali culture）",
+      "B": "達羅毗荼／坦米爾文化（Dravidian/Tamil culture）",
+      "C": "波斯文化（Persian culture）",
+      "D": "歐洲文化（European culture）"
+    }
+  },
+  "ind_w02_q23": {
+    "questionZh": "根據資料中的傳統記載，悉達醫學知識是由帕爾瓦蒂（Parvati）傳授給誰？",
+    "optionsZh": {
+      "A": "直接傳授給阿加斯提亞爾（Agasthiyar）",
+      "B": "檀文特里（Dhanvanthiri）",
+      "C": "南迪德瓦爾（Nandidevar）",
+      "D": "巴拉德瓦賈（Bharadwaja）"
+    }
+  },
+  "ind_w02_q24": {
+    "questionZh": "資料中描述悉達修行者（Siddhars）所修習的「八支瑜伽（Astanga Yogam）」共有幾個層級？",
+    "optionsZh": {
+      "A": "四個",
+      "B": "六個",
+      "C": "八個",
+      "D": "十個"
+    }
+  },
+  "ind_w02_q25": {
+    "questionZh": "下列何者被列為醫療觀光（medical tourism）選擇印度醫療服務的原因？",
+    "optionsZh": {
+      "A": "更長的等待時間",
+      "B": "有限的治療選擇",
+      "C": "價格實惠／可負擔的醫療費用",
+      "D": "缺乏專科醫師"
+    }
+  }
+}

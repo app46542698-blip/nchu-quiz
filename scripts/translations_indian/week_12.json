@@ -1,0 +1,227 @@
+{
+  "ind_w12_q01": {
+    "questionZh": "根據四體液（Four humors）圖示，下列哪一組列出了四種體液？",
+    "optionsZh": {
+      "A": "血液（Dam）、黏液（Balgham）、黃膽汁（Safra）、黑膽汁（Sauda）",
+      "B": "血液、淋巴液、唾液、尿液",
+      "C": "土、氣、水、火",
+      "D": "熱、冷、濕、乾"
+    }
+  },
+  "ind_w12_q02": {
+    "questionZh": "尤那尼醫學（Unani Medicine）主要強調哪兩項診斷程序？",
+    "optionsZh": {
+      "A": "血壓測量與 X 光檢查",
+      "B": "切脈（Nabz）以及尿液與糞便檢查",
+      "C": "基因檢測與組織切片檢查",
+      "D": "心電圖與超音波檢查"
+    }
+  },
+  "ind_w12_q03": {
+    "questionZh": "在尤那尼醫學術語中，「Nabz」是什麼意思？",
+    "optionsZh": {
+      "A": "呼吸",
+      "B": "消化",
+      "C": "脈搏（Pulse）",
+      "D": "排汗"
+    }
+  },
+  "ind_w12_q04": {
+    "questionZh": "課程中描述哪一條動脈是進行確認性切脈（Confirmatory pulse reading）的主要部位？",
+    "optionsZh": {
+      "A": "股動脈（Femoral）",
+      "B": "頸動脈（Carotid）",
+      "C": "膕動脈（Popliteal）",
+      "D": "橈動脈（Radial）"
+    }
+  },
+  "ind_w12_q05": {
+    "questionZh": "根據切脈部位示意圖，在膝蓋後方觸診的是哪一處脈搏？",
+    "optionsZh": {
+      "A": "膕動脈脈搏（Popliteal）",
+      "B": "橈動脈脈搏（Radial）",
+      "C": "頸動脈脈搏（Carotid）",
+      "D": "肱動脈脈搏（Brachial）"
+    }
+  },
+  "ind_w12_q06": {
+    "questionZh": "下列哪一項特徵包含在脈診評估的「十項條件」（Ten conditions of pulse assessment）之中？",
+    "optionsZh": {
+      "A": "血糖",
+      "B": "脈律／節律（Rhythm）",
+      "C": "視力",
+      "D": "尿液酸鹼值（pH）"
+    }
+  },
+  "ind_w12_q07": {
+    "questionZh": "在單指切脈法（One-finger pulse method）中，會使用哪一根手指？",
+    "optionsZh": {
+      "A": "拇指",
+      "B": "小指",
+      "C": "食指",
+      "D": "無名指"
+    }
+  },
+  "ind_w12_q08": {
+    "questionZh": "在圖示的三指切脈法（Three-finger method）中，是將哪三根手指放在橈動脈上？",
+    "optionsZh": {
+      "A": "拇指、食指、中指",
+      "B": "中指、無名指、小指",
+      "C": "拇指、食指、無名指",
+      "D": "食指、中指、無名指"
+    }
+  },
+  "ind_w12_q09": {
+    "questionZh": "課程中說明四指切脈法（Four-finger pulse method）適用於哪一種脈象？",
+    "optionsZh": {
+      "A": "長脈（Ṭawīl Nabz）",
+      "B": "無脈",
+      "C": "僅限頸動脈脈搏",
+      "D": "僅限不規則脈搏"
+    }
+  },
+  "ind_w12_q10": {
+    "questionZh": "在雙手切脈法（Two-hands method）中，是如何檢查患者的橈動脈脈搏？",
+    "optionsZh": {
+      "A": "僅檢查左手腕",
+      "B": "醫師使用對應的右手與左手同時觸診",
+      "C": "僅以單指檢查雙側手腕",
+      "D": "同時按壓雙側頸動脈"
+    }
+  },
+  "ind_w12_q11": {
+    "questionZh": "尿液物理性狀檢查中列出了哪一組觀察項目？",
+    "optionsZh": {
+      "A": "身高、體重、身體質量指數（BMI）",
+      "B": "脈率、脈律、脈力",
+      "C": "顏色、稠度、氣味、泡沫、沉澱物、尿量",
+      "D": "視力、聽力、反射"
+    }
+  },
+  "ind_w12_q12": {
+    "questionZh": "根據課程中的傳統分類，開心果綠色（Pistachio-green）的尿液代表哪一種氣質／體質（Mizaj）？",
+    "optionsZh": {
+      "A": "熱（Hot）",
+      "B": "乾（Dry）",
+      "C": "濕（Wet）",
+      "D": "冷（Cold）"
+    }
+  },
+  "ind_w12_q13": {
+    "questionZh": "投影片中指出，呈現乳白色的「Abyaz haqeeqi」尿液與哪一種體液有關？",
+    "optionsZh": {
+      "A": "黏液（Balgham）",
+      "B": "黃膽汁（Safra）",
+      "C": "黑膽汁（Sauda）",
+      "D": "血液（Dam）"
+    }
+  },
+  "ind_w12_q14": {
+    "questionZh": "根據尿液氣味分類，刺鼻氣味（Pungent smell）表示哪一種體液過盛？",
+    "optionsZh": {
+      "A": "黑膽汁（Sauda）",
+      "B": "黃膽汁（Safra）",
+      "C": "黏液（Balgham）",
+      "D": "血液（Dam）"
+    }
+  },
+  "ind_w12_q15": {
+    "questionZh": "在課程的尿液泡沫示意圖中，深色或橘色泡沫與哪種病症相關？",
+    "optionsZh": {
+      "A": "關節炎",
+      "B": "偏頭痛",
+      "C": "黃疸（Jaundice）",
+      "D": "氣喘"
+    }
+  },
+  "ind_w12_q16": {
+    "questionZh": "在傳統尿液分類中，哪一項描述符合「自然沉澱物」（Natural sediment）的特徵？",
+    "optionsZh": {
+      "A": "黑色、粗糙且漂浮的顆粒",
+      "B": "紅色、尖銳且不規則的顆粒",
+      "C": "綠色、黏稠且惡臭的物質",
+      "D": "白色、細滑、均勻且沉於底部的顆粒"
+    }
+  },
+  "ind_w12_q17": {
+    "questionZh": "根據糞便顏色章節，哪一種外觀可能提示上消化道出血？",
+    "optionsZh": {
+      "A": "黑色或柏油狀糞便（Tarry stool）",
+      "B": "蒼白或陶土色糞便",
+      "C": "偏綠色糞便",
+      "D": "鮮黃色糞便"
+    }
+  },
+  "ind_w12_q18": {
+    "questionZh": "在糞便性狀／稠度章節中，稀便（Loose stools）與哪一種氣質／體質（Mizaj）相關？",
+    "optionsZh": {
+      "A": "乾（Dry）",
+      "B": "濕（Wet）",
+      "C": "僅熱（Hot only）",
+      "D": "僅冷（Cold only）"
+    }
+  },
+  "ind_w12_q19": {
+    "questionZh": "下列哪一項正確配對了尤那尼醫學的治療類別與其術語？",
+    "optionsZh": {
+      "A": "外科手術 — Ilaj-bil Ghiza",
+      "B": "飲食療法 — Ilaj-bil Yad",
+      "C": "調攝／養生療法 — Ilaj-bil Tadbeer",
+      "D": "藥物療法 — Ilaj-bil Tadbeer"
+    }
+  },
+  "ind_w12_q20": {
+    "questionZh": "哪一項尤那尼調攝療法（Regimen）被定義為「運動」，並以跑步、摔角與快走等活動作為圖示說明？",
+    "optionsZh": {
+      "A": "按摩療法（Dalak）",
+      "B": "藥浴／蒸氣浴（Hammam）",
+      "C": "灌腸療法（Huqna）",
+      "D": "運動療法（Riyazat）"
+    }
+  },
+  "ind_w12_q21": {
+    "questionZh": "下列哪一項敘述正確說明了「Dalak」？",
+    "optionsZh": {
+      "A": "對身體組織進行有系統的按摩或揉擦",
+      "B": "一種催吐的程序",
+      "C": "一種收集尿液的方法",
+      "D": "靜脈的外科切除手術"
+    }
+  },
+  "ind_w12_q22": {
+    "questionZh": "哪一種治療程序是使用敷劑／熱敷包（Poultice）使患部保持溫熱？",
+    "optionsZh": {
+      "A": "發汗療法（Tareeq）",
+      "B": "溫敷／熱敷療法（Takmeed）",
+      "C": "靜脈切開放血（Fasd）",
+      "D": "水蛭療法（Taleeq）"
+    }
+  },
+  "ind_w12_q23": {
+    "questionZh": "哪一個術語是指將藥水或煎劑澆淋於患部？",
+    "optionsZh": {
+      "A": "灌腸療法（Huqna）",
+      "B": "催吐療法（Qai）",
+      "C": "藥液澆淋法（Nutool）",
+      "D": "燒灼療法（Kai）"
+    }
+  },
+  "ind_w12_q24": {
+    "questionZh": "根據圖片與說明，哪一種調攝療法利用負壓作用，且可配合放血或不放血進行？",
+    "optionsZh": {
+      "A": "瀉下療法（Ishaal）",
+      "B": "引流轉向療法（Imala）",
+      "C": "利尿療法（Idrar-e-baul）",
+      "D": "拔罐療法（Hijamat）"
+    }
+  },
+  "ind_w12_q25": {
+    "questionZh": "下列哪一組正確配對了課程最後討論的三種調攝療法？",
+    "optionsZh": {
+      "A": "Fasd—靜脈切開放血（venesection）；Taleeq—水蛭療法（leeching）；Kai—燒灼療法（cauterization）",
+      "B": "Fasd—沐浴；Taleeq—運動；Kai—按摩",
+      "C": "Fasd—拔罐；Taleeq—灌腸；Kai—利尿",
+      "D": "Fasd—飲食療法；Taleeq—藥物療法；Kai—瀉下療法"
+    }
+  }
+}

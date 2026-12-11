@@ -1,0 +1,227 @@
+{
+  "ind_w07_q01": {
+    "questionZh": "根據課程講述，悉達醫學（Siddha）體系主要植根於哪一種文化？",
+    "optionsZh": {
+      "A": "希臘文化",
+      "B": "達羅毗荼／泰米爾文化（Dravidian/Tamil culture）",
+      "C": "波斯文化",
+      "D": "中國帝制文化"
+    }
+  },
+  "ind_w07_q02": {
+    "questionZh": "「悉達」（Siddha）一詞源自泰米爾語「Siddhi」，該詞彙與下列哪種含義有關？",
+    "optionsZh": {
+      "A": "一種外科手術器械",
+      "B": "欲達成的目標（成就）或天界極樂（heavenly bliss）",
+      "C": "一種藥用草本植物",
+      "D": "一個季節性節慶"
+    }
+  },
+  "ind_w07_q03": {
+    "questionZh": "下列哪個順序代表課程中所說明的悉達醫學知識傳統傳承脈絡？",
+    "optionsZh": {
+      "A": "濕婆（Shiva）→ 帕爾瓦蒂（Parvati）→ 南迪德瓦爾（Nandidevar）→ 阿加斯蒂亞（Agasthiyar）",
+      "B": "阿加斯蒂亞（Agasthiyar）→ 濕婆（Shiva）→ 南迪德瓦爾（Nandidevar）→ 帕爾瓦蒂（Parvati）",
+      "C": "帕爾瓦蒂（Parvati）→ 阿加斯蒂亞（Agasthiyar）→ 濕婆（Shiva）→ 南迪德瓦爾（Nandidevar）",
+      "D": "南迪德瓦爾（Nandidevar）→ 帕爾瓦蒂（Parvati）→ 阿加斯蒂亞（Agasthiyar）→ 濕婆（Shiva）"
+    }
+  },
+  "ind_w07_q04": {
+    "questionZh": "課程中列出了幾個層次的「八支瑜伽」（Astanga Yogam）？",
+    "optionsZh": {
+      "A": "五個",
+      "B": "六個",
+      "C": "七個",
+      "D": "八個"
+    }
+  },
+  "ind_w07_q05": {
+    "questionZh": "下列何者被列為八支瑜伽（Astanga Yogam）的修習項目或階段之一？",
+    "optionsZh": {
+      "A": "調息／呼吸控制（Pranayama）",
+      "B": "輸血",
+      "C": "化學蒸餾",
+      "D": "脈搏血氧飽和度監測"
+    }
+  },
+  "ind_w07_q06": {
+    "questionZh": "哪一位悉達聖哲（Siddhar）被描述為曾深入鑽研醫藥與煉金術的中國道家人物？",
+    "optionsZh": {
+      "A": "提魯穆拉爾（Thirumullar）",
+      "B": "博加爾（Bogar／伯陽 Bo-Yang）",
+      "C": "阿加蒂亞爾（Agathiyar）",
+      "D": "南迪德瓦爾（Nandidevar）"
+    }
+  },
+  "ind_w07_q07": {
+    "questionZh": "根據課程內容，普利帕尼（Pulipani）與悉達醫學及下列哪一領域的發展有關？",
+    "optionsZh": {
+      "A": "僅限天文學",
+      "B": "外科手術",
+      "C": "占星術（Astrology）",
+      "D": "建築學"
+    }
+  },
+  "ind_w07_q08": {
+    "questionZh": "下列哪一組文學著作在課程中被提及為悉達醫學的早期文獻記載？",
+    "optionsZh": {
+      "A": "《托爾卡皮亞姆》（Tholkapium）與《提魯曼迪拉姆》（Thirumandiram）",
+      "B": "《羅摩衍那》（Ramayana）與《政事論》（Arthashastra）",
+      "C": "《梨俱吠陀》（Rigveda）與《奧義書》（Upanishads）",
+      "D": "《遮羅迦集》（Charaka Samhita）與《妙聞集》（Sushruta Samhita）"
+    }
+  },
+  "ind_w07_q09": {
+    "questionZh": "悉達醫學中的三種「生命動力體液／三體液」（Uyir Thathukal）為何？",
+    "optionsZh": {
+      "A": "Saram（滋養液／乳糜）、Ooun（肌肉）與 Elumbu（骨骼）",
+      "B": "風脈（Vaatham）、火脈（Pitham）與痰／水脈（Kabham）",
+      "C": "土（Mann）、水（Neer）與火（Thee）",
+      "D": "感官（Pori）、感覺作用（Pulan）與內在器官（Karanam）"
+    }
+  },
+  "ind_w07_q10": {
+    "questionZh": "課程中呈現的風脈（Vaatham）：火脈（Pitham）：痰／水脈（Kabham）平衡比例為何？",
+    "optionsZh": {
+      "A": "1 : 2 : 4",
+      "B": "2 : 1 : 4",
+      "C": "4 : 2 : 1",
+      "D": "1 : 1 : 1"
+    }
+  },
+  "ind_w07_q11": {
+    "questionZh": "根據課程的比較表，悉達醫學認為兒童期以哪一種體液（脈象）占主導地位？",
+    "optionsZh": {
+      "A": "風脈（Vaatham）",
+      "B": "火脈（Pitham）",
+      "C": "痰／水脈（Kabham）",
+      "D": "三者皆非"
+    }
+  },
+  "ind_w07_q12": {
+    "questionZh": "在悉達醫學原理中，哪一對概念被描述為不可分割的物質與能量？",
+    "optionsZh": {
+      "A": "火神阿耆尼（Agni）與蘇摩（Soma）",
+      "B": "濕婆（Siva）與性力女神沙克蒂（Shakti）",
+      "C": "風脈（Vatham）與滋養液（Saram）",
+      "D": "感官（Pori）與感覺（Pulan）"
+    }
+  },
+  "ind_w07_q13": {
+    "questionZh": "下列哪一組正確列出了悉達醫學的「五大元素」（Panchabhootam / 五大 Bhutas）？",
+    "optionsZh": {
+      "A": "土（Mann）、水（Neer）、火（Thee）、風（Vayu）、空（Akasam）",
+      "B": "土（Mann）、感官（Pori）、感覺（Pulan）、風（Vayu）、內官（Karanam）",
+      "C": "滋養液（Saram）、血液（Cheneer）、肌肉（Ooun）、骨骼（Elumbu）、骨髓（Mooli）",
+      "D": "風脈（Vaatham）、火脈（Pitham）、水脈（Kabham）、滋養液（Saram）、精液（Sukila）"
+    }
+  },
+  "ind_w07_q14": {
+    "questionZh": "在「96 項基本要素」（96 Thathuvangal）圖表中，共列出了幾條「脈／生命能量通道」（Naadi）？",
+    "optionsZh": {
+      "A": "3 條",
+      "B": "5 條",
+      "C": "10 條",
+      "D": "96 條"
+    }
+  },
+  "ind_w07_q15": {
+    "questionZh": "根據感覺器官圖表，哪一種元素與耳朵及聽覺相關？",
+    "optionsZh": {
+      "A": "土（Earth / Mann）",
+      "B": "水（Water / Neer）",
+      "C": "火（Fire / Thee）",
+      "D": "空（Space / Akasam）"
+    }
+  },
+  "ind_w07_q16": {
+    "questionZh": "根據三德／三脈（Thiriguna）的說明，火脈（Pitham）是由哪兩種元素結合而成的？",
+    "optionsZh": {
+      "A": "空與風（Space and Air）",
+      "B": "火與水（Fire and Water）",
+      "C": "土與水（Earth and Water）",
+      "D": "土與風（Earth and Air）"
+    }
+  },
+  "ind_w07_q17": {
+    "questionZh": "在每日生理週期圖中，上午 10:00 至下午 2:00 之間主要是由哪一種體液（脈象）占優勢？",
+    "optionsZh": {
+      "A": "風脈（Vaatham）",
+      "B": "痰／水脈（Kabham）",
+      "C": "火脈（Pitham）",
+      "D": "三者均等"
+    }
+  },
+  "ind_w07_q18": {
+    "questionZh": "下列關於課程中「風脈」（Vaatham）的敘述何者正確？",
+    "optionsZh": {
+      "A": "它與風（Air）及空（Space）元素相關，並掌管運動與感覺活動",
+      "B": "它由土與水元素構成，僅掌管身體穩定性",
+      "C": "它僅與火元素及造血功能相關",
+      "D": "它僅侷限於眼部並只控制視覺"
+    }
+  },
+  "ind_w07_q19": {
+    "questionZh": "哪一種類型的風脈（Vaatham）負責控制呼吸與血液循環？",
+    "optionsZh": {
+      "A": "下行氣（Abanan）",
+      "B": "命氣／生命氣（Piranan）",
+      "C": "上行氣（Udhanan）",
+      "D": "天授氣（Devathathan）"
+    }
+  },
+  "ind_w07_q20": {
+    "questionZh": "下列風脈（Vaatham）類型與其功能的配對何者正確？",
+    "optionsZh": {
+      "A": "Samanan（均等氣）—言語；Udhanan（上行氣）—消化",
+      "B": "Abanan（下行氣）—情緒；Naagan（龍氣）—排泄",
+      "C": "Viyanan（遍行氣）—身體運動；Samanan（均等氣）—消化與吸收",
+      "D": "Koorman（龜氣）—排泄；Kirugaran（蜥蜴氣）—血液循環"
+    }
+  },
+  "ind_w07_q21": {
+    "questionZh": "哪一種類型的風脈（Vaatham）與憤怒等情緒有關？",
+    "optionsZh": {
+      "A": "勝財氣（Thananjeyan）",
+      "B": "蜥蜴氣（Kirugaran）",
+      "C": "龜氣（Koorman）",
+      "D": "天授氣（Devathathan）"
+    }
+  },
+  "ind_w07_q22": {
+    "questionZh": "呈現提早白髮與雙眼泛紅的圖片，是用來說明哪一種體質特性的描述？",
+    "optionsZh": {
+      "A": "風性體質（Vatha guna）",
+      "B": "火性體質（Pitha guna）",
+      "C": "水／痰性體質（Kaba guna）",
+      "D": "八支瑜伽（Astanga Yogam）"
+    }
+  },
+  "ind_w07_q23": {
+    "questionZh": "哪一種火脈（Pitham）型態與血球生成有關？",
+    "optionsZh": {
+      "A": "染色火（Ranjaga Pitham）",
+      "B": "消化火（Anala Pitham）",
+      "C": "視覺火（Aalosaga Pitham）",
+      "D": "膚色火（Pirasaga Pitham）"
+    }
+  },
+  "ind_w07_q24": {
+    "questionZh": "下列痰／水脈（Kabham）類型與其功能的配對何者正確？",
+    "optionsZh": {
+      "A": "Pothagam—關節活動",
+      "B": "Tharpagam—消化作用",
+      "C": "Santhigam—關節活動（潤滑關節）",
+      "D": "Kilaetham—冷卻雙眼"
+    }
+  },
+  "ind_w07_q25": {
+    "questionZh": "根據七大生理組織（Udal Thathukal）分類，哪一種要素與骨骼及結構支撐相關？",
+    "optionsZh": {
+      "A": "精液／生殖質（Sukila）",
+      "B": "骨髓（Mooli）",
+      "C": "脂肪（Kollzuppu）",
+      "D": "骨骼（Elumbu）"
+    }
+  }
+}

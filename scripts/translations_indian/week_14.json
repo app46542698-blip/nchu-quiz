@@ -1,0 +1,227 @@
+{
+  "ind_w14_q01": {
+    "questionZh": "順勢療法（Homeopathy）的希臘字根是什麼意思？",
+    "optionsZh": {
+      "A": "自然免疫力（Natural immunity）",
+      "B": "最小劑量（Minimum dosage）",
+      "C": "對立治療（Opposite treatment）",
+      "D": "相似的痛苦／以同治同（Similar suffering）"
+    }
+  },
+  "ind_w14_q02": {
+    "questionZh": "下列哪一組「來源－療劑（source–remedy）」配對符合第 4–7 頁投影片中的圖示？",
+    "optionsZh": {
+      "A": "紅洋蔥－巨蝮蛇毒（Lachesis）；蜜蜂－洋蔥（Allium-cepa）；蛇毒－蜜蜂（Apis）",
+      "B": "紅洋蔥－洋蔥（Allium-cepa）；蜜蜂－蜜蜂（Apis）；蛇毒－巨蝮蛇毒（Lachesis）",
+      "C": "紅洋蔥－蜜蜂（Apis）；蜜蜂－巨蝮蛇毒（Lachesis）；蛇毒－洋蔥（Allium-cepa）",
+      "D": "紅洋蔥－歐白英（Dulcamara）；蜜蜂－洋蔥（Allium-cepa）；蛇毒－蜜蜂（Apis）"
+    }
+  },
+  "ind_w14_q03": {
+    "questionZh": "在洋蔥（Allium-cepa）的例子中，使用下列哪一項症狀來說明「相似性（similarity）」？",
+    "optionsZh": {
+      "A": "流鼻水與眼淚直流",
+      "B": "骨質流失與骨折",
+      "C": "聲帶麻痺",
+      "D": "肌肉無力與顫抖"
+    }
+  },
+  "ind_w14_q04": {
+    "questionZh": "第 8 頁投影片的時間軸呈現了哪一個歷史順序？",
+    "optionsZh": {
+      "A": "希波克拉底（Hippocrates）、哈尼曼（Hahnemann）、帕拉塞爾蘇斯（Paracelsus）",
+      "B": "帕拉塞爾蘇斯（Paracelsus）、哈尼曼（Hahnemann）、希波克拉底（Hippocrates）",
+      "C": "哈尼曼（Hahnemann）、希波克拉底（Hippocrates）、帕拉塞爾蘇斯（Paracelsus）",
+      "D": "希波克拉底（Hippocrates）、帕拉塞爾蘇斯（Paracelsus）、哈尼曼（Hahnemann）"
+    }
+  },
+  "ind_w14_q05": {
+    "questionZh": "誰在 1700 年代末期創立了順勢療法（Homeopathy），並於 1779 年取得醫學學位？",
+    "optionsZh": {
+      "A": "山繆爾・哈尼曼（Samuel Hahnemann）",
+      "B": "詹姆斯・泰勒・肯特（James Tyler Kent）",
+      "C": "巴布・拉金德拉・拉爾・杜特（Babu Rajendra Lal Dutt）",
+      "D": "威廉・卡倫（William Cullen）"
+    }
+  },
+  "ind_w14_q06": {
+    "questionZh": "在第 10 頁投影片的連續稀釋（serial dilution）圖示中，每一步驟需將什麼加入 99 滴水中？",
+    "optionsZh": {
+      "A": "10 滴前一步驟的製劑",
+      "B": "1 公克乳糖（lactose）",
+      "C": "1 滴前一步驟的製劑",
+      "D": "99 滴母酊（mother tincture）"
+    }
+  },
+  "ind_w14_q07": {
+    "questionZh": "在實驗階段，可溶性物質與不可溶性物質是如何製備的？",
+    "optionsZh": {
+      "A": "可溶性物質與乳糖研磨；不可溶性物質以酒精稀釋。",
+      "B": "兩者皆以水煮沸。",
+      "C": "兩者皆僅以油類萃取。",
+      "D": "可溶性物質以酒精稀釋；不可溶性物質與乳糖（lactose）研磨。"
+    }
+  },
+  "ind_w14_q08": {
+    "questionZh": "課程中對重要人物與稱號的配對，下列何者正確？",
+    "optionsZh": {
+      "A": "杜特（Dutt）—順勢療法創始人；卡倫（Cullen）—現代順勢療法之父",
+      "B": "卡倫（Cullen）—印度順勢療法之父；肯特（Kent）—順勢療法創始人",
+      "C": "詹姆斯・泰勒・肯特（James Tyler Kent）—現代順勢療法之父；巴布・拉金德拉・拉爾・杜特（Babu Rajendra Lal Dutt）—印度順勢療法之父",
+      "D": "肯特（Kent）—印度順勢療法之父；杜特（Dutt）—現代順勢療法之父"
+    }
+  },
+  "ind_w14_q09": {
+    "questionZh": "下列哪一組完全由歷史課程中所批評的療法組成？",
+    "optionsZh": {
+      "A": "放射治療、超音波、核磁共振（MRI）與手術",
+      "B": "疫苗接種、抗生素、洗腎（透析）與胰島素",
+      "C": "瀉藥（Purgatives）、放血（bleeding）、起泡膏藥（blistering plasters）與催吐劑（emetics）",
+      "D": "物理治療、運動、補水與營養"
+    }
+  },
+  "ind_w14_q10": {
+    "questionZh": "哈尼曼（Hahnemann）在翻譯威廉・卡倫（William Cullen）的《藥物誌》（Materia Medica）時，哪一種物質引起了他的注意？",
+    "optionsZh": {
+      "A": "紅洋蔥（Red onion）",
+      "B": "金雞納樹皮（Cinchona bark）",
+      "C": "歐白英（Dulcamara）",
+      "D": "蜂毒（Bee venom）"
+    }
+  },
+  "ind_w14_q11": {
+    "questionZh": "卡倫（Cullen）將金雞納樹皮（cinchona bark）的療效歸因於健胃特性，而哈尼曼（Hahnemann）在服用後報告了什麼反應？",
+    "optionsZh": {
+      "A": "類似花粉熱（hay fever）的症狀",
+      "B": "完全失明",
+      "C": "類似瘧疾（malaria）的症狀",
+      "D": "聲帶麻痺"
+    }
+  },
+  "ind_w14_q12": {
+    "questionZh": "根據課程內容，順勢療法在美國何時達到最盛行，以及何時開始復興？",
+    "optionsZh": {
+      "A": "18 世紀；1900 年",
+      "B": "20 世紀；1835 年",
+      "C": "17 世紀；1973 年",
+      "D": "19 世紀；1960 年"
+    }
+  },
+  "ind_w14_q13": {
+    "questionZh": "在第 20 頁投影片的歷史建築圖示中，哪一所機構與 1849 年配對？",
+    "optionsZh": {
+      "A": "倫敦順勢療法醫院（London Homoeopathic Hospital）",
+      "B": "沙皇亞歷山大二世順勢療法學院暨醫院（Tsar Alexander II Homeopathic College and Hospital）",
+      "C": "加爾各答第一所本土醫院與診所（First native hospital and clinic in Calcutta）",
+      "D": "雷丁哈尼曼醫學院暨醫院（Hahnemann Medical College and Hospital, Reading）"
+    }
+  },
+  "ind_w14_q14": {
+    "questionZh": "根據課程內容，歷史上霍尼格貝格（Honigberger）曾使用哪一種療劑治療蘭吉特・辛格大君（Maharaja Ranjit Singh）的聲帶麻痺？",
+    "optionsZh": {
+      "A": "西方蜜蜂（Apis mellifica）",
+      "B": "巨蝮蛇毒（Lachesis）",
+      "C": "洋蔥（Allium-cepa）",
+      "D": "歐白英（Dulcamara）"
+    }
+  },
+  "ind_w14_q15": {
+    "questionZh": "關於順勢療法在印度的發展，課程中記載了哪些里程碑？",
+    "optionsZh": {
+      "A": "1849 年成立加爾各答醫院與診所；1960 年獲得國家認可",
+      "B": "1973 年成立加爾各答醫院與診所；1851 年獲得國家認可",
+      "C": "1835 年成立加爾各答醫院與診所；1890 年獲得國家認可",
+      "D": "1851 年成立加爾各答醫院與診所；1973 年獲得國家認可"
+    }
+  },
+  "ind_w14_q16": {
+    "questionZh": "下列哪一項敘述符合課程對印度順勢療法的說明？",
+    "optionsZh": {
+      "A": "成立中央順勢療法委員會（CCH）以規範教育與執業；順勢療法在受歡迎程度上位居第三，僅次於對抗療法（allopathy／現代西醫）與阿育吠陀（Ayurveda）。",
+      "B": "成立中央順勢療法委員會（CCH）專門規範阿育吠陀（Ayurveda）。",
+      "C": "成立中央順勢療法委員會（CCH）僅規範外科手術。",
+      "D": "順勢療法被描述為唯一獲得認可的醫療體系。"
+    }
+  },
+  "ind_w14_q17": {
+    "questionZh": "在以同治同法則（Law of Similar）中，最符合患者症狀的療劑稱為什麼？",
+    "optionsZh": {
+      "A": "震盪（Succussion）",
+      "B": "瘴氣／慢性病素（Miasm）",
+      "C": "最相似劑（Similimum）",
+      "D": "生命動力（Dynamis）"
+    }
+  },
+  "ind_w14_q18": {
+    "questionZh": "哪一項原則主張一次只使用一種順勢療法療劑？",
+    "optionsZh": {
+      "A": "潛能法則（Law of Potency）",
+      "B": "最小劑量法則（Law of Minimum Dose）",
+      "C": "單一藥物法則（Law of Simplex）",
+      "D": "易感性法則（Law of Susceptibility）"
+    }
+  },
+  "ind_w14_q19": {
+    "questionZh": "根據最小劑量原則（Law of Minimum Dose），療劑是否重複給藥取決於什麼？",
+    "optionsZh": {
+      "A": "所有人皆適用的固定每小時給藥時間表",
+      "B": "個人對療劑的反應",
+      "C": "製劑的顏色",
+      "D": "成分的數量"
+    }
+  },
+  "ind_w14_q20": {
+    "questionZh": "在震盪稀釋（potentized-remedy）學說與歷史圖示中，震盪（succussion）指的是什麼？",
+    "optionsZh": {
+      "A": "加熱直到所有溶劑蒸發",
+      "B": "逐步增加更多活性物質",
+      "C": "透過薄膜過濾",
+      "D": "在每個稀釋步驟中進行劇烈搖晃（震盪）"
+    }
+  },
+  "ind_w14_q21": {
+    "questionZh": "根據哈尼曼（Hahnemann）的生命力（vital-force）學說，疾病是由什麼引起的？",
+    "optionsZh": {
+      "A": "生命力（vital force）受到干擾，並以症狀的形式表現出來",
+      "B": "骨密度增加",
+      "C": "飲食中蛋白質普遍過量",
+      "D": "普遍性缺氧"
+    }
+  },
+  "ind_w14_q22": {
+    "questionZh": "在易感性法則（Law of Susceptibility）圖示及後續投影片中，用來描述可能為急性、先天性或潛伏性致病實體的術語為何？",
+    "optionsZh": {
+      "A": "荷爾蒙（Hormones）",
+      "B": "抗體（Antibodies）",
+      "C": "瘴氣／慢性病素（Miasms）",
+      "D": "酵素（Enzymes）"
+    }
+  },
+  "ind_w14_q23": {
+    "questionZh": "下列哪一項分類符合第 38 頁投影片的瘴氣／慢性病素（Miasm）圖表？",
+    "optionsZh": {
+      "A": "疥癬型（Psoric）－結構性；淋病素型（sycotic）－破壞性；梅毒素型（syphilitic）－功能性",
+      "B": "疥癬型（Psoric）－功能性；淋病素型（sycotic）－結構性；梅毒素型（syphilitic）－破壞性",
+      "C": "疥癬型（Psoric）－破壞性；淋病素型（sycotic）－功能性；梅毒素型（syphilitic）－結構性",
+      "D": "三者皆為功能性"
+    }
+  },
+  "ind_w14_q24": {
+    "questionZh": "在慢性病素來源與奧爾特加（Ortega）圖表（第 39–40 頁投影片）中，顯示了哪一組關聯配對？",
+    "optionsZh": {
+      "A": "先天遺傳（Inherent）－先天與後天（nature–nurture）衝突；淋病素（sycosis）－藍色",
+      "B": "後天獲得（Acquired）－基因組（genetic genome）；梅毒素（syphilis）－黃色",
+      "C": "先天遺傳（Inherent）－基因組（genetic genome）；淋病素（sycosis）－黃色",
+      "D": "後天獲得（Acquired）－基因組（genetic genome）；疥癬（psora）－紅色"
+    }
+  },
+  "ind_w14_q25": {
+    "questionZh": "在全球現況視覺圖（第 42–43 頁投影片）中，綠色地圖符號代表什麼？且報告中信任度百分比最高的國家是哪一個？",
+    "optionsZh": {
+      "A": "順勢療法藥物使用；印度（62%）",
+      "B": "順勢療法藥物使用；英國（15%）",
+      "C": "順勢療法醫師；沙烏地阿拉伯（53%）",
+      "D": "順勢療法醫院；巴西（58%）"
+    }
+  }
+}

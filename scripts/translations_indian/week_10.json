@@ -1,0 +1,227 @@
+{
+  "ind_w10_q01": {
+    "questionZh": "課程中將「Tib-e-Unani」（尤那尼醫學）一詞解釋為：",
+    "optionsZh": {
+      "A": "源自愛奧尼亞（Ionia）的醫學",
+      "B": "源自印度的醫學",
+      "C": "草藥科學",
+      "D": "外科學"
+    }
+  },
+  "ind_w10_q02": {
+    "questionZh": "下列哪一項描述最符合尤那尼醫學（Unani Medicine）的歷史定位？",
+    "optionsZh": {
+      "A": "一門僅限於現代實驗室的學科",
+      "B": "源自希臘並融合波斯－阿拉伯傳統的醫學體系",
+      "C": "完全源自中國的醫學體系",
+      "D": "當代遺傳學的一個分支"
+    }
+  },
+  "ind_w10_q03": {
+    "questionZh": "歷史章節中的傳播路線圖顯示，尤那尼醫學從希臘大致經過哪個地區傳往印度？",
+    "optionsZh": {
+      "A": "南美洲",
+      "B": "斯堪地那維亞",
+      "C": "土耳其與伊朗",
+      "D": "澳洲"
+    }
+  },
+  "ind_w10_q04": {
+    "questionZh": "根據巴比倫歷史投影片，阿斯克勒庇俄斯（Asclepius）時期的希臘醫學吸收了來自哪裡的知識？",
+    "optionsZh": {
+      "A": "埃及人與巴比倫人",
+      "B": "中國人與日本人",
+      "C": "印加人與阿茲特克人",
+      "D": "維京人與凱爾特人"
+    }
+  },
+  "ind_w10_q05": {
+    "questionZh": "誰被稱為「醫學之父」（Father of Medicine），並被公認概述了體液學說（Humoral theory）？",
+    "optionsZh": {
+      "A": "蓋倫（Galen）",
+      "B": "希波克拉底（Hippocrates）",
+      "C": "拉齊（Al-Razi）",
+      "D": "宰赫拉威（Al-Zahrawi）"
+    }
+  },
+  "ind_w10_q06": {
+    "questionZh": "亞里斯多德（Aristotle）的哪位學生協助將希臘學說傳播至其征服的地區？",
+    "optionsZh": {
+      "A": "亞歷山大大帝（Alexander the Great）",
+      "B": "伊本・西那（Ibn Sina）",
+      "C": "哈基姆・阿傑馬爾・汗（Hakim Ajmal Khan）",
+      "D": "塔巴里（Al-Tabari）"
+    }
+  },
+  "ind_w10_q07": {
+    "questionZh": "課程中描述蓋倫（Galen）推廣了四體液學說（Four-humour theory）以及下列哪一項的分類？",
+    "optionsZh": {
+      "A": "微生物",
+      "B": "人體氣質／體質（Human temperaments / Mizaj）",
+      "C": "血型",
+      "D": "疫苗"
+    }
+  },
+  "ind_w10_q08": {
+    "questionZh": "在波斯－阿拉伯章節中，《智慧樂園》（Firdous al-Hikmah / Paradise of Wisdom）一書與下列何者有關？",
+    "optionsZh": {
+      "A": "宰赫拉威（Al-Zahrawi）",
+      "B": "亞歷山大（Alexander）",
+      "C": "伊本・拉班・塔巴里（Ibne Raban Tabri / Al-Tabari）",
+      "D": "希波克拉底（Hippocrates）"
+    }
+  },
+  "ind_w10_q09": {
+    "questionZh": "哪位塔巴里（Al-Tabari）的學生與《曼蘇爾醫書》（Al-Mansuri）及大量醫學手稿有關？",
+    "optionsZh": {
+      "A": "拉齊（Al-Razi）",
+      "B": "亞里斯多德（Aristotle）",
+      "C": "迪奧斯科里德斯（Dioscorides）",
+      "D": "哈基姆・迪亞・烏丁（Hakim Diya Uddin）"
+    }
+  },
+  "ind_w10_q10": {
+    "questionZh": "外科縫合插圖旁所介紹、以開創羊腸線（Catgut sutures）縫合技術聞名的醫師是誰？",
+    "optionsZh": {
+      "A": "蓋倫（Galen）",
+      "B": "宰赫拉威（Al-Zahrawi）",
+      "C": "希波克拉底（Hippocrates）",
+      "D": "塔巴里（Al-Tabari）"
+    }
+  },
+  "ind_w10_q11": {
+    "questionZh": "課程中指出第一位抵達印度的尤那尼醫學醫師是誰？",
+    "optionsZh": {
+      "A": "哈基姆・阿傑馬爾・汗（Hakim Ajmal Khan）",
+      "B": "哈基姆・阿卜杜勒・阿齊茲（Hakim Abdul Aziz）",
+      "C": "哈基姆・迪亞・烏丁（Hakim Diya Uddin）",
+      "D": "妙聞（Sushruta）"
+    }
+  },
+  "ind_w10_q12": {
+    "questionZh": "尤那尼醫學由德里蘇丹（Delhi Sultans）傳入印度後，課程特別強調它在哪個時期獲得發展？",
+    "optionsZh": {
+      "A": "蒙兀兒帝國（Mughal Empire）",
+      "B": "笈多帝國（Gupta Empire）",
+      "C": "僅限英屬印度時期（British Raj only）",
+      "D": "孔雀帝國（Mauryan Empire）"
+    }
+  },
+  "ind_w10_q13": {
+    "questionZh": "哈基姆・阿傑馬爾・汗（Hakim Ajmal Khan）於哪一年在德里創立了「阿育吠陀與尤那尼醫學學院」（Ayurvedic and Unani Tibbia College）及「印度斯坦藥房」（Hindustani Dawakhana）？",
+    "optionsZh": {
+      "A": "1160 年",
+      "B": "1916 年",
+      "C": "1855 年",
+      "D": "2000 年"
+    }
+  },
+  "ind_w10_q14": {
+    "questionZh": "根據課程中引用的 2014 年印度醫學會（IMA）估計，印度大約有多少名尤那尼醫學執業醫師？",
+    "optionsZh": {
+      "A": "1,000 名",
+      "B": "10,000 名",
+      "C": "100,000 名",
+      "D": "1,000,000 名"
+    }
+  },
+  "ind_w10_q15": {
+    "questionZh": "在「尤那尼醫學原則」（Principles of Unani）投影片中，列舉了哪兩項理論基礎？",
+    "optionsZh": {
+      "A": "病原菌學說與細胞學說",
+      "B": "希波克拉底四體液說（Four humours）與畢達哥拉斯四性質說（Four qualities）",
+      "C": "演化論與遺傳學",
+      "D": "解剖學與藥物動力學"
+    }
+  },
+  "ind_w10_q16": {
+    "questionZh": "在「四種近因性質」（Four proximate qualities）的圖示中，下列哪一組是正確的？",
+    "optionsZh": {
+      "A": "熱（Hot）、冷（Cold）、濕（Moist）、乾（Dry）",
+      "B": "甜、酸、鹹、苦",
+      "C": "紅、藍、綠、黃",
+      "D": "固態、液態、氣態、電漿態"
+    }
+  },
+  "ind_w10_q17": {
+    "questionZh": "在用來解釋傳統四體液的離心血液示意圖中，偏黃色的上層液體標示為何？",
+    "optionsZh": {
+      "A": "黑膽汁（Sauda）",
+      "B": "血液（Dam）",
+      "C": "黃膽汁（Safra）",
+      "D": "黏液（Balghem）"
+    }
+  },
+  "ind_w10_q18": {
+    "questionZh": "下列哪一項作法包含在「六大健康生活要素」（Sitta-e-Zaruria）之中？",
+    "optionsZh": {
+      "A": "避免所有體能活動",
+      "B": "健康的睡眠與覺醒作息",
+      "C": "任何輕微症狀都使用藥物",
+      "D": "消除飲食多樣性"
+    }
+  },
+  "ind_w10_q19": {
+    "questionZh": "在課程中，Tib Ilmi 與 Tib Amli 分別是指：",
+    "optionsZh": {
+      "A": "實務與概念層面",
+      "B": "概念／哲學層面與實務／治療層面",
+      "C": "外科與牙科專科",
+      "D": "物理與化學元素"
+    }
+  },
+  "ind_w10_q20": {
+    "questionZh": "「自然療能／體質本能」（Tabiyat / Physique）的概念強調：",
+    "optionsZh": {
+      "A": "僅仰賴外在藥物治療",
+      "B": "人體維持健康與自我康復的內在能力",
+      "C": "外科器械的分類",
+      "D": "一種解剖學的骨骼結構"
+    }
+  },
+  "ind_w10_q21": {
+    "questionZh": "包含元素（Arkan）、氣質／體質（Mizaj）與體液（Akhlat）在內的「七大生理要素」（Umoor-e-Tabiya），共列有多少項基本要素？",
+    "optionsZh": {
+      "A": "四項",
+      "B": "五項",
+      "C": "七項",
+      "D": "九項"
+    }
+  },
+  "ind_w10_q22": {
+    "questionZh": "四元素圖示將「基本元素」（Arkan）定義為：",
+    "optionsZh": {
+      "A": "血液、黏液、黃膽汁、黑膽汁",
+      "B": "土（Earth）、火（Fire）、水（Water）、氣（Air）",
+      "C": "心、肝、肺、腎",
+      "D": "熱、冷、甜、苦"
+    }
+  },
+  "ind_w10_q23": {
+    "questionZh": "根據「體液對照表」（Table of Humours）圖示，哪一種體液與冬季、水元素以及「冷且濕」（Cold-and-wet）的氣質／體質相關？",
+    "optionsZh": {
+      "A": "血液（Dam）",
+      "B": "黃膽汁（Safra）",
+      "C": "黑膽汁（Sauda）",
+      "D": "黏液（Balghem）"
+    }
+  },
+  "ind_w10_q24": {
+    "questionZh": "在「體液對照表」（Table of Humours）圖示中，黑膽汁（Sauda）與哪一個季節及元素相關？",
+    "optionsZh": {
+      "A": "秋季與土（Earth）",
+      "B": "夏季與火（Fire）",
+      "C": "春季與氣（Air）",
+      "D": "冬季與水（Water）"
+    }
+  },
+  "ind_w10_q25": {
+    "questionZh": "下列哪一組配對正確反映了課程後半段的概念投影片及其解剖圖示？",
+    "optionsZh": {
+      "A": "器官組織（Aaza）—身體部位；生命動力（Quwa）—功能潛能；生理機能（Af-Aal）—器官功能",
+      "B": "Aaza—四季；Quwa—四種食物；Af-Aal—四元素",
+      "C": "Aaza—醫學典籍；Quwa—外科手術；Af-Aal—地理",
+      "D": "Aaza—體液；Quwa—季節；Af-Aal—氣質／體質"
+    }
+  }
+}

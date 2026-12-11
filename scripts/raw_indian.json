@@ -1,0 +1,3377 @@
+[
+  {
+    "id": "ind_w02_q01",
+    "week": 2,
+    "num": 1,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "India is ranked approximately what position in the world by land mass?",
+    "options": {
+      "A": "5th",
+      "B": "6th",
+      "C": "7th",
+      "D": "8th"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w02_q02",
+    "week": 2,
+    "num": 2,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "The Vedic Age shown in the document is approximately:",
+    "options": {
+      "A": "2500-1500 BC",
+      "B": "1500-500 BC",
+      "C": "500 BC-500 AD",
+      "D": "1000-1500 AD"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w02_q03",
+    "week": 2,
+    "num": 3,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "Who established the Mughal Empire in India after defeating the Delhi Sultanate?",
+    "options": {
+      "A": "Akbar",
+      "B": "Shah Jahan",
+      "C": "Babur",
+      "D": "Aurangzeb"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w02_q04",
+    "week": 2,
+    "num": 4,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "Which Mughal ruler is described as 'The Great' in the document?",
+    "options": {
+      "A": "Humayun",
+      "B": "Akbar",
+      "C": "Jehangir",
+      "D": "Shah Jahan"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w02_q05",
+    "week": 2,
+    "num": 5,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "Vasco da Gama arrived in India on:",
+    "options": {
+      "A": "20 May 1498",
+      "B": "24 August 1608",
+      "C": "15 August 1947",
+      "D": "26 January 1950"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w02_q06",
+    "week": 2,
+    "num": 6,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "The British Raj in India lasted from:",
+    "options": {
+      "A": "1612-1757",
+      "B": "1757-1858",
+      "C": "1858-1947",
+      "D": "1824-1948"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w02_q07",
+    "week": 2,
+    "num": 7,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "According to the document, the Indian health system operates mainly at which three levels?",
+    "options": {
+      "A": "Federal, provincial and village",
+      "B": "Central, state and local/peripheral",
+      "C": "Public, private and charity",
+      "D": "Urban, rural and tribal"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w02_q08",
+    "week": 2,
+    "num": 8,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "What is one of the main responsibilities of the Central Government in India's health system?",
+    "options": {
+      "A": "Directly managing all state hospitals",
+      "B": "Policy making, planning and coordination",
+      "C": "Running only private hospitals",
+      "D": "Providing only traditional medicine"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w02_q09",
+    "week": 2,
+    "num": 9,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "Which sector includes for-profit multispeciality hospitals, specialty hospitals, nursing homes and private clinics?",
+    "options": {
+      "A": "Public sector",
+      "B": "Private sector",
+      "C": "Defence sector",
+      "D": "Railway sector"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w02_q10",
+    "week": 2,
+    "num": 10,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "In the 2025 inpatient-treatment chart, which hospital type was used more often in urban India?",
+    "options": {
+      "A": "Public/government hospitals",
+      "B": "Private hospitals",
+      "C": "Military hospitals",
+      "D": "Railway hospitals"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w02_q11",
+    "week": 2,
+    "num": 11,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "According to the chart comparing selected countries, India has approximately how many hospital beds per 10,000 people?",
+    "options": {
+      "A": "9",
+      "B": "16",
+      "C": "24",
+      "D": "42"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w02_q12",
+    "week": 2,
+    "num": 12,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "According to the same comparison chart, India has approximately how many physicians per 10,000 people?",
+    "options": {
+      "A": "5",
+      "B": "7",
+      "C": "14",
+      "D": "20"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w02_q13",
+    "week": 2,
+    "num": 13,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "Which two medical systems are described as truly Indian in origin?",
+    "options": {
+      "A": "Unani and Homeopathy",
+      "B": "Ayurveda and Siddha",
+      "C": "Naturopathy and Allopathy",
+      "D": "Homeopathy and Siddha"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w02_q14",
+    "week": 2,
+    "num": 14,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "Ayurveda is practiced:",
+    "options": {
+      "A": "Only in Tamil Nadu",
+      "B": "Only in North India",
+      "C": "In all parts of India",
+      "D": "Only outside India"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w02_q15",
+    "week": 2,
+    "num": 15,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "The word 'Ayurveda' literally refers to:",
+    "options": {
+      "A": "Knowledge of surgery",
+      "B": "Knowledge of life",
+      "C": "Knowledge of herbs only",
+      "D": "Knowledge of religion"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w02_q16",
+    "week": 2,
+    "num": 16,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "In Sanskrit, 'Ayu' means:",
+    "options": {
+      "A": "Knowledge",
+      "B": "Medicine",
+      "C": "Life",
+      "D": "Body"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w02_q17",
+    "week": 2,
+    "num": 17,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "In the word Ayurveda, 'Veda' means:",
+    "options": {
+      "A": "Knowledge or science",
+      "B": "Long life",
+      "C": "Physical body",
+      "D": "Healing herb"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w02_q18",
+    "week": 2,
+    "num": 18,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "The origin of Ayurveda is traced in the document to approximately:",
+    "options": {
+      "A": "5000 BC",
+      "B": "1500 BC",
+      "C": "500 BC",
+      "D": "500 AD"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w02_q19",
+    "week": 2,
+    "num": 19,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "Which of the following is shown as one component of the Ayurvedic theory of life (Ayu)?",
+    "options": {
+      "A": "Sharira",
+      "B": "Antibiotic",
+      "C": "Vaccine",
+      "D": "Surgery"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w02_q20",
+    "week": 2,
+    "num": 20,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "Which medical system is described as being rooted in Dravidian culture and originating in the pre-Vedic period?",
+    "options": {
+      "A": "Unani",
+      "B": "Homeopathy",
+      "C": "Siddha",
+      "D": "Allopathy"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w02_q21",
+    "week": 2,
+    "num": 21,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "The term 'Siddha' is associated with:",
+    "options": {
+      "A": "Achievements",
+      "B": "Agriculture",
+      "C": "Astronomy only",
+      "D": "Trade"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w02_q22",
+    "week": 2,
+    "num": 22,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "Siddha medicine is described in the document as being primarily linked with:",
+    "options": {
+      "A": "Bengali culture",
+      "B": "Dravidian/Tamil culture",
+      "C": "Persian culture",
+      "D": "European culture"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w02_q23",
+    "week": 2,
+    "num": 23,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "According to the traditional account in the document, Siddha knowledge was passed from Parvati to:",
+    "options": {
+      "A": "Agasthiyar directly",
+      "B": "Dhanvanthiri",
+      "C": "Nandidevar",
+      "D": "Bharadwaja"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w02_q24",
+    "week": 2,
+    "num": 24,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "How many levels of Astanga Yogam are described as being practiced by Siddhars?",
+    "options": {
+      "A": "Four",
+      "B": "Six",
+      "C": "Eight",
+      "D": "Ten"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w02_q25",
+    "week": 2,
+    "num": 25,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "Which of the following is presented as a reason for choosing healthcare in India for medical tourism?",
+    "options": {
+      "A": "Longer waiting times",
+      "B": "Limited treatment options",
+      "C": "Affordable medical treatment",
+      "D": "Lack of specialist doctors"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w03_q01",
+    "week": 3,
+    "num": 1,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "In Sanskrit, the term “Ayurveda” is formed from which two words?",
+    "options": {
+      "A": "Ayu and Veda",
+      "B": "Atma and Veda",
+      "C": "Rasa and Ayu",
+      "D": "Yoga and Veda"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w03_q02",
+    "week": 3,
+    "num": 2,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "What does “Ayu” mean in the word Ayurveda?",
+    "options": {
+      "A": "Healing",
+      "B": "Life",
+      "C": "Knowledge",
+      "D": "Medicine"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w03_q03",
+    "week": 3,
+    "num": 3,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "The root “vid,” from which “Veda” is derived, means:",
+    "options": {
+      "A": "To heal",
+      "B": "To live",
+      "C": "To know",
+      "D": "To worship"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w03_q04",
+    "week": 3,
+    "num": 4,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "According to the Ayurvedic theory of life diagram, which set represents the components associated with life (Ayu)?",
+    "options": {
+      "A": "Sharira, Indriya, Sattva and Atma",
+      "B": "Rasa, Rakta, Mamsa and Meda",
+      "C": "Vata, Pitta, Kapha and Agni",
+      "D": "Akash, Vayu, Teja and Jal"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w03_q05",
+    "week": 3,
+    "num": 5,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "Which Veda is described as dealing with everyday life and spells, including medicine, healing practices and remedies?",
+    "options": {
+      "A": "Rigveda",
+      "B": "Yajurveda",
+      "C": "Samaveda",
+      "D": "Atharvaveda"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w03_q06",
+    "week": 3,
+    "num": 6,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "In the origin-of-Ayurveda diagram, who is identified as the creator?",
+    "options": {
+      "A": "Indra",
+      "B": "Brahma",
+      "C": "Dhanvantari",
+      "D": "Bharadwaja"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w03_q07",
+    "week": 3,
+    "num": 7,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "According to the progress-of-Ayurveda timeline, which event is associated with 1921?",
+    "options": {
+      "A": "Charaka joins a royal court",
+      "B": "Ayurveda is abolished",
+      "C": "Mahatma Gandhi inaugurated an Ayurvedic and Unani Tibbi College in Delhi",
+      "D": "Sushruta Samhita was written"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w03_q08",
+    "week": 3,
+    "num": 8,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "The global Ayurveda market chart shows a CAGR (2015–2022) of approximately:",
+    "options": {
+      "A": "6.2%",
+      "B": "9.7%",
+      "C": "16.2%",
+      "D": "20.0%"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w03_q09",
+    "week": 3,
+    "num": 9,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "The world map shown in the lecture indicates Ayurveda buyers from more than how many countries?",
+    "options": {
+      "A": "50",
+      "B": "80",
+      "C": "100",
+      "D": "120"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w03_q10",
+    "week": 3,
+    "num": 10,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "Ayurveda is considered an Upaveda of:",
+    "options": {
+      "A": "Rig Veda",
+      "B": "Yajur Veda",
+      "C": "Sama Veda",
+      "D": "Atharva Veda"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w03_q11",
+    "week": 3,
+    "num": 11,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "Which major Ayurvedic literature is described as the first recorded book with the concept and practice of Ayurveda?",
+    "options": {
+      "A": "Sushruta Samhita",
+      "B": "Charaka Samhita",
+      "C": "Rigveda",
+      "D": "Samaveda"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w03_q12",
+    "week": 3,
+    "num": 12,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "Which Ayurvedic text has special emphasis on surgery?",
+    "options": {
+      "A": "Charaka Samhita",
+      "B": "Atharvaveda",
+      "C": "Sushruta Samhita",
+      "D": "Yajurveda"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w03_q13",
+    "week": 3,
+    "num": 13,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "“Swasthasya swasthya rakshanam” refers to:",
+    "options": {
+      "A": "Completely eradicating disease and dysfunction",
+      "B": "Prolonging life and promoting perfect health",
+      "C": "Studying medicinal plants only",
+      "D": "Performing surgical procedures"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w03_q14",
+    "week": 3,
+    "num": 14,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "Which branch of Ayurveda deals with diseases of the eye, ear, nose and throat?",
+    "options": {
+      "A": "Shalakya Tantra",
+      "B": "Agada Tantra",
+      "C": "Kaya Chikitsa",
+      "D": "Vajikarana"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w03_q15",
+    "week": 3,
+    "num": 15,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "Which branch of Ayurveda is concerned with toxicology?",
+    "options": {
+      "A": "Rasayana",
+      "B": "Shalya Tantra",
+      "C": "Agada Tantra",
+      "D": "Griha Chikitsa"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w03_q16",
+    "week": 3,
+    "num": 16,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "Which of the following is NOT one of the three basic principles of Ayurveda listed in the lecture?",
+    "options": {
+      "A": "Panchamahabhuta Siddhanta",
+      "B": "Tridosha theory",
+      "C": "Guna-Rasa-Virya-Vipaka-Prabhava Siddhanta",
+      "D": "Germ theory"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w03_q17",
+    "week": 3,
+    "num": 17,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "In Panchamahabhuta Siddhanta, Akash represents:",
+    "options": {
+      "A": "Earth or solid",
+      "B": "Space or void",
+      "C": "Water or liquid",
+      "D": "Energy or fire"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w03_q18",
+    "week": 3,
+    "num": 18,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "According to the Panchamahabhuta diagram, Vata is formed primarily from:",
+    "options": {
+      "A": "Fire + Water",
+      "B": "Water + Earth",
+      "C": "Space + Air",
+      "D": "Fire + Earth"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w03_q19",
+    "week": 3,
+    "num": 19,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "According to the Panchamahabhuta diagram, Kapha is formed primarily from:",
+    "options": {
+      "A": "Water + Earth",
+      "B": "Space + Air",
+      "C": "Fire + Water",
+      "D": "Air + Fire"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w03_q20",
+    "week": 3,
+    "num": 20,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "According to Tridosha theory, health is maintained when:",
+    "options": {
+      "A": "Vata is dominant",
+      "B": "Pitta is eliminated",
+      "C": "The doshas are in harmony with each other",
+      "D": "Kapha is always reduced"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w03_q21",
+    "week": 3,
+    "num": 21,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "Which Sapta Dhatu refers to muscular tissue?",
+    "options": {
+      "A": "Rakta",
+      "B": "Mamsa",
+      "C": "Meda",
+      "D": "Majja"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w03_q22",
+    "week": 3,
+    "num": 22,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "Which of the following correctly lists the three Trimalas?",
+    "options": {
+      "A": "Rasa, Rakta and Mamsa",
+      "B": "Vata, Pitta and Kapha",
+      "C": "Mutra, Purisha and Sveda",
+      "D": "Akash, Vayu and Teja"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w03_q23",
+    "week": 3,
+    "num": 23,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "According to the functions-of-Tridoshas figure, which dosha is associated with kinetic energy, movement and the nervous system?",
+    "options": {
+      "A": "Vata",
+      "B": "Pitta",
+      "C": "Kapha",
+      "D": "Ojas"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w03_q24",
+    "week": 3,
+    "num": 24,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "Which characteristic is listed as a quality of Pitta?",
+    "options": {
+      "A": "Strong muscles and heavy bones",
+      "B": "Early graying or loss of hair",
+      "C": "Constipation is the most common ailment",
+      "D": "Slow in everything"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w03_q25",
+    "week": 3,
+    "num": 25,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "In the Guna-Rasa-Virya-Vipaka-Prabhava table, pungent (katu) taste is shown as having which effect on the doshas?",
+    "options": {
+      "A": "Increases Kapha",
+      "B": "Increases Pitta",
+      "C": "Increases Vata",
+      "D": "Decreases all doshas"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w04_q01",
+    "week": 4,
+    "num": 1,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "Which statement best reflects the disease-classification framework presented in the lecture?",
+    "options": {
+      "A": "Ayurvedic diseases are classified only according to the affected organ.",
+      "B": "Disease classification follows categories in early texts such as Charaka and Sushruta and may be based on causative factors.",
+      "C": "Disease classification is restricted to mental states and doshic constitution.",
+      "D": "Ayurvedic classification was introduced only in later pharmacological texts."
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w04_q02",
+    "week": 4,
+    "num": 2,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "A patient develops an illness following invasion by bacteria after an external exposure. According to the classification presented, this is best categorized as:",
+    "options": {
+      "A": "Adhyatmika disease",
+      "B": "Adhibhautika disease",
+      "C": "Adhidaivika disease",
+      "D": "Nija roga caused exclusively by internal imbalance"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w04_q03",
+    "week": 4,
+    "num": 3,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "Which pairing is CORRECT according to the lecture's classification of disease origins?",
+    "options": {
+      "A": "Adhyatmika — injuries and microbial invasion",
+      "B": "Adhibhautika — hereditary and congenital disease",
+      "C": "Adhidaivika — planetary influences, curses, and seasonal changes",
+      "D": "Adhidaivika — diseases caused only by imbalance of body tissues"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w04_q04",
+    "week": 4,
+    "num": 4,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "A person develops gastritis after repeatedly consuming excessive hot and spicy substances. In the lecture, this example illustrates:",
+    "options": {
+      "A": "Agantu Roga because food is an external substance",
+      "B": "Nija Roga because the disease results from imbalance of internal factors",
+      "C": "Adhibhautika disease because the stomach is physically injured",
+      "D": "Anupakrama because gastritis cannot be treated"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w04_q05",
+    "week": 4,
+    "num": 5,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "Which mental-state description is most consistent with Sattva?",
+    "options": {
+      "A": "Hyperactivity, severe attachment, jealousy, and agitation",
+      "B": "Inertia, uncontrolled gratification, and avoidance of cleanliness",
+      "C": "Balance, harmony, emotional stability, detachment, and impartial handling of matters",
+      "D": "Aggression, power seeking, dissatisfaction, and restlessness"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w04_q06",
+    "week": 4,
+    "num": 6,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "A person is described as power-hungry, dissatisfied with possessions, constantly striving for more, and prone to jealousy. Which mental quality predominates?",
+    "options": {
+      "A": "Sattva",
+      "B": "Rajas",
+      "C": "Tamas",
+      "D": "Kapha"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w04_q07",
+    "week": 4,
+    "num": 7,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "Which statement about Tamas is consistent with the lecture?",
+    "options": {
+      "A": "It is entirely pathological and has no physiological role.",
+      "B": "It provides grounding and stability, but excessive Tamas is associated with inertia, laziness, apathy, ignorance, and depression.",
+      "C": "It is characterized mainly by passion, agitation, and severe attachment.",
+      "D": "It represents emotional stability and detachment."
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w04_q08",
+    "week": 4,
+    "num": 8,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "Which sequence correctly matches the disease prognosis categories?",
+    "options": {
+      "A": "Saadhya Roga → non-curable; Asadhya Roga → curable",
+      "B": "Sukha Sadhya → difficult to cure; Krichra Sadhya → easy to cure",
+      "C": "Yapya Roga → chronic illness requiring medicine as long as the patient is alive; Anupakrama → terminal illness",
+      "D": "Anupakrama → chronic manageable illness; Yapya Roga → disease of recent onset"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w04_q09",
+    "week": 4,
+    "num": 9,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "Which of the following would FAVOR classification as a curable disease according to the 13 qualities listed?",
+    "options": {
+      "A": "Disease affecting a sensitive area such as the brain",
+      "B": "Multiple doshas and multiple body channels being affected",
+      "C": "Recent onset, mild cause, mild symptoms, and no complications",
+      "D": "Long-standing disease with severe complications"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w04_q10",
+    "week": 4,
+    "num": 10,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "A disease requires surgery together with medication. According to the lecture, this characteristic is associated with:",
+    "options": {
+      "A": "Easy-to-cure disease",
+      "B": "Difficult-to-treat disease",
+      "C": "Terminal disease only",
+      "D": "Mental-state disease"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w04_q11",
+    "week": 4,
+    "num": 11,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "In the Charak Samhita framework presented, which Sthana is specifically concerned with diagnosis of diseases?",
+    "options": {
+      "A": "Sutra Sthana",
+      "B": "Sarira Sthana",
+      "C": "Nidana Sthana",
+      "D": "Kalpasiddhi Sthana"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w04_q12",
+    "week": 4,
+    "num": 12,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "Which option correctly matches a Sthana with its focus as presented in the lecture?",
+    "options": {
+      "A": "Sutra Sthana — anatomy and physiology",
+      "B": "Cikitsita Sthana — therapeutics",
+      "C": "Kalpasiddhi Sthana — diagnosis",
+      "D": "Uttarasthana — etiological classification"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w04_q13",
+    "week": 4,
+    "num": 13,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "During the five major steps of disease examination, a physician first identifies the causal factor, then observes specific clinical features, prepares a suitable diagnostic test, and characterizes disease progression. Which terms correspond respectively to the FIRST and LAST of these steps?",
+    "options": {
+      "A": "Pragrupa and Lakshana",
+      "B": "Nidana and Apti",
+      "C": "Upashayaa and Nidana",
+      "D": "Lakshana and Pragrupa"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w04_q14",
+    "week": 4,
+    "num": 14,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "Which distinction between Pragrupa and Lakshana is most consistent with the lecture?",
+    "options": {
+      "A": "Pragrupa concerns causal factors, whereas Lakshana concerns treatment.",
+      "B": "Pragrupa includes prodromal/premonitory manifestations, whereas Lakshana concerns specific signs, symptoms, and clinical features.",
+      "C": "Pragrupa is a pulse test, whereas Lakshana is a urine test.",
+      "D": "Pragrupa characterizes progression, whereas Lakshana identifies etiology."
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w04_q15",
+    "week": 4,
+    "num": 15,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "A physician inspects body parts, palpates the patient, and then obtains information through interrogation. Which sequence of examination types is being used?",
+    "options": {
+      "A": "Prashna → Darshana → Sparshana",
+      "B": "Darshana → Sparshana → Prashna",
+      "C": "Sparshana → Prashna → Darshana",
+      "D": "Darshana → Prashna → Nidana"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w04_q16",
+    "week": 4,
+    "num": 16,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "Which of the following is NOT listed as a visual examination (Darshana) parameter?",
+    "options": {
+      "A": "Skin color",
+      "B": "Nail brittleness and color",
+      "C": "Body weight",
+      "D": "Pulse rhythm and force"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w04_q17",
+    "week": 4,
+    "num": 17,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "In the eight diagnostic protocols shown in the lecture diagram, which pairing is INCORRECT?",
+    "options": {
+      "A": "Nadi — pulse examination",
+      "B": "Mutra — urine examination",
+      "C": "Jihva — tongue examination",
+      "D": "Aakriti — examination based on sounds"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w04_q18",
+    "week": 4,
+    "num": 18,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "Nadi Pariksha is described as a basic, important, confirmatory method recorded at the radial artery. According to the lecture, pulse reading can help assess all of the following EXCEPT:",
+    "options": {
+      "A": "Which humor is out of balance",
+      "B": "The nature of the imbalance",
+      "C": "Which primary organs are affected",
+      "D": "The patient's exact biochemical concentration of each dosha"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w04_q19",
+    "week": 4,
+    "num": 19,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "Which of the following is included among the ten pulse conditions observed during diagnosis?",
+    "options": {
+      "A": "Blood glucose concentration",
+      "B": "Duration of the rest period",
+      "C": "Urinary color",
+      "D": "Tongue coating"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w04_q20",
+    "week": 4,
+    "num": 20,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "During Sparsha Pariksha, a patient has rough skin texture, excessive sweating, and an irregular pulse. Based on the table in the lecture, these findings are associated respectively with:",
+    "options": {
+      "A": "Vata; Pitta; Vata",
+      "B": "Kapha; Vata; Pitta",
+      "C": "Pitta; Kapha; Vata",
+      "D": "Vata; Kapha; Pitta"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w04_q21",
+    "week": 4,
+    "num": 21,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "In Druk Pariksha, which observation–interpretation pairing is CORRECT?",
+    "options": {
+      "A": "Yellowish eye tinge — Kapha dominance",
+      "B": "Dry cornea/conjunctiva — Vata aggravation",
+      "C": "Oily or sticky cornea/conjunctiva — Pitta aggravation",
+      "D": "Dull/lusterless eyes — exclusively neurological imbalance"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w04_q22",
+    "week": 4,
+    "num": 22,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "A patient has a heavy, slow, muffled voice; wheezing/noisy respiration; and a productive cough with mucus. According to the Shabda Pariksha table, which doshic pattern is most consistently suggested?",
+    "options": {
+      "A": "Vata",
+      "B": "Pitta",
+      "C": "Kapha",
+      "D": "Sattva"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w04_q23",
+    "week": 4,
+    "num": 23,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "Which combination in Jivha Pariksha most strongly indicates the presence of Ama in the Sama stage?",
+    "options": {
+      "A": "Clean tongue surface",
+      "B": "Thick white/yellow tongue coating",
+      "C": "Sharp excessive tongue movement",
+      "D": "Altered taste perception alone"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w04_q24",
+    "week": 4,
+    "num": 24,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "According to the stool-examination material and the illustrated stool-analysis chart, which finding is most consistent with a Vata-related disturbance?",
+    "options": {
+      "A": "Dry and hard stool",
+      "B": "Oily and loose stool",
+      "C": "Cloudy and frothy stool",
+      "D": "Dark or reddish urine"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w04_q25",
+    "week": 4,
+    "num": 25,
+    "weekTitleEn": "An Introduction to Ayurveda (Part II)",
+    "weekTitleZh": "阿育吠陀導論（二）",
+    "question": "During Tailabindu Pariksha, an oil drop spreads in an umbrella-like shape in the urine. According to the lecture, this pattern indicates:",
+    "options": {
+      "A": "Vata roga",
+      "B": "Pittaja roga",
+      "C": "Kaphaja roga",
+      "D": "A disease with no dosha involvement"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w06_q01",
+    "week": 6,
+    "num": 1,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "Which four elements constitute Chikitsa Chatushpada, the four pillars of Ayurvedic treatment?",
+    "options": {
+      "A": "Doctor, medicine, nurse, and patient",
+      "B": "Diet, sleep, exercise, and meditation",
+      "C": "Vata, Pitta, Kapha, and Ama",
+      "D": "Herbs, minerals, oils, and powders"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w06_q02",
+    "week": 6,
+    "num": 2,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "Which quality of an Ayurvedic doctor refers to practical experience?",
+    "options": {
+      "A": "Shuchi",
+      "B": "Drushtakarma",
+      "C": "Bahuguna",
+      "D": "Jnapaka"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w06_q03",
+    "week": 6,
+    "num": 3,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "A medicine that can be prepared as a decoction, powder, or herbal oil demonstrates which quality?",
+    "options": {
+      "A": "Yogya",
+      "B": "Sampanna",
+      "C": "Bahukalpa",
+      "D": "Anurakta"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w06_q04",
+    "week": 6,
+    "num": 4,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "Which term denotes compassion toward patients as a required quality of a nurse?",
+    "options": {
+      "A": "Buddhiman",
+      "B": "Daksha",
+      "C": "Shuchi",
+      "D": "Anurakta"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w06_q05",
+    "week": 6,
+    "num": 5,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "According to the lecture, which patient quality denotes good memory?",
+    "options": {
+      "A": "Jnapaka",
+      "B": "Satvavaan",
+      "C": "Adya",
+      "D": "Bhishagvashya"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w06_q06",
+    "week": 6,
+    "num": 6,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "Which statement correctly distinguishes Panchakarma from Shamankarma?",
+    "options": {
+      "A": "Both exclusively involve surgery",
+      "B": "Panchakarma emphasizes cleansing; Shamankarma emphasizes balancing and palliation",
+      "C": "Shamankarma consists of five bloodletting procedures",
+      "D": "Panchakarma excludes preparation and rehabilitation"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w06_q07",
+    "week": 6,
+    "num": 7,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "In the Panchakarma lecture, the term Ama refers to:",
+    "options": {
+      "A": "Digestive fire",
+      "B": "A medicinal oil",
+      "C": "Waste matter or toxins",
+      "D": "A seasonal herb"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w06_q08",
+    "week": 6,
+    "num": 8,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "Which sequence matches the three stages shown in the Panchakarma procedure diagram?",
+    "options": {
+      "A": "Rehabilitation → therapy → preparation",
+      "B": "Therapy → preparation → rehabilitation",
+      "C": "Preparation → rehabilitation → therapy",
+      "D": "Poorvakarma → Pradhan Karma → Shamana/Paschatkarma"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w06_q09",
+    "week": 6,
+    "num": 9,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "Which Poorvakarma procedure involves internal oleation followed by external oil massage?",
+    "options": {
+      "A": "Snehana",
+      "B": "Swedana",
+      "C": "Nasya",
+      "D": "Virechana"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w06_q10",
+    "week": 6,
+    "num": 10,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "Which procedure is illustrated by a steady stream of warm oil dripping onto the forehead?",
+    "options": {
+      "A": "Basti",
+      "B": "Shirodhara",
+      "C": "Vamana",
+      "D": "Rakthamokshana"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w06_q11",
+    "week": 6,
+    "num": 11,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "The steam bath used after oil massage to encourage perspiration is called:",
+    "options": {
+      "A": "Deepana",
+      "B": "Pachana",
+      "C": "Swedana",
+      "D": "Kshut"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w06_q12",
+    "week": 6,
+    "num": 12,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "Which Panchakarma procedure involves therapeutic vomiting?",
+    "options": {
+      "A": "Basti",
+      "B": "Nasya",
+      "C": "Virechana",
+      "D": "Vamana"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w06_q13",
+    "week": 6,
+    "num": 13,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "Which ingredient in the lecture’s Madanaphala yoga formulation is listed at 15 g?",
+    "options": {
+      "A": "Rock salt (Saindhava)",
+      "B": "Calamus (Vaca)",
+      "C": "Liquorice (Yashtimadu)",
+      "D": "Honey (Madhu)"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w06_q14",
+    "week": 6,
+    "num": 14,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "Which outcome is listed among the benefits of Vamana?",
+    "options": {
+      "A": "Increased nasal dryness",
+      "B": "Relief from congestion and breathlessness",
+      "C": "Reduced appetite",
+      "D": "Elimination of all need for medical care"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w06_q15",
+    "week": 6,
+    "num": 15,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "Virechana primarily targets which dosha according to the lecture?",
+    "options": {
+      "A": "Vata",
+      "B": "Kapha only",
+      "C": "Pitta",
+      "D": "None of the doshas"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w06_q16",
+    "week": 6,
+    "num": 16,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "Which digestive tract route is used to expel doshas during Virechana?",
+    "options": {
+      "A": "Nasal passage",
+      "B": "Oral cavity",
+      "C": "Urethra",
+      "D": "Anal passage"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w06_q17",
+    "week": 6,
+    "num": 17,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "In the Nasya illustration, medicated substances are introduced through which route?",
+    "options": {
+      "A": "Nose",
+      "B": "Rectum",
+      "C": "Skin incision",
+      "D": "Mouth"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w06_q18",
+    "week": 6,
+    "num": 18,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "Which of the following is specifically listed as a Nasya ingredient?",
+    "options": {
+      "A": "Madanapala fruit",
+      "B": "Gotu Kola leaf powder",
+      "C": "Rock salt at 15 g",
+      "D": "Guggulu resin"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w06_q19",
+    "week": 6,
+    "num": 19,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "Which of the following is described as a potential benefit of Nasya in the lecture?",
+    "options": {
+      "A": "Causing sinus congestion",
+      "B": "Reducing sleep quality",
+      "C": "Alleviating headaches and migraines",
+      "D": "Preventing all infectious diseases"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w06_q20",
+    "week": 6,
+    "num": 20,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "Which dosha-related disorder is Basti described as the treatment of choice for?",
+    "options": {
+      "A": "Pitta",
+      "B": "Kapha",
+      "C": "All doshas equally",
+      "D": "Vata"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w06_q21",
+    "week": 6,
+    "num": 21,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "In the diagram of Basti administration routes, which route is linked to female reproductive-system concerns?",
+    "options": {
+      "A": "Vaginal route",
+      "B": "Anal route",
+      "C": "Nasal route",
+      "D": "Oral route"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w06_q22",
+    "week": 6,
+    "num": 22,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "The lecture illustrates which method as a common approach for Rakthamokshana?",
+    "options": {
+      "A": "Steam bath",
+      "B": "Healthy leeches or surgical needles",
+      "C": "Warm oil on the forehead",
+      "D": "Nasal herbal powders"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w06_q23",
+    "week": 6,
+    "num": 23,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "Which Shamankarma practice is described as increasing Agni (digestive fire)?",
+    "options": {
+      "A": "Maruta Seva",
+      "B": "Trut",
+      "C": "Deepana",
+      "D": "Atapa Seva"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w06_q24",
+    "week": 6,
+    "num": 24,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "Which herb is listed for Deepana as helping alleviate bloating?",
+    "options": {
+      "A": "Skullcap",
+      "B": "Eucalyptus",
+      "C": "Gotu Kola",
+      "D": "Cumin (Cuminum cyminum)"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w06_q25",
+    "week": 6,
+    "num": 25,
+    "weekTitleEn": "An Introduction to Ayurveda (Part III)",
+    "weekTitleZh": "阿育吠陀導論（三）",
+    "question": "Which formulation–preparation pairing is correct according to the lecture?",
+    "options": {
+      "A": "Arka — distillation",
+      "B": "Asava and arista — dried balled pills",
+      "C": "Taila — calcined metal ash",
+      "D": "Bhasma — fermented herbal preparation"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w07_q01",
+    "week": 7,
+    "num": 1,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "According to the lecture, the Siddha system of medicine is primarily rooted in which culture?",
+    "options": {
+      "A": "Greek culture",
+      "B": "Dravidian/Tamil culture",
+      "C": "Persian culture",
+      "D": "Chinese imperial culture"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w07_q02",
+    "week": 7,
+    "num": 2,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "The Tamil term “Siddhi,” from which “Siddha” is derived, is associated with which meaning?",
+    "options": {
+      "A": "A surgical instrument",
+      "B": "An object to be attained or heavenly bliss",
+      "C": "A medicinal herb",
+      "D": "A seasonal festival"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w07_q03",
+    "week": 7,
+    "num": 3,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which sequence represents the traditional transmission of Siddha knowledge illustrated in the lecture?",
+    "options": {
+      "A": "Shiva → Parvati → Nandidevar → Agasthiyar",
+      "B": "Agasthiyar → Shiva → Nandidevar → Parvati",
+      "C": "Parvati → Agasthiyar → Shiva → Nandidevar",
+      "D": "Nandidevar → Parvati → Agasthiyar → Shiva"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w07_q04",
+    "week": 7,
+    "num": 4,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "How many levels of Astanga Yogam are listed in the lecture?",
+    "options": {
+      "A": "Five",
+      "B": "Six",
+      "C": "Seven",
+      "D": "Eight"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w07_q05",
+    "week": 7,
+    "num": 5,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which of the following is listed as a practice or stage of Astanga Yogam?",
+    "options": {
+      "A": "Control of breath",
+      "B": "Blood transfusion",
+      "C": "Chemical distillation",
+      "D": "Pulse oximetry"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w07_q06",
+    "week": 7,
+    "num": 6,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which Siddhar is described as a Taoist Chinese figure who worked extensively on medicine and alchemy?",
+    "options": {
+      "A": "Thirumullar",
+      "B": "Bogar (Bo-Yang)",
+      "C": "Agathiyar",
+      "D": "Nandidevar"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w07_q07",
+    "week": 7,
+    "num": 7,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "According to the lecture, Pulipani is associated with the development of Siddha and which other field?",
+    "options": {
+      "A": "Astronomy only",
+      "B": "Surgery",
+      "C": "Astrology",
+      "D": "Architecture"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w07_q08",
+    "week": 7,
+    "num": 8,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which pair of literary works is mentioned among early references to Siddha medicine?",
+    "options": {
+      "A": "Tholkapium and Thirumandiram",
+      "B": "Ramayana and Arthashastra",
+      "C": "Rigveda and Upanishads",
+      "D": "Charaka Samhita and Sushruta Samhita"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w07_q09",
+    "week": 7,
+    "num": 9,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "What are the three Uyir Thathukal (life-force humours) in Siddha?",
+    "options": {
+      "A": "Saram, Ooun and Elumbu",
+      "B": "Vaatham, Pitham and Kabham",
+      "C": "Mann, Neer and Thee",
+      "D": "Pori, Pulan and Karanam"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w07_q10",
+    "week": 7,
+    "num": 10,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "What is the equilibrium ratio of Vaatham : Pitham : Kabham presented in the lecture?",
+    "options": {
+      "A": "1 : 2 : 4",
+      "B": "2 : 1 : 4",
+      "C": "4 : 2 : 1",
+      "D": "1 : 1 : 1"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w07_q11",
+    "week": 7,
+    "num": 11,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "According to the lecture’s comparison table, which humour predominates during childhood in Siddha?",
+    "options": {
+      "A": "Vaatham",
+      "B": "Pitham",
+      "C": "Kabham",
+      "D": "None of the three"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w07_q12",
+    "week": 7,
+    "num": 12,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which paired concepts are presented as inseparable matter and energy in the principles of Siddha?",
+    "options": {
+      "A": "Agni and Soma",
+      "B": "Siva and Shakti",
+      "C": "Vatham and Saram",
+      "D": "Pori and Pulan"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w07_q13",
+    "week": 7,
+    "num": 13,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which set correctly lists the five Bhutas (Panchabhootam)?",
+    "options": {
+      "A": "Mann, Neer, Thee, Vayu, Akasam",
+      "B": "Mann, Pori, Pulan, Vayu, Karanam",
+      "C": "Saram, Cheneer, Ooun, Elumbu, Mooli",
+      "D": "Vaatham, Pitham, Kabham, Saram, Sukila"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w07_q14",
+    "week": 7,
+    "num": 14,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "In the chart of 96 basic factors, how many Naadi (channels of life force) are listed?",
+    "options": {
+      "A": "3",
+      "B": "5",
+      "C": "10",
+      "D": "96"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w07_q15",
+    "week": 7,
+    "num": 15,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "According to the sense-organ diagram and table, which element is associated with the ears and hearing?",
+    "options": {
+      "A": "Earth",
+      "B": "Water",
+      "C": "Fire",
+      "D": "Space"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w07_q16",
+    "week": 7,
+    "num": 16,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which elements combine to form Pitham according to the Thiriguna description?",
+    "options": {
+      "A": "Space and Air",
+      "B": "Fire and Water",
+      "C": "Earth and Water",
+      "D": "Earth and Air"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w07_q17",
+    "week": 7,
+    "num": 17,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which humour is shown as predominant between 10:00 a.m. and 2:00 p.m. in the daily-cycle diagram?",
+    "options": {
+      "A": "Vaatham",
+      "B": "Kabham",
+      "C": "Pitham",
+      "D": "All three equally"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w07_q18",
+    "week": 7,
+    "num": 18,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which statement correctly describes Vaatham in the lecture?",
+    "options": {
+      "A": "It is associated with air and space and governs motor and sensory activities",
+      "B": "It is formed by earth and water and governs stability only",
+      "C": "It is associated exclusively with fire and blood production",
+      "D": "It is confined to the eyes and controls vision only"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w07_q19",
+    "week": 7,
+    "num": 19,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which type of Vaatham controls respiration and circulation?",
+    "options": {
+      "A": "Abanan",
+      "B": "Piranan",
+      "C": "Udhanan",
+      "D": "Devathathan"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w07_q20",
+    "week": 7,
+    "num": 20,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which combination of Vaatham types and functions is correct?",
+    "options": {
+      "A": "Samanan—speech; Udhanan—digestion",
+      "B": "Abanan—emotions; Naagan—excretion",
+      "C": "Viyanan—body movements; Samanan—digestion and absorption",
+      "D": "Koorman—excretion; Kirugaran—circulation"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w07_q21",
+    "week": 7,
+    "num": 21,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which type of Vaatham is associated with emotions such as anger?",
+    "options": {
+      "A": "Thananjeyan",
+      "B": "Kirugaran",
+      "C": "Koorman",
+      "D": "Devathathan"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w07_q22",
+    "week": 7,
+    "num": 22,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "The image illustrating early greying of hair and reddish eyes accompanies which character description?",
+    "options": {
+      "A": "Vatha guna",
+      "B": "Pitha guna",
+      "C": "Kaba guna",
+      "D": "Astanga Yogam"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w07_q23",
+    "week": 7,
+    "num": 23,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which form of Pitham is associated with blood-cell production?",
+    "options": {
+      "A": "Ranjaga Pitham",
+      "B": "Anala Pitham",
+      "C": "Aalosaga Pitham",
+      "D": "Pirasaga Pitham"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w07_q24",
+    "week": 7,
+    "num": 24,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which pairing of Kabham type and function is correct?",
+    "options": {
+      "A": "Pothagam—joint movement",
+      "B": "Tharpagam—digestion",
+      "C": "Santhigam—movements of joints",
+      "D": "Kilaetham—cooling the eyes"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w07_q25",
+    "week": 7,
+    "num": 25,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "According to the seven-element physiological classification, which element is associated with bone and structural support?",
+    "options": {
+      "A": "Sukila",
+      "B": "Mooli",
+      "C": "Kollzuppu",
+      "D": "Elumbu"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w09_q01",
+    "week": 9,
+    "num": 1,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "According to the lecture diagram, which three humours are central to Siddha disease concepts?",
+    "options": {
+      "A": "Vaatham, Pitham and Kabam",
+      "B": "Blood, lymph and plasma",
+      "C": "Sattva, Rajas and Tamas",
+      "D": "Heat, cold and moisture"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w09_q02",
+    "week": 9,
+    "num": 2,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "What is the name of the eight diagnostic protocols in Siddha medicine?",
+    "options": {
+      "A": "Panchakarma",
+      "B": "Envagai thervugal",
+      "C": "Nava rasam",
+      "D": "Asura maruthuvam"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w09_q03",
+    "week": 9,
+    "num": 3,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Which diagnostic protocol corresponds to examination of speech?",
+    "options": {
+      "A": "Niram",
+      "B": "Kan",
+      "C": "Kural",
+      "D": "Malam"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w09_q04",
+    "week": 9,
+    "num": 4,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "During radial pulse reading, which finger is associated with Pitham naadi?",
+    "options": {
+      "A": "Index finger",
+      "B": "Middle finger",
+      "C": "Ring finger",
+      "D": "Little finger"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w09_q05",
+    "week": 9,
+    "num": 5,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Which location is described as the principal site for confirmatory pulse reading?",
+    "options": {
+      "A": "Radial artery at the wrist",
+      "B": "Femoral artery at the groin",
+      "C": "Carotid artery in the neck",
+      "D": "Dorsalis pedis artery at the foot"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w09_q06",
+    "week": 9,
+    "num": 6,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "According to the touch-examination slide, which combination is correct?",
+    "options": {
+      "A": "Vaatham—warm; Pitham—chill; Kapam—dry",
+      "B": "Vaatham—chill; Pitham—dry; Kapam—warm",
+      "C": "Vaatham—dry; Pitham—warm; Kapam—chill",
+      "D": "Vaatham—wet; Pitham—cool; Kapam—hot"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w09_q07",
+    "week": 9,
+    "num": 7,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "According to the tongue-examination diagram, which tongue appearance corresponds to Kapam?",
+    "options": {
+      "A": "Blackish tongue",
+      "B": "Yellow tongue",
+      "C": "Red tongue",
+      "D": "White, slimy tongue"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w09_q08",
+    "week": 9,
+    "num": 8,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Which combination correctly matches the Neikkuri oil-spreading patterns?",
+    "options": {
+      "A": "Snake—Pitham; ring—Kapam; pearl—Vaatham",
+      "B": "Snake—Vaatham; ring—Pitham; pearl—Kapam",
+      "C": "Snake—Kapam; ring—Vaatham; pearl—Pitham",
+      "D": "All three patterns indicate the same humour"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w09_q09",
+    "week": 9,
+    "num": 9,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "In the lecture’s Neikkuri interpretation, what does an oil drop that spreads slowly indicate?",
+    "options": {
+      "A": "Incurable disease",
+      "B": "Poor prognosis",
+      "C": "Good prognosis",
+      "D": "Pitham alone"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w09_q10",
+    "week": 9,
+    "num": 10,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "What is measured during Manikkadainool examination?",
+    "options": {
+      "A": "Finger length in centimetres",
+      "B": "Pulse rate per minute",
+      "C": "Wrist circumference expressed in the patient’s finger breadths",
+      "D": "Ankle circumference expressed in inches"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w09_q11",
+    "week": 9,
+    "num": 11,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "According to the Manikkadainool lecture slide, a value of 11 finger breadths is associated with:",
+    "options": {
+      "A": "A long healthy life",
+      "B": "Immediate need for surgery",
+      "C": "Severe illness and death",
+      "D": "An incurable urinary disorder"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w09_q12",
+    "week": 9,
+    "num": 12,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "In the other-diagnostic-tools comparison table, which eye appearance is associated with Pitham?",
+    "options": {
+      "A": "Pale",
+      "B": "Red",
+      "C": "Muddy",
+      "D": "Black"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w09_q13",
+    "week": 9,
+    "num": 13,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Which of the following is one of the three ways the lecture classifies Siddha treatment modalities?",
+    "options": {
+      "A": "By magnetic susceptibility",
+      "B": "By planetary position",
+      "C": "By blood type",
+      "D": "By mode of application"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w09_q14",
+    "week": 9,
+    "num": 14,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "In the properties-based treatment diagram, what does “Veerya” mean?",
+    "options": {
+      "A": "Potency",
+      "B": "Taste",
+      "C": "Class",
+      "D": "Action"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w09_q15",
+    "week": 9,
+    "num": 15,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Which statement correctly describes external medicine in the mode-of-application diagram?",
+    "options": {
+      "A": "It is administered only by oral route",
+      "B": "It is always a surgical procedure",
+      "C": "It may be administered through the nasal, eye or ear routes",
+      "D": "It is classified only by food intake"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w09_q16",
+    "week": 9,
+    "num": 16,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Which Siddha treatment method is represented by incision, excision, heat application and bloodletting?",
+    "options": {
+      "A": "Manuda maruthuvam",
+      "B": "Asura maruthuvam",
+      "C": "Deva maruthuvam",
+      "D": "Churanam"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w09_q17",
+    "week": 9,
+    "num": 17,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Which of the following is included among the nine major Siddha therapies listed in the lecture?",
+    "options": {
+      "A": "Radiotherapy",
+      "B": "Gene therapy",
+      "C": "Dialysis",
+      "D": "Steam therapy"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w09_q18",
+    "week": 9,
+    "num": 18,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Which Siddha drug category comprises animal-derived products?",
+    "options": {
+      "A": "Thathu",
+      "B": "Thavaram",
+      "C": "Jangamam",
+      "D": "Veerya"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w09_q19",
+    "week": 9,
+    "num": 19,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Muthuchippi parpam is described in the lecture as a preparation derived from:",
+    "options": {
+      "A": "Calcined pearl oyster shell",
+      "B": "Dried neem leaves",
+      "C": "Deer antler extract",
+      "D": "Fermented rice"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w09_q20",
+    "week": 9,
+    "num": 20,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "In the Muthuchippi parpam vehicle-and-use infographic, which vehicle is linked to “Vikkal” (hiccups)?",
+    "options": {
+      "A": "Honey",
+      "B": "Milk (Pal)",
+      "C": "Butter",
+      "D": "Sugarcane juice"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w09_q21",
+    "week": 9,
+    "num": 21,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "What is the purpose of “Patthya” in Siddha treatment, as described in the lecture?",
+    "options": {
+      "A": "To prohibit all plant-based food",
+      "B": "To replace diagnosis with fasting",
+      "C": "To impose dietary restrictions intended to avoid disturbing humoural balance",
+      "D": "To require daily surgery"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w09_q22",
+    "week": 9,
+    "num": 22,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Which definition of Parpam matches the lecture?",
+    "options": {
+      "A": "A red powder made only from leaves",
+      "B": "A tablet made exclusively from spices",
+      "C": "A medicinal oil distilled from flowers",
+      "D": "An oxidized whitish mineral-derived powder prepared through grinding and incineration"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w09_q23",
+    "week": 9,
+    "num": 23,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Which named preparation is described as a red-coloured powder generally made from metallic compounds?",
+    "options": {
+      "A": "Chendooram",
+      "B": "Churanam",
+      "C": "Vadagam",
+      "D": "Kashayam"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w09_q24",
+    "week": 9,
+    "num": 24,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Based on the preparation infographic, which medicine form is associated with medicinal oils?",
+    "options": {
+      "A": "Lehyam",
+      "B": "Kattu",
+      "C": "Thailam",
+      "D": "Churnam"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w09_q25",
+    "week": 9,
+    "num": 25,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "According to the lecture, which statement about contemporary Siddha education in Tamil Nadu is correct?",
+    "options": {
+      "A": "Training is only a six-month certificate",
+      "B": "The BSMS course lasts 5.5 years",
+      "C": "Siddha education is no longer offered",
+      "D": "The course is exclusively veterinary"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w10_q01",
+    "week": 10,
+    "num": 1,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "The term “Tib-e-Unani” is explained in the lecture as:",
+    "options": {
+      "A": "Medicine from Ionia",
+      "B": "Medicine from India",
+      "C": "The science of herbs",
+      "D": "The study of surgery"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w10_q02",
+    "week": 10,
+    "num": 2,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "Which description best matches the historical identity of Unani medicine?",
+    "options": {
+      "A": "A modern laboratory-only discipline",
+      "B": "A Perso-Arabic traditional medical system with Greek origins",
+      "C": "A medical system originating exclusively in China",
+      "D": "A branch of contemporary genetics"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w10_q03",
+    "week": 10,
+    "num": 3,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "The journey map in the history section shows Unani spreading broadly from Greece through which region toward India?",
+    "options": {
+      "A": "South America",
+      "B": "Scandinavia",
+      "C": "Turkey and Iran",
+      "D": "Australia"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w10_q04",
+    "week": 10,
+    "num": 4,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "According to the Babylonian-history slide, Greek medicine in the period of Asclepius drew upon knowledge from:",
+    "options": {
+      "A": "Egyptians and Babylonians",
+      "B": "Chinese and Japanese",
+      "C": "Incas and Aztecs",
+      "D": "Vikings and Celts"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w10_q05",
+    "week": 10,
+    "num": 5,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "Who is called the “Father of Medicine” and credited with outlining humoral theory?",
+    "options": {
+      "A": "Galen",
+      "B": "Hippocrates",
+      "C": "Al-Razi",
+      "D": "Al-Zahrawi"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w10_q06",
+    "week": 10,
+    "num": 6,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "Which student of Aristotle helped spread Greek teachings across conquered regions?",
+    "options": {
+      "A": "Alexander the Great",
+      "B": "Ibn Sina",
+      "C": "Hakim Ajmal Khan",
+      "D": "Al-Tabari"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w10_q07",
+    "week": 10,
+    "num": 7,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "Galen is described as promoting the four-humour theory and the classification of:",
+    "options": {
+      "A": "Microorganisms",
+      "B": "Human temperaments",
+      "C": "Blood groups",
+      "D": "Vaccines"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w10_q08",
+    "week": 10,
+    "num": 8,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "In the Perso-Arabic chapter, Firdous al-Hikmah (Paradise of Wisdom) is associated with:",
+    "options": {
+      "A": "Al-Zahrawi",
+      "B": "Alexander",
+      "C": "Ibne Raban Tabri (Al-Tabari)",
+      "D": "Hippocrates"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w10_q09",
+    "week": 10,
+    "num": 9,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "Which physician, a student of Al-Tabari, is associated with Al-Mansuri and extensive medical manuscripts?",
+    "options": {
+      "A": "Al-Razi",
+      "B": "Aristotle",
+      "C": "Dioscorides",
+      "D": "Hakim Diya Uddin"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w10_q10",
+    "week": 10,
+    "num": 10,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "The illustration of surgical stitching accompanies the physician known for pioneering catgut sutures. Who is he?",
+    "options": {
+      "A": "Galen",
+      "B": "Al-Zahrawi",
+      "C": "Hippocrates",
+      "D": "Al-Tabari"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w10_q11",
+    "week": 10,
+    "num": 11,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "Who is identified in the lecture as the first Unani physician to arrive in India?",
+    "options": {
+      "A": "Hakim Ajmal Khan",
+      "B": "Hakim Abdul Aziz",
+      "C": "Hakim Diya Uddin",
+      "D": "Sushruta"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w10_q12",
+    "week": 10,
+    "num": 12,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "Which period is highlighted for the development of Unani medicine in India after introduction by the Delhi Sultans?",
+    "options": {
+      "A": "Mughal Empire",
+      "B": "Gupta Empire",
+      "C": "British Raj only",
+      "D": "Mauryan Empire"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w10_q13",
+    "week": 10,
+    "num": 13,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "Hakim Ajmal Khan established the Ayurvedic and Unani Tibbia College and Hindustani Dawakhana in Delhi in:",
+    "options": {
+      "A": "1160",
+      "B": "1916",
+      "C": "1855",
+      "D": "2000"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w10_q14",
+    "week": 10,
+    "num": 14,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "According to the lecture’s 2014 IMA estimate, approximately how many Unani practitioners were in India?",
+    "options": {
+      "A": "1,000",
+      "B": "10,000",
+      "C": "100,000",
+      "D": "1,000,000"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w10_q15",
+    "week": 10,
+    "num": 15,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "Which two theoretical foundations are named in the Principles of Unani slide?",
+    "options": {
+      "A": "Germ theory and cell theory",
+      "B": "Hippocratic four humours and Pythagorean four qualities",
+      "C": "Evolution and genetics",
+      "D": "Anatomy and pharmacokinetics"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w10_q16",
+    "week": 10,
+    "num": 16,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "In the diagram of the four proximate qualities, which set is correct?",
+    "options": {
+      "A": "Hot, cold, moist, dry",
+      "B": "Sweet, sour, salty, bitter",
+      "C": "Red, blue, green, yellow",
+      "D": "Solid, liquid, gas, plasma"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w10_q17",
+    "week": 10,
+    "num": 17,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "In the centrifuged-blood illustration used to explain the traditional four humours, the yellowish upper layer is labeled:",
+    "options": {
+      "A": "Sauda",
+      "B": "Dam",
+      "C": "Safra",
+      "D": "Balghem"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w10_q18",
+    "week": 10,
+    "num": 18,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "Which practice is included among Sitta-e-Zaruria (six essentials of healthy life)?",
+    "options": {
+      "A": "Avoiding all physical activity",
+      "B": "Healthy sleep and wakefulness patterns",
+      "C": "Using medicines for every minor symptom",
+      "D": "Eliminating dietary variety"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w10_q19",
+    "week": 10,
+    "num": 19,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "In the lecture, Tib Ilmi and Tib Amli respectively refer to:",
+    "options": {
+      "A": "Practical and conceptual aspects",
+      "B": "Conceptual/philosophical and practical/therapeutic aspects",
+      "C": "Surgical and dental specialties",
+      "D": "Physical and chemical elements"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w10_q20",
+    "week": 10,
+    "num": 20,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "The concept of Tabiyat (Physique) emphasizes:",
+    "options": {
+      "A": "Only external medication",
+      "B": "The body’s intrinsic capacity to maintain health and recover",
+      "C": "A classification of surgical instruments",
+      "D": "An anatomical bone structure"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w10_q21",
+    "week": 10,
+    "num": 21,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "How many fundamentals are listed in Umoor-e-Tabiya, including Arkan, Mizaj and Akhlat?",
+    "options": {
+      "A": "Four",
+      "B": "Five",
+      "C": "Seven",
+      "D": "Nine"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w10_q22",
+    "week": 10,
+    "num": 22,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "The four-element diagram identifies Arkan as:",
+    "options": {
+      "A": "Blood, phlegm, yellow bile, black bile",
+      "B": "Earth, fire, water, air",
+      "C": "Heart, liver, lung, kidney",
+      "D": "Hot, cold, sweet, bitter"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w10_q23",
+    "week": 10,
+    "num": 23,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "According to the illustrated Table of Humours, which humour is associated with winter, water and a cold-and-wet temperament?",
+    "options": {
+      "A": "Blood (Dam)",
+      "B": "Yellow bile (Safra)",
+      "C": "Black bile (Sauda)",
+      "D": "Phlegm (Balghem)"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w10_q24",
+    "week": 10,
+    "num": 24,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "In the illustrated Table of Humours, black bile is associated with which season and element?",
+    "options": {
+      "A": "Autumn and earth",
+      "B": "Summer and fire",
+      "C": "Spring and air",
+      "D": "Winter and water"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w10_q25",
+    "week": 10,
+    "num": 25,
+    "weekTitleEn": "An Introduction to Unani (Part I)",
+    "weekTitleZh": "尤那尼醫學導論（一）",
+    "question": "Which pairing correctly reflects the later concept slides and their anatomical illustrations?",
+    "options": {
+      "A": "Aaza—parts of the body; Quwa—faculties of power; Af-Aal—organ functions",
+      "B": "Aaza—four seasons; Quwa—four foods; Af-Aal—four elements",
+      "C": "Aaza—medical texts; Quwa—surgery; Af-Aal—geography",
+      "D": "Aaza—humours; Quwa—seasons; Af-Aal—temperament"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w12_q01",
+    "week": 12,
+    "num": 1,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "According to the four-humor diagram, which set lists the four humors?",
+    "options": {
+      "A": "Blood, phlegm, yellow bile, black bile",
+      "B": "Blood, lymph, saliva, urine",
+      "C": "Earth, air, water, fire",
+      "D": "Heat, cold, wetness, dryness"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w12_q02",
+    "week": 12,
+    "num": 2,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "Which two main diagnostic protocols are emphasized in Unani medicine?",
+    "options": {
+      "A": "Blood pressure and X-ray",
+      "B": "Pulse reading and examination of urine and stool",
+      "C": "Genetic testing and biopsy",
+      "D": "Electrocardiography and ultrasound"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w12_q03",
+    "week": 12,
+    "num": 3,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "In Unani terminology, what does Nabz mean?",
+    "options": {
+      "A": "Respiration",
+      "B": "Digestion",
+      "C": "Pulse",
+      "D": "Perspiration"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w12_q04",
+    "week": 12,
+    "num": 4,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "Which artery is described as the principal site for confirmatory pulse reading?",
+    "options": {
+      "A": "Femoral",
+      "B": "Carotid",
+      "C": "Popliteal",
+      "D": "Radial"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w12_q05",
+    "week": 12,
+    "num": 5,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "According to the pulse-site illustration, which pulse is examined behind the knee?",
+    "options": {
+      "A": "Popliteal",
+      "B": "Radial",
+      "C": "Carotid",
+      "D": "Brachial"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w12_q06",
+    "week": 12,
+    "num": 6,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "Which feature is included among the ten conditions of pulse assessment?",
+    "options": {
+      "A": "Blood glucose",
+      "B": "Rhythm",
+      "C": "Visual acuity",
+      "D": "Urine pH"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w12_q07",
+    "week": 12,
+    "num": 7,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "In the one-finger pulse method, which finger is used?",
+    "options": {
+      "A": "Thumb",
+      "B": "Little finger",
+      "C": "Index finger",
+      "D": "Ring finger"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w12_q08",
+    "week": 12,
+    "num": 8,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "In the illustrated three-finger method, which fingers are placed on the radial artery?",
+    "options": {
+      "A": "Thumb, index, middle",
+      "B": "Middle, ring, little",
+      "C": "Thumb, index, ring",
+      "D": "Index, middle, ring"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w12_q09",
+    "week": 12,
+    "num": 9,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "The four-finger pulse method is described as suitable for which type of pulse?",
+    "options": {
+      "A": "Ṭawīl Nabz (long pulse)",
+      "B": "Absent pulse",
+      "C": "Only carotid pulse",
+      "D": "Only irregular pulse"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w12_q10",
+    "week": 12,
+    "num": 10,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "In the two-hands method, how are the patient’s radial pulses examined?",
+    "options": {
+      "A": "Only the left wrist is examined",
+      "B": "The physician uses the corresponding right and left hands",
+      "C": "Both wrists are examined with one finger only",
+      "D": "Both carotid arteries are compressed simultaneously"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w12_q11",
+    "week": 12,
+    "num": 11,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "Which combination of urine characteristics is listed for physical examination?",
+    "options": {
+      "A": "Height, weight, BMI",
+      "B": "Pulse rate, rhythm, force",
+      "C": "Color, consistency, odor, foam, sediment, quantity",
+      "D": "Vision, hearing, reflexes"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w12_q12",
+    "week": 12,
+    "num": 12,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "According to the lecture’s traditional classification, pistachio-green urine indicates which temperament?",
+    "options": {
+      "A": "Hot",
+      "B": "Dry",
+      "C": "Wet",
+      "D": "Cold"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w12_q13",
+    "week": 12,
+    "num": 13,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "Which humor is linked to “Abyaz haqeeqi,” milk-white urine, in the slides?",
+    "options": {
+      "A": "Balgham (phlegm)",
+      "B": "Safra (yellow bile)",
+      "C": "Sauda (black bile)",
+      "D": "Dam (blood)"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w12_q14",
+    "week": 12,
+    "num": 14,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "According to the urine-odor classification, a pungent smell denotes excess of which humor?",
+    "options": {
+      "A": "Black bile",
+      "B": "Yellow bile",
+      "C": "Phlegm",
+      "D": "Blood"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w12_q15",
+    "week": 12,
+    "num": 15,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "In the lecture’s diagram of urine foam, dark or orange froth is associated with which condition?",
+    "options": {
+      "A": "Arthritis",
+      "B": "Migraine",
+      "C": "Jaundice",
+      "D": "Asthma"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w12_q16",
+    "week": 12,
+    "num": 16,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "Which description matches “natural sediment” in the traditional urine classification?",
+    "options": {
+      "A": "Black, coarse, floating particles",
+      "B": "Red, sharp, irregular particles",
+      "C": "Green, sticky, foul-smelling matter",
+      "D": "White, smooth, uniform particles settling at the bottom"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w12_q17",
+    "week": 12,
+    "num": 17,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "According to the stool-color section, which appearance may suggest bleeding higher in the gastrointestinal tract?",
+    "options": {
+      "A": "Black or tarry stool",
+      "B": "Pale or clay-colored stool",
+      "C": "Greenish stool",
+      "D": "Bright yellow stool"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w12_q18",
+    "week": 12,
+    "num": 18,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "In the stool-consistency section, loose stools are associated with which temperament?",
+    "options": {
+      "A": "Dry",
+      "B": "Wet",
+      "C": "Hot only",
+      "D": "Cold only"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w12_q19",
+    "week": 12,
+    "num": 19,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "Which of the following correctly pairs a Unani treatment category with its term?",
+    "options": {
+      "A": "Surgery — Ilaj-bil Ghiza",
+      "B": "Dietotherapy — Ilaj-bil Yad",
+      "C": "Regimental therapy — Ilaj-bil Tadbeer",
+      "D": "Pharmacotherapy — Ilaj-bil Tadbeer"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w12_q20",
+    "week": 12,
+    "num": 20,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "Which Unani regimen is identified as exercise, illustrated by activities such as running, wrestling, and brisk walking?",
+    "options": {
+      "A": "Dalak",
+      "B": "Hammam",
+      "C": "Huqna",
+      "D": "Riyazat"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w12_q21",
+    "week": 12,
+    "num": 21,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "Which statement correctly describes Dalak?",
+    "options": {
+      "A": "Systematic massage or friction of body tissues",
+      "B": "A procedure for inducing vomiting",
+      "C": "A method of collecting urine",
+      "D": "Surgical removal of a vein"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w12_q22",
+    "week": 12,
+    "num": 22,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "Which procedure involves keeping an affected body part warm using a poultice?",
+    "options": {
+      "A": "Tareeq",
+      "B": "Takmeed",
+      "C": "Fasd",
+      "D": "Taleeq"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w12_q23",
+    "week": 12,
+    "num": 23,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "Which term refers to pouring medicated water or decoction over an affected part?",
+    "options": {
+      "A": "Huqna",
+      "B": "Qai",
+      "C": "Nutool",
+      "D": "Kai"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w12_q24",
+    "week": 12,
+    "num": 24,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "According to the images and descriptions, which regimen uses negative pressure and may be performed with or without bloodletting?",
+    "options": {
+      "A": "Ishaal",
+      "B": "Imala",
+      "C": "Idrar-e-baul",
+      "D": "Hijamat"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w12_q25",
+    "week": 12,
+    "num": 25,
+    "weekTitleEn": "An Introduction to Unani (Part II)",
+    "weekTitleZh": "尤那尼醫學導論（二）",
+    "question": "Which set correctly matches the final three regimens discussed in the lecture?",
+    "options": {
+      "A": "Fasd—venesection; Taleeq—leeching; Kai—cauterization",
+      "B": "Fasd—bathing; Taleeq—exercise; Kai—massage",
+      "C": "Fasd—cupping; Taleeq—enema; Kai—diuresis",
+      "D": "Fasd—dietotherapy; Taleeq—pharmacotherapy; Kai—purgation"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w14_q01",
+    "week": 14,
+    "num": 1,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "What do the Greek roots of homeopathy mean?",
+    "options": {
+      "A": "Natural immunity",
+      "B": "Minimum dosage",
+      "C": "Opposite treatment",
+      "D": "Similar suffering"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w14_q02",
+    "week": 14,
+    "num": 2,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "Which source–remedy pairing matches the illustrations on slides 4–7?",
+    "options": {
+      "A": "Red onion–Lachesis; bee–Allium-cepa; snake venom–Apis",
+      "B": "Red onion–Allium-cepa; bee–Apis; snake venom–Lachesis",
+      "C": "Red onion–Apis; bee–Lachesis; snake venom–Allium-cepa",
+      "D": "Red onion–Dulcamara; bee–Allium-cepa; snake venom–Apis"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w14_q03",
+    "week": 14,
+    "num": 3,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "Which symptoms are used in the Allium-cepa example to illustrate similarity?",
+    "options": {
+      "A": "Runny nose and streaming eyes",
+      "B": "Bone loss and fractures",
+      "C": "Vocal cord paralysis",
+      "D": "Muscle weakness and tremor"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w14_q04",
+    "week": 14,
+    "num": 4,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "Which historical sequence is shown in the timeline on slide 8?",
+    "options": {
+      "A": "Hippocrates, Hahnemann, Paracelsus",
+      "B": "Paracelsus, Hahnemann, Hippocrates",
+      "C": "Hahnemann, Hippocrates, Paracelsus",
+      "D": "Hippocrates, Paracelsus, Hahnemann"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w14_q05",
+    "week": 14,
+    "num": 5,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "Who founded homeopathy in the late 1700s and earned a medical degree in 1779?",
+    "options": {
+      "A": "Samuel Hahnemann",
+      "B": "James Tyler Kent",
+      "C": "Babu Rajendra Lal Dutt",
+      "D": "William Cullen"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w14_q06",
+    "week": 14,
+    "num": 6,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "In the serial dilution illustration on slide 10, what is added to 99 drops of water at each step?",
+    "options": {
+      "A": "Ten drops of the preceding preparation",
+      "B": "One gram of lactose",
+      "C": "One drop of the preceding preparation",
+      "D": "Ninety-nine drops of mother tincture"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w14_q07",
+    "week": 14,
+    "num": 7,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "How were soluble and insoluble substances prepared during the experimental stage?",
+    "options": {
+      "A": "Soluble substances were ground with lactose; insoluble materials were diluted in alcohol.",
+      "B": "Both were boiled in water.",
+      "C": "Both were extracted exclusively with oil.",
+      "D": "Soluble substances were diluted in alcohol; insoluble materials were ground with lactose."
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w14_q08",
+    "week": 14,
+    "num": 8,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "Which pairing of notable figures and titles is given in the lecture?",
+    "options": {
+      "A": "Dutt—founder of homeopathy; Cullen—Father of modern homeopathy",
+      "B": "Cullen—Father of Indian homeopathy; Kent—founder of homeopathy",
+      "C": "James Tyler Kent—Father of modern homeopathy; Babu Rajendra Lal Dutt—Father of Indian homeopathy",
+      "D": "Kent—Father of Indian homeopathy; Dutt—Father of modern homeopathy"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w14_q09",
+    "week": 14,
+    "num": 9,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "Which group consists entirely of treatments criticized in the historical lecture?",
+    "options": {
+      "A": "Radiotherapy, ultrasound, MRI and surgery",
+      "B": "Vaccination, antibiotics, dialysis and insulin",
+      "C": "Purgatives, bleeding, blistering plasters and emetics",
+      "D": "Physiotherapy, exercise, hydration and nutrition"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w14_q10",
+    "week": 14,
+    "num": 10,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "Which substance attracted Hahnemann’s attention while translating William Cullen’s Materia Medica?",
+    "options": {
+      "A": "Red onion",
+      "B": "Cinchona bark",
+      "C": "Dulcamara",
+      "D": "Bee venom"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w14_q11",
+    "week": 14,
+    "num": 11,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "What did Hahnemann report after taking cinchona bark, which Cullen attributed to stomach-strengthening properties?",
+    "options": {
+      "A": "Symptoms resembling hay fever",
+      "B": "Complete loss of vision",
+      "C": "Symptoms resembling malaria",
+      "D": "Vocal cord paralysis"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w14_q12",
+    "week": 14,
+    "num": 12,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "According to the lecture, when did homeopathy reach its greatest popularity and later begin to revive in the USA?",
+    "options": {
+      "A": "18th century; 1900",
+      "B": "20th century; 1835",
+      "C": "17th century; 1973",
+      "D": "19th century; 1960"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w14_q13",
+    "week": 14,
+    "num": 13,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "Which institution is paired with 1849 in the historical building illustrations on slide 20?",
+    "options": {
+      "A": "London Homoeopathic Hospital",
+      "B": "Tsar Alexander II Homeopathic College and Hospital",
+      "C": "First native hospital and clinic in Calcutta",
+      "D": "Hahnemann Medical College and Hospital, Reading"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w14_q14",
+    "week": 14,
+    "num": 14,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "According to the lecture, which remedy was historically administered by Honigberger to Maharaja Ranjit Singh for vocal cord paralysis?",
+    "options": {
+      "A": "Apis mellifica",
+      "B": "Lachesis",
+      "C": "Allium-cepa",
+      "D": "Dulcamara"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w14_q15",
+    "week": 14,
+    "num": 15,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "Which milestones are reported for homeopathy in India?",
+    "options": {
+      "A": "Calcutta hospital and clinic in 1849; national recognition in 1960",
+      "B": "Calcutta hospital and clinic in 1973; national recognition in 1851",
+      "C": "Calcutta hospital and clinic in 1835; national recognition in 1890",
+      "D": "Calcutta hospital and clinic in 1851; national recognition in 1973"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w14_q16",
+    "week": 14,
+    "num": 16,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "Which statement matches the lecture’s account of homeopathy in India?",
+    "options": {
+      "A": "The CCH was established to regulate education and practice; homeopathy was described as third in popularity after allopathy and Ayurveda.",
+      "B": "The CCH was established to regulate Ayurveda exclusively.",
+      "C": "The CCH was established to regulate only surgery.",
+      "D": "Homeopathy was described as the only recognized medical system."
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w14_q17",
+    "week": 14,
+    "num": 17,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "In the Law of Similar, what is the term for the remedy that best matches a patient’s symptoms?",
+    "options": {
+      "A": "Succussion",
+      "B": "Miasm",
+      "C": "Similimum",
+      "D": "Dynamis"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w14_q18",
+    "week": 14,
+    "num": 18,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "Which principle calls for only one homeopathic remedy at a time?",
+    "options": {
+      "A": "Law of Potency",
+      "B": "Law of Minimum Dose",
+      "C": "Law of Simplex",
+      "D": "Law of Susceptibility"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w14_q19",
+    "week": 14,
+    "num": 19,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "According to the Law of Minimum Dose, what determines repetition of a remedy?",
+    "options": {
+      "A": "A fixed hourly schedule for everyone",
+      "B": "The individual’s response to the remedy",
+      "C": "The color of the preparation",
+      "D": "The number of ingredients"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w14_q20",
+    "week": 14,
+    "num": 20,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "What does succussion refer to in the potentized-remedy doctrine and historical illustration?",
+    "options": {
+      "A": "Heating until all solvent evaporates",
+      "B": "Adding progressively more active material",
+      "C": "Filtering through a membrane",
+      "D": "Vigorous shaking at each dilution step"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w14_q21",
+    "week": 14,
+    "num": 21,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "According to Hahnemann’s vital-force doctrine, what is believed to cause disease?",
+    "options": {
+      "A": "Disturbance of the vital force, manifested as symptoms",
+      "B": "An increase in bone density",
+      "C": "A universal excess of dietary protein",
+      "D": "A universal deficiency of oxygen"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w14_q22",
+    "week": 14,
+    "num": 22,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "In the Law of Susceptibility illustration and subsequent slides, what term describes the proposed disease entities that may be acute, congenital or latent?",
+    "options": {
+      "A": "Hormones",
+      "B": "Antibodies",
+      "C": "Miasms",
+      "D": "Enzymes"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w14_q23",
+    "week": 14,
+    "num": 23,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "Which classification matches the miasm diagram on slide 38?",
+    "options": {
+      "A": "Psoric–structural; sycotic–destructive; syphilitic–functional",
+      "B": "Psoric–functional; sycotic–structural; syphilitic–destructive",
+      "C": "Psoric–destructive; sycotic–functional; syphilitic–structural",
+      "D": "All three–functional"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w14_q24",
+    "week": 14,
+    "num": 24,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "Which pair of associations is shown in the source-of-miasms and Ortega diagrams (slides 39– 40)?",
+    "options": {
+      "A": "Inherent–nature–nurture conflict; sycosis–blue",
+      "B": "Acquired–genetic genome; syphilis–yellow",
+      "C": "Inherent–genetic genome; sycosis–yellow",
+      "D": "Acquired–genetic genome; psora–red"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w14_q25",
+    "week": 14,
+    "num": 25,
+    "weekTitleEn": "An Introduction to Homeopathy (Part I)",
+    "weekTitleZh": "順勢療法導論（一）",
+    "question": "In the global status visuals (slides 42–43), what does the green map symbol represent, and which country has the highest reported trust percentage?",
+    "options": {
+      "A": "Homeopathic medicine usage; India (62%)",
+      "B": "Homeopathic medicine usage; Great Britain (15%)",
+      "C": "Homeopathic doctors; Saudi Arabia (53%)",
+      "D": "Homeopathic hospitals; Brazil (58%)"
+    },
+    "answer": "A"
+  }
+]

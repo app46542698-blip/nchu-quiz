@@ -1,0 +1,377 @@
+[
+  {
+    "id": "w14_q01",
+    "week": 14,
+    "num": 1,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which combination contains three metabolic syndrome criteria listed in the lecture?",
+    "options": {
+      "A": "Abdominal obesity, elevated triglycerides and elevated fasting glucose",
+      "B": "Low triglycerides, high HDL and normal waist circumference",
+      "C": "High HDL, low blood pressure and low fasting glucose",
+      "D": "Low fasting glucose, low triglycerides and low blood pressure"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w14_q02",
+    "week": 14,
+    "num": 2,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "In the metabolic diagrams, dysfunctional adipose tissue promotes which sequence?",
+    "options": {
+      "A": "Pro-inflammatory adipokine signaling, insulin resistance and cardiometabolic disease",
+      "B": "Reduced fatty acid release and improved vascular signaling",
+      "C": "Reduced inflammation and increased muscle glucose uptake",
+      "D": "Increased insulin sensitivity and reduced glucose production"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w14_q03",
+    "week": 14,
+    "num": 3,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which statement best summarizes the global CVD burden illustrated in the lecture?",
+    "options": {
+      "A": "Physical inactivity is unrelated to CVD prevention",
+      "B": "CVDs are a leading global cause of death, with a disproportionate burden in low- and middle-income countries",
+      "C": "CVDs have no substantial economic impact",
+      "D": "CVDs affect only high-income countries"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w14_q04",
+    "week": 14,
+    "num": 4,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which interpretation agrees with the Taiwan mortality figures and news excerpts shown in the lecture?",
+    "options": {
+      "A": "Heart disease was reported as the second leading cause of death, and the male rate shown exceeds the female rate",
+      "B": "The female rate shown exceeds the male rate",
+      "C": "Heart disease was absent from the leading causes of death",
+      "D": "Heart disease mortality remained unchanged throughout the plotted years"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w14_q05",
+    "week": 14,
+    "num": 5,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "What does the coronary artery progression diagram illustrate?",
+    "options": {
+      "A": "A blockage originating in the heart valves alone",
+      "B": "Progressive plaque accumulation and possible plaque rupture with clot formation",
+      "C": "Complete disappearance of arterial deposits with age",
+      "D": "Progressive widening of the artery due to plaque"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w14_q06",
+    "week": 14,
+    "num": 6,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "In the heart failure etiology chart from 21 hospitals, which cause accounts for the largest proportion?",
+    "options": {
+      "A": "Hypertensive disease (8.1%)",
+      "B": "Valvular disease (7.3%)",
+      "C": "Dilated cardiomyopathy (34.2%)",
+      "D": "Ischemic disease (42.9%)"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w14_q07",
+    "week": 14,
+    "num": 7,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which pair consists of one modifiable and one non-modifiable cardiovascular risk factor, respectively?",
+    "options": {
+      "A": "Gender and age",
+      "B": "Age and high blood pressure",
+      "C": "Family history and ethnicity",
+      "D": "Smoking and family history"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w14_q08",
+    "week": 14,
+    "num": 8,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which sequence is shown in the endogenous cholesterol synthesis diagram?",
+    "options": {
+      "A": "Acetate → lanosterol → HMG-CoA → cholesterol",
+      "B": "Acetate → HMG-CoA → mevalonate → squalene → lanosterol → cholesterol",
+      "C": "Diet → HDL → glucose → cholesterol",
+      "D": "Mevalonate → acetate → cholesterol → squalene"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w14_q09",
+    "week": 14,
+    "num": 9,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which statement correctly distinguishes LDL from HDL in the lecture?",
+    "options": {
+      "A": "HDL is the major plaque-forming lipoprotein",
+      "B": "LDL contributes to arterial plaque, whereas HDL helps remove cholesterol from arteries",
+      "C": "LDL and HDL have identical roles",
+      "D": "HDL increases arterial plaque while LDL removes it"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w14_q10",
+    "week": 14,
+    "num": 10,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which pattern illustrated in the obesity and inactivity slides is associated with greater cardiovascular risk?",
+    "options": {
+      "A": "Regular exercise and reduced abdominal fat",
+      "B": "Fat concentrated around hips and thighs combined with regular activity",
+      "C": "Abdominal fat accumulation combined with sedentary behavior",
+      "D": "Active living with reduced sedentary time"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w14_q11",
+    "week": 14,
+    "num": 11,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which combination describes cardiovascular effects of cigarette smoking?",
+    "options": {
+      "A": "Increased HDL and reduced plaque formation",
+      "B": "Decreased blood pressure, increased HDL and arterial repair",
+      "C": "Increased blood pressure, decreased HDL and arterial damage",
+      "D": "Reduced heart attack risk and improved vascular function"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w14_q12",
+    "week": 14,
+    "num": 12,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which organ is the principal site of alcohol metabolism in the illustrated oxidative and non-oxidative pathways?",
+    "options": {
+      "A": "Heart",
+      "B": "Liver",
+      "C": "Lung",
+      "D": "Kidney"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w14_q13",
+    "week": 14,
+    "num": 13,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "At a given cholesterol level, how does diabetes affect cardiovascular risk according to the lecture?",
+    "options": {
+      "A": "It increases the risk of heart attack or stroke",
+      "B": "It reduces the risk of heart attack",
+      "C": "It has no relationship with cardiovascular risk",
+      "D": "It eliminates the risk of stroke"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w14_q14",
+    "week": 14,
+    "num": 14,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which presentation is most consistent with the heart failure symptom infographic?",
+    "options": {
+      "A": "Isolated sudden chest pain from an acute coronary blockage",
+      "B": "Improved exercise capacity and reduced fluid retention",
+      "C": "Increased appetite without any other symptoms",
+      "D": "Breathlessness, ankle swelling and reduced exercise tolerance"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w14_q15",
+    "week": 14,
+    "num": 15,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "What distinguishes a heart attack from heart failure in the comparison diagram?",
+    "options": {
+      "A": "Heart failure always involves sudden coronary blockage",
+      "B": "Both conditions are defined exclusively by high cholesterol",
+      "C": "A heart attack involves blocked coronary blood supply, while heart failure involves inadequate pumping",
+      "D": "A heart attack is defined by gradual loss of pumping ability alone"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w14_q16",
+    "week": 14,
+    "num": 16,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which medication pairing correctly matches the treatment with its intended action?",
+    "options": {
+      "A": "Statins increase LDL; beta blockers increase heart rate",
+      "B": "Beta blockers increase blood pressure; blood thinners increase clot formation",
+      "C": "Statins lower LDL; beta blockers reduce heart rate and blood pressure",
+      "D": "Blood thinners increase clot formation; statins raise LDL"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w14_q17",
+    "week": 14,
+    "num": 17,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which example best represents secondary prevention as defined in the lecture?",
+    "options": {
+      "A": "Preventing initial disease onset in an asymptomatic person",
+      "B": "Preventing recurrence in a patient with established heart disease",
+      "C": "Preventing the emergence of risk factors in healthy children",
+      "D": "Avoiding all screening in healthy adults"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w14_q18",
+    "week": 14,
+    "num": 18,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which dietary pattern reflects the primary prevention slides and colored produce illustrations?",
+    "options": {
+      "A": "Only white refined foods and no vegetables",
+      "B": "Fried snacks in place of vegetables",
+      "C": "A variety of colorful fruits and vegetables, with five servings daily as taught",
+      "D": "Fruit-flavored soft drinks instead of whole fruits"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w14_q19",
+    "week": 14,
+    "num": 19,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which combination contains foods and associated nutrients shown in the heart-healthy food illustrations?",
+    "options": {
+      "A": "Tomatoes with lycopene, carrots with beta-carotene, and whole grains such as oats and barley",
+      "B": "Tomatoes with trans fat, carrots with cholesterol, and candy as a whole grain",
+      "C": "Garlic with added sugar, carrots with caffeine, and soft drinks as grains",
+      "D": "Apples with saturated fat, broccoli with alcohol, and butter as a grain"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w14_q20",
+    "week": 14,
+    "num": 20,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which selection agrees with the lean-protein illustrations and extra-lean beef definition?",
+    "options": {
+      "A": "Candy, soft drinks, and butter",
+      "B": "Fatty processed meat and beef with 15 g saturated fat per portion",
+      "C": "Chicken skin, fried snacks, and beef with 20 g fat per portion",
+      "D": "Skinless chicken breast, salmon, and beef with less than 5 g total fat per 3.5-ounce portion"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w14_q21",
+    "week": 14,
+    "num": 21,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which feature is highlighted as a benefit of skimmed milk?",
+    "options": {
+      "A": "Low fat with protein and minerals such as calcium and potassium",
+      "B": "High cholesterol with no calcium",
+      "C": "High fiber with no minerals",
+      "D": "High saturated fat with no protein"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w14_q22",
+    "week": 14,
+    "num": 22,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which comparison is supported by the beverage and burger infographics?",
+    "options": {
+      "A": "Mountain Dew has 37.5 g sugar in the displayed serving, and the turkey burger has less fat than the beef burger",
+      "B": "Sprite has zero calories, and the beef burger has less fat",
+      "C": "Coca-Cola Light has 37.5 g sugar, and the turkey burger has more fat",
+      "D": "Pepsi has zero sugar, and both burgers have identical fat content"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w14_q23",
+    "week": 14,
+    "num": 23,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which lifestyle combination agrees with the dietary and physical activity slides?",
+    "options": {
+      "A": "Replace vegetables with candy and increase salt intake",
+      "B": "Increase sedentary time and sugary drink intake",
+      "C": "Limit saturated and trans fats, reduce salty foods, and exercise regularly",
+      "D": "Increase trans fat intake and avoid exercise"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w14_q24",
+    "week": 14,
+    "num": 24,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which outcome is associated with regular physical activity and smoking cessation in the lecture?",
+    "options": {
+      "A": "Exercise lowers HDL, and quitting smoking increases cardiovascular risk",
+      "B": "Exercise increases obesity, and quitting smoking damages arteries",
+      "C": "Neither behavior affects cardiovascular health",
+      "D": "Exercise helps increase HDL, and quitting smoking reduces cardiovascular risk"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w14_q25",
+    "week": 14,
+    "num": 25,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which combination matches the lecture's desirable cholesterol values and summary prevention strategies?",
+    "options": {
+      "A": "LDL above 200 mg/dL, smoking, and increased trans fat intake",
+      "B": "Total cholesterol above 300 mg/dL, no monitoring, and increased salt intake",
+      "C": "Total cholesterol above 300 mg/dL, LDL above 200 mg/dL, and no exercise",
+      "D": "Total cholesterol below 200 mg/dL, LDL below 100 mg/dL, and appropriate diet, exercise and prescribed treatment"
+    },
+    "answer": "D"
+  }
+]

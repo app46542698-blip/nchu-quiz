@@ -1,0 +1,227 @@
+{
+  "ind_w03_q01": {
+    "questionZh": "在梵語中，「阿育吠陀（Ayurveda）」一詞是由哪兩個詞組成的？",
+    "optionsZh": {
+      "A": "Ayu（生命）與 Veda（知識／科學）",
+      "B": "Atma（靈魂）與 Veda（知識）",
+      "C": "Rasa（味／精微液）與 Ayu（生命）",
+      "D": "Yoga（瑜伽）與 Veda（知識）"
+    }
+  },
+  "ind_w03_q02": {
+    "questionZh": "在「Ayurveda」一詞中，「Ayu」的意思是什麼？",
+    "optionsZh": {
+      "A": "療癒",
+      "B": "生命",
+      "C": "知識",
+      "D": "醫學／藥物"
+    }
+  },
+  "ind_w03_q03": {
+    "questionZh": "「Veda」所衍生的字根「vid」，其意思為：",
+    "optionsZh": {
+      "A": "去治療（To heal）",
+      "B": "去生活（To live）",
+      "C": "去知道／認識（To know）",
+      "D": "去崇拜（To worship）"
+    }
+  },
+  "ind_w03_q04": {
+    "questionZh": "根據阿育吠陀生命理論圖表，下列哪一組代表與生命（Ayu）相關的組成要素？",
+    "optionsZh": {
+      "A": "身體（Sharira）、感官（Indriya）、心智（Sattva）與靈魂（Atma）",
+      "B": "精微液（Rasa）、血液（Rakta）、肌肉（Mamsa）與脂肪（Meda）",
+      "C": "風能（Vata）、火能（Pitta）、水土能（Kapha）與消化火（Agni）",
+      "D": "空（Akash）、風（Vayu）、火（Teja）與水（Jal）"
+    }
+  },
+  "ind_w03_q05": {
+    "questionZh": "哪一部吠陀經典（Veda）被描述為涉及日常生活與咒語，並包含醫學、療癒實踐與療法？",
+    "optionsZh": {
+      "A": "《梨俱吠陀》（Rigveda）",
+      "B": "《夜柔吠陀》（Yajurveda）",
+      "C": "《娑摩吠陀》（Samaveda）",
+      "D": "《阿闥婆吠陀》（Atharvaveda）"
+    }
+  },
+  "ind_w03_q06": {
+    "questionZh": "在「阿育吠陀起源」圖表中，誰被認定為創造者（Creator）？",
+    "optionsZh": {
+      "A": "因陀羅（Indra）",
+      "B": "梵天（Brahma）",
+      "C": "檀文特里（Dhanvantari）",
+      "D": "巴拉德瓦賈（Bharadwaja）"
+    }
+  },
+  "ind_w03_q07": {
+    "questionZh": "根據「阿育吠陀發展進程」時間軸，下列哪一事件與 1921 年有關？",
+    "optionsZh": {
+      "A": "遮羅迦（Charaka）進入宮廷",
+      "B": "阿育吠陀遭到廢除",
+      "C": "聖雄甘地（Mahatma Gandhi）在德里為一所阿育吠陀與尤那尼醫學學院（Ayurvedic and Unani Tibbi College）主持開幕",
+      "D": "《妙聞集》（Sushruta Samhita）成書"
+    }
+  },
+  "ind_w03_q08": {
+    "questionZh": "全球阿育吠陀市場圖表顯示，2015–2022 年的年複合成長率（CAGR）大約為：",
+    "optionsZh": {
+      "A": "6.2%",
+      "B": "9.7%",
+      "C": "16.2%",
+      "D": "20.0%"
+    }
+  },
+  "ind_w03_q09": {
+    "questionZh": "課堂展示的世界地圖指出，阿育吠陀的買家來自超過多少個國家？",
+    "optionsZh": {
+      "A": "50 個",
+      "B": "80 個",
+      "C": "100 個",
+      "D": "120 個"
+    }
+  },
+  "ind_w03_q10": {
+    "questionZh": "阿育吠陀被視為哪一部吠陀的「副吠陀（Upaveda）」？",
+    "optionsZh": {
+      "A": "《梨俱吠陀》（Rig Veda）",
+      "B": "《夜柔吠陀》（Yajur Veda）",
+      "C": "《娑摩吠陀》（Sama Veda）",
+      "D": "《阿闥婆吠陀》（Atharva Veda）"
+    }
+  },
+  "ind_w03_q11": {
+    "questionZh": "哪一部主要阿育吠陀文獻被描述為第一本記載阿育吠陀概念與實踐的典籍？",
+    "optionsZh": {
+      "A": "《妙聞集》（Sushruta Samhita）",
+      "B": "《遮羅迦集》（Charaka Samhita）",
+      "C": "《梨俱吠陀》（Rigveda）",
+      "D": "《娑摩吠陀》（Samaveda）"
+    }
+  },
+  "ind_w03_q12": {
+    "questionZh": "哪一部阿育吠陀典籍特別著重於外科手術？",
+    "optionsZh": {
+      "A": "《遮羅迦集》（Charaka Samhita）",
+      "B": "《阿闥婆吠陀》（Atharvaveda）",
+      "C": "《妙聞集》（Sushruta Samhita）",
+      "D": "《夜柔吠陀》（Yajurveda）"
+    }
+  },
+  "ind_w03_q13": {
+    "questionZh": "「Swasthasya swasthya rakshanam」（維護健康者之健康）是指：",
+    "optionsZh": {
+      "A": "徹底根除疾病與機能障礙",
+      "B": "延長壽命並促進完美健康",
+      "C": "僅研究藥用植物",
+      "D": "施行外科手術"
+    }
+  },
+  "ind_w03_q14": {
+    "questionZh": "阿育吠陀的哪一個分支專門處理眼、耳、鼻、喉（頭頸部）疾病？",
+    "optionsZh": {
+      "A": "頭頸／五官科（Shalakya Tantra）",
+      "B": "毒理學／解毒科（Agada Tantra）",
+      "C": "內科學（Kaya Chikitsa）",
+      "D": "生殖／補腎壯陽學（Vajikarana）"
+    }
+  },
+  "ind_w03_q15": {
+    "questionZh": "阿育吠陀的哪一個分支與毒理學（toxicology）有關？",
+    "optionsZh": {
+      "A": "延壽／回春學（Rasayana）",
+      "B": "外科學（Shalya Tantra）",
+      "C": "毒理學（Agada Tantra）",
+      "D": "精神／鬼神病學（Griha Chikitsa）"
+    }
+  },
+  "ind_w03_q16": {
+    "questionZh": "下列何者「不是」課堂中列出的阿育吠陀三大基本原則之一？",
+    "optionsZh": {
+      "A": "五大元素理論（Panchamahabhuta Siddhanta）",
+      "B": "三體質／三能量理論（Tridosha theory）",
+      "C": "性-味-效-消化後味-特殊藥效理論（Guna-Rasa-Virya-Vipaka-Prabhava Siddhanta）",
+      "D": "病原菌理論（Germ theory）"
+    }
+  },
+  "ind_w03_q17": {
+    "questionZh": "在五大元素理論（Panchamahabhuta Siddhanta）中，「Akash（空）」代表：",
+    "optionsZh": {
+      "A": "土或固體",
+      "B": "空間或虛空",
+      "C": "水或液體",
+      "D": "能量或火"
+    }
+  },
+  "ind_w03_q18": {
+    "questionZh": "根據五大元素（Panchamahabhuta）圖表，風能（Vata）主要由哪兩種元素構成？",
+    "optionsZh": {
+      "A": "火＋水",
+      "B": "水＋土",
+      "C": "空＋風",
+      "D": "火＋土"
+    }
+  },
+  "ind_w03_q19": {
+    "questionZh": "根據五大元素（Panchamahabhuta）圖表，水土能（Kapha）主要由哪兩種元素構成？",
+    "optionsZh": {
+      "A": "水＋土",
+      "B": "空＋風",
+      "C": "火＋水",
+      "D": "風＋火"
+    }
+  },
+  "ind_w03_q20": {
+    "questionZh": "根據三體質／三能量理論（Tridosha theory），在何種情況下能維持健康？",
+    "optionsZh": {
+      "A": "風能（Vata）占主導地位時",
+      "B": "火能（Pitta）被消除時",
+      "C": "三種能量（Doshas）彼此保持和諧平衡時",
+      "D": "水土能（Kapha）始終處於減少狀態時"
+    }
+  },
+  "ind_w03_q21": {
+    "questionZh": "七大組織（Sapta Dhatu）中的哪一項是指肌肉組織？",
+    "optionsZh": {
+      "A": "血液（Rakta）",
+      "B": "肌肉（Mamsa）",
+      "C": "脂肪（Meda）",
+      "D": "骨髓／神經（Majja）"
+    }
+  },
+  "ind_w03_q22": {
+    "questionZh": "下列哪一項正確列出了三大排泄物（Trimalas）？",
+    "optionsZh": {
+      "A": "精微液（Rasa）、血液（Rakta）與肌肉（Mamsa）",
+      "B": "風能（Vata）、火能（Pitta）與水土能（Kapha）",
+      "C": "尿液（Mutra）、糞便（Purisha）與汗液（Sveda）",
+      "D": "空（Akash）、風（Vayu）與火（Teja）"
+    }
+  },
+  "ind_w03_q23": {
+    "questionZh": "根據三體質功能（functions-of-Tridoshas）圖表，哪一種能量（Dosha）與動能、運動及神經系統相關？",
+    "optionsZh": {
+      "A": "風能（Vata）",
+      "B": "火能（Pitta）",
+      "C": "水土能（Kapha）",
+      "D": "生命精華（Ojas）"
+    }
+  },
+  "ind_w03_q24": {
+    "questionZh": "下列哪一項特徵被列為火能（Pitta）體質的特質？",
+    "optionsZh": {
+      "A": "強壯的肌肉與沉重的骨骼",
+      "B": "較早出現白髮或掉髮",
+      "C": "便祕是最常見的病痛",
+      "D": "做任何事都較緩慢"
+    }
+  },
+  "ind_w03_q25": {
+    "questionZh": "在「性-味-效-消化後味-特殊藥效（Guna-Rasa-Virya-Vipaka-Prabhava）」對照表中，辛味（katu）對三體質／三能量有何影響？",
+    "optionsZh": {
+      "A": "增加水土能（Kapha）",
+      "B": "增加火能（Pitta）",
+      "C": "增加風能（Vata）",
+      "D": "降低所有三能量（Doshas）"
+    }
+  }
+}

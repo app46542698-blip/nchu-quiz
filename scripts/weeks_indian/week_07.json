@@ -1,0 +1,377 @@
+[
+  {
+    "id": "ind_w07_q01",
+    "week": 7,
+    "num": 1,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "According to the lecture, the Siddha system of medicine is primarily rooted in which culture?",
+    "options": {
+      "A": "Greek culture",
+      "B": "Dravidian/Tamil culture",
+      "C": "Persian culture",
+      "D": "Chinese imperial culture"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w07_q02",
+    "week": 7,
+    "num": 2,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "The Tamil term “Siddhi,” from which “Siddha” is derived, is associated with which meaning?",
+    "options": {
+      "A": "A surgical instrument",
+      "B": "An object to be attained or heavenly bliss",
+      "C": "A medicinal herb",
+      "D": "A seasonal festival"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w07_q03",
+    "week": 7,
+    "num": 3,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which sequence represents the traditional transmission of Siddha knowledge illustrated in the lecture?",
+    "options": {
+      "A": "Shiva → Parvati → Nandidevar → Agasthiyar",
+      "B": "Agasthiyar → Shiva → Nandidevar → Parvati",
+      "C": "Parvati → Agasthiyar → Shiva → Nandidevar",
+      "D": "Nandidevar → Parvati → Agasthiyar → Shiva"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w07_q04",
+    "week": 7,
+    "num": 4,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "How many levels of Astanga Yogam are listed in the lecture?",
+    "options": {
+      "A": "Five",
+      "B": "Six",
+      "C": "Seven",
+      "D": "Eight"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w07_q05",
+    "week": 7,
+    "num": 5,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which of the following is listed as a practice or stage of Astanga Yogam?",
+    "options": {
+      "A": "Control of breath",
+      "B": "Blood transfusion",
+      "C": "Chemical distillation",
+      "D": "Pulse oximetry"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w07_q06",
+    "week": 7,
+    "num": 6,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which Siddhar is described as a Taoist Chinese figure who worked extensively on medicine and alchemy?",
+    "options": {
+      "A": "Thirumullar",
+      "B": "Bogar (Bo-Yang)",
+      "C": "Agathiyar",
+      "D": "Nandidevar"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w07_q07",
+    "week": 7,
+    "num": 7,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "According to the lecture, Pulipani is associated with the development of Siddha and which other field?",
+    "options": {
+      "A": "Astronomy only",
+      "B": "Surgery",
+      "C": "Astrology",
+      "D": "Architecture"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w07_q08",
+    "week": 7,
+    "num": 8,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which pair of literary works is mentioned among early references to Siddha medicine?",
+    "options": {
+      "A": "Tholkapium and Thirumandiram",
+      "B": "Ramayana and Arthashastra",
+      "C": "Rigveda and Upanishads",
+      "D": "Charaka Samhita and Sushruta Samhita"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w07_q09",
+    "week": 7,
+    "num": 9,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "What are the three Uyir Thathukal (life-force humours) in Siddha?",
+    "options": {
+      "A": "Saram, Ooun and Elumbu",
+      "B": "Vaatham, Pitham and Kabham",
+      "C": "Mann, Neer and Thee",
+      "D": "Pori, Pulan and Karanam"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w07_q10",
+    "week": 7,
+    "num": 10,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "What is the equilibrium ratio of Vaatham : Pitham : Kabham presented in the lecture?",
+    "options": {
+      "A": "1 : 2 : 4",
+      "B": "2 : 1 : 4",
+      "C": "4 : 2 : 1",
+      "D": "1 : 1 : 1"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w07_q11",
+    "week": 7,
+    "num": 11,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "According to the lecture’s comparison table, which humour predominates during childhood in Siddha?",
+    "options": {
+      "A": "Vaatham",
+      "B": "Pitham",
+      "C": "Kabham",
+      "D": "None of the three"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w07_q12",
+    "week": 7,
+    "num": 12,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which paired concepts are presented as inseparable matter and energy in the principles of Siddha?",
+    "options": {
+      "A": "Agni and Soma",
+      "B": "Siva and Shakti",
+      "C": "Vatham and Saram",
+      "D": "Pori and Pulan"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w07_q13",
+    "week": 7,
+    "num": 13,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which set correctly lists the five Bhutas (Panchabhootam)?",
+    "options": {
+      "A": "Mann, Neer, Thee, Vayu, Akasam",
+      "B": "Mann, Pori, Pulan, Vayu, Karanam",
+      "C": "Saram, Cheneer, Ooun, Elumbu, Mooli",
+      "D": "Vaatham, Pitham, Kabham, Saram, Sukila"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w07_q14",
+    "week": 7,
+    "num": 14,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "In the chart of 96 basic factors, how many Naadi (channels of life force) are listed?",
+    "options": {
+      "A": "3",
+      "B": "5",
+      "C": "10",
+      "D": "96"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w07_q15",
+    "week": 7,
+    "num": 15,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "According to the sense-organ diagram and table, which element is associated with the ears and hearing?",
+    "options": {
+      "A": "Earth",
+      "B": "Water",
+      "C": "Fire",
+      "D": "Space"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w07_q16",
+    "week": 7,
+    "num": 16,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which elements combine to form Pitham according to the Thiriguna description?",
+    "options": {
+      "A": "Space and Air",
+      "B": "Fire and Water",
+      "C": "Earth and Water",
+      "D": "Earth and Air"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w07_q17",
+    "week": 7,
+    "num": 17,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which humour is shown as predominant between 10:00 a.m. and 2:00 p.m. in the daily-cycle diagram?",
+    "options": {
+      "A": "Vaatham",
+      "B": "Kabham",
+      "C": "Pitham",
+      "D": "All three equally"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w07_q18",
+    "week": 7,
+    "num": 18,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which statement correctly describes Vaatham in the lecture?",
+    "options": {
+      "A": "It is associated with air and space and governs motor and sensory activities",
+      "B": "It is formed by earth and water and governs stability only",
+      "C": "It is associated exclusively with fire and blood production",
+      "D": "It is confined to the eyes and controls vision only"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w07_q19",
+    "week": 7,
+    "num": 19,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which type of Vaatham controls respiration and circulation?",
+    "options": {
+      "A": "Abanan",
+      "B": "Piranan",
+      "C": "Udhanan",
+      "D": "Devathathan"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w07_q20",
+    "week": 7,
+    "num": 20,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which combination of Vaatham types and functions is correct?",
+    "options": {
+      "A": "Samanan—speech; Udhanan—digestion",
+      "B": "Abanan—emotions; Naagan—excretion",
+      "C": "Viyanan—body movements; Samanan—digestion and absorption",
+      "D": "Koorman—excretion; Kirugaran—circulation"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w07_q21",
+    "week": 7,
+    "num": 21,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which type of Vaatham is associated with emotions such as anger?",
+    "options": {
+      "A": "Thananjeyan",
+      "B": "Kirugaran",
+      "C": "Koorman",
+      "D": "Devathathan"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w07_q22",
+    "week": 7,
+    "num": 22,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "The image illustrating early greying of hair and reddish eyes accompanies which character description?",
+    "options": {
+      "A": "Vatha guna",
+      "B": "Pitha guna",
+      "C": "Kaba guna",
+      "D": "Astanga Yogam"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w07_q23",
+    "week": 7,
+    "num": 23,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which form of Pitham is associated with blood-cell production?",
+    "options": {
+      "A": "Ranjaga Pitham",
+      "B": "Anala Pitham",
+      "C": "Aalosaga Pitham",
+      "D": "Pirasaga Pitham"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w07_q24",
+    "week": 7,
+    "num": 24,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "Which pairing of Kabham type and function is correct?",
+    "options": {
+      "A": "Pothagam—joint movement",
+      "B": "Tharpagam—digestion",
+      "C": "Santhigam—movements of joints",
+      "D": "Kilaetham—cooling the eyes"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w07_q25",
+    "week": 7,
+    "num": 25,
+    "weekTitleEn": "An Introduction to Siddha (Part I)",
+    "weekTitleZh": "悉達醫學導論（一）",
+    "question": "According to the seven-element physiological classification, which element is associated with bone and structural support?",
+    "options": {
+      "A": "Sukila",
+      "B": "Mooli",
+      "C": "Kollzuppu",
+      "D": "Elumbu"
+    },
+    "answer": "D"
+  }
+]

@@ -1,0 +1,377 @@
+[
+  {
+    "id": "w11_q01",
+    "week": 11,
+    "num": 1,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which body system is primarily involved in a typical food intolerance, according to the lecture?",
+    "options": {
+      "A": "Immune system",
+      "B": "Digestive system",
+      "C": "Skeletal system",
+      "D": "Respiratory system"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w11_q02",
+    "week": 11,
+    "num": 2,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which feature most clearly distinguishes food allergy from typical food intolerance?",
+    "options": {
+      "A": "Food allergy is immune-mediated",
+      "B": "Food allergy is always caused by lactose",
+      "C": "Food intolerance always causes anaphylaxis",
+      "D": "Food intolerance involves only the skin"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q03",
+    "week": 11,
+    "num": 3,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "In the adverse-food-reaction classification diagram, lactose intolerance belongs to which category?",
+    "options": {
+      "A": "IgE-mediated",
+      "B": "T-cell-mediated",
+      "C": "Metabolic, non-immune-mediated",
+      "D": "Toxic, immune-mediated"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w11_q04",
+    "week": 11,
+    "num": 4,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which set of symptoms is shown in the lecture’s food-intolerance symptom diagram?",
+    "options": {
+      "A": "Bloating, wind, diarrhoea and stomach cramps",
+      "B": "Bone fractures, blurred vision and hearing loss",
+      "C": "Seizures, paralysis and jaundice",
+      "D": "Chest trauma, burns and bleeding"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q05",
+    "week": 11,
+    "num": 5,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which is identified in the lecture as a food additive associated with intolerance?",
+    "options": {
+      "A": "Vitamin C",
+      "B": "Monosodium glutamate (MSG)",
+      "C": "Calcium carbonate",
+      "D": "Dietary fibre"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w11_q06",
+    "week": 11,
+    "num": 6,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which food is illustrated as a histamine-rich food?",
+    "options": {
+      "A": "Aged cheese",
+      "B": "Plain rice",
+      "C": "Fresh water",
+      "D": "Table salt"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q07",
+    "week": 11,
+    "num": 7,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which symptom is shown in the sulphite-reaction infographic?",
+    "options": {
+      "A": "Heart palpitations",
+      "B": "Bone deformity",
+      "C": "Hair loss",
+      "D": "Loss of hearing"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q08",
+    "week": 11,
+    "num": 8,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which collection contains the six common intolerances illustrated around the human figure?",
+    "options": {
+      "A": "Lactose, fructose, gluten, salicylates, sorbitol and histamine",
+      "B": "Lactose, sodium, iron, zinc, vitamin D and iodine",
+      "C": "Eggs, fish, shellfish, peanuts, sesame and soy",
+      "D": "Calcium, potassium, magnesium, chloride, phosphate and fluoride"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q09",
+    "week": 11,
+    "num": 9,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which enzyme breaks lactose into glucose and galactose?",
+    "options": {
+      "A": "Amylase",
+      "B": "Lipase",
+      "C": "Lactase",
+      "D": "Pepsin"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w11_q10",
+    "week": 11,
+    "num": 10,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "What happens to lactose when insufficient lactase is produced?",
+    "options": {
+      "A": "It is immediately absorbed unchanged into blood",
+      "B": "It remains in the digestive tract and is fermented by bacteria",
+      "C": "It becomes gluten",
+      "D": "It is converted into dietary fibre by the liver"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w11_q11",
+    "week": 11,
+    "num": 11,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which symptom is shown as a consequence of bacterial fermentation of undigested lactose?",
+    "options": {
+      "A": "Intestinal gas and bloating",
+      "B": "Improved night vision",
+      "C": "Increased bone length",
+      "D": "Loss of skin pigmentation"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q12",
+    "week": 11,
+    "num": 12,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "In the bacterial-digestion diagram, which bacterial genera are identified as lactose-metabolizing?",
+    "options": {
+      "A": "Bifidobacteria and Lactobacillus",
+      "B": "Salmonella and Shigella",
+      "C": "Staphylococcus and Streptococcus",
+      "D": "Vibrio and Clostridium"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q13",
+    "week": 11,
+    "num": 13,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "According to the lactose-prevalence map, which range is the highest category shown?",
+    "options": {
+      "A": "0–15%",
+      "B": "15–30%",
+      "C": "30–60%",
+      "D": "80–100%"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w11_q14",
+    "week": 11,
+    "num": 14,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which item is classified as a high-lactose food in the lecture illustration?",
+    "options": {
+      "A": "Ice cream",
+      "B": "Almond milk",
+      "C": "Lactose-free milk",
+      "D": "Hard cheese"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q15",
+    "week": 11,
+    "num": 15,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which approach is recommended for some people with mild lactose intolerance?",
+    "options": {
+      "A": "Avoid all calcium-containing foods",
+      "B": "Consume smaller amounts of milk with meals and consider fermented dairy",
+      "C": "Replace every meal with fruit juice",
+      "D": "Avoid all sources of protein"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w11_q16",
+    "week": 11,
+    "num": 16,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Why may hard cheeses such as cheddar or Edam be suitable for some lactose-intolerant individuals?",
+    "options": {
+      "A": "They contain no calcium",
+      "B": "They typically contain very little or no lactose",
+      "C": "They contain extra gluten",
+      "D": "They are always dairy-free"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w11_q17",
+    "week": 11,
+    "num": 17,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which ingredient should a lactose-sensitive consumer check for on processed-food labels?",
+    "options": {
+      "A": "Whey powder",
+      "B": "Pure olive oil",
+      "C": "Fresh lettuce",
+      "D": "Plain salt"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q18",
+    "week": 11,
+    "num": 18,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Why should complete dairy avoidance be considered carefully?",
+    "options": {
+      "A": "Milk is the only source of carbohydrate",
+      "B": "Milk products provide protein, calcium and riboflavin",
+      "C": "Dairy products contain no nutrients",
+      "D": "Dairy avoidance invariably causes allergy"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w11_q19",
+    "week": 11,
+    "num": 19,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which is listed as an alternative calcium source when milk is avoided?",
+    "options": {
+      "A": "Fortified soya products",
+      "B": "Refined sugar",
+      "C": "Carbonated water",
+      "D": "Unfortified cooking oil"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q20",
+    "week": 11,
+    "num": 20,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "How does the lecture distinguish coeliac disease from non-coeliac gluten intolerance?",
+    "options": {
+      "A": "Coeliac disease is autoimmune and requires gluten avoidance",
+      "B": "Coeliac disease is caused by lactose deficiency",
+      "C": "Gluten intolerance always destroys intestinal villi",
+      "D": "Both are described as identical autoimmune conditions"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q21",
+    "week": 11,
+    "num": 21,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which grain pair, in addition to wheat, contains related proteins that can trigger coeliac disease?",
+    "options": {
+      "A": "Rice and maize",
+      "B": "Rye and barley",
+      "C": "Quinoa and buckwheat",
+      "D": "Millet and sorghum"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w11_q22",
+    "week": 11,
+    "num": 22,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which intestinal changes are labeled in the coeliac-disease pathophysiology diagram?",
+    "options": {
+      "A": "Villus flattening and crypt hyperplasia",
+      "B": "Expansion of lung alveoli",
+      "C": "Kidney stone formation",
+      "D": "Pancreatic calcification"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q23",
+    "week": 11,
+    "num": 23,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which pair of investigations is shown in the coeliac-disease diagnostic infographic?",
+    "options": {
+      "A": "Serology and upper gastrointestinal biopsy/histology",
+      "B": "Chest X-ray and ECG",
+      "C": "Urinalysis and eye examination",
+      "D": "Spirometry and skin-prick testing"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q24",
+    "week": 11,
+    "num": 24,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which food is listed as a common source of gluten in the source illustration?",
+    "options": {
+      "A": "Barley",
+      "B": "Fresh fruit",
+      "C": "Plain eggs",
+      "D": "Unprocessed fish"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q25",
+    "week": 11,
+    "num": 25,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which statement best summarizes the lecture’s general management of food intolerance?",
+    "options": {
+      "A": "Avoid or reduce triggering foods and consider digestive aids where appropriate",
+      "B": "Treat all intolerances with antibiotics",
+      "C": "Continue eating large quantities of every trigger food",
+      "D": "Eliminate all foods containing protein"
+    },
+    "answer": "A"
+  }
+]

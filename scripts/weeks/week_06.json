@@ -1,0 +1,377 @@
+[
+  {
+    "id": "w06_q01",
+    "week": 6,
+    "num": 1,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "According to the lecture, a neonate is a child who is:",
+    "options": {
+      "A": "Under 28 days of age",
+      "B": "Under 6 months",
+      "C": "Between 1 and 2 years",
+      "D": "Between 2 and 5 years"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w06_q02",
+    "week": 6,
+    "num": 2,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "Why are the first 28 days described as a critical period?",
+    "options": {
+      "A": "The infant begins school",
+      "B": "The risk of death is highest",
+      "C": "Growth completely stops",
+      "D": "Solid foods become essential"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w06_q03",
+    "week": 6,
+    "num": 3,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "Which factor is listed as associated with neonatal mortality?",
+    "options": {
+      "A": "Eye color",
+      "B": "Access to health care",
+      "C": "Birth month",
+      "D": "Hair texture"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w06_q04",
+    "week": 6,
+    "num": 4,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "How much birth weight may full-term neonates lose during their first week?",
+    "options": {
+      "A": "1–2%",
+      "B": "5–10%",
+      "C": "15–20%",
+      "D": "25–30%"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w06_q05",
+    "week": 6,
+    "num": 5,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "By approximately which day do most term babies regain birth weight?",
+    "options": {
+      "A": "Day 3",
+      "B": "Day 5",
+      "C": "Day 10",
+      "D": "Day 28"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w06_q06",
+    "week": 6,
+    "num": 6,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "According to the newborn growth slide, typical weight gain after the second week is:",
+    "options": {
+      "A": "5–10 g/day",
+      "B": "20–30 g/day",
+      "C": "50–60 g/day",
+      "D": "100 g/day"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w06_q07",
+    "week": 6,
+    "num": 7,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "A normal full-term infant is described as tripling birth weight by approximately:",
+    "options": {
+      "A": "3 months",
+      "B": "5 months",
+      "C": "9 months",
+      "D": "1 year"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w06_q08",
+    "week": 6,
+    "num": 8,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "What daily energy intake is recommended for newborns in the lecture?",
+    "options": {
+      "A": "20–40 kcal/kg/day",
+      "B": "50–70 kcal/kg/day",
+      "C": "100–135 kcal/kg/day",
+      "D": "180–220 kcal/kg/day"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w06_q09",
+    "week": 6,
+    "num": 9,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "What daily fluid requirement is listed for newborns?",
+    "options": {
+      "A": "20–40 mL/kg",
+      "B": "60–90 mL/kg",
+      "C": "100–120 mL/kg",
+      "D": "150–250 mL/kg"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w06_q10",
+    "week": 6,
+    "num": 10,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "The breast-milk composition diagram on page 9 identifies which component as approximately 86–88%?",
+    "options": {
+      "A": "Water",
+      "B": "Protein",
+      "C": "Fat",
+      "D": "Minerals"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w06_q11",
+    "week": 6,
+    "num": 11,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "Which breast-milk components help provide passive immune protection?",
+    "options": {
+      "A": "Antibodies and immune-boosting factors",
+      "B": "Only dietary fiber",
+      "C": "Only sodium",
+      "D": "Artificial preservatives"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w06_q12",
+    "week": 6,
+    "num": 12,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "Breast milk is described as easier to digest, potentially reducing:",
+    "options": {
+      "A": "Tooth eruption",
+      "B": "Colic and constipation",
+      "C": "Bone mineralization",
+      "D": "Visual development"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w06_q13",
+    "week": 6,
+    "num": 13,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "Which fatty acid highlighted in the brain-development illustration supports cognitive development?",
+    "options": {
+      "A": "DHA",
+      "B": "Trans fat",
+      "C": "Cholesterol only",
+      "D": "Linoleic acid is absent"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w06_q14",
+    "week": 6,
+    "num": 14,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "The lecture associates breastfeeding with a reduced risk of which condition?",
+    "options": {
+      "A": "SIDS",
+      "B": "Congenital blindness in every infant",
+      "C": "All childhood infections without exception",
+      "D": "All food allergies with certainty"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w06_q15",
+    "week": 6,
+    "num": 15,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "Which practice is depicted in the SIDS-prevention infographic?",
+    "options": {
+      "A": "Putting the baby to sleep on the back",
+      "B": "Placing loose pillows around the infant",
+      "C": "Allowing tobacco smoke near the infant",
+      "D": "Overheating the sleeping infant"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w06_q16",
+    "week": 6,
+    "num": 16,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "What promotes mother–baby bonding during breastfeeding, according to the slide?",
+    "options": {
+      "A": "Avoiding physical contact",
+      "B": "Close contact and eye-to-eye contact",
+      "C": "Feeding only at night",
+      "D": "Separating mother and baby"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w06_q17",
+    "week": 6,
+    "num": 17,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "How can breastfeeding support postpartum recovery?",
+    "options": {
+      "A": "By delaying uterine contraction",
+      "B": "By helping the uterus contract and reducing bleeding",
+      "C": "By preventing all postpartum discomfort",
+      "D": "By eliminating the need for rest"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w06_q18",
+    "week": 6,
+    "num": 18,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "Which maternal conditions are associated with lower risk in the lecture on breastfeeding?",
+    "options": {
+      "A": "Breast cancer, ovarian cancer, and type 2 diabetes",
+      "B": "Appendicitis, measles, and malaria",
+      "C": "Astigmatism, fractures, and eczema",
+      "D": "Only seasonal influenza"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w06_q19",
+    "week": 6,
+    "num": 19,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "Which is identified as an advantage of formula feeding in the comparison chart?",
+    "options": {
+      "A": "It contains maternal antibodies",
+      "B": "Other caregivers can feed the baby",
+      "C": "It requires no preparation",
+      "D": "There is no risk of incorrect mixing"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w06_q20",
+    "week": 6,
+    "num": 20,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "According to the infant-development slide, brain weight increases approximately from:",
+    "options": {
+      "A": "100 to 200 g",
+      "B": "200 to 300 g",
+      "C": "400 to 800 g",
+      "D": "800 to 1,600 g"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w06_q21",
+    "week": 6,
+    "num": 21,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "In the illustrated infant feeding schedule, which item appears among the later introduced foods?",
+    "options": {
+      "A": "Fish without bones",
+      "B": "Coffee",
+      "C": "Whole nuts",
+      "D": "Energy drinks"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w06_q22",
+    "week": 6,
+    "num": 22,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "Why does the toddler nutrition slide emphasize vitamins and minerals?",
+    "options": {
+      "A": "For bone health, brain development, and immunity",
+      "B": "To replace all dietary proteins",
+      "C": "To eliminate the need for vegetables",
+      "D": "Only to improve food color"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w06_q23",
+    "week": 6,
+    "num": 23,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "Which feeding approach is recommended for toddlers?",
+    "options": {
+      "A": "Three very large meals",
+      "B": "Small, frequent meals and varied colorful foods",
+      "C": "Only dairy products",
+      "D": "Avoid introducing new foods"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w06_q24",
+    "week": 6,
+    "num": 24,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "According to the food-group table, how much dairy is listed for 4- and 5-year-olds daily?",
+    "options": {
+      "A": "½ cup",
+      "B": "1 cup",
+      "C": "2 cups",
+      "D": "2½ cups"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w06_q25",
+    "week": 6,
+    "num": 25,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "The first 1,000 days infographic spans which period?",
+    "options": {
+      "A": "Birth to the fifth birthday",
+      "B": "Pregnancy through the child’s second birthday",
+      "C": "Age 2 through age 5",
+      "D": "Only the first 28 days"
+    },
+    "answer": "B"
+  }
+]

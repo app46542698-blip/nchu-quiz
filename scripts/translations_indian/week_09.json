@@ -1,0 +1,227 @@
+{
+  "ind_w09_q01": {
+    "questionZh": "根據課程圖表，哪三種體液（脈象）是悉達醫學疾病觀念的核心？",
+    "optionsZh": {
+      "A": "風脈（Vaatham）、火脈（Pitham）與痰／水脈（Kabam）",
+      "B": "血液、淋巴與血漿",
+      "C": "純質（Sattva）、激質（Rajas）與闇質（Tamas）",
+      "D": "熱、寒與濕"
+    }
+  },
+  "ind_w09_q02": {
+    "questionZh": "悉達醫學中的「八診法」（八種診斷程序）名稱為何？",
+    "optionsZh": {
+      "A": "五淨療法（Panchakarma）",
+      "B": "八診法（Envagai thervugal）",
+      "C": "九味／九情（Nava rasam）",
+      "D": "阿修羅療法／外科療法（Asura maruthuvam）"
+    }
+  },
+  "ind_w09_q03": {
+    "questionZh": "八診法中，哪一項診斷項目對應於「聲音／言語」（speech）的檢查？",
+    "optionsZh": {
+      "A": "色診（Niram，膚色／氣色）",
+      "B": "目診（Kan，眼睛）",
+      "C": "聲診（Kural，聲音／言語）",
+      "D": "便診（Malam，糞便）"
+    }
+  },
+  "ind_w09_q04": {
+    "questionZh": "進行橈動脈脈診（Naadi）時，哪一根手指對應火脈（Pitham naadi）？",
+    "optionsZh": {
+      "A": "食指",
+      "B": "中指",
+      "C": "無名指",
+      "D": "小指"
+    }
+  },
+  "ind_w09_q05": {
+    "questionZh": "課程中描述何處是確認脈象的主要脈診部位？",
+    "optionsZh": {
+      "A": "手腕處的橈動脈（Radial artery）",
+      "B": "腹股溝處的股動脈（Femoral artery）",
+      "C": "頸部的頸動脈（Carotid artery）",
+      "D": "足背動脈（Dorsalis pedis artery）"
+    }
+  },
+  "ind_w09_q06": {
+    "questionZh": "根據觸診（Sparisam）投影片的內容，下列哪一組體液與體表觸感的配對正確？",
+    "optionsZh": {
+      "A": "風脈（Vaatham）—溫熱；火脈（Pitham）—寒冷；水脈（Kapam）—乾燥",
+      "B": "風脈（Vaatham）—寒冷；火脈（Pitham）—乾燥；水脈（Kapam）—溫熱",
+      "C": "風脈（Vaatham）—乾燥；火脈（Pitham）—溫熱；水脈（Kapam）—寒冷",
+      "D": "風脈（Vaatham）—濕潤；火脈（Pitham）—清涼；水脈（Kapam）—熾熱"
+    }
+  },
+  "ind_w09_q07": {
+    "questionZh": "根據舌診（Naa）圖表，哪一種舌象對應於痰／水脈（Kapam）？",
+    "optionsZh": {
+      "A": "發黑的舌頭",
+      "B": "黃舌",
+      "C": "紅舌",
+      "D": "泛白且黏膩（白膩）的舌頭"
+    }
+  },
+  "ind_w09_q08": {
+    "questionZh": "下列哪一組正確配對了尿液滴油診法（Neikkuri）的油滴擴散圖形與對應體液？",
+    "optionsZh": {
+      "A": "蛇形—火脈（Pitham）；環形—水脈（Kapam）；珠形—風脈（Vaatham）",
+      "B": "蛇形—風脈（Vaatham）；環形—火脈（Pitham）；珠形—水脈（Kapam）",
+      "C": "蛇形—水脈（Kapam）；環形—風脈（Vaatham）；珠形—火脈（Pitham）",
+      "D": "三種圖形皆指示同一種體液"
+    }
+  },
+  "ind_w09_q09": {
+    "questionZh": "在課程的尿液滴油診法（Neikkuri）判讀中，油滴「緩慢擴散」代表什麼意義？",
+    "optionsZh": {
+      "A": "不治之症",
+      "B": "預後不良",
+      "C": "預後良好",
+      "D": "僅代表火脈（Pitham）失衡"
+    }
+  },
+  "ind_w09_q10": {
+    "questionZh": "在「手腕繩測診法」（Manikkadainool）檢查中測量的是什麼？",
+    "optionsZh": {
+      "A": "以公分為單位的手指長度",
+      "B": "每分鐘的脈搏次數",
+      "C": "以患者自身手指寬度（指幅）表示的手腕周長",
+      "D": "以英吋表示的腳踝周長"
+    }
+  },
+  "ind_w09_q11": {
+    "questionZh": "根據手腕繩測診法（Manikkadainool）投影片，測得 11 指幅（finger breadths）的數值與下列何者相關？",
+    "optionsZh": {
+      "A": "健康長壽",
+      "B": "需要立即進行外科手術",
+      "C": "重病與死亡",
+      "D": "無法治癒的泌尿系統疾病"
+    }
+  },
+  "ind_w09_q12": {
+    "questionZh": "在其他診斷工具比較表中，火脈（Pitham）對應的眼部特徵為何？",
+    "optionsZh": {
+      "A": "蒼白（Pale）",
+      "B": "泛紅（Red）",
+      "C": "混濁（Muddy）",
+      "D": "發黑（Black）"
+    }
+  },
+  "ind_w09_q13": {
+    "questionZh": "下列何者是課程中用來分類悉達醫學治療方式的三種分類依據之一？",
+    "optionsZh": {
+      "A": "依磁化率分類",
+      "B": "依行星位置分類",
+      "C": "依血型分類",
+      "D": "依給藥／施治途徑（內服或外用）分類"
+    }
+  },
+  "ind_w09_q14": {
+    "questionZh": "在基於藥物性質的治療圖表中，「Veerya」代表什麼意思？",
+    "optionsZh": {
+      "A": "藥效強度／藥勢（Potency）",
+      "B": "味覺／藥味（Taste）",
+      "C": "類別（Class）",
+      "D": "藥理作用（Action）"
+    }
+  },
+  "ind_w09_q15": {
+    "questionZh": "在依施治途徑分類的圖表中，下列關於「外用療法」（External medicine）的敘述何者正確？",
+    "optionsZh": {
+      "A": "僅透過口服途徑給藥",
+      "B": "一律屬於外科手術程序",
+      "C": "可透過鼻腔、眼部或耳部等途徑施用",
+      "D": "僅依據飲食攝取來分類"
+    }
+  },
+  "ind_w09_q16": {
+    "questionZh": "切開、切除、熱療（灼灸）與放血等方法代表哪一種悉達醫學治療分類？",
+    "optionsZh": {
+      "A": "人道療法／草藥療法（Manuda maruthuvam）",
+      "B": "阿修羅療法／侵入性與外科療法（Asura maruthuvam）",
+      "C": "天神療法／礦物與煉金製劑療法（Deva maruthuvam）",
+      "D": "散劑（Churanam）"
+    }
+  },
+  "ind_w09_q17": {
+    "questionZh": "下列何者包含在課程所列舉的九大悉達療法之中？",
+    "optionsZh": {
+      "A": "放射治療",
+      "B": "基因治療",
+      "C": "血液透析（洗腎）",
+      "D": "蒸汽療法（Steam therapy）"
+    }
+  },
+  "ind_w09_q18": {
+    "questionZh": "哪一類悉達藥物類別包含動物性來源的製品？",
+    "optionsZh": {
+      "A": "礦物／無機類（Thathu）",
+      "B": "植物類（Thavaram）",
+      "C": "動物類（Jangamam）",
+      "D": "藥效／藥勢（Veerya）"
+    }
+  },
+  "ind_w09_q19": {
+    "questionZh": "課程中描述「珍珠貝灰粉製劑」（Muthuchippi parpam）是源自下列何種物質製成的？",
+    "optionsZh": {
+      "A": "煆燒珍珠貝殼（Calcined pearl oyster shell）",
+      "B": "乾燥印度苦楝葉",
+      "C": "鹿茸萃取物",
+      "D": "發酵稻米"
+    }
+  },
+  "ind_w09_q20": {
+    "questionZh": "在 Muthuchippi parpam 藥引（佐劑）與適應症資訊圖表中，哪一種藥引與「打嗝」（Vikkal）相關？",
+    "optionsZh": {
+      "A": "蜂蜜",
+      "B": "牛奶（Pal）",
+      "C": "奶油",
+      "D": "甘蔗汁"
+    }
+  },
+  "ind_w09_q21": {
+    "questionZh": "根據課程說明，悉達醫學治療中的「飲食禁忌／忌口原則」（Patthya）目的為何？",
+    "optionsZh": {
+      "A": "禁止所有植物性食物",
+      "B": "以斷食取代診斷",
+      "C": "實施飲食限制，以避免干擾體內的體液（三脈）平衡",
+      "D": "要求每日進行外科手術"
+    }
+  },
+  "ind_w09_q22": {
+    "questionZh": "下列哪一項對「灰粉製劑」（Parpam）的定義符合課程內容？",
+    "optionsZh": {
+      "A": "僅由葉片製成的紅色粉末",
+      "B": "純粹由香料製成的錠劑",
+      "C": "由花朵蒸餾而成的藥用精油",
+      "D": "經由研磨與高溫煆燒（焚化）製成的氧化白色礦物粉末"
+    }
+  },
+  "ind_w09_q23": {
+    "questionZh": "哪一種製劑被描述為通常由金屬化合物製成的紅色粉末（煉金／礦物製劑）？",
+    "optionsZh": {
+      "A": "紅丹粉劑（Chendooram）",
+      "B": "草本散劑（Churanam）",
+      "C": "藥丸／錠劑（Vadagam）",
+      "D": "煎劑／湯藥（Kashayam）"
+    }
+  },
+  "ind_w09_q24": {
+    "questionZh": "根據製劑資訊圖表，哪一種劑型與「藥油」（medicinal oils）相關？",
+    "optionsZh": {
+      "A": "藥膏／蜜膏（Lehyam）",
+      "B": "固體煉丹錠／凝結劑（Kattu）",
+      "C": "藥油劑（Thailam）",
+      "D": "散劑（Churnam）"
+    }
+  },
+  "ind_w09_q25": {
+    "questionZh": "根據課程內容，關於泰米爾納德邦（Tamil Nadu）當代悉達醫學教育的敘述何者正確？",
+    "optionsZh": {
+      "A": "培訓僅為期六個月的證書課程",
+      "B": "悉達醫學與外科學士（BSMS）課程為期 5.5 年",
+      "C": "目前已不再提供悉達醫學教育",
+      "D": "該課程專門僅限於獸醫領域"
+    }
+  }
+}

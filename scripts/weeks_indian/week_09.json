@@ -1,0 +1,377 @@
+[
+  {
+    "id": "ind_w09_q01",
+    "week": 9,
+    "num": 1,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "According to the lecture diagram, which three humours are central to Siddha disease concepts?",
+    "options": {
+      "A": "Vaatham, Pitham and Kabam",
+      "B": "Blood, lymph and plasma",
+      "C": "Sattva, Rajas and Tamas",
+      "D": "Heat, cold and moisture"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w09_q02",
+    "week": 9,
+    "num": 2,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "What is the name of the eight diagnostic protocols in Siddha medicine?",
+    "options": {
+      "A": "Panchakarma",
+      "B": "Envagai thervugal",
+      "C": "Nava rasam",
+      "D": "Asura maruthuvam"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w09_q03",
+    "week": 9,
+    "num": 3,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Which diagnostic protocol corresponds to examination of speech?",
+    "options": {
+      "A": "Niram",
+      "B": "Kan",
+      "C": "Kural",
+      "D": "Malam"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w09_q04",
+    "week": 9,
+    "num": 4,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "During radial pulse reading, which finger is associated with Pitham naadi?",
+    "options": {
+      "A": "Index finger",
+      "B": "Middle finger",
+      "C": "Ring finger",
+      "D": "Little finger"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w09_q05",
+    "week": 9,
+    "num": 5,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Which location is described as the principal site for confirmatory pulse reading?",
+    "options": {
+      "A": "Radial artery at the wrist",
+      "B": "Femoral artery at the groin",
+      "C": "Carotid artery in the neck",
+      "D": "Dorsalis pedis artery at the foot"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w09_q06",
+    "week": 9,
+    "num": 6,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "According to the touch-examination slide, which combination is correct?",
+    "options": {
+      "A": "Vaatham—warm; Pitham—chill; Kapam—dry",
+      "B": "Vaatham—chill; Pitham—dry; Kapam—warm",
+      "C": "Vaatham—dry; Pitham—warm; Kapam—chill",
+      "D": "Vaatham—wet; Pitham—cool; Kapam—hot"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w09_q07",
+    "week": 9,
+    "num": 7,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "According to the tongue-examination diagram, which tongue appearance corresponds to Kapam?",
+    "options": {
+      "A": "Blackish tongue",
+      "B": "Yellow tongue",
+      "C": "Red tongue",
+      "D": "White, slimy tongue"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w09_q08",
+    "week": 9,
+    "num": 8,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Which combination correctly matches the Neikkuri oil-spreading patterns?",
+    "options": {
+      "A": "Snake—Pitham; ring—Kapam; pearl—Vaatham",
+      "B": "Snake—Vaatham; ring—Pitham; pearl—Kapam",
+      "C": "Snake—Kapam; ring—Vaatham; pearl—Pitham",
+      "D": "All three patterns indicate the same humour"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w09_q09",
+    "week": 9,
+    "num": 9,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "In the lecture’s Neikkuri interpretation, what does an oil drop that spreads slowly indicate?",
+    "options": {
+      "A": "Incurable disease",
+      "B": "Poor prognosis",
+      "C": "Good prognosis",
+      "D": "Pitham alone"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w09_q10",
+    "week": 9,
+    "num": 10,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "What is measured during Manikkadainool examination?",
+    "options": {
+      "A": "Finger length in centimetres",
+      "B": "Pulse rate per minute",
+      "C": "Wrist circumference expressed in the patient’s finger breadths",
+      "D": "Ankle circumference expressed in inches"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w09_q11",
+    "week": 9,
+    "num": 11,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "According to the Manikkadainool lecture slide, a value of 11 finger breadths is associated with:",
+    "options": {
+      "A": "A long healthy life",
+      "B": "Immediate need for surgery",
+      "C": "Severe illness and death",
+      "D": "An incurable urinary disorder"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w09_q12",
+    "week": 9,
+    "num": 12,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "In the other-diagnostic-tools comparison table, which eye appearance is associated with Pitham?",
+    "options": {
+      "A": "Pale",
+      "B": "Red",
+      "C": "Muddy",
+      "D": "Black"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w09_q13",
+    "week": 9,
+    "num": 13,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Which of the following is one of the three ways the lecture classifies Siddha treatment modalities?",
+    "options": {
+      "A": "By magnetic susceptibility",
+      "B": "By planetary position",
+      "C": "By blood type",
+      "D": "By mode of application"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w09_q14",
+    "week": 9,
+    "num": 14,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "In the properties-based treatment diagram, what does “Veerya” mean?",
+    "options": {
+      "A": "Potency",
+      "B": "Taste",
+      "C": "Class",
+      "D": "Action"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w09_q15",
+    "week": 9,
+    "num": 15,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Which statement correctly describes external medicine in the mode-of-application diagram?",
+    "options": {
+      "A": "It is administered only by oral route",
+      "B": "It is always a surgical procedure",
+      "C": "It may be administered through the nasal, eye or ear routes",
+      "D": "It is classified only by food intake"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w09_q16",
+    "week": 9,
+    "num": 16,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Which Siddha treatment method is represented by incision, excision, heat application and bloodletting?",
+    "options": {
+      "A": "Manuda maruthuvam",
+      "B": "Asura maruthuvam",
+      "C": "Deva maruthuvam",
+      "D": "Churanam"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w09_q17",
+    "week": 9,
+    "num": 17,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Which of the following is included among the nine major Siddha therapies listed in the lecture?",
+    "options": {
+      "A": "Radiotherapy",
+      "B": "Gene therapy",
+      "C": "Dialysis",
+      "D": "Steam therapy"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w09_q18",
+    "week": 9,
+    "num": 18,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Which Siddha drug category comprises animal-derived products?",
+    "options": {
+      "A": "Thathu",
+      "B": "Thavaram",
+      "C": "Jangamam",
+      "D": "Veerya"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w09_q19",
+    "week": 9,
+    "num": 19,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Muthuchippi parpam is described in the lecture as a preparation derived from:",
+    "options": {
+      "A": "Calcined pearl oyster shell",
+      "B": "Dried neem leaves",
+      "C": "Deer antler extract",
+      "D": "Fermented rice"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w09_q20",
+    "week": 9,
+    "num": 20,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "In the Muthuchippi parpam vehicle-and-use infographic, which vehicle is linked to “Vikkal” (hiccups)?",
+    "options": {
+      "A": "Honey",
+      "B": "Milk (Pal)",
+      "C": "Butter",
+      "D": "Sugarcane juice"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w09_q21",
+    "week": 9,
+    "num": 21,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "What is the purpose of “Patthya” in Siddha treatment, as described in the lecture?",
+    "options": {
+      "A": "To prohibit all plant-based food",
+      "B": "To replace diagnosis with fasting",
+      "C": "To impose dietary restrictions intended to avoid disturbing humoural balance",
+      "D": "To require daily surgery"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w09_q22",
+    "week": 9,
+    "num": 22,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Which definition of Parpam matches the lecture?",
+    "options": {
+      "A": "A red powder made only from leaves",
+      "B": "A tablet made exclusively from spices",
+      "C": "A medicinal oil distilled from flowers",
+      "D": "An oxidized whitish mineral-derived powder prepared through grinding and incineration"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w09_q23",
+    "week": 9,
+    "num": 23,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Which named preparation is described as a red-coloured powder generally made from metallic compounds?",
+    "options": {
+      "A": "Chendooram",
+      "B": "Churanam",
+      "C": "Vadagam",
+      "D": "Kashayam"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w09_q24",
+    "week": 9,
+    "num": 24,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "Based on the preparation infographic, which medicine form is associated with medicinal oils?",
+    "options": {
+      "A": "Lehyam",
+      "B": "Kattu",
+      "C": "Thailam",
+      "D": "Churnam"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w09_q25",
+    "week": 9,
+    "num": 25,
+    "weekTitleEn": "An Introduction to Siddha (Part II)",
+    "weekTitleZh": "悉達醫學導論（二）",
+    "question": "According to the lecture, which statement about contemporary Siddha education in Tamil Nadu is correct?",
+    "options": {
+      "A": "Training is only a six-month certificate",
+      "B": "The BSMS course lasts 5.5 years",
+      "C": "Siddha education is no longer offered",
+      "D": "The course is exclusively veterinary"
+    },
+    "answer": "B"
+  }
+]

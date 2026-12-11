@@ -1,0 +1,377 @@
+[
+  {
+    "id": "w05_q01",
+    "week": 5,
+    "num": 1,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "According to the lecture, when is the recommended time to review nutritional status before conception?",
+    "options": {
+      "A": "One week before conception",
+      "B": "Three months before conception",
+      "C": "At 20 weeks of pregnancy",
+      "D": "Only after pregnancy is confirmed"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w05_q02",
+    "week": 5,
+    "num": 2,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Why are weeks 1–6 of pregnancy especially important?",
+    "options": {
+      "A": "Fetal body systems begin forming and developing rapidly",
+      "B": "The fetus has completed all organ development",
+      "C": "Maternal weight gain is at its maximum",
+      "D": "Breastfeeding begins"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w05_q03",
+    "week": 5,
+    "num": 3,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Which item is included in the pre-pregnancy checklist?",
+    "options": {
+      "A": "Avoid all physical activity",
+      "B": "Ignore family medical history",
+      "C": "Review immunization status",
+      "D": "Begin restrictive dieting"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w05_q04",
+    "week": 5,
+    "num": 4,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "According to the maternal-weight discussion and accompanying research graphic, maternal underweight is associated with an increased risk of:",
+    "options": {
+      "A": "Post-term birth only",
+      "B": "Premature birth and low birth weight",
+      "C": "Excess fetal weight in every pregnancy",
+      "D": "Elimination of pregnancy complications"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w05_q05",
+    "week": 5,
+    "num": 5,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "The world map on pre-pregnancy weight classifies BMI below 18.5 as:",
+    "options": {
+      "A": "Obese",
+      "B": "Overweight",
+      "C": "Normal",
+      "D": "Underweight"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w05_q06",
+    "week": 5,
+    "num": 6,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "The world map of preterm birth rates uses its darkest shade to represent which category?",
+    "options": {
+      "A": "Less than 10%",
+      "B": "10–15%",
+      "C": "15% or more",
+      "D": "No available data"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w05_q07",
+    "week": 5,
+    "num": 7,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Which two pregnancy complications are highlighted for women who are overweight before pregnancy?",
+    "options": {
+      "A": "Gestational diabetes and high blood pressure",
+      "B": "Night blindness and scurvy",
+      "C": "Iron overload and hypoglycemia",
+      "D": "Neural tube defects and rickets"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w05_q08",
+    "week": 5,
+    "num": 8,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "In the pregnancy weight-distribution illustration, which structure is shown as contributing to maternal weight gain?",
+    "options": {
+      "A": "Placenta",
+      "B": "Thyroid gland alone",
+      "C": "Maternal hair",
+      "D": "Dental enamel"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w05_q09",
+    "week": 5,
+    "num": 9,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Which food choice best follows the pre-pregnancy diet guidance and food-safety illustrations?",
+    "options": {
+      "A": "Raw fish and unpasteurized dairy",
+      "B": "High-mercury fish and excessive caffeine",
+      "C": "Whole grains, vegetables, and appropriately cooked foods",
+      "D": "Undercooked eggs and alcohol"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w05_q10",
+    "week": 5,
+    "num": 10,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Which nutrient is particularly important for early fetal neural tube development?",
+    "options": {
+      "A": "Vitamin K",
+      "B": "Folate (vitamin B9)",
+      "C": "Sodium",
+      "D": "Vitamin E"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w05_q11",
+    "week": 5,
+    "num": 11,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "The lecture identifies DHA as an omega-3 fatty acid that supports fetal:",
+    "options": {
+      "A": "Brain and eye development",
+      "B": "Tooth eruption only",
+      "C": "Maternal blood pressure alone",
+      "D": "Hair pigmentation"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w05_q12",
+    "week": 5,
+    "num": 12,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "What is the main purpose of a prenatal vitamin according to the lecture?",
+    "options": {
+      "A": "To replace every meal",
+      "B": "To act as a backup when optimal nutrient intake is not achieved",
+      "C": "To eliminate the need for medical checkups",
+      "D": "To prevent all inherited disorders"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w05_q13",
+    "week": 5,
+    "num": 13,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Which substances does the lecture advise avoiding before pregnancy?",
+    "options": {
+      "A": "Water and milk",
+      "B": "Fruits and vegetables",
+      "C": "Smoking, alcohol, and drugs",
+      "D": "Calcium and iron"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w05_q14",
+    "week": 5,
+    "num": 14,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "The autosomal recessive inheritance diagram shows two carrier parents. What is the chance of an affected child in each pregnancy?",
+    "options": {
+      "A": "0%",
+      "B": "25%",
+      "C": "50%",
+      "D": "100%"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w05_q15",
+    "week": 5,
+    "num": 15,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Why is managing a chronic health condition before and during pregnancy important?",
+    "options": {
+      "A": "It guarantees a multiple pregnancy",
+      "B": "It reduces the risk of maternal complications and certain adverse fetal outcomes",
+      "C": "It replaces prenatal screening",
+      "D": "It eliminates the need for a balanced diet"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w05_q16",
+    "week": 5,
+    "num": 16,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Why should immunization status be reviewed before pregnancy?",
+    "options": {
+      "A": "All vaccines are forbidden throughout pregnancy",
+      "B": "Vaccination has no relevance to maternal health",
+      "C": "Some vaccines are not recommended during pregnancy",
+      "D": "Every vaccine must be repeated weekly"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w05_q17",
+    "week": 5,
+    "num": 17,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Which benefit of regular physical activity is described in the lecture?",
+    "options": {
+      "A": "It always prevents miscarriage",
+      "B": "It helps manage stress and supports reproductive health",
+      "C": "It eliminates all hormonal variation",
+      "D": "It removes the need to monitor weight"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w05_q18",
+    "week": 5,
+    "num": 18,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Which practice is consistent with the environmental-toxin prevention infographic?",
+    "options": {
+      "A": "Microwave food in plastic containers",
+      "B": "Choose high-mercury fish frequently",
+      "C": "Avoid heating food in plastic containers",
+      "D": "Increase exposure to pesticides"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w05_q19",
+    "week": 5,
+    "num": 19,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "What is recommended when planning travel during pregnancy?",
+    "options": {
+      "A": "Travel without considering health risks",
+      "B": "Discuss upcoming travel with a healthcare provider",
+      "C": "Avoid discussing infectious disease exposure",
+      "D": "Assume all destinations carry identical risks"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w05_q20",
+    "week": 5,
+    "num": 20,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "According to the lecture, the approximate rate of maternal weight gain in the last two trimesters is:",
+    "options": {
+      "A": "0.4 kg per week",
+      "B": "4 kg per week",
+      "C": "0.4 kg per day",
+      "D": "4 kg per month"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w05_q21",
+    "week": 5,
+    "num": 21,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "The calorie-needs infographic lists approximately how many additional kilocalories per day for the third trimester?",
+    "options": {
+      "A": "85 kcal",
+      "B": "185 kcal",
+      "C": "285 kcal",
+      "D": "475 kcal"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w05_q22",
+    "week": 5,
+    "num": 22,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "According to the macronutrient slide, the approximate daily protein requirement during pregnancy is:",
+    "options": {
+      "A": "30 g",
+      "B": "45 g",
+      "C": "70 g",
+      "D": "120 g"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w05_q23",
+    "week": 5,
+    "num": 23,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Why do iron requirements increase during pregnancy?",
+    "options": {
+      "A": "Maternal blood volume may increase by up to 50%, and the fetus and placenta need iron",
+      "B": "Iron is no longer used in oxygen transport",
+      "C": "Maternal blood volume decreases by half",
+      "D": "The placenta prevents all iron transfer"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w05_q24",
+    "week": 5,
+    "num": 24,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Which statement best matches the calcium and vitamin D diagrams?",
+    "options": {
+      "A": "Vitamin D prevents intestinal calcium absorption",
+      "B": "Calcium does not cross the placenta",
+      "C": "Vitamin D supports calcium utilization and fetal skeletal development",
+      "D": "Only maternal bones require calcium"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w05_q25",
+    "week": 5,
+    "num": 25,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Which vitamin is involved in rhodopsin formation for vision but can cause birth defects when consumed excessively?",
+    "options": {
+      "A": "Vitamin A",
+      "B": "Vitamin C",
+      "C": "Vitamin B12",
+      "D": "Vitamin K"
+    },
+    "answer": "A"
+  }
+]

@@ -1,0 +1,227 @@
+{
+  "ind_w04_q01": {
+    "questionZh": "下列哪一項陳述最符合課堂所介紹的阿育吠陀疾病分類（Ayurvedic disease classification）架構？",
+    "optionsZh": {
+      "A": "阿育吠陀僅依據受影響的器官來分類疾病。",
+      "B": "疾病分類遵循《遮羅迦本集》（Charaka）與《妙聞本集》（Sushruta）等早期典籍的分類，並可依據致病因素進行區分。",
+      "C": "疾病分類僅限於心理狀態與督夏體質（doshic constitution）。",
+      "D": "阿育吠陀疾病分類直到後期的藥學典籍才被引入。"
+    }
+  },
+  "ind_w04_q02": {
+    "questionZh": "一名患者在接觸外部環境後，因細菌入侵而發病。根據課堂所介紹的分類方式，這最適合歸類為：",
+    "optionsZh": {
+      "A": "心身內因性疾病（Adhyatmika disease）",
+      "B": "外在生物／環境因素疾病（Adhibhautika disease）",
+      "C": "超自然／天時因素疾病（Adhidaivika disease）",
+      "D": "完全由體內失衡引起的內因性疾病（Nija roga）"
+    }
+  },
+  "ind_w04_q03": {
+    "questionZh": "根據課堂中的疾病成因分類，下列哪一組配對是正確的？",
+    "optionsZh": {
+      "A": "心身內因性疾病（Adhyatmika）— 外傷與微生物入侵",
+      "B": "外在環境因素疾病（Adhibhautika）— 遺傳性與先天性疾病",
+      "C": "天時與超自然因素疾病（Adhidaivika）— 星象影響、詛咒與季節變化",
+      "D": "天時與超自然因素疾病（Adhidaivika）— 僅由身體組織（Dhatu）失衡引起的疾病"
+    }
+  },
+  "ind_w04_q04": {
+    "questionZh": "某人因反覆攝取過多辛辣燥熱的食物而引發胃炎。在課堂中，這個例子用來說明：",
+    "optionsZh": {
+      "A": "外因性疾病（Agantu Roga），因為食物屬於外部物質",
+      "B": "內因性疾病（Nija Roga），因為該疾病源於體內因素失衡",
+      "C": "外在環境因素疾病（Adhibhautika disease），因為胃部受到實質物理性損傷",
+      "D": "不可治癒之疾（Anupakrama），因為胃炎無法治療"
+    }
+  },
+  "ind_w04_q05": {
+    "questionZh": "下列哪一項心理狀態描述最符合薩埵（Sattva，純性／悅性）？",
+    "optionsZh": {
+      "A": "過度亢奮、嚴重執著、嫉妒與焦躁不安",
+      "B": "惰性、毫無節制的放縱享樂與排斥清潔",
+      "C": "平衡、和諧、情緒穩定、超然不執著以及公正處事",
+      "D": "具攻擊性、追求權力、永不滿足與坐立難安"
+    }
+  },
+  "ind_w04_q06": {
+    "questionZh": "某人被形容為渴望權力、對擁有的事物不知足、不斷追求更多，且容易嫉妒。此人主要呈現哪一種心理特質（Guna）？",
+    "optionsZh": {
+      "A": "薩埵（Sattva，純性）",
+      "B": "羅闍（Rajas，激性／變性）",
+      "C": "答摩（Tamas，惰性／暗性）",
+      "D": "卡法（Kapha，水土能）"
+    }
+  },
+  "ind_w04_q07": {
+    "questionZh": "下列關於答摩（Tamas，惰性）的敘述，何者符合課堂內容？",
+    "optionsZh": {
+      "A": "它完全屬於病理狀態，沒有任何生理功能。",
+      "B": "它能提供穩定與踏實感（grounding），但過度的答摩（Tamas）會導致惰性、懶散、冷漠、無知與憂鬱。",
+      "C": "它的主要特徵是激情、躁動與強烈執著。",
+      "D": "它代表情緒穩定與超然無執。"
+    }
+  },
+  "ind_w04_q08": {
+    "questionZh": "下列哪一項順序正確對應疾病的預後（prognosis）分類？",
+    "optionsZh": {
+      "A": "可治之病（Saadhya Roga）→ 不可治癒；不治之病（Asadhya Roga）→ 可治癒",
+      "B": "易治之病（Sukha Sadhya）→ 難以治癒；難治之病（Krichra Sadhya）→ 容易治癒",
+      "C": "可控制維持之病（Yapya Roga）→ 患者終身需靠藥物維持的慢性疾病；無法挽回之絕症（Anupakrama）→ 末期／臨終疾病",
+      "D": "無法挽回之絕症（Anupakrama）→ 可控制的慢性病；可控制維持之病（Yapya Roga）→ 新近發作的疾病"
+    }
+  },
+  "ind_w04_q09": {
+    "questionZh": "根據課堂列出的 13 項評估特質，下列哪一項條件「有利於」將疾病歸類為可治癒之病（Saadhya Roga）？",
+    "optionsZh": {
+      "A": "疾病影響到大腦等敏感部位",
+      "B": "多重督夏（Dosha）與多條體內通道（Srotas）同時受累",
+      "C": "近期發病、病因輕微、症狀溫和且無併發症",
+      "D": "病程長久且伴隨嚴重併發症"
+    }
+  },
+  "ind_w04_q10": {
+    "questionZh": "某種疾病需要同時結合手術與藥物治療。根據課堂內容，這項特徵通常與哪一類疾病相關？",
+    "optionsZh": {
+      "A": "易治之病（Easy-to-cure disease / Sukha Sadhya）",
+      "B": "難治之病（Difficult-to-treat disease / Krichra Sadhya）",
+      "C": "僅見於末期絕症（Terminal disease）",
+      "D": "心理狀態疾病（Mental-state disease）"
+    }
+  },
+  "ind_w04_q11": {
+    "questionZh": "在課堂介紹的《遮羅迦本集》（Charak Samhita）架構中，哪一部（Sthana）專門探討疾病的診斷？",
+    "optionsZh": {
+      "A": "總論部（Sutra Sthana）",
+      "B": "身形解剖生理部（Sarira Sthana）",
+      "C": "病因診斷部（Nidana Sthana）",
+      "D": "製劑與成功治療部（Kalpasiddhi Sthana）"
+    }
+  },
+  "ind_w04_q12": {
+    "questionZh": "下列哪一個選項正確配對了《本集》（Samhita）分部（Sthana）與其課堂所述核心主題？",
+    "optionsZh": {
+      "A": "總論部（Sutra Sthana）— 解剖學與生理學",
+      "B": "治療部（Cikitsita Sthana）— 臨床治療學（therapeutics）",
+      "C": "製劑與成功治療部（Kalpasiddhi Sthana）— 疾病診斷",
+      "D": "補遺部（Uttarasthana）— 病因學分類"
+    }
+  },
+  "ind_w04_q13": {
+    "questionZh": "在疾病診察的五大主要步驟（Nidana Panchaka）中，醫師首先找出致病因素，接著觀察特定臨床表現、擬定合適的診斷測試，並描述疾病進程。上述「第一個」與「最後一個」步驟分別對應哪兩個術語？",
+    "optionsZh": {
+      "A": "前驅症狀（Pragrupa）與臨床表徵（Lakshana）",
+      "B": "病因（Nidana）與疾病演變／發病機轉（Apti）",
+      "C": "試驗性療法（Upashayaa）與病因（Nidana）",
+      "D": "臨床表徵（Lakshana）與前驅症狀（Pragrupa）"
+    }
+  },
+  "ind_w04_q14": {
+    "questionZh": "下列哪一項對前驅症狀（Pragrupa）與臨床表徵（Lakshana）的區分最符合課堂內容？",
+    "optionsZh": {
+      "A": "Pragrupa 探討致病因素，而 Lakshana 探討治療方式。",
+      "B": "Pragrupa 包含發病前的先兆／前驅表現，而 Lakshana 指的是明確的體徵、症狀與臨床特徵。",
+      "C": "Pragrupa 是一種脈診檢查，而 Lakshana 是一種尿液檢查。",
+      "D": "Pragrupa 描述疾病進展過程，而 Lakshana 用於辨識病因。"
+    }
+  },
+  "ind_w04_q15": {
+    "questionZh": "醫師先視診觀察身體各部位，接著觸診患者，最後透過問診收集資訊。此診察流程依序使用了哪三種檢查方式？",
+    "optionsZh": {
+      "A": "問診（Prashna）→ 視診（Darshana）→ 觸診（Sparshana）",
+      "B": "視診（Darshana）→ 觸診（Sparshana）→ 問診（Prashna）",
+      "C": "觸診（Sparshana）→ 問診（Prashna）→ 視診（Darshana）",
+      "D": "視診（Darshana）→ 問診（Prashna）→ 病因診斷（Nidana）"
+    }
+  },
+  "ind_w04_q16": {
+    "questionZh": "下列何者「未」被列為視診（Darshana）的觀察項目？",
+    "optionsZh": {
+      "A": "皮膚顏色",
+      "B": "指甲脆弱度與顏色",
+      "C": "體重",
+      "D": "脈搏節律與脈力"
+    }
+  },
+  "ind_w04_q17": {
+    "questionZh": "在課堂圖表所呈現的八大診斷程序（Ashtavidha Pariksha）中，下列哪一組配對是「錯誤」的？",
+    "optionsZh": {
+      "A": "Nadi — 脈診（pulse examination）",
+      "B": "Mutra — 尿診（urine examination）",
+      "C": "Jihva — 舌診（tongue examination）",
+      "D": "Aakriti — 依據聲音進行的檢查"
+    }
+  },
+  "ind_w04_q18": {
+    "questionZh": "脈診（Nadi Pariksha）被描述為於橈動脈處記錄的基本、重要且具確診價值的檢查方法。根據課堂內容，把脈可用於評估下列所有項目，但「不包括」：",
+    "optionsZh": {
+      "A": "哪一種體液能量（humor / Dosha）失衡",
+      "B": "失衡的性質",
+      "C": "哪些主要器官受到影響",
+      "D": "患者體內各督夏（Dosha）的精確生化濃度"
+    }
+  },
+  "ind_w04_q19": {
+    "questionZh": "下列何者屬於診斷時所觀察的十種脈象條件（ten pulse conditions）之一？",
+    "optionsZh": {
+      "A": "血糖濃度",
+      "B": "休息期持續時間（Duration of the rest period）",
+      "C": "尿液顏色",
+      "D": "舌苔"
+    }
+  },
+  "ind_w04_q20": {
+    "questionZh": "在觸診（Sparsha Pariksha）時，患者出現皮膚粗糙、過度流汗及脈搏不規律。根據課堂表格，這三項表現分別與哪種督夏（Dosha）相關？",
+    "optionsZh": {
+      "A": "瓦塔（Vata）；皮塔（Pitta）；瓦塔（Vata）",
+      "B": "卡法（Kapha）；瓦塔（Vata）；皮塔（Pitta）",
+      "C": "皮塔（Pitta）；卡法（Kapha）；瓦塔（Vata）",
+      "D": "瓦塔（Vata）；卡法（Kapha）；皮塔（Pitta）"
+    }
+  },
+  "ind_w04_q21": {
+    "questionZh": "在眼診（Druk Pariksha）中，下列哪一組觀察結果與判讀配對是正確的？",
+    "optionsZh": {
+      "A": "眼睛泛黃 — 卡法（Kapha）主導",
+      "B": "角膜／結膜乾燥 — 瓦塔（Vata）加劇",
+      "C": "角膜／結膜油膩或黏稠 — 皮塔（Pitta）加劇",
+      "D": "眼神黯淡無光 — 完全屬於神經系統失衡"
+    }
+  },
+  "ind_w04_q22": {
+    "questionZh": "患者聲音沉重、緩慢且悶啞，呼吸伴有喘鳴／雜音，且出現帶黏液的濕咳。根據聽診／聲診（Shabda Pariksha）表格，這最一致顯示哪一種督夏（Dosha）失衡型態？",
+    "optionsZh": {
+      "A": "瓦塔（Vata）",
+      "B": "皮塔（Pitta）",
+      "C": "卡法（Kapha）",
+      "D": "薩埵（Sattva）"
+    }
+  },
+  "ind_w04_q23": {
+    "questionZh": "在舌診（Jivha Pariksha）中，下列哪一項表現最能強烈顯示體內在薩瑪（Sama）階段存在阿瑪（Ama，未消化毒素）？",
+    "optionsZh": {
+      "A": "舌面乾淨無苔",
+      "B": "厚重的白色或黃色舌苔",
+      "C": "舌頭急促且過度地活動",
+      "D": "僅有味覺改變"
+    }
+  },
+  "ind_w04_q24": {
+    "questionZh": "根據課堂中的糞便檢查教材與糞便分析圖表，下列哪一項發現最符合瓦塔（Vata）相關失調？",
+    "optionsZh": {
+      "A": "乾硬的糞便",
+      "B": "油膩且鬆散的糞便",
+      "C": "混濁且帶泡沫的糞便",
+      "D": "深色或偏紅的尿液"
+    }
+  },
+  "ind_w04_q25": {
+    "questionZh": "在尿液滴油試驗（Tailabindu Pariksha）中，油滴在尿液中擴散成傘狀（umbrella-like shape）。根據課堂內容，這種型態表示：",
+    "optionsZh": {
+      "A": "瓦塔型疾病（Vata roga）",
+      "B": "皮塔型疾病（Pittaja roga）",
+      "C": "卡法型疾病（Kaphaja roga）",
+      "D": "與任何督夏（Dosha）皆無關的疾病"
+    }
+  }
+}

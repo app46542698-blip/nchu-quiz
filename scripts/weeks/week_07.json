@@ -1,0 +1,377 @@
+[
+  {
+    "id": "w07_q01",
+    "week": 7,
+    "num": 1,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which statement best describes aging as defined in the lecture?",
+    "options": {
+      "A": "A progressive loss of physiological integrity leading to functional impairment",
+      "B": "A sudden loss of memory only",
+      "C": "An increase in muscle mass and metabolism",
+      "D": "A process involving only psychological changes"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w07_q02",
+    "week": 7,
+    "num": 2,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Geriatric nutrition refers to the study of:",
+    "options": {
+      "A": "Nutrition during pregnancy",
+      "B": "Nutrition of elderly people",
+      "C": "Sports nutrition in adolescents",
+      "D": "Nutrition of infants"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w07_q03",
+    "week": 7,
+    "num": 3,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which combination is identified as a common contributor to malnutrition in older adults?",
+    "options": {
+      "A": "Improved appetite and increased income",
+      "B": "Chewing or swallowing disorders, depression, and loneliness",
+      "C": "Greater muscle mass and better vision",
+      "D": "Increased mobility and food access"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w07_q04",
+    "week": 7,
+    "num": 4,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which is a physiological change associated with aging?",
+    "options": {
+      "A": "Improved hearing",
+      "B": "Increased neuromuscular coordination",
+      "C": "Sarcopenia",
+      "D": "Increased taste sensitivity"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w07_q05",
+    "week": 7,
+    "num": 5,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which is a socio-psychological challenge listed in the lecture?",
+    "options": {
+      "A": "Increased renal filtration",
+      "B": "Loss of independence",
+      "C": "Higher basal metabolic rate",
+      "D": "Improved sense of smell"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w07_q06",
+    "week": 7,
+    "num": 6,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "According to the lecture, approximately what fraction of taste buds may decrease with aging?",
+    "options": {
+      "A": "10%",
+      "B": "25%",
+      "C": "50%",
+      "D": "90%"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w07_q07",
+    "week": 7,
+    "num": 7,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which medication-related effects may cause an older adult to skip meals?",
+    "options": {
+      "A": "Nausea, reduced appetite, and altered taste perception",
+      "B": "Increased hunger and better digestion",
+      "C": "Improved dental health",
+      "D": "Increased taste sensitivity"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w07_q08",
+    "week": 7,
+    "num": 8,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which dental conditions may discourage eating healthy foods in older adults?",
+    "options": {
+      "A": "Stronger teeth and healthy gums",
+      "B": "Missing teeth, receding gums, mouth sores, and jaw pain",
+      "C": "Improved chewing and no discomfort",
+      "D": "Increased saliva alone"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w07_q09",
+    "week": 7,
+    "num": 9,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "How can limited finances impair an older adult’s nutrition?",
+    "options": {
+      "A": "By guaranteeing higher-quality food",
+      "B": "By eliminating the need for groceries",
+      "C": "By encouraging cheaper, potentially less nutritious food choices",
+      "D": "By preventing all nutritional deficiencies"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w07_q10",
+    "week": 7,
+    "num": 10,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which situation illustrates transportation as a barrier to adequate nutrition?",
+    "options": {
+      "A": "Convenient home grocery delivery",
+      "B": "Difficulty traveling to a store and fear of slipping in bad weather",
+      "C": "Having groceries nearby",
+      "D": "Easy access to public transport"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w07_q11",
+    "week": 7,
+    "num": 11,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which everyday activity may become difficult because of arthritis and reduced strength?",
+    "options": {
+      "A": "Standing for long periods while cooking",
+      "B": "Recognizing all foods by smell",
+      "C": "Increasing bone density",
+      "D": "Improving vision"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w07_q12",
+    "week": 7,
+    "num": 12,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "How can memory loss or dementia interfere with nutrition?",
+    "options": {
+      "A": "It always increases appetite",
+      "B": "It prevents calcium absorption directly",
+      "C": "It may cause a person to forget meals or grocery shopping",
+      "D": "It automatically increases protein intake"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w07_q13",
+    "week": 7,
+    "num": 13,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "According to the lecture, which experience can contribute to depression and avoidance of eating?",
+    "options": {
+      "A": "More frequent family gatherings",
+      "B": "Loss of loved ones and loneliness",
+      "C": "Better mobility",
+      "D": "Improved independence"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w07_q14",
+    "week": 7,
+    "num": 14,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "The lecture states that basal metabolic rate in older adults may decrease by approximately:",
+    "options": {
+      "A": "1–2%",
+      "B": "5–10%",
+      "C": "15–20%",
+      "D": "40–50%"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w07_q15",
+    "week": 7,
+    "num": 15,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "In the energy table shown on page 19, what is the estimated daily energy value for a moderately active older woman?",
+    "options": {
+      "A": "1,706 kcal",
+      "B": "1,883 kcal",
+      "C": "2,007 kcal",
+      "D": "2,216 kcal"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w07_q16",
+    "week": 7,
+    "num": 16,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "According to the carbohydrate slide, roughly what proportion of energy should come from carbohydrates?",
+    "options": {
+      "A": "20%",
+      "B": "35%",
+      "C": "50%",
+      "D": "75%"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w07_q17",
+    "week": 7,
+    "num": 17,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which approach is presented as helping improve insulin sensitivity?",
+    "options": {
+      "A": "Avoiding physical activity",
+      "B": "Balanced energy intake, weight management, and regular activity",
+      "C": "Increasing saturated fat intake",
+      "D": "Skipping meals regularly"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w07_q18",
+    "week": 7,
+    "num": 18,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "What protein intake is described in the slide text as safe during old age?",
+    "options": {
+      "A": "0.2 g/kg",
+      "B": "0.5 g/kg",
+      "C": "1.0 g/kg",
+      "D": "3.0 g/kg"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w07_q19",
+    "week": 7,
+    "num": 19,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which outcome is associated with inadequate protein intake in older adults?",
+    "options": {
+      "A": "Edema, anemia, and reduced resistance to infections",
+      "B": "Stronger immunity and increased muscle mass",
+      "C": "Improved bone density",
+      "D": "Higher taste sensitivity"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w07_q20",
+    "week": 7,
+    "num": 20,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which dietary fat recommendation is emphasized?",
+    "options": {
+      "A": "Increase saturated fats",
+      "B": "Avoid all dietary fats",
+      "C": "Choose mono- or polyunsaturated fats instead of saturated fats",
+      "D": "Use only trans fats"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w07_q21",
+    "week": 7,
+    "num": 21,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which group of foods is pictured as sources of essential fatty acids on page 23?",
+    "options": {
+      "A": "Flax seeds, soybeans, rapeseed oil, and walnuts",
+      "B": "Sugar, candy, soft drinks, and salt",
+      "C": "White bread, jam, soda, and biscuits",
+      "D": "Butter, cream, candy, and syrup"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w07_q22",
+    "week": 7,
+    "num": 22,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Why is dietary fiber emphasized for older adults?",
+    "options": {
+      "A": "It slows intestinal transit further",
+      "B": "It supports movement through the digestive tract and may reduce constipation",
+      "C": "It eliminates the need to drink water",
+      "D": "It replaces all protein requirements"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w07_q23",
+    "week": 7,
+    "num": 23,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "What daily calcium intake for people over age 50 is stated in the lecture?",
+    "options": {
+      "A": "400 mg",
+      "B": "800 mg",
+      "C": "1,200 mg",
+      "D": "2,500 mg"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w07_q24",
+    "week": 7,
+    "num": 24,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which pairing correctly reflects the roles discussed for potassium, magnesium, and vitamin D?",
+    "options": {
+      "A": "Potassium—cell function; magnesium—heart and bone health; vitamin D—calcium absorption",
+      "B": "Potassium—blocks all kidney stones; magnesium—replaces water; vitamin D—prevents appetite",
+      "C": "Potassium—causes dehydration; magnesium—weakens bones; vitamin D—reduces calcium absorption",
+      "D": "Potassium—replaces protein; magnesium—prevents chewing problems; vitamin D—improves transportation"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w07_q25",
+    "week": 7,
+    "num": 25,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which statement matches the lecture’s hydration advice and the food-pyramid image on page 33?",
+    "options": {
+      "A": "Older adults never need extra water; eat high-fat sweets every day",
+      "B": "Drink sufficient water, with individual medical advice when needed; prioritize vegetables and fruit over foods high in fat, sugar, and salt",
+      "C": "Dark, cloudy urine always means good hydration; avoid vegetables",
+      "D": "High-fiber diets require less fluid; consume sweets at every meal"
+    },
+    "answer": "B"
+  }
+]

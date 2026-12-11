@@ -1,0 +1,377 @@
+[
+  {
+    "id": "w03_q01",
+    "week": 3,
+    "num": 1,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "According to the lecture, health is best defined as:",
+    "options": {
+      "A": "The absence of infectious disease only",
+      "B": "A state of complete physical, mental, and social well-being, not merely the absence of disease or infirmity",
+      "C": "The ability to perform physical exercise without fatigue",
+      "D": "A condition determined entirely by genetics"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w03_q02",
+    "week": 3,
+    "num": 2,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Which set of factors is identified as influencing health?",
+    "options": {
+      "A": "Genetics, environment, lifestyle, and access to healthcare",
+      "B": "Age, height, occupation, and nationality only",
+      "C": "Education, intelligence, religion, and income only",
+      "D": "Diet and exercise only"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q03",
+    "week": 3,
+    "num": 3,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "The 'Types of Health' infographic includes all of the following EXCEPT:",
+    "options": {
+      "A": "Physical health",
+      "B": "Intellectual health",
+      "C": "Environmental health",
+      "D": "Surgical health"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w03_q04",
+    "week": 3,
+    "num": 4,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "In the biopsychosocial model shown in the lecture, mental health is presented as an interaction among:",
+    "options": {
+      "A": "Biological, social, and psychological factors",
+      "B": "Financial, occupational, and environmental factors",
+      "C": "Genetic, nutritional, and spiritual factors only",
+      "D": "Physical exercise, medication, and sleep only"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q05",
+    "week": 3,
+    "num": 5,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Physical health primarily refers to:",
+    "options": {
+      "A": "The quality of a person's social relationships",
+      "B": "The body's overall well-being and its ability to function effectively and efficiently",
+      "C": "The ability to solve intellectual problems",
+      "D": "The ability to manage personal finances"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w03_q06",
+    "week": 3,
+    "num": 6,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "According to the balanced-diet figure, which food group occupies the largest proportion?",
+    "options": {
+      "A": "Fruits",
+      "B": "Oils",
+      "C": "Vegetables",
+      "D": "Grains"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w03_q07",
+    "week": 3,
+    "num": 7,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "The lecture states that recommended food-group proportions may vary according to:",
+    "options": {
+      "A": "Weight, age, sex, body size, and physical activity",
+      "B": "Eye color and hair color",
+      "C": "Place of birth only",
+      "D": "Blood group only"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q08",
+    "week": 3,
+    "num": 8,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Which exercise is classified as a cardio/aerobic activity in the lecture?",
+    "options": {
+      "A": "Running",
+      "B": "Sudoku",
+      "C": "Journaling",
+      "D": "Meditation"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q09",
+    "week": 3,
+    "num": 9,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Bone-strengthening exercises are described as weight-bearing activities that can help:",
+    "options": {
+      "A": "Reduce intelligence quotient",
+      "B": "Increase bone density and help prevent later bone deterioration",
+      "C": "Eliminate the need for sleep",
+      "D": "Replace a balanced diet"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w03_q10",
+    "week": 3,
+    "num": 10,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Why is stretching recommended at the beginning and end of a workout?",
+    "options": {
+      "A": "To increase blood glucose",
+      "B": "To allow muscles to prepare for and recover from physical activity",
+      "C": "To decrease bone density",
+      "D": "To replace aerobic exercise"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w03_q11",
+    "week": 3,
+    "num": 11,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "According to the psychological-well-being infographic, exercise is associated with benefits related to:",
+    "options": {
+      "A": "Mood, cognition, self-acceptance, friendship, depression, and anxiety",
+      "B": "Only muscle size and body weight",
+      "C": "Only financial well-being",
+      "D": "Only genetic inheritance"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q12",
+    "week": 3,
+    "num": 12,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Which statement about alcohol is presented in the lecture?",
+    "options": {
+      "A": "Alcohol is a stimulant that overactivates the nervous system",
+      "B": "Alcohol is a depressant that under-stimulates the nervous system",
+      "C": "Alcohol cannot enter the bloodstream",
+      "D": "Alcohol has no effect on blood pressure"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w03_q13",
+    "week": 3,
+    "num": 13,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "The lecture notes that smoking may contribute to all of the following EXCEPT:",
+    "options": {
+      "A": "Tar accumulation in the lungs",
+      "B": "Emphysema",
+      "C": "Hardening of arterial walls",
+      "D": "Increased bone density"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w03_q14",
+    "week": 3,
+    "num": 14,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "The lecture associates areca-nut/betel-leaf or tobacco chewing particularly with:",
+    "options": {
+      "A": "South Asia and Oceanic countries",
+      "B": "Northern Europe only",
+      "C": "Arctic regions only",
+      "D": "South America only"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q15",
+    "week": 3,
+    "num": 15,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Which three components are emphasized under 'Taking Precautions for Illness'?",
+    "options": {
+      "A": "Immunity, hygiene, and sleep",
+      "B": "Exercise, finance, and travel",
+      "C": "Genetics, education, and employment",
+      "D": "Diet, IQ, and social media"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q16",
+    "week": 3,
+    "num": 16,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Ongoing sleep deficiency is linked in the lecture to increased risk of:",
+    "options": {
+      "A": "Heart disease, kidney disease, high blood pressure, diabetes, and stroke",
+      "B": "Improved immunity and faster healing",
+      "C": "Increased bone density only",
+      "D": "Better concentration in all individuals"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q17",
+    "week": 3,
+    "num": 17,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Social health is best described as:",
+    "options": {
+      "A": "The quality of interactions, relationships, and connections with others and the ability to function effectively in social settings",
+      "B": "The absence of genetic mutations",
+      "C": "The ability to perform vigorous exercise",
+      "D": "The measurement of intelligence"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q18",
+    "week": 3,
+    "num": 18,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Which of the following is shown as a factor impacting social health?",
+    "options": {
+      "A": "Social support",
+      "B": "Chromosome number only",
+      "C": "Blood type",
+      "D": "Eye color"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q19",
+    "week": 3,
+    "num": 19,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Mental health affects how people:",
+    "options": {
+      "A": "Think, feel, and act",
+      "B": "Inherit chromosomes only",
+      "C": "Digest food only",
+      "D": "Measure height"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q20",
+    "week": 3,
+    "num": 20,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Which is listed as an early warning sign of poor mental health?",
+    "options": {
+      "A": "Pulling away from people and usual activities",
+      "B": "Maintaining normal energy at all times",
+      "C": "Consistently sleeping an appropriate amount",
+      "D": "Regularly connecting with others"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q21",
+    "week": 3,
+    "num": 21,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Which condition is explicitly included in the lecture's figures on types of mental health problems?",
+    "options": {
+      "A": "Obsessive-compulsive disorder",
+      "B": "Appendicitis",
+      "C": "Hypertension",
+      "D": "Osteoporosis"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q22",
+    "week": 3,
+    "num": 22,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Positive mental health can help people:",
+    "options": {
+      "A": "Realize their full potential, cope with life stresses, work productively, and contribute to communities",
+      "B": "Avoid all stressful situations permanently",
+      "C": "Eliminate the need for social relationships",
+      "D": "Prevent every physical disease"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q23",
+    "week": 3,
+    "num": 23,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Which activity is recommended in the lecture as a way to improve intellectual wellness?",
+    "options": {
+      "A": "Learning a foreign language",
+      "B": "Avoiding new ideas",
+      "C": "Reducing all mental challenges",
+      "D": "Avoiding reading"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q24",
+    "week": 3,
+    "num": 24,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "According to the IQ bell-curve figure, approximately what percentage of people fall within the central range shown?",
+    "options": {
+      "A": "25%",
+      "B": "50%",
+      "C": "70%",
+      "D": "95%"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w03_q25",
+    "week": 3,
+    "num": 25,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Which statement best reflects the lecture's figures on genetics, environment, and lifestyle?",
+    "options": {
+      "A": "Health and disease risk may involve genetic variants interacting with environmental and lifestyle factors",
+      "B": "Genetic disorders are caused only by diet",
+      "C": "Environmental exposures never interact with genetic susceptibility",
+      "D": "Lifestyle has no relationship to health"
+    },
+    "answer": "A"
+  }
+]

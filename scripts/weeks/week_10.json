@@ -1,0 +1,377 @@
+[
+  {
+    "id": "w10_q01",
+    "week": 10,
+    "num": 1,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "Which statement best defines an allergy?",
+    "options": {
+      "A": "An infection caused by foodborne microorganisms",
+      "B": "Symptoms developing after exposure to an allergen to which a person is sensitised",
+      "C": "A nutritional deficiency caused by restricted eating",
+      "D": "An inability to digest all dietary proteins"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w10_q02",
+    "week": 10,
+    "num": 2,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "An allergen is best described as:",
+    "options": {
+      "A": "An antigen that can trigger an abnormally vigorous immune response",
+      "B": "A substance that always causes infection",
+      "C": "A nutrient that improves immune tolerance",
+      "D": "A hormone released by the pancreas"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w10_q03",
+    "week": 10,
+    "num": 3,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "According to the allergen-route illustration, which example is classified under inhalation?",
+    "options": {
+      "A": "Latex gloves",
+      "B": "Milk",
+      "C": "Pollen",
+      "D": "Insect sting"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w10_q04",
+    "week": 10,
+    "num": 4,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "In the mast-cell diagram, binding of food allergens to cell-bound IgE primarily triggers:",
+    "options": {
+      "A": "Insulin release",
+      "B": "Histamine and other mediator release",
+      "C": "Red blood cell production",
+      "D": "Antibody destruction"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w10_q05",
+    "week": 10,
+    "num": 5,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "Which of the following appears in the lecture’s list of common allergic diseases?",
+    "options": {
+      "A": "Atopic dermatitis (eczema)",
+      "B": "Type 1 diabetes",
+      "C": "Iron-deficiency anaemia",
+      "D": "Osteoporosis"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w10_q06",
+    "week": 10,
+    "num": 6,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "What distinguishes a food allergy from a simple food preference?",
+    "options": {
+      "A": "It always develops during infancy",
+      "B": "It is an abnormal immune-system response to a food",
+      "C": "It affects only the gastrointestinal tract",
+      "D": "It never causes serious illness"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w10_q07",
+    "week": 10,
+    "num": 7,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "According to the lecture’s historical estimates, approximately what proportion of children had food allergies?",
+    "options": {
+      "A": "2%",
+      "B": "4%",
+      "C": "8%",
+      "D": "20%"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w10_q08",
+    "week": 10,
+    "num": 8,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "Which set correctly lists the eight major food allergens illustrated in the lecture?",
+    "options": {
+      "A": "Milk, egg, fish, shellfish, tree nuts, peanuts, wheat, soy",
+      "B": "Milk, egg, citrus, rice, potato, fish, sesame, corn",
+      "C": "Peanuts, mango, kiwi, crab, honey, mustard, corn, milk",
+      "D": "Wheat, beef, chicken, milk, tomato, shrimp, soy, apple"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w10_q09",
+    "week": 10,
+    "num": 9,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "In the Taiwan sensitisation table (Wu et al., 2012), which food had the highest number of sensitised cases?",
+    "options": {
+      "A": "Egg",
+      "B": "Milk",
+      "C": "Shrimp",
+      "D": "Peanut"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w10_q10",
+    "week": 10,
+    "num": 10,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "The Taiwan pie chart attributes the largest share of moderate-to-severe food-allergy symptoms to:",
+    "options": {
+      "A": "Shrimp (42%)",
+      "B": "Crab (26%)",
+      "C": "Egg (12%)",
+      "D": "Peanut (9%)"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w10_q11",
+    "week": 10,
+    "num": 11,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "According to the Taiwan age-group table, which manifestation was most common in children younger than 3 years?",
+    "options": {
+      "A": "Rhino-respiratory",
+      "B": "Dermatologic",
+      "C": "Oro-gastrointestinal",
+      "D": "Cardiovascular"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w10_q12",
+    "week": 10,
+    "num": 12,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "According to the same Taiwan table, which manifestation was most common in the 4–18-year age group?",
+    "options": {
+      "A": "Dermatologic",
+      "B": "Oro-gastrointestinal",
+      "C": "Rhino-respiratory",
+      "D": "Neurological"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w10_q13",
+    "week": 10,
+    "num": 13,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "The Taiwan clinical-severity figure reports that approximately what percentage of cases involved mild symptoms and local reactions?",
+    "options": {
+      "A": "0.14%",
+      "B": "4.75%",
+      "C": "42.0%",
+      "D": "95.11%"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w10_q14",
+    "week": 10,
+    "num": 14,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "Which combination represents symptoms shown in the lecture as moderate to severe?",
+    "options": {
+      "A": "Wheezing, stridor and dyspnoea",
+      "B": "Itching, sneezing and mild redness",
+      "C": "Abdominal pain and a localised rash only",
+      "D": "Watery eyes and a runny nose only"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w10_q15",
+    "week": 10,
+    "num": 15,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "In the food-allergy sensitisation diagram, which immune pathway is illustrated?",
+    "options": {
+      "A": "Th2 cytokines promote B-cell production of allergen-specific IgE",
+      "B": "Platelets directly produce histamine",
+      "C": "Red blood cells activate IgE receptors",
+      "D": "Neutrophils convert food proteins into glucose"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w10_q16",
+    "week": 10,
+    "num": 16,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "Which receptor on mast cells is shown binding allergen-specific IgE?",
+    "options": {
+      "A": "Insulin receptor",
+      "B": "FcεRI",
+      "C": "ACE2",
+      "D": "Toll-like receptor 4"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w10_q17",
+    "week": 10,
+    "num": 17,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "Which of the following is a local symptom shown in the peanut-allergy mechanism illustration?",
+    "options": {
+      "A": "Low blood pressure",
+      "B": "Arrhythmia",
+      "C": "Vomiting",
+      "D": "Airway obstruction"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w10_q18",
+    "week": 10,
+    "num": 18,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "Which method involves recording foods eaten and associated symptoms over time?",
+    "options": {
+      "A": "Skin prick test",
+      "B": "Diet diary",
+      "C": "Blood transfusion",
+      "D": "Epinephrine challenge"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w10_q19",
+    "week": 10,
+    "num": 19,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "What is the main purpose of an elimination diet in food-allergy evaluation?",
+    "options": {
+      "A": "Increase intake of all suspected foods",
+      "B": "Temporarily remove suspected trigger foods and monitor symptoms",
+      "C": "Replace every meal with supplements",
+      "D": "Treat anaphylaxis immediately"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w10_q20",
+    "week": 10,
+    "num": 20,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "In the skin prick test illustration, what indicates a positive reaction?",
+    "options": {
+      "A": "A red, swollen wheal at the test site",
+      "B": "A fall in blood glucose",
+      "C": "An absence of any skin change",
+      "D": "A rapid increase in body temperature"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w10_q21",
+    "week": 10,
+    "num": 21,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "Which diagnostic procedure is illustrated as giving gradually increasing doses of a suspected food under clinical supervision?",
+    "options": {
+      "A": "Diet diary",
+      "B": "Skin prick test",
+      "C": "Oral food challenge",
+      "D": "Food-label review"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w10_q22",
+    "week": 10,
+    "num": 22,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "Which approach is emphasised in the lecture for preventing food-allergy symptoms?",
+    "options": {
+      "A": "Avoid the identified allergenic food and read food labels",
+      "B": "Take antibiotics before every meal",
+      "C": "Avoid all fruits and vegetables",
+      "D": "Rely exclusively on exercise"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w10_q23",
+    "week": 10,
+    "num": 23,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "What should a person at risk of a severe reaction be prepared to carry, according to the lecture?",
+    "options": {
+      "A": "An epinephrine auto-injector",
+      "B": "A routine insulin pen",
+      "C": "An oral antibiotic only",
+      "D": "A vitamin supplement"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w10_q24",
+    "week": 10,
+    "num": 24,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "In the epinephrine mechanism infographic, activation of β2-adrenergic receptors mainly produces:",
+    "options": {
+      "A": "Bronchoconstriction",
+      "B": "Bronchodilation",
+      "C": "Reduced cardiac output",
+      "D": "Increased mast-cell degranulation"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w10_q25",
+    "week": 10,
+    "num": 25,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "According to the emergency-treatment slide, why is continued medical observation important even after apparent recovery?",
+    "options": {
+      "A": "A second phase of the reaction may develop and become severe",
+      "B": "Food allergies invariably resolve within one hour",
+      "C": "Allergic reactions cannot affect breathing",
+      "D": "Epinephrine permanently eliminates the allergy"
+    },
+    "answer": "A"
+  }
+]

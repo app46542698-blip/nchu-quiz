@@ -1,0 +1,227 @@
+{
+  "ind_w06_q01": {
+    "questionZh": "下列哪四項要素構成阿育吠陀「治療四大支柱」（Chikitsa Chatushpada）？",
+    "optionsZh": {
+      "A": "醫師、藥物、護理人員與患者",
+      "B": "飲食、睡眠、運動與冥想",
+      "C": "瓦塔（Vata）、皮塔（Pitta）、卡法（Kapha）與阿瑪（Ama）",
+      "D": "草藥、礦物、藥油與藥粉"
+    }
+  },
+  "ind_w06_q02": {
+    "questionZh": "阿育吠陀醫師的哪一項特質是指「具備實務臨床經驗」？",
+    "optionsZh": {
+      "A": "身心潔淨（Shuchi）",
+      "B": "經驗豐富／熟諳實務（Drushtakarma）",
+      "C": "具備多種優良特質（Bahuguna）",
+      "D": "記憶力佳（Jnapaka）"
+    }
+  },
+  "ind_w06_q03": {
+    "questionZh": "一種藥物能夠製成煎劑（decoction）、藥粉或草藥油等多種劑型，展現了藥物的哪一項特質？",
+    "optionsZh": {
+      "A": "適宜性／對症合用（Yogya）",
+      "B": "品質純正／功效完備（Sampanna）",
+      "C": "可製成多種劑型（Bahukalpa）",
+      "D": "忠誠關懷／富有同理心（Anurakta）"
+    }
+  },
+  "ind_w06_q04": {
+    "questionZh": "護理人員須具備的哪一項特質代表「對患者懷抱慈悲與關愛」？",
+    "optionsZh": {
+      "A": "聰穎明智（Buddhiman）",
+      "B": "熟練靈巧（Daksha）",
+      "C": "潔淨純良（Shuchi）",
+      "D": "慈悲關懷／忠誠體貼（Anurakta）"
+    }
+  },
+  "ind_w06_q05": {
+    "questionZh": "根據課堂內容，患者的哪一項特質是指「擁有良好的記憶力」？",
+    "optionsZh": {
+      "A": "記憶力佳（Jnapaka）",
+      "B": "意志堅定／心智強健（Satvavaan）",
+      "C": "財力充裕／能負擔治療（Adya）",
+      "D": "遵從醫囑（Bhishagvashya）"
+    }
+  },
+  "ind_w06_q06": {
+    "questionZh": "下列哪一項敘述正確區分了五淨法（Panchakarma）與緩和療法（Shamankarma）？",
+    "optionsZh": {
+      "A": "兩者都只涉及外科手術",
+      "B": "五淨法（Panchakarma）著重於體內淨化排毒；緩和療法（Shamankarma）著重於平衡與症狀緩解",
+      "C": "緩和療法（Shamankarma）由五種放血療法組成",
+      "D": "五淨法（Panchakarma）不包含事前準備與術後調養階段"
+    }
+  },
+  "ind_w06_q07": {
+    "questionZh": "在五淨法（Panchakarma）的課程中，「阿瑪（Ama）」一詞指的是：",
+    "optionsZh": {
+      "A": "消化之火（Agni）",
+      "B": "一種藥用油",
+      "C": "體內的廢物或未消化毒素",
+      "D": "一種季節性草藥"
+    }
+  },
+  "ind_w06_q08": {
+    "questionZh": "下列哪一個順序符合課堂中五淨法（Panchakarma）療程圖表所示的三個階段？",
+    "optionsZh": {
+      "A": "康復調養 → 主要治療 → 事前準備",
+      "B": "主要治療 → 事前準備 → 康復調養",
+      "C": "事前準備 → 康復調養 → 主要治療",
+      "D": "前處置（Poorvakarma）→ 主療法（Pradhan Karma）→ 緩和／後續調養（Shamana / Paschatkarma）"
+    }
+  },
+  "ind_w06_q09": {
+    "questionZh": "哪一種前處置（Poorvakarma）包含先進行內服潤油，再進行外部油壓按摩？",
+    "optionsZh": {
+      "A": "油療法／潤滑療法（Snehana）",
+      "B": "發汗療法（Swedana）",
+      "C": "鼻腔給藥療法（Nasya）",
+      "D": "瀉下療法（Virechana）"
+    }
+  },
+  "ind_w06_q10": {
+    "questionZh": "以穩定持續的溫熱藥油滴流在額頭上的療法，在課堂中是以哪一項操作來圖示？",
+    "optionsZh": {
+      "A": "灌腸療法（Basti）",
+      "B": "滴油額療法（Shirodhara）",
+      "C": "催吐療法（Vamana）",
+      "D": "放血療法（Rakthamokshana）"
+    }
+  },
+  "ind_w06_q11": {
+    "questionZh": "在油壓按摩之後使用蒸氣浴以促進排汗的療法稱為：",
+    "optionsZh": {
+      "A": "助消化點火法（Deepana）",
+      "B": "消食化毒法（Pachana）",
+      "C": "發汗療法（Swedana）",
+      "D": "斷食／耐飢法（Kshut）"
+    }
+  },
+  "ind_w06_q12": {
+    "questionZh": "五淨法（Panchakarma）中，哪一種療法涉及「治療性催吐」？",
+    "optionsZh": {
+      "A": "灌腸療法（Basti）",
+      "B": "鼻腔給藥療法（Nasya）",
+      "C": "瀉下療法（Virechana）",
+      "D": "催吐療法（Vamana）"
+    }
+  },
+  "ind_w06_q13": {
+    "questionZh": "在課堂所列的催吐藥方（Madanaphala yoga）配方中，哪一種成分的劑量標示為 15 克（15 g）？",
+    "optionsZh": {
+      "A": "岩鹽（Rock salt / Saindhava）",
+      "B": "菖蒲（Calamus / Vaca）",
+      "C": "甘草（Liquorice / Yashtimadu）",
+      "D": "蜂蜜（Honey / Madhu）"
+    }
+  },
+  "ind_w06_q14": {
+    "questionZh": "下列哪一項結果被列為催吐療法（Vamana）的益處之一？",
+    "optionsZh": {
+      "A": "增加鼻腔乾燥",
+      "B": "緩解呼吸道阻塞與呼吸困難",
+      "C": "降低食慾",
+      "D": "完全免除所有醫療照護的需求"
+    }
+  },
+  "ind_w06_q15": {
+    "questionZh": "根據課堂內容，瀉下療法（Virechana）主要針對哪一種督夏（Dosha）？",
+    "optionsZh": {
+      "A": "瓦塔（Vata）",
+      "B": "僅限卡法（Kapha）",
+      "C": "皮塔（Pitta）",
+      "D": "不針對任何督夏（Dosha）"
+    }
+  },
+  "ind_w06_q16": {
+    "questionZh": "在進行瀉下療法（Virechana）時，是經由消化道的哪一個途徑排出過盛的督夏（Dosha）？",
+    "optionsZh": {
+      "A": "鼻道（Nasal passage）",
+      "B": "口腔（Oral cavity）",
+      "C": "尿道（Urethra）",
+      "D": "肛門通道（Anal passage）"
+    }
+  },
+  "ind_w06_q17": {
+    "questionZh": "在鼻腔給藥療法（Nasya）的圖解中，藥用物質是透過哪個途徑進入體內？",
+    "optionsZh": {
+      "A": "鼻子（Nose）",
+      "B": "直腸（Rectum）",
+      "C": "皮膚切口（Skin incision）",
+      "D": "口腔（Mouth）"
+    }
+  },
+  "ind_w06_q18": {
+    "questionZh": "下列何者明確被列為鼻腔給藥療法（Nasya）的成分之一？",
+    "optionsZh": {
+      "A": "催吐果（Madanapala fruit）",
+      "B": "雷公根／積雪草葉粉（Gotu Kola leaf powder）",
+      "C": "15 克的岩鹽（Rock salt）",
+      "D": "沒藥脂（Guggulu resin）"
+    }
+  },
+  "ind_w06_q19": {
+    "questionZh": "在課堂中，下列何者被描述為鼻腔給藥療法（Nasya）的潛在益處之一？",
+    "optionsZh": {
+      "A": "造成鼻竇充血阻塞",
+      "B": "降低睡眠品質",
+      "C": "緩解頭痛與偏頭痛",
+      "D": "預防所有傳染性疾病"
+    }
+  },
+  "ind_w06_q20": {
+    "questionZh": "灌腸療法（Basti）被描述為治療哪一種督夏（Dosha）相關失調的首選療法？",
+    "optionsZh": {
+      "A": "皮塔（Pitta）",
+      "B": "卡法（Kapha）",
+      "C": "所有督夏皆同",
+      "D": "瓦塔（Vata）"
+    }
+  },
+  "ind_w06_q21": {
+    "questionZh": "在灌腸療法（Basti）給藥途徑的圖示中，哪一種途徑與女性生殖系統問題相關？",
+    "optionsZh": {
+      "A": "陰道途徑（Vaginal route）",
+      "B": "肛門途徑（Anal route）",
+      "C": "鼻腔途徑（Nasal route）",
+      "D": "口服途徑（Oral route）"
+    }
+  },
+  "ind_w06_q22": {
+    "questionZh": "課堂中以哪一種方式作為放血療法（Rakthamokshana）的常見操作方法？",
+    "optionsZh": {
+      "A": "蒸氣浴",
+      "B": "使用健康水蛭或外科手術針",
+      "C": "將溫油滴於額頭",
+      "D": "鼻腔吸入草藥粉末"
+    }
+  },
+  "ind_w06_q23": {
+    "questionZh": "哪一種緩和療法（Shamankarma）實踐被描述為能夠增強消化之火（Agni）？",
+    "optionsZh": {
+      "A": "吹風療法（Maruta Seva）",
+      "B": "耐渴法（Trut）",
+      "C": "助消化點火法（Deepana）",
+      "D": "日光浴療法（Atapa Seva）"
+    }
+  },
+  "ind_w06_q24": {
+    "questionZh": "下列哪一種草藥被列為助消化點火法（Deepana）的用藥，有助於緩解腹脹？",
+    "optionsZh": {
+      "A": "黃芩／美黃芩（Skullcap）",
+      "B": "尤加利（Eucalyptus）",
+      "C": "雷公根／積雪草（Gotu Kola）",
+      "D": "孜然／小茴香（Cumin, Cuminum cyminum）"
+    }
+  },
+  "ind_w06_q25": {
+    "questionZh": "根據課堂內容，下列哪一組藥物劑型與製備方式的配對是正確的？",
+    "optionsZh": {
+      "A": "阿爾卡露（Arka）— 蒸餾法（distillation）",
+      "B": "阿薩瓦與阿里斯塔藥酒（Asava and arista）— 乾燥搓丸（dried balled pills）",
+      "C": "藥油（Taila）— 煅燒金屬灰（calcined metal ash）",
+      "D": "巴斯瑪灰劑（Bhasma）— 發酵草藥製劑（fermented herbal preparation）"
+    }
+  }
+}

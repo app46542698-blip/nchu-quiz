@@ -1,0 +1,377 @@
+[
+  {
+    "id": "w09_q01",
+    "week": 9,
+    "num": 1,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which collection of body sites is explicitly illustrated as having distinct human microbiomes in the lecture?",
+    "options": {
+      "A": "Oral cavity, gut, skin, placenta, and vagina",
+      "B": "Only the stomach and colon",
+      "C": "Only the brain, heart, and kidneys",
+      "D": "Bones, muscles, and tendons"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q02",
+    "week": 9,
+    "num": 2,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "According to the life-stage microbiome illustration, which two early-life feeding patterns are compared?",
+    "options": {
+      "A": "High-protein and low-protein feeding",
+      "B": "Breastfeeding and formula feeding",
+      "C": "Vegetarian and omnivorous feeding",
+      "D": "Fasting and unrestricted feeding"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w09_q03",
+    "week": 9,
+    "num": 3,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "According to the numerical overview in the lecture, approximately how many bacterial species are described as being present in the human gut?",
+    "options": {
+      "A": "10–20",
+      "B": "50–100",
+      "C": "300–1,000",
+      "D": "10,000–20,000"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w09_q04",
+    "week": 9,
+    "num": 4,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which set contains the four dominant bacterial phyla labelled in the gut microbiome composition diagram?",
+    "options": {
+      "A": "Bacteroidetes, Firmicutes, Actinobacteria, Proteobacteria",
+      "B": "Staphylococcus, Salmonella, Candida, Shigella",
+      "C": "Bacteroides, Prevotella, Ruminococcus, E. coli",
+      "D": "Fungi, viruses, archaea, protozoa"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q05",
+    "week": 9,
+    "num": 5,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "In the enterotype diagram, which genus corresponds to Type 2?",
+    "options": {
+      "A": "Bacteroides",
+      "B": "Prevotella",
+      "C": "Ruminococcus",
+      "D": "Lactobacillus"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w09_q06",
+    "week": 9,
+    "num": 6,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Where does the lecture show the highest microbial abundance along the gastrointestinal tract?",
+    "options": {
+      "A": "Esophagus",
+      "B": "Stomach",
+      "C": "Jejunum",
+      "D": "Colon"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w09_q07",
+    "week": 9,
+    "num": 7,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which organism is shown on the beneficial-bacteria side of the lecture infographic?",
+    "options": {
+      "A": "Salmonella",
+      "B": "Clostridium perfringens",
+      "C": "Lactobacillus",
+      "D": "Staphylococcus"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w09_q08",
+    "week": 9,
+    "num": 8,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which combination reflects major factors shown to influence gut microbiome composition?",
+    "options": {
+      "A": "Age, geography, diet, and lifestyle",
+      "B": "Eye colour, blood group, and height only",
+      "C": "Handedness, hair colour, and voice",
+      "D": "Only genetic sex"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q09",
+    "week": 9,
+    "num": 9,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Based on the infant microbiome acquisition illustration, which factor can influence early colonisation?",
+    "options": {
+      "A": "Mode of delivery",
+      "B": "Shoe size",
+      "C": "Eye colour",
+      "D": "Dominant hand"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q10",
+    "week": 9,
+    "num": 10,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "The lecture contrasts the sterile-womb and in-utero-colonisation hypotheses. What is their key difference?",
+    "options": {
+      "A": "Whether infants digest lactose",
+      "B": "Whether microbial exposure starts before birth or principally at/after birth",
+      "C": "Whether the colon contains bacteria in adulthood",
+      "D": "Whether adults can develop dysbiosis"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w09_q11",
+    "week": 9,
+    "num": 11,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "According to the microbiome development figure, at which life stage is gut microbial diversity depicted as comparatively stable?",
+    "options": {
+      "A": "Prenatal life",
+      "B": "Early infancy only",
+      "C": "Adulthood",
+      "D": "Immediately at birth"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w09_q12",
+    "week": 9,
+    "num": 12,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which of the following foods is specifically illustrated as a dietary factor affecting gut microbiome composition?",
+    "options": {
+      "A": "Seaweed",
+      "B": "Plain water alone",
+      "C": "Table salt alone",
+      "D": "Coffee filters"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q13",
+    "week": 9,
+    "num": 13,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "In the dietary comparison figure, which diet is associated with the pathway towards recovery from gut microbiota dysbiosis?",
+    "options": {
+      "A": "Western diet",
+      "B": "Mediterranean diet",
+      "C": "A diet composed only of sugar",
+      "D": "An exclusively high-fat fast-food diet"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w09_q14",
+    "week": 9,
+    "num": 14,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which function is depicted in the gut microbiome functions infographic?",
+    "options": {
+      "A": "Synthesis of vitamins and amino acids",
+      "B": "Replacement of lung ventilation",
+      "C": "Direct pumping of blood by microbes",
+      "D": "Production of red blood cells by bacteria"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q15",
+    "week": 9,
+    "num": 15,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which action is recommended in the illustrated guidance for improving microbiome diversity?",
+    "options": {
+      "A": "Avoid all vegetables",
+      "B": "Increase fibre-rich plant foods and diversify the diet",
+      "C": "Use antibiotics routinely without indication",
+      "D": "Eliminate sleep to increase metabolic activity"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w09_q16",
+    "week": 9,
+    "num": 16,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "In the “biotics family” graphic, which term refers to a combination of a probiotic and a prebiotic?",
+    "options": {
+      "A": "Antibiotic",
+      "B": "Postbiotic",
+      "C": "Synbiotic",
+      "D": "Prebiotic"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w09_q17",
+    "week": 9,
+    "num": 17,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "According to the historical slides, Stamen Grigorov studied the microflora of which fermented food?",
+    "options": {
+      "A": "Sauerkraut",
+      "B": "Bulgarian yogurt",
+      "C": "Tempeh",
+      "D": "Kimchi"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w09_q18",
+    "week": 9,
+    "num": 18,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which researcher is associated in the lecture with the hypothesis that regular yogurt consumption contributed to longevity among Bulgarian peasants?",
+    "options": {
+      "A": "Ilya Mechnikov",
+      "B": "Robert Koch",
+      "C": "Alexander Fleming",
+      "D": "Louis Pasteur"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q19",
+    "week": 9,
+    "num": 19,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which statement correctly matches the historical account of Yakult?",
+    "options": {
+      "A": "It was developed by Minoru Shirota in Japan in the early 1930s",
+      "B": "It was invented in the Roman Empire in 76 BC",
+      "C": "It was introduced by Stamen Grigorov in 1905",
+      "D": "It was created by Lilly and Stillwell in 1965"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q20",
+    "week": 9,
+    "num": 20,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which of the following is listed among probiotic microorganisms used in the lecture?",
+    "options": {
+      "A": "Saccharomyces boulardii",
+      "B": "Plasmodium falciparum",
+      "C": "Vibrio cholerae",
+      "D": "Mycobacterium tuberculosis"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q21",
+    "week": 9,
+    "num": 21,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which trait is described as desirable for a probiotic strain?",
+    "options": {
+      "A": "Pathogenicity and instability",
+      "B": "Ability to survive gastrointestinal conditions and provide an evidenced health benefit",
+      "C": "Inability to remain viable during storage",
+      "D": "Induction of severe allergic reactions"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w09_q22",
+    "week": 9,
+    "num": 22,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which potential probiotic benefit is illustrated in the lecture?",
+    "options": {
+      "A": "Aid in lactose digestion",
+      "B": "Permanent cure of all forms of cancer",
+      "C": "Complete replacement of prescription drugs",
+      "D": "Elimination of every gastrointestinal disease"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q23",
+    "week": 9,
+    "num": 23,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "According to the adverse-effects slide, which group requires particular caution when considering probiotics?",
+    "options": {
+      "A": "People taking immunosuppressive drugs",
+      "B": "All healthy individuals who eat vegetables",
+      "C": "People who exercise regularly",
+      "D": "Everyone who consumes whole grains"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q24",
+    "week": 9,
+    "num": 24,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which of the following is identified in the lecture as a typical prebiotic?",
+    "options": {
+      "A": "Inulin",
+      "B": "Penicillin",
+      "C": "Insulin",
+      "D": "Acetaminophen"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q25",
+    "week": 9,
+    "num": 25,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which statement best reflects the postbiotic definition shown in the lecture?",
+    "options": {
+      "A": "A preparation of inanimate microorganisms and/or their components that confers a health benefit on the host",
+      "B": "A supplement containing only living pathogenic bacteria",
+      "C": "Any food without microbial components",
+      "D": "An antibiotic that kills every gut microbe"
+    },
+    "answer": "A"
+  }
+]

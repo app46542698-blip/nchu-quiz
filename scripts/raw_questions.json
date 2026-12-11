@@ -1,0 +1,3752 @@
+[
+  {
+    "id": "w03_q01",
+    "week": 3,
+    "num": 1,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "According to the lecture, health is best defined as:",
+    "options": {
+      "A": "The absence of infectious disease only",
+      "B": "A state of complete physical, mental, and social well-being, not merely the absence of disease or infirmity",
+      "C": "The ability to perform physical exercise without fatigue",
+      "D": "A condition determined entirely by genetics"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w03_q02",
+    "week": 3,
+    "num": 2,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Which set of factors is identified as influencing health?",
+    "options": {
+      "A": "Genetics, environment, lifestyle, and access to healthcare",
+      "B": "Age, height, occupation, and nationality only",
+      "C": "Education, intelligence, religion, and income only",
+      "D": "Diet and exercise only"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q03",
+    "week": 3,
+    "num": 3,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "The 'Types of Health' infographic includes all of the following EXCEPT:",
+    "options": {
+      "A": "Physical health",
+      "B": "Intellectual health",
+      "C": "Environmental health",
+      "D": "Surgical health"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w03_q04",
+    "week": 3,
+    "num": 4,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "In the biopsychosocial model shown in the lecture, mental health is presented as an interaction among:",
+    "options": {
+      "A": "Biological, social, and psychological factors",
+      "B": "Financial, occupational, and environmental factors",
+      "C": "Genetic, nutritional, and spiritual factors only",
+      "D": "Physical exercise, medication, and sleep only"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q05",
+    "week": 3,
+    "num": 5,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Physical health primarily refers to:",
+    "options": {
+      "A": "The quality of a person's social relationships",
+      "B": "The body's overall well-being and its ability to function effectively and efficiently",
+      "C": "The ability to solve intellectual problems",
+      "D": "The ability to manage personal finances"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w03_q06",
+    "week": 3,
+    "num": 6,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "According to the balanced-diet figure, which food group occupies the largest proportion?",
+    "options": {
+      "A": "Fruits",
+      "B": "Oils",
+      "C": "Vegetables",
+      "D": "Grains"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w03_q07",
+    "week": 3,
+    "num": 7,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "The lecture states that recommended food-group proportions may vary according to:",
+    "options": {
+      "A": "Weight, age, sex, body size, and physical activity",
+      "B": "Eye color and hair color",
+      "C": "Place of birth only",
+      "D": "Blood group only"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q08",
+    "week": 3,
+    "num": 8,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Which exercise is classified as a cardio/aerobic activity in the lecture?",
+    "options": {
+      "A": "Running",
+      "B": "Sudoku",
+      "C": "Journaling",
+      "D": "Meditation"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q09",
+    "week": 3,
+    "num": 9,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Bone-strengthening exercises are described as weight-bearing activities that can help:",
+    "options": {
+      "A": "Reduce intelligence quotient",
+      "B": "Increase bone density and help prevent later bone deterioration",
+      "C": "Eliminate the need for sleep",
+      "D": "Replace a balanced diet"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w03_q10",
+    "week": 3,
+    "num": 10,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Why is stretching recommended at the beginning and end of a workout?",
+    "options": {
+      "A": "To increase blood glucose",
+      "B": "To allow muscles to prepare for and recover from physical activity",
+      "C": "To decrease bone density",
+      "D": "To replace aerobic exercise"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w03_q11",
+    "week": 3,
+    "num": 11,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "According to the psychological-well-being infographic, exercise is associated with benefits related to:",
+    "options": {
+      "A": "Mood, cognition, self-acceptance, friendship, depression, and anxiety",
+      "B": "Only muscle size and body weight",
+      "C": "Only financial well-being",
+      "D": "Only genetic inheritance"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q12",
+    "week": 3,
+    "num": 12,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Which statement about alcohol is presented in the lecture?",
+    "options": {
+      "A": "Alcohol is a stimulant that overactivates the nervous system",
+      "B": "Alcohol is a depressant that under-stimulates the nervous system",
+      "C": "Alcohol cannot enter the bloodstream",
+      "D": "Alcohol has no effect on blood pressure"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w03_q13",
+    "week": 3,
+    "num": 13,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "The lecture notes that smoking may contribute to all of the following EXCEPT:",
+    "options": {
+      "A": "Tar accumulation in the lungs",
+      "B": "Emphysema",
+      "C": "Hardening of arterial walls",
+      "D": "Increased bone density"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w03_q14",
+    "week": 3,
+    "num": 14,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "The lecture associates areca-nut/betel-leaf or tobacco chewing particularly with:",
+    "options": {
+      "A": "South Asia and Oceanic countries",
+      "B": "Northern Europe only",
+      "C": "Arctic regions only",
+      "D": "South America only"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q15",
+    "week": 3,
+    "num": 15,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Which three components are emphasized under 'Taking Precautions for Illness'?",
+    "options": {
+      "A": "Immunity, hygiene, and sleep",
+      "B": "Exercise, finance, and travel",
+      "C": "Genetics, education, and employment",
+      "D": "Diet, IQ, and social media"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q16",
+    "week": 3,
+    "num": 16,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Ongoing sleep deficiency is linked in the lecture to increased risk of:",
+    "options": {
+      "A": "Heart disease, kidney disease, high blood pressure, diabetes, and stroke",
+      "B": "Improved immunity and faster healing",
+      "C": "Increased bone density only",
+      "D": "Better concentration in all individuals"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q17",
+    "week": 3,
+    "num": 17,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Social health is best described as:",
+    "options": {
+      "A": "The quality of interactions, relationships, and connections with others and the ability to function effectively in social settings",
+      "B": "The absence of genetic mutations",
+      "C": "The ability to perform vigorous exercise",
+      "D": "The measurement of intelligence"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q18",
+    "week": 3,
+    "num": 18,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Which of the following is shown as a factor impacting social health?",
+    "options": {
+      "A": "Social support",
+      "B": "Chromosome number only",
+      "C": "Blood type",
+      "D": "Eye color"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q19",
+    "week": 3,
+    "num": 19,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Mental health affects how people:",
+    "options": {
+      "A": "Think, feel, and act",
+      "B": "Inherit chromosomes only",
+      "C": "Digest food only",
+      "D": "Measure height"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q20",
+    "week": 3,
+    "num": 20,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Which is listed as an early warning sign of poor mental health?",
+    "options": {
+      "A": "Pulling away from people and usual activities",
+      "B": "Maintaining normal energy at all times",
+      "C": "Consistently sleeping an appropriate amount",
+      "D": "Regularly connecting with others"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q21",
+    "week": 3,
+    "num": 21,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Which condition is explicitly included in the lecture's figures on types of mental health problems?",
+    "options": {
+      "A": "Obsessive-compulsive disorder",
+      "B": "Appendicitis",
+      "C": "Hypertension",
+      "D": "Osteoporosis"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q22",
+    "week": 3,
+    "num": 22,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Positive mental health can help people:",
+    "options": {
+      "A": "Realize their full potential, cope with life stresses, work productively, and contribute to communities",
+      "B": "Avoid all stressful situations permanently",
+      "C": "Eliminate the need for social relationships",
+      "D": "Prevent every physical disease"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q23",
+    "week": 3,
+    "num": 23,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Which activity is recommended in the lecture as a way to improve intellectual wellness?",
+    "options": {
+      "A": "Learning a foreign language",
+      "B": "Avoiding new ideas",
+      "C": "Reducing all mental challenges",
+      "D": "Avoiding reading"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w03_q24",
+    "week": 3,
+    "num": 24,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "According to the IQ bell-curve figure, approximately what percentage of people fall within the central range shown?",
+    "options": {
+      "A": "25%",
+      "B": "50%",
+      "C": "70%",
+      "D": "95%"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w03_q25",
+    "week": 3,
+    "num": 25,
+    "weekTitleEn": "An Introduction to Health",
+    "weekTitleZh": "健康導論",
+    "question": "Which statement best reflects the lecture's figures on genetics, environment, and lifestyle?",
+    "options": {
+      "A": "Health and disease risk may involve genetic variants interacting with environmental and lifestyle factors",
+      "B": "Genetic disorders are caused only by diet",
+      "C": "Environmental exposures never interact with genetic susceptibility",
+      "D": "Lifestyle has no relationship to health"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w04_q01",
+    "week": 4,
+    "num": 1,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which statement best reflects the lecture’s definition of nutrition?",
+    "options": {
+      "A": "The study of calories only",
+      "B": "The science of foods, nutrients, and other substances and their actions, interactions, and balance in relation to health and disease",
+      "C": "The study of food preservation and processing",
+      "D": "The science of exercise and body composition only"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q02",
+    "week": 4,
+    "num": 2,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "According to the historical milestones, wild grains were collected and eaten by humans from at least approximately:",
+    "options": {
+      "A": "10,500 years ago",
+      "B": "50,000 years ago",
+      "C": "105,000 years ago",
+      "D": "9500 BC"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w04_q03",
+    "week": 4,
+    "num": 3,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which development is associated with human settlement and agricultural practice around 9500 BC in the lecture?",
+    "options": {
+      "A": "The Columbian exchange",
+      "B": "Agriculture and animal domestication",
+      "C": "Industrial food processing",
+      "D": "Modern supermarkets"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q04",
+    "week": 4,
+    "num": 4,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which combination correctly matches the domestication information shown in the lecture?",
+    "options": {
+      "A": "Rice–Andes; potato–China",
+      "B": "Rice–China; potato–Andes of South America",
+      "C": "Rice–Levant; potato–Europe",
+      "D": "Rice–Americas; potato–Fertile Crescent"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q05",
+    "week": 4,
+    "num": 5,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Following Columbus’s voyages in 1492, which group represents New World crops introduced to Europe?",
+    "options": {
+      "A": "Wheat, barley, rice, turnips",
+      "B": "Maize, potatoes, sweet potatoes, manioc",
+      "C": "Horses, cattle, sheep, goats",
+      "D": "Emmer wheat, barley, peas, flax"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q06",
+    "week": 4,
+    "num": 6,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "The maize-evolution infographic identifies the wild ancestor of modern maize as:",
+    "options": {
+      "A": "Emmer",
+      "B": "Teosinte",
+      "C": "Manioc",
+      "D": "Amaranth"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q07",
+    "week": 4,
+    "num": 7,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "The 'nutrition transition' described in the lecture primarily refers to a shift:",
+    "options": {
+      "A": "From fats and sugars toward only fiber",
+      "B": "From complex-carbohydrate- and fiber-rich diets toward more varied diets with more fats, saturated fats, and sugar",
+      "C": "From plant foods toward complete fasting",
+      "D": "From supermarkets toward hunter-gatherer diets"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q08",
+    "week": 4,
+    "num": 8,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Based on chemical nature, which pair is classified as inorganic nutrients?",
+    "options": {
+      "A": "Protein and vitamins",
+      "B": "Carbohydrates and lipids",
+      "C": "Minerals and water",
+      "D": "Dietary fiber and antioxidants"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w04_q09",
+    "week": 4,
+    "num": 9,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which set contains only organic nutrients as presented in the lecture?",
+    "options": {
+      "A": "Water, minerals, vitamins",
+      "B": "Carbohydrates, proteins, lipids, vitamins",
+      "C": "Minerals, water, dietary fiber",
+      "D": "Water, antioxidants, minerals"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q10",
+    "week": 4,
+    "num": 10,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "The functional classification diagram divides nutrients into which three broad roles?",
+    "options": {
+      "A": "Digestion, absorption, excretion",
+      "B": "Energy giving, body building, physical regulation",
+      "C": "Growth, reproduction, locomotion",
+      "D": "Organic, inorganic, essential"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q11",
+    "week": 4,
+    "num": 11,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which statement best distinguishes essential from nonessential nutrients according to the lecture infographic?",
+    "options": {
+      "A": "Essential nutrients are needed only during childhood",
+      "B": "Essential nutrients cannot be synthesized adequately by the body and therefore must be included in the diet",
+      "C": "Nonessential nutrients have no effect on health",
+      "D": "Nonessential nutrients are always minerals"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q12",
+    "week": 4,
+    "num": 12,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Macronutrients and micronutrients are distinguished primarily by:",
+    "options": {
+      "A": "Their food source",
+      "B": "The amounts required by the body",
+      "C": "Whether they contain carbon",
+      "D": "Whether they supply ATP directly"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q13",
+    "week": 4,
+    "num": 13,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "According to the macronutrient infographic for a 2,000-kcal diet, carbohydrates are recommended at approximately:",
+    "options": {
+      "A": "10–20% of energy; 50–100 g/day",
+      "B": "20–30% of energy; 44–67 g/day",
+      "C": "50–60% of energy; 250–300 g/day",
+      "D": "70–80% of energy; 350–400 g/day"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w04_q14",
+    "week": 4,
+    "num": 14,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which macronutrient provides approximately 9 kcal per gram in the lecture infographic?",
+    "options": {
+      "A": "Carbohydrate",
+      "B": "Protein",
+      "C": "Fat",
+      "D": "Water"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w04_q15",
+    "week": 4,
+    "num": 15,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Why are carbohydrates described as an important source of quick energy?",
+    "options": {
+      "A": "They are stored only in bones",
+      "B": "They are easily broken down into glucose used by muscles and the brain",
+      "C": "They contain more energy per gram than fat",
+      "D": "They are converted directly into vitamins"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q16",
+    "week": 4,
+    "num": 16,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "According to the carbohydrate intake chart, which life stage has the highest displayed recommended carbohydrate intake?",
+    "options": {
+      "A": "0–6 months",
+      "B": "1–3 years",
+      "C": "19+ years",
+      "D": "Pregnancy"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w04_q17",
+    "week": 4,
+    "num": 17,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "In the complex-versus-simple carbohydrate infographic, which is presented as a characteristic of complex 'good' carbohydrates?",
+    "options": {
+      "A": "High in refined sugars",
+      "B": "Low in nutrients",
+      "C": "High in naturally occurring fiber",
+      "D": "High in saturated fat"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w04_q18",
+    "week": 4,
+    "num": 18,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "The free-sugars infographic gives a daily free-sugar limit of approximately:",
+    "options": {
+      "A": "2% of energy or 10 g",
+      "B": "5% of energy or about 30 g",
+      "C": "15% of energy or 60 g",
+      "D": "25% of energy or 100 g"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q19",
+    "week": 4,
+    "num": 19,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which statement about proteins is consistent with the lecture?",
+    "options": {
+      "A": "Proteins are composed of amino acids and contribute to hormones, enzymes, antibodies, and body structures",
+      "B": "Proteins are the body’s only direct source of energy",
+      "C": "Protein quality is determined only by its fat content",
+      "D": "Proteins do not occur in plant foods"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w04_q20",
+    "week": 4,
+    "num": 20,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which plant foods are specifically identified as large protein sources in the lecture?",
+    "options": {
+      "A": "Rice, potato, and maize",
+      "B": "Soy, quinoa, and amaranth",
+      "C": "Apple, banana, and orange",
+      "D": "Olive, avocado, and coconut"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q21",
+    "week": 4,
+    "num": 21,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which pairing correctly reflects the saturated-versus-unsaturated fat comparison shown in the lecture?",
+    "options": {
+      "A": "Saturated fat–usually solid at room temperature; unsaturated fat–usually liquid at room temperature",
+      "B": "Saturated fat–contains double bonds; unsaturated fat–contains no double bonds",
+      "C": "Saturated fat–mainly plant oils; unsaturated fat–mainly animal fats",
+      "D": "Saturated fat–always lowers LDL; unsaturated fat–always raises LDL"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w04_q22",
+    "week": 4,
+    "num": 22,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which group contains the fat-soluble vitamins specifically mentioned in the lecture?",
+    "options": {
+      "A": "B1, B6, B12, C",
+      "B": "A, D, E, K",
+      "C": "A, B, C, D",
+      "D": "C, D, E, B12"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q23",
+    "week": 4,
+    "num": 23,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which of the following is NOT listed as a role of water in the lecture?",
+    "options": {
+      "A": "Serving as a medium for chemical reactions",
+      "B": "Helping maintain body temperature",
+      "C": "Replacing fluid lost in urine and sweat",
+      "D": "Providing 9 kcal of energy per gram"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w04_q24",
+    "week": 4,
+    "num": 24,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Dietary fiber is described in the lecture as:",
+    "options": {
+      "A": "Simple sugars completely absorbed in the stomach",
+      "B": "Complex carbohydrates not digested by human enzymes, including cellulose, hemicellulose, pectin, lignin, gums, and mucilage",
+      "C": "A group of amino acids digested only in the liver",
+      "D": "Minerals that regulate intestinal bacteria"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w04_q25",
+    "week": 4,
+    "num": 25,
+    "weekTitleEn": "An Introduction to Nutrition",
+    "weekTitleZh": "營養學導論",
+    "question": "Which statement best explains the antioxidant mechanism shown in the lecture?",
+    "options": {
+      "A": "Antioxidants generate additional free radicals to stimulate cells",
+      "B": "Antioxidants neutralize free radicals, including by providing a missing electron, thereby interrupting chain reactions that can damage cells",
+      "C": "Antioxidants remove all oxygen from tissues",
+      "D": "Antioxidants act only as structural components of bone"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w05_q01",
+    "week": 5,
+    "num": 1,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "According to the lecture, when is the recommended time to review nutritional status before conception?",
+    "options": {
+      "A": "One week before conception",
+      "B": "Three months before conception",
+      "C": "At 20 weeks of pregnancy",
+      "D": "Only after pregnancy is confirmed"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w05_q02",
+    "week": 5,
+    "num": 2,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Why are weeks 1–6 of pregnancy especially important?",
+    "options": {
+      "A": "Fetal body systems begin forming and developing rapidly",
+      "B": "The fetus has completed all organ development",
+      "C": "Maternal weight gain is at its maximum",
+      "D": "Breastfeeding begins"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w05_q03",
+    "week": 5,
+    "num": 3,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Which item is included in the pre-pregnancy checklist?",
+    "options": {
+      "A": "Avoid all physical activity",
+      "B": "Ignore family medical history",
+      "C": "Review immunization status",
+      "D": "Begin restrictive dieting"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w05_q04",
+    "week": 5,
+    "num": 4,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "According to the maternal-weight discussion and accompanying research graphic, maternal underweight is associated with an increased risk of:",
+    "options": {
+      "A": "Post-term birth only",
+      "B": "Premature birth and low birth weight",
+      "C": "Excess fetal weight in every pregnancy",
+      "D": "Elimination of pregnancy complications"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w05_q05",
+    "week": 5,
+    "num": 5,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "The world map on pre-pregnancy weight classifies BMI below 18.5 as:",
+    "options": {
+      "A": "Obese",
+      "B": "Overweight",
+      "C": "Normal",
+      "D": "Underweight"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w05_q06",
+    "week": 5,
+    "num": 6,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "The world map of preterm birth rates uses its darkest shade to represent which category?",
+    "options": {
+      "A": "Less than 10%",
+      "B": "10–15%",
+      "C": "15% or more",
+      "D": "No available data"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w05_q07",
+    "week": 5,
+    "num": 7,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Which two pregnancy complications are highlighted for women who are overweight before pregnancy?",
+    "options": {
+      "A": "Gestational diabetes and high blood pressure",
+      "B": "Night blindness and scurvy",
+      "C": "Iron overload and hypoglycemia",
+      "D": "Neural tube defects and rickets"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w05_q08",
+    "week": 5,
+    "num": 8,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "In the pregnancy weight-distribution illustration, which structure is shown as contributing to maternal weight gain?",
+    "options": {
+      "A": "Placenta",
+      "B": "Thyroid gland alone",
+      "C": "Maternal hair",
+      "D": "Dental enamel"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w05_q09",
+    "week": 5,
+    "num": 9,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Which food choice best follows the pre-pregnancy diet guidance and food-safety illustrations?",
+    "options": {
+      "A": "Raw fish and unpasteurized dairy",
+      "B": "High-mercury fish and excessive caffeine",
+      "C": "Whole grains, vegetables, and appropriately cooked foods",
+      "D": "Undercooked eggs and alcohol"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w05_q10",
+    "week": 5,
+    "num": 10,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Which nutrient is particularly important for early fetal neural tube development?",
+    "options": {
+      "A": "Vitamin K",
+      "B": "Folate (vitamin B9)",
+      "C": "Sodium",
+      "D": "Vitamin E"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w05_q11",
+    "week": 5,
+    "num": 11,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "The lecture identifies DHA as an omega-3 fatty acid that supports fetal:",
+    "options": {
+      "A": "Brain and eye development",
+      "B": "Tooth eruption only",
+      "C": "Maternal blood pressure alone",
+      "D": "Hair pigmentation"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w05_q12",
+    "week": 5,
+    "num": 12,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "What is the main purpose of a prenatal vitamin according to the lecture?",
+    "options": {
+      "A": "To replace every meal",
+      "B": "To act as a backup when optimal nutrient intake is not achieved",
+      "C": "To eliminate the need for medical checkups",
+      "D": "To prevent all inherited disorders"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w05_q13",
+    "week": 5,
+    "num": 13,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Which substances does the lecture advise avoiding before pregnancy?",
+    "options": {
+      "A": "Water and milk",
+      "B": "Fruits and vegetables",
+      "C": "Smoking, alcohol, and drugs",
+      "D": "Calcium and iron"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w05_q14",
+    "week": 5,
+    "num": 14,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "The autosomal recessive inheritance diagram shows two carrier parents. What is the chance of an affected child in each pregnancy?",
+    "options": {
+      "A": "0%",
+      "B": "25%",
+      "C": "50%",
+      "D": "100%"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w05_q15",
+    "week": 5,
+    "num": 15,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Why is managing a chronic health condition before and during pregnancy important?",
+    "options": {
+      "A": "It guarantees a multiple pregnancy",
+      "B": "It reduces the risk of maternal complications and certain adverse fetal outcomes",
+      "C": "It replaces prenatal screening",
+      "D": "It eliminates the need for a balanced diet"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w05_q16",
+    "week": 5,
+    "num": 16,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Why should immunization status be reviewed before pregnancy?",
+    "options": {
+      "A": "All vaccines are forbidden throughout pregnancy",
+      "B": "Vaccination has no relevance to maternal health",
+      "C": "Some vaccines are not recommended during pregnancy",
+      "D": "Every vaccine must be repeated weekly"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w05_q17",
+    "week": 5,
+    "num": 17,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Which benefit of regular physical activity is described in the lecture?",
+    "options": {
+      "A": "It always prevents miscarriage",
+      "B": "It helps manage stress and supports reproductive health",
+      "C": "It eliminates all hormonal variation",
+      "D": "It removes the need to monitor weight"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w05_q18",
+    "week": 5,
+    "num": 18,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Which practice is consistent with the environmental-toxin prevention infographic?",
+    "options": {
+      "A": "Microwave food in plastic containers",
+      "B": "Choose high-mercury fish frequently",
+      "C": "Avoid heating food in plastic containers",
+      "D": "Increase exposure to pesticides"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w05_q19",
+    "week": 5,
+    "num": 19,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "What is recommended when planning travel during pregnancy?",
+    "options": {
+      "A": "Travel without considering health risks",
+      "B": "Discuss upcoming travel with a healthcare provider",
+      "C": "Avoid discussing infectious disease exposure",
+      "D": "Assume all destinations carry identical risks"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w05_q20",
+    "week": 5,
+    "num": 20,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "According to the lecture, the approximate rate of maternal weight gain in the last two trimesters is:",
+    "options": {
+      "A": "0.4 kg per week",
+      "B": "4 kg per week",
+      "C": "0.4 kg per day",
+      "D": "4 kg per month"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w05_q21",
+    "week": 5,
+    "num": 21,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "The calorie-needs infographic lists approximately how many additional kilocalories per day for the third trimester?",
+    "options": {
+      "A": "85 kcal",
+      "B": "185 kcal",
+      "C": "285 kcal",
+      "D": "475 kcal"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w05_q22",
+    "week": 5,
+    "num": 22,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "According to the macronutrient slide, the approximate daily protein requirement during pregnancy is:",
+    "options": {
+      "A": "30 g",
+      "B": "45 g",
+      "C": "70 g",
+      "D": "120 g"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w05_q23",
+    "week": 5,
+    "num": 23,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Why do iron requirements increase during pregnancy?",
+    "options": {
+      "A": "Maternal blood volume may increase by up to 50%, and the fetus and placenta need iron",
+      "B": "Iron is no longer used in oxygen transport",
+      "C": "Maternal blood volume decreases by half",
+      "D": "The placenta prevents all iron transfer"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w05_q24",
+    "week": 5,
+    "num": 24,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Which statement best matches the calcium and vitamin D diagrams?",
+    "options": {
+      "A": "Vitamin D prevents intestinal calcium absorption",
+      "B": "Calcium does not cross the placenta",
+      "C": "Vitamin D supports calcium utilization and fetal skeletal development",
+      "D": "Only maternal bones require calcium"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w05_q25",
+    "week": 5,
+    "num": 25,
+    "weekTitleEn": "Pre- & Post-Pregnancy Nutrition",
+    "weekTitleZh": "孕前與孕後營養照護",
+    "question": "Which vitamin is involved in rhodopsin formation for vision but can cause birth defects when consumed excessively?",
+    "options": {
+      "A": "Vitamin A",
+      "B": "Vitamin C",
+      "C": "Vitamin B12",
+      "D": "Vitamin K"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w06_q01",
+    "week": 6,
+    "num": 1,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "According to the lecture, a neonate is a child who is:",
+    "options": {
+      "A": "Under 28 days of age",
+      "B": "Under 6 months",
+      "C": "Between 1 and 2 years",
+      "D": "Between 2 and 5 years"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w06_q02",
+    "week": 6,
+    "num": 2,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "Why are the first 28 days described as a critical period?",
+    "options": {
+      "A": "The infant begins school",
+      "B": "The risk of death is highest",
+      "C": "Growth completely stops",
+      "D": "Solid foods become essential"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w06_q03",
+    "week": 6,
+    "num": 3,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "Which factor is listed as associated with neonatal mortality?",
+    "options": {
+      "A": "Eye color",
+      "B": "Access to health care",
+      "C": "Birth month",
+      "D": "Hair texture"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w06_q04",
+    "week": 6,
+    "num": 4,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "How much birth weight may full-term neonates lose during their first week?",
+    "options": {
+      "A": "1–2%",
+      "B": "5–10%",
+      "C": "15–20%",
+      "D": "25–30%"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w06_q05",
+    "week": 6,
+    "num": 5,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "By approximately which day do most term babies regain birth weight?",
+    "options": {
+      "A": "Day 3",
+      "B": "Day 5",
+      "C": "Day 10",
+      "D": "Day 28"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w06_q06",
+    "week": 6,
+    "num": 6,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "According to the newborn growth slide, typical weight gain after the second week is:",
+    "options": {
+      "A": "5–10 g/day",
+      "B": "20–30 g/day",
+      "C": "50–60 g/day",
+      "D": "100 g/day"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w06_q07",
+    "week": 6,
+    "num": 7,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "A normal full-term infant is described as tripling birth weight by approximately:",
+    "options": {
+      "A": "3 months",
+      "B": "5 months",
+      "C": "9 months",
+      "D": "1 year"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w06_q08",
+    "week": 6,
+    "num": 8,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "What daily energy intake is recommended for newborns in the lecture?",
+    "options": {
+      "A": "20–40 kcal/kg/day",
+      "B": "50–70 kcal/kg/day",
+      "C": "100–135 kcal/kg/day",
+      "D": "180–220 kcal/kg/day"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w06_q09",
+    "week": 6,
+    "num": 9,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "What daily fluid requirement is listed for newborns?",
+    "options": {
+      "A": "20–40 mL/kg",
+      "B": "60–90 mL/kg",
+      "C": "100–120 mL/kg",
+      "D": "150–250 mL/kg"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w06_q10",
+    "week": 6,
+    "num": 10,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "The breast-milk composition diagram on page 9 identifies which component as approximately 86–88%?",
+    "options": {
+      "A": "Water",
+      "B": "Protein",
+      "C": "Fat",
+      "D": "Minerals"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w06_q11",
+    "week": 6,
+    "num": 11,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "Which breast-milk components help provide passive immune protection?",
+    "options": {
+      "A": "Antibodies and immune-boosting factors",
+      "B": "Only dietary fiber",
+      "C": "Only sodium",
+      "D": "Artificial preservatives"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w06_q12",
+    "week": 6,
+    "num": 12,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "Breast milk is described as easier to digest, potentially reducing:",
+    "options": {
+      "A": "Tooth eruption",
+      "B": "Colic and constipation",
+      "C": "Bone mineralization",
+      "D": "Visual development"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w06_q13",
+    "week": 6,
+    "num": 13,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "Which fatty acid highlighted in the brain-development illustration supports cognitive development?",
+    "options": {
+      "A": "DHA",
+      "B": "Trans fat",
+      "C": "Cholesterol only",
+      "D": "Linoleic acid is absent"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w06_q14",
+    "week": 6,
+    "num": 14,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "The lecture associates breastfeeding with a reduced risk of which condition?",
+    "options": {
+      "A": "SIDS",
+      "B": "Congenital blindness in every infant",
+      "C": "All childhood infections without exception",
+      "D": "All food allergies with certainty"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w06_q15",
+    "week": 6,
+    "num": 15,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "Which practice is depicted in the SIDS-prevention infographic?",
+    "options": {
+      "A": "Putting the baby to sleep on the back",
+      "B": "Placing loose pillows around the infant",
+      "C": "Allowing tobacco smoke near the infant",
+      "D": "Overheating the sleeping infant"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w06_q16",
+    "week": 6,
+    "num": 16,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "What promotes mother–baby bonding during breastfeeding, according to the slide?",
+    "options": {
+      "A": "Avoiding physical contact",
+      "B": "Close contact and eye-to-eye contact",
+      "C": "Feeding only at night",
+      "D": "Separating mother and baby"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w06_q17",
+    "week": 6,
+    "num": 17,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "How can breastfeeding support postpartum recovery?",
+    "options": {
+      "A": "By delaying uterine contraction",
+      "B": "By helping the uterus contract and reducing bleeding",
+      "C": "By preventing all postpartum discomfort",
+      "D": "By eliminating the need for rest"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w06_q18",
+    "week": 6,
+    "num": 18,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "Which maternal conditions are associated with lower risk in the lecture on breastfeeding?",
+    "options": {
+      "A": "Breast cancer, ovarian cancer, and type 2 diabetes",
+      "B": "Appendicitis, measles, and malaria",
+      "C": "Astigmatism, fractures, and eczema",
+      "D": "Only seasonal influenza"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w06_q19",
+    "week": 6,
+    "num": 19,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "Which is identified as an advantage of formula feeding in the comparison chart?",
+    "options": {
+      "A": "It contains maternal antibodies",
+      "B": "Other caregivers can feed the baby",
+      "C": "It requires no preparation",
+      "D": "There is no risk of incorrect mixing"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w06_q20",
+    "week": 6,
+    "num": 20,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "According to the infant-development slide, brain weight increases approximately from:",
+    "options": {
+      "A": "100 to 200 g",
+      "B": "200 to 300 g",
+      "C": "400 to 800 g",
+      "D": "800 to 1,600 g"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w06_q21",
+    "week": 6,
+    "num": 21,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "In the illustrated infant feeding schedule, which item appears among the later introduced foods?",
+    "options": {
+      "A": "Fish without bones",
+      "B": "Coffee",
+      "C": "Whole nuts",
+      "D": "Energy drinks"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w06_q22",
+    "week": 6,
+    "num": 22,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "Why does the toddler nutrition slide emphasize vitamins and minerals?",
+    "options": {
+      "A": "For bone health, brain development, and immunity",
+      "B": "To replace all dietary proteins",
+      "C": "To eliminate the need for vegetables",
+      "D": "Only to improve food color"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w06_q23",
+    "week": 6,
+    "num": 23,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "Which feeding approach is recommended for toddlers?",
+    "options": {
+      "A": "Three very large meals",
+      "B": "Small, frequent meals and varied colorful foods",
+      "C": "Only dairy products",
+      "D": "Avoid introducing new foods"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w06_q24",
+    "week": 6,
+    "num": 24,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "According to the food-group table, how much dairy is listed for 4- and 5-year-olds daily?",
+    "options": {
+      "A": "½ cup",
+      "B": "1 cup",
+      "C": "2 cups",
+      "D": "2½ cups"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w06_q25",
+    "week": 6,
+    "num": 25,
+    "weekTitleEn": "Neonatal to School-Age Children",
+    "weekTitleZh": "新生兒至學齡兒童營養",
+    "question": "The first 1,000 days infographic spans which period?",
+    "options": {
+      "A": "Birth to the fifth birthday",
+      "B": "Pregnancy through the child’s second birthday",
+      "C": "Age 2 through age 5",
+      "D": "Only the first 28 days"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w07_q01",
+    "week": 7,
+    "num": 1,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which statement best describes aging as defined in the lecture?",
+    "options": {
+      "A": "A progressive loss of physiological integrity leading to functional impairment",
+      "B": "A sudden loss of memory only",
+      "C": "An increase in muscle mass and metabolism",
+      "D": "A process involving only psychological changes"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w07_q02",
+    "week": 7,
+    "num": 2,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Geriatric nutrition refers to the study of:",
+    "options": {
+      "A": "Nutrition during pregnancy",
+      "B": "Nutrition of elderly people",
+      "C": "Sports nutrition in adolescents",
+      "D": "Nutrition of infants"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w07_q03",
+    "week": 7,
+    "num": 3,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which combination is identified as a common contributor to malnutrition in older adults?",
+    "options": {
+      "A": "Improved appetite and increased income",
+      "B": "Chewing or swallowing disorders, depression, and loneliness",
+      "C": "Greater muscle mass and better vision",
+      "D": "Increased mobility and food access"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w07_q04",
+    "week": 7,
+    "num": 4,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which is a physiological change associated with aging?",
+    "options": {
+      "A": "Improved hearing",
+      "B": "Increased neuromuscular coordination",
+      "C": "Sarcopenia",
+      "D": "Increased taste sensitivity"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w07_q05",
+    "week": 7,
+    "num": 5,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which is a socio-psychological challenge listed in the lecture?",
+    "options": {
+      "A": "Increased renal filtration",
+      "B": "Loss of independence",
+      "C": "Higher basal metabolic rate",
+      "D": "Improved sense of smell"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w07_q06",
+    "week": 7,
+    "num": 6,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "According to the lecture, approximately what fraction of taste buds may decrease with aging?",
+    "options": {
+      "A": "10%",
+      "B": "25%",
+      "C": "50%",
+      "D": "90%"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w07_q07",
+    "week": 7,
+    "num": 7,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which medication-related effects may cause an older adult to skip meals?",
+    "options": {
+      "A": "Nausea, reduced appetite, and altered taste perception",
+      "B": "Increased hunger and better digestion",
+      "C": "Improved dental health",
+      "D": "Increased taste sensitivity"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w07_q08",
+    "week": 7,
+    "num": 8,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which dental conditions may discourage eating healthy foods in older adults?",
+    "options": {
+      "A": "Stronger teeth and healthy gums",
+      "B": "Missing teeth, receding gums, mouth sores, and jaw pain",
+      "C": "Improved chewing and no discomfort",
+      "D": "Increased saliva alone"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w07_q09",
+    "week": 7,
+    "num": 9,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "How can limited finances impair an older adult’s nutrition?",
+    "options": {
+      "A": "By guaranteeing higher-quality food",
+      "B": "By eliminating the need for groceries",
+      "C": "By encouraging cheaper, potentially less nutritious food choices",
+      "D": "By preventing all nutritional deficiencies"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w07_q10",
+    "week": 7,
+    "num": 10,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which situation illustrates transportation as a barrier to adequate nutrition?",
+    "options": {
+      "A": "Convenient home grocery delivery",
+      "B": "Difficulty traveling to a store and fear of slipping in bad weather",
+      "C": "Having groceries nearby",
+      "D": "Easy access to public transport"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w07_q11",
+    "week": 7,
+    "num": 11,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which everyday activity may become difficult because of arthritis and reduced strength?",
+    "options": {
+      "A": "Standing for long periods while cooking",
+      "B": "Recognizing all foods by smell",
+      "C": "Increasing bone density",
+      "D": "Improving vision"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w07_q12",
+    "week": 7,
+    "num": 12,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "How can memory loss or dementia interfere with nutrition?",
+    "options": {
+      "A": "It always increases appetite",
+      "B": "It prevents calcium absorption directly",
+      "C": "It may cause a person to forget meals or grocery shopping",
+      "D": "It automatically increases protein intake"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w07_q13",
+    "week": 7,
+    "num": 13,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "According to the lecture, which experience can contribute to depression and avoidance of eating?",
+    "options": {
+      "A": "More frequent family gatherings",
+      "B": "Loss of loved ones and loneliness",
+      "C": "Better mobility",
+      "D": "Improved independence"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w07_q14",
+    "week": 7,
+    "num": 14,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "The lecture states that basal metabolic rate in older adults may decrease by approximately:",
+    "options": {
+      "A": "1–2%",
+      "B": "5–10%",
+      "C": "15–20%",
+      "D": "40–50%"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w07_q15",
+    "week": 7,
+    "num": 15,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "In the energy table shown on page 19, what is the estimated daily energy value for a moderately active older woman?",
+    "options": {
+      "A": "1,706 kcal",
+      "B": "1,883 kcal",
+      "C": "2,007 kcal",
+      "D": "2,216 kcal"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w07_q16",
+    "week": 7,
+    "num": 16,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "According to the carbohydrate slide, roughly what proportion of energy should come from carbohydrates?",
+    "options": {
+      "A": "20%",
+      "B": "35%",
+      "C": "50%",
+      "D": "75%"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w07_q17",
+    "week": 7,
+    "num": 17,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which approach is presented as helping improve insulin sensitivity?",
+    "options": {
+      "A": "Avoiding physical activity",
+      "B": "Balanced energy intake, weight management, and regular activity",
+      "C": "Increasing saturated fat intake",
+      "D": "Skipping meals regularly"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w07_q18",
+    "week": 7,
+    "num": 18,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "What protein intake is described in the slide text as safe during old age?",
+    "options": {
+      "A": "0.2 g/kg",
+      "B": "0.5 g/kg",
+      "C": "1.0 g/kg",
+      "D": "3.0 g/kg"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w07_q19",
+    "week": 7,
+    "num": 19,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which outcome is associated with inadequate protein intake in older adults?",
+    "options": {
+      "A": "Edema, anemia, and reduced resistance to infections",
+      "B": "Stronger immunity and increased muscle mass",
+      "C": "Improved bone density",
+      "D": "Higher taste sensitivity"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w07_q20",
+    "week": 7,
+    "num": 20,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which dietary fat recommendation is emphasized?",
+    "options": {
+      "A": "Increase saturated fats",
+      "B": "Avoid all dietary fats",
+      "C": "Choose mono- or polyunsaturated fats instead of saturated fats",
+      "D": "Use only trans fats"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w07_q21",
+    "week": 7,
+    "num": 21,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which group of foods is pictured as sources of essential fatty acids on page 23?",
+    "options": {
+      "A": "Flax seeds, soybeans, rapeseed oil, and walnuts",
+      "B": "Sugar, candy, soft drinks, and salt",
+      "C": "White bread, jam, soda, and biscuits",
+      "D": "Butter, cream, candy, and syrup"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w07_q22",
+    "week": 7,
+    "num": 22,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Why is dietary fiber emphasized for older adults?",
+    "options": {
+      "A": "It slows intestinal transit further",
+      "B": "It supports movement through the digestive tract and may reduce constipation",
+      "C": "It eliminates the need to drink water",
+      "D": "It replaces all protein requirements"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w07_q23",
+    "week": 7,
+    "num": 23,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "What daily calcium intake for people over age 50 is stated in the lecture?",
+    "options": {
+      "A": "400 mg",
+      "B": "800 mg",
+      "C": "1,200 mg",
+      "D": "2,500 mg"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w07_q24",
+    "week": 7,
+    "num": 24,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which pairing correctly reflects the roles discussed for potassium, magnesium, and vitamin D?",
+    "options": {
+      "A": "Potassium—cell function; magnesium—heart and bone health; vitamin D—calcium absorption",
+      "B": "Potassium—blocks all kidney stones; magnesium—replaces water; vitamin D—prevents appetite",
+      "C": "Potassium—causes dehydration; magnesium—weakens bones; vitamin D—reduces calcium absorption",
+      "D": "Potassium—replaces protein; magnesium—prevents chewing problems; vitamin D—improves transportation"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w07_q25",
+    "week": 7,
+    "num": 25,
+    "weekTitleEn": "Nutrition & Health Care of Elderly",
+    "weekTitleZh": "高齡者營養與健康照護",
+    "question": "Which statement matches the lecture’s hydration advice and the food-pyramid image on page 33?",
+    "options": {
+      "A": "Older adults never need extra water; eat high-fat sweets every day",
+      "B": "Drink sufficient water, with individual medical advice when needed; prioritize vegetables and fruit over foods high in fat, sugar, and salt",
+      "C": "Dark, cloudy urine always means good hydration; avoid vegetables",
+      "D": "High-fiber diets require less fluid; consume sweets at every meal"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w09_q01",
+    "week": 9,
+    "num": 1,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which collection of body sites is explicitly illustrated as having distinct human microbiomes in the lecture?",
+    "options": {
+      "A": "Oral cavity, gut, skin, placenta, and vagina",
+      "B": "Only the stomach and colon",
+      "C": "Only the brain, heart, and kidneys",
+      "D": "Bones, muscles, and tendons"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q02",
+    "week": 9,
+    "num": 2,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "According to the life-stage microbiome illustration, which two early-life feeding patterns are compared?",
+    "options": {
+      "A": "High-protein and low-protein feeding",
+      "B": "Breastfeeding and formula feeding",
+      "C": "Vegetarian and omnivorous feeding",
+      "D": "Fasting and unrestricted feeding"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w09_q03",
+    "week": 9,
+    "num": 3,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "According to the numerical overview in the lecture, approximately how many bacterial species are described as being present in the human gut?",
+    "options": {
+      "A": "10–20",
+      "B": "50–100",
+      "C": "300–1,000",
+      "D": "10,000–20,000"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w09_q04",
+    "week": 9,
+    "num": 4,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which set contains the four dominant bacterial phyla labelled in the gut microbiome composition diagram?",
+    "options": {
+      "A": "Bacteroidetes, Firmicutes, Actinobacteria, Proteobacteria",
+      "B": "Staphylococcus, Salmonella, Candida, Shigella",
+      "C": "Bacteroides, Prevotella, Ruminococcus, E. coli",
+      "D": "Fungi, viruses, archaea, protozoa"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q05",
+    "week": 9,
+    "num": 5,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "In the enterotype diagram, which genus corresponds to Type 2?",
+    "options": {
+      "A": "Bacteroides",
+      "B": "Prevotella",
+      "C": "Ruminococcus",
+      "D": "Lactobacillus"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w09_q06",
+    "week": 9,
+    "num": 6,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Where does the lecture show the highest microbial abundance along the gastrointestinal tract?",
+    "options": {
+      "A": "Esophagus",
+      "B": "Stomach",
+      "C": "Jejunum",
+      "D": "Colon"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w09_q07",
+    "week": 9,
+    "num": 7,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which organism is shown on the beneficial-bacteria side of the lecture infographic?",
+    "options": {
+      "A": "Salmonella",
+      "B": "Clostridium perfringens",
+      "C": "Lactobacillus",
+      "D": "Staphylococcus"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w09_q08",
+    "week": 9,
+    "num": 8,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which combination reflects major factors shown to influence gut microbiome composition?",
+    "options": {
+      "A": "Age, geography, diet, and lifestyle",
+      "B": "Eye colour, blood group, and height only",
+      "C": "Handedness, hair colour, and voice",
+      "D": "Only genetic sex"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q09",
+    "week": 9,
+    "num": 9,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Based on the infant microbiome acquisition illustration, which factor can influence early colonisation?",
+    "options": {
+      "A": "Mode of delivery",
+      "B": "Shoe size",
+      "C": "Eye colour",
+      "D": "Dominant hand"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q10",
+    "week": 9,
+    "num": 10,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "The lecture contrasts the sterile-womb and in-utero-colonisation hypotheses. What is their key difference?",
+    "options": {
+      "A": "Whether infants digest lactose",
+      "B": "Whether microbial exposure starts before birth or principally at/after birth",
+      "C": "Whether the colon contains bacteria in adulthood",
+      "D": "Whether adults can develop dysbiosis"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w09_q11",
+    "week": 9,
+    "num": 11,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "According to the microbiome development figure, at which life stage is gut microbial diversity depicted as comparatively stable?",
+    "options": {
+      "A": "Prenatal life",
+      "B": "Early infancy only",
+      "C": "Adulthood",
+      "D": "Immediately at birth"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w09_q12",
+    "week": 9,
+    "num": 12,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which of the following foods is specifically illustrated as a dietary factor affecting gut microbiome composition?",
+    "options": {
+      "A": "Seaweed",
+      "B": "Plain water alone",
+      "C": "Table salt alone",
+      "D": "Coffee filters"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q13",
+    "week": 9,
+    "num": 13,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "In the dietary comparison figure, which diet is associated with the pathway towards recovery from gut microbiota dysbiosis?",
+    "options": {
+      "A": "Western diet",
+      "B": "Mediterranean diet",
+      "C": "A diet composed only of sugar",
+      "D": "An exclusively high-fat fast-food diet"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w09_q14",
+    "week": 9,
+    "num": 14,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which function is depicted in the gut microbiome functions infographic?",
+    "options": {
+      "A": "Synthesis of vitamins and amino acids",
+      "B": "Replacement of lung ventilation",
+      "C": "Direct pumping of blood by microbes",
+      "D": "Production of red blood cells by bacteria"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q15",
+    "week": 9,
+    "num": 15,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which action is recommended in the illustrated guidance for improving microbiome diversity?",
+    "options": {
+      "A": "Avoid all vegetables",
+      "B": "Increase fibre-rich plant foods and diversify the diet",
+      "C": "Use antibiotics routinely without indication",
+      "D": "Eliminate sleep to increase metabolic activity"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w09_q16",
+    "week": 9,
+    "num": 16,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "In the “biotics family” graphic, which term refers to a combination of a probiotic and a prebiotic?",
+    "options": {
+      "A": "Antibiotic",
+      "B": "Postbiotic",
+      "C": "Synbiotic",
+      "D": "Prebiotic"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w09_q17",
+    "week": 9,
+    "num": 17,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "According to the historical slides, Stamen Grigorov studied the microflora of which fermented food?",
+    "options": {
+      "A": "Sauerkraut",
+      "B": "Bulgarian yogurt",
+      "C": "Tempeh",
+      "D": "Kimchi"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w09_q18",
+    "week": 9,
+    "num": 18,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which researcher is associated in the lecture with the hypothesis that regular yogurt consumption contributed to longevity among Bulgarian peasants?",
+    "options": {
+      "A": "Ilya Mechnikov",
+      "B": "Robert Koch",
+      "C": "Alexander Fleming",
+      "D": "Louis Pasteur"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q19",
+    "week": 9,
+    "num": 19,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which statement correctly matches the historical account of Yakult?",
+    "options": {
+      "A": "It was developed by Minoru Shirota in Japan in the early 1930s",
+      "B": "It was invented in the Roman Empire in 76 BC",
+      "C": "It was introduced by Stamen Grigorov in 1905",
+      "D": "It was created by Lilly and Stillwell in 1965"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q20",
+    "week": 9,
+    "num": 20,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which of the following is listed among probiotic microorganisms used in the lecture?",
+    "options": {
+      "A": "Saccharomyces boulardii",
+      "B": "Plasmodium falciparum",
+      "C": "Vibrio cholerae",
+      "D": "Mycobacterium tuberculosis"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q21",
+    "week": 9,
+    "num": 21,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which trait is described as desirable for a probiotic strain?",
+    "options": {
+      "A": "Pathogenicity and instability",
+      "B": "Ability to survive gastrointestinal conditions and provide an evidenced health benefit",
+      "C": "Inability to remain viable during storage",
+      "D": "Induction of severe allergic reactions"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w09_q22",
+    "week": 9,
+    "num": 22,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which potential probiotic benefit is illustrated in the lecture?",
+    "options": {
+      "A": "Aid in lactose digestion",
+      "B": "Permanent cure of all forms of cancer",
+      "C": "Complete replacement of prescription drugs",
+      "D": "Elimination of every gastrointestinal disease"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q23",
+    "week": 9,
+    "num": 23,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "According to the adverse-effects slide, which group requires particular caution when considering probiotics?",
+    "options": {
+      "A": "People taking immunosuppressive drugs",
+      "B": "All healthy individuals who eat vegetables",
+      "C": "People who exercise regularly",
+      "D": "Everyone who consumes whole grains"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q24",
+    "week": 9,
+    "num": 24,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which of the following is identified in the lecture as a typical prebiotic?",
+    "options": {
+      "A": "Inulin",
+      "B": "Penicillin",
+      "C": "Insulin",
+      "D": "Acetaminophen"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w09_q25",
+    "week": 9,
+    "num": 25,
+    "weekTitleEn": "Gut Health",
+    "weekTitleZh": "腸道健康與微生物菌相",
+    "question": "Which statement best reflects the postbiotic definition shown in the lecture?",
+    "options": {
+      "A": "A preparation of inanimate microorganisms and/or their components that confers a health benefit on the host",
+      "B": "A supplement containing only living pathogenic bacteria",
+      "C": "Any food without microbial components",
+      "D": "An antibiotic that kills every gut microbe"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w10_q01",
+    "week": 10,
+    "num": 1,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "Which statement best defines an allergy?",
+    "options": {
+      "A": "An infection caused by foodborne microorganisms",
+      "B": "Symptoms developing after exposure to an allergen to which a person is sensitised",
+      "C": "A nutritional deficiency caused by restricted eating",
+      "D": "An inability to digest all dietary proteins"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w10_q02",
+    "week": 10,
+    "num": 2,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "An allergen is best described as:",
+    "options": {
+      "A": "An antigen that can trigger an abnormally vigorous immune response",
+      "B": "A substance that always causes infection",
+      "C": "A nutrient that improves immune tolerance",
+      "D": "A hormone released by the pancreas"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w10_q03",
+    "week": 10,
+    "num": 3,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "According to the allergen-route illustration, which example is classified under inhalation?",
+    "options": {
+      "A": "Latex gloves",
+      "B": "Milk",
+      "C": "Pollen",
+      "D": "Insect sting"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w10_q04",
+    "week": 10,
+    "num": 4,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "In the mast-cell diagram, binding of food allergens to cell-bound IgE primarily triggers:",
+    "options": {
+      "A": "Insulin release",
+      "B": "Histamine and other mediator release",
+      "C": "Red blood cell production",
+      "D": "Antibody destruction"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w10_q05",
+    "week": 10,
+    "num": 5,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "Which of the following appears in the lecture’s list of common allergic diseases?",
+    "options": {
+      "A": "Atopic dermatitis (eczema)",
+      "B": "Type 1 diabetes",
+      "C": "Iron-deficiency anaemia",
+      "D": "Osteoporosis"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w10_q06",
+    "week": 10,
+    "num": 6,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "What distinguishes a food allergy from a simple food preference?",
+    "options": {
+      "A": "It always develops during infancy",
+      "B": "It is an abnormal immune-system response to a food",
+      "C": "It affects only the gastrointestinal tract",
+      "D": "It never causes serious illness"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w10_q07",
+    "week": 10,
+    "num": 7,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "According to the lecture’s historical estimates, approximately what proportion of children had food allergies?",
+    "options": {
+      "A": "2%",
+      "B": "4%",
+      "C": "8%",
+      "D": "20%"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w10_q08",
+    "week": 10,
+    "num": 8,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "Which set correctly lists the eight major food allergens illustrated in the lecture?",
+    "options": {
+      "A": "Milk, egg, fish, shellfish, tree nuts, peanuts, wheat, soy",
+      "B": "Milk, egg, citrus, rice, potato, fish, sesame, corn",
+      "C": "Peanuts, mango, kiwi, crab, honey, mustard, corn, milk",
+      "D": "Wheat, beef, chicken, milk, tomato, shrimp, soy, apple"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w10_q09",
+    "week": 10,
+    "num": 9,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "In the Taiwan sensitisation table (Wu et al., 2012), which food had the highest number of sensitised cases?",
+    "options": {
+      "A": "Egg",
+      "B": "Milk",
+      "C": "Shrimp",
+      "D": "Peanut"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w10_q10",
+    "week": 10,
+    "num": 10,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "The Taiwan pie chart attributes the largest share of moderate-to-severe food-allergy symptoms to:",
+    "options": {
+      "A": "Shrimp (42%)",
+      "B": "Crab (26%)",
+      "C": "Egg (12%)",
+      "D": "Peanut (9%)"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w10_q11",
+    "week": 10,
+    "num": 11,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "According to the Taiwan age-group table, which manifestation was most common in children younger than 3 years?",
+    "options": {
+      "A": "Rhino-respiratory",
+      "B": "Dermatologic",
+      "C": "Oro-gastrointestinal",
+      "D": "Cardiovascular"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w10_q12",
+    "week": 10,
+    "num": 12,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "According to the same Taiwan table, which manifestation was most common in the 4–18-year age group?",
+    "options": {
+      "A": "Dermatologic",
+      "B": "Oro-gastrointestinal",
+      "C": "Rhino-respiratory",
+      "D": "Neurological"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w10_q13",
+    "week": 10,
+    "num": 13,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "The Taiwan clinical-severity figure reports that approximately what percentage of cases involved mild symptoms and local reactions?",
+    "options": {
+      "A": "0.14%",
+      "B": "4.75%",
+      "C": "42.0%",
+      "D": "95.11%"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w10_q14",
+    "week": 10,
+    "num": 14,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "Which combination represents symptoms shown in the lecture as moderate to severe?",
+    "options": {
+      "A": "Wheezing, stridor and dyspnoea",
+      "B": "Itching, sneezing and mild redness",
+      "C": "Abdominal pain and a localised rash only",
+      "D": "Watery eyes and a runny nose only"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w10_q15",
+    "week": 10,
+    "num": 15,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "In the food-allergy sensitisation diagram, which immune pathway is illustrated?",
+    "options": {
+      "A": "Th2 cytokines promote B-cell production of allergen-specific IgE",
+      "B": "Platelets directly produce histamine",
+      "C": "Red blood cells activate IgE receptors",
+      "D": "Neutrophils convert food proteins into glucose"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w10_q16",
+    "week": 10,
+    "num": 16,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "Which receptor on mast cells is shown binding allergen-specific IgE?",
+    "options": {
+      "A": "Insulin receptor",
+      "B": "FcεRI",
+      "C": "ACE2",
+      "D": "Toll-like receptor 4"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w10_q17",
+    "week": 10,
+    "num": 17,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "Which of the following is a local symptom shown in the peanut-allergy mechanism illustration?",
+    "options": {
+      "A": "Low blood pressure",
+      "B": "Arrhythmia",
+      "C": "Vomiting",
+      "D": "Airway obstruction"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w10_q18",
+    "week": 10,
+    "num": 18,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "Which method involves recording foods eaten and associated symptoms over time?",
+    "options": {
+      "A": "Skin prick test",
+      "B": "Diet diary",
+      "C": "Blood transfusion",
+      "D": "Epinephrine challenge"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w10_q19",
+    "week": 10,
+    "num": 19,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "What is the main purpose of an elimination diet in food-allergy evaluation?",
+    "options": {
+      "A": "Increase intake of all suspected foods",
+      "B": "Temporarily remove suspected trigger foods and monitor symptoms",
+      "C": "Replace every meal with supplements",
+      "D": "Treat anaphylaxis immediately"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w10_q20",
+    "week": 10,
+    "num": 20,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "In the skin prick test illustration, what indicates a positive reaction?",
+    "options": {
+      "A": "A red, swollen wheal at the test site",
+      "B": "A fall in blood glucose",
+      "C": "An absence of any skin change",
+      "D": "A rapid increase in body temperature"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w10_q21",
+    "week": 10,
+    "num": 21,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "Which diagnostic procedure is illustrated as giving gradually increasing doses of a suspected food under clinical supervision?",
+    "options": {
+      "A": "Diet diary",
+      "B": "Skin prick test",
+      "C": "Oral food challenge",
+      "D": "Food-label review"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w10_q22",
+    "week": 10,
+    "num": 22,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "Which approach is emphasised in the lecture for preventing food-allergy symptoms?",
+    "options": {
+      "A": "Avoid the identified allergenic food and read food labels",
+      "B": "Take antibiotics before every meal",
+      "C": "Avoid all fruits and vegetables",
+      "D": "Rely exclusively on exercise"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w10_q23",
+    "week": 10,
+    "num": 23,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "What should a person at risk of a severe reaction be prepared to carry, according to the lecture?",
+    "options": {
+      "A": "An epinephrine auto-injector",
+      "B": "A routine insulin pen",
+      "C": "An oral antibiotic only",
+      "D": "A vitamin supplement"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w10_q24",
+    "week": 10,
+    "num": 24,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "In the epinephrine mechanism infographic, activation of β2-adrenergic receptors mainly produces:",
+    "options": {
+      "A": "Bronchoconstriction",
+      "B": "Bronchodilation",
+      "C": "Reduced cardiac output",
+      "D": "Increased mast-cell degranulation"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w10_q25",
+    "week": 10,
+    "num": 25,
+    "weekTitleEn": "Food Allergies",
+    "weekTitleZh": "食物過敏",
+    "question": "According to the emergency-treatment slide, why is continued medical observation important even after apparent recovery?",
+    "options": {
+      "A": "A second phase of the reaction may develop and become severe",
+      "B": "Food allergies invariably resolve within one hour",
+      "C": "Allergic reactions cannot affect breathing",
+      "D": "Epinephrine permanently eliminates the allergy"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q01",
+    "week": 11,
+    "num": 1,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which body system is primarily involved in a typical food intolerance, according to the lecture?",
+    "options": {
+      "A": "Immune system",
+      "B": "Digestive system",
+      "C": "Skeletal system",
+      "D": "Respiratory system"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w11_q02",
+    "week": 11,
+    "num": 2,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which feature most clearly distinguishes food allergy from typical food intolerance?",
+    "options": {
+      "A": "Food allergy is immune-mediated",
+      "B": "Food allergy is always caused by lactose",
+      "C": "Food intolerance always causes anaphylaxis",
+      "D": "Food intolerance involves only the skin"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q03",
+    "week": 11,
+    "num": 3,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "In the adverse-food-reaction classification diagram, lactose intolerance belongs to which category?",
+    "options": {
+      "A": "IgE-mediated",
+      "B": "T-cell-mediated",
+      "C": "Metabolic, non-immune-mediated",
+      "D": "Toxic, immune-mediated"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w11_q04",
+    "week": 11,
+    "num": 4,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which set of symptoms is shown in the lecture’s food-intolerance symptom diagram?",
+    "options": {
+      "A": "Bloating, wind, diarrhoea and stomach cramps",
+      "B": "Bone fractures, blurred vision and hearing loss",
+      "C": "Seizures, paralysis and jaundice",
+      "D": "Chest trauma, burns and bleeding"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q05",
+    "week": 11,
+    "num": 5,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which is identified in the lecture as a food additive associated with intolerance?",
+    "options": {
+      "A": "Vitamin C",
+      "B": "Monosodium glutamate (MSG)",
+      "C": "Calcium carbonate",
+      "D": "Dietary fibre"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w11_q06",
+    "week": 11,
+    "num": 6,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which food is illustrated as a histamine-rich food?",
+    "options": {
+      "A": "Aged cheese",
+      "B": "Plain rice",
+      "C": "Fresh water",
+      "D": "Table salt"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q07",
+    "week": 11,
+    "num": 7,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which symptom is shown in the sulphite-reaction infographic?",
+    "options": {
+      "A": "Heart palpitations",
+      "B": "Bone deformity",
+      "C": "Hair loss",
+      "D": "Loss of hearing"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q08",
+    "week": 11,
+    "num": 8,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which collection contains the six common intolerances illustrated around the human figure?",
+    "options": {
+      "A": "Lactose, fructose, gluten, salicylates, sorbitol and histamine",
+      "B": "Lactose, sodium, iron, zinc, vitamin D and iodine",
+      "C": "Eggs, fish, shellfish, peanuts, sesame and soy",
+      "D": "Calcium, potassium, magnesium, chloride, phosphate and fluoride"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q09",
+    "week": 11,
+    "num": 9,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which enzyme breaks lactose into glucose and galactose?",
+    "options": {
+      "A": "Amylase",
+      "B": "Lipase",
+      "C": "Lactase",
+      "D": "Pepsin"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w11_q10",
+    "week": 11,
+    "num": 10,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "What happens to lactose when insufficient lactase is produced?",
+    "options": {
+      "A": "It is immediately absorbed unchanged into blood",
+      "B": "It remains in the digestive tract and is fermented by bacteria",
+      "C": "It becomes gluten",
+      "D": "It is converted into dietary fibre by the liver"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w11_q11",
+    "week": 11,
+    "num": 11,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which symptom is shown as a consequence of bacterial fermentation of undigested lactose?",
+    "options": {
+      "A": "Intestinal gas and bloating",
+      "B": "Improved night vision",
+      "C": "Increased bone length",
+      "D": "Loss of skin pigmentation"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q12",
+    "week": 11,
+    "num": 12,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "In the bacterial-digestion diagram, which bacterial genera are identified as lactose-metabolizing?",
+    "options": {
+      "A": "Bifidobacteria and Lactobacillus",
+      "B": "Salmonella and Shigella",
+      "C": "Staphylococcus and Streptococcus",
+      "D": "Vibrio and Clostridium"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q13",
+    "week": 11,
+    "num": 13,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "According to the lactose-prevalence map, which range is the highest category shown?",
+    "options": {
+      "A": "0–15%",
+      "B": "15–30%",
+      "C": "30–60%",
+      "D": "80–100%"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w11_q14",
+    "week": 11,
+    "num": 14,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which item is classified as a high-lactose food in the lecture illustration?",
+    "options": {
+      "A": "Ice cream",
+      "B": "Almond milk",
+      "C": "Lactose-free milk",
+      "D": "Hard cheese"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q15",
+    "week": 11,
+    "num": 15,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which approach is recommended for some people with mild lactose intolerance?",
+    "options": {
+      "A": "Avoid all calcium-containing foods",
+      "B": "Consume smaller amounts of milk with meals and consider fermented dairy",
+      "C": "Replace every meal with fruit juice",
+      "D": "Avoid all sources of protein"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w11_q16",
+    "week": 11,
+    "num": 16,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Why may hard cheeses such as cheddar or Edam be suitable for some lactose-intolerant individuals?",
+    "options": {
+      "A": "They contain no calcium",
+      "B": "They typically contain very little or no lactose",
+      "C": "They contain extra gluten",
+      "D": "They are always dairy-free"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w11_q17",
+    "week": 11,
+    "num": 17,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which ingredient should a lactose-sensitive consumer check for on processed-food labels?",
+    "options": {
+      "A": "Whey powder",
+      "B": "Pure olive oil",
+      "C": "Fresh lettuce",
+      "D": "Plain salt"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q18",
+    "week": 11,
+    "num": 18,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Why should complete dairy avoidance be considered carefully?",
+    "options": {
+      "A": "Milk is the only source of carbohydrate",
+      "B": "Milk products provide protein, calcium and riboflavin",
+      "C": "Dairy products contain no nutrients",
+      "D": "Dairy avoidance invariably causes allergy"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w11_q19",
+    "week": 11,
+    "num": 19,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which is listed as an alternative calcium source when milk is avoided?",
+    "options": {
+      "A": "Fortified soya products",
+      "B": "Refined sugar",
+      "C": "Carbonated water",
+      "D": "Unfortified cooking oil"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q20",
+    "week": 11,
+    "num": 20,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "How does the lecture distinguish coeliac disease from non-coeliac gluten intolerance?",
+    "options": {
+      "A": "Coeliac disease is autoimmune and requires gluten avoidance",
+      "B": "Coeliac disease is caused by lactose deficiency",
+      "C": "Gluten intolerance always destroys intestinal villi",
+      "D": "Both are described as identical autoimmune conditions"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q21",
+    "week": 11,
+    "num": 21,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which grain pair, in addition to wheat, contains related proteins that can trigger coeliac disease?",
+    "options": {
+      "A": "Rice and maize",
+      "B": "Rye and barley",
+      "C": "Quinoa and buckwheat",
+      "D": "Millet and sorghum"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w11_q22",
+    "week": 11,
+    "num": 22,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which intestinal changes are labeled in the coeliac-disease pathophysiology diagram?",
+    "options": {
+      "A": "Villus flattening and crypt hyperplasia",
+      "B": "Expansion of lung alveoli",
+      "C": "Kidney stone formation",
+      "D": "Pancreatic calcification"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q23",
+    "week": 11,
+    "num": 23,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which pair of investigations is shown in the coeliac-disease diagnostic infographic?",
+    "options": {
+      "A": "Serology and upper gastrointestinal biopsy/histology",
+      "B": "Chest X-ray and ECG",
+      "C": "Urinalysis and eye examination",
+      "D": "Spirometry and skin-prick testing"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q24",
+    "week": 11,
+    "num": 24,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which food is listed as a common source of gluten in the source illustration?",
+    "options": {
+      "A": "Barley",
+      "B": "Fresh fruit",
+      "C": "Plain eggs",
+      "D": "Unprocessed fish"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w11_q25",
+    "week": 11,
+    "num": 25,
+    "weekTitleEn": "Food Intolerances",
+    "weekTitleZh": "食物不耐症",
+    "question": "Which statement best summarizes the lecture’s general management of food intolerance?",
+    "options": {
+      "A": "Avoid or reduce triggering foods and consider digestive aids where appropriate",
+      "B": "Treat all intolerances with antibiotics",
+      "C": "Continue eating large quantities of every trigger food",
+      "D": "Eliminate all foods containing protein"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w12_q01",
+    "week": 12,
+    "num": 1,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which pair of factors is explicitly identified as influencing aging?",
+    "options": {
+      "A": "Endogenous and exogenous factors",
+      "B": "Only genetic factors",
+      "C": "Only infectious factors",
+      "D": "Only dietary factors"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w12_q02",
+    "week": 12,
+    "num": 2,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which topic in the lecture addresses age-related changes in body systems?",
+    "options": {
+      "A": "Food preservation",
+      "B": "Physiological changes",
+      "C": "Food packaging",
+      "D": "Drug manufacturing"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w12_q03",
+    "week": 12,
+    "num": 3,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which historical figure is described as the oldest fully documented human?",
+    "options": {
+      "A": "Kane Tanaka",
+      "B": "Methuselah",
+      "C": "Jeanne Calment",
+      "D": "Li Ching-Yun"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w12_q04",
+    "week": 12,
+    "num": 4,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "What age did Jeanne Calment reach according to the lecture?",
+    "options": {
+      "A": "116 years, 54 days",
+      "B": "117 years, 10 months",
+      "C": "969 years",
+      "D": "122 years, 164 days"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w12_q05",
+    "week": 12,
+    "num": 5,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Who is described as the oldest verified man in the lecture?",
+    "options": {
+      "A": "Jiroemon Kimura",
+      "B": "Li Ching-Yun",
+      "C": "McCay",
+      "D": "Methuselah"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w12_q06",
+    "week": 12,
+    "num": 6,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "What approximate life expectancy at birth is reported for the 1800s?",
+    "options": {
+      "A": "20 years",
+      "B": "40 years",
+      "C": "60 years",
+      "D": "80 years"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w12_q07",
+    "week": 12,
+    "num": 7,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which developments are credited with much of the increase in life expectancy over 200 years?",
+    "options": {
+      "A": "Reduced physical activity",
+      "B": "More calorie consumption",
+      "C": "Healthcare, sanitation, and medical practices",
+      "D": "Less access to healthcare"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w12_q08",
+    "week": 12,
+    "num": 8,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "According to the lecture, women live approximately how many years longer than men worldwide on average?",
+    "options": {
+      "A": "1.4 years",
+      "B": "3.0 years",
+      "C": "10.4 years",
+      "D": "5.4 years"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w12_q09",
+    "week": 12,
+    "num": 9,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "What does the lecture describe as caloric restriction (CR)?",
+    "options": {
+      "A": "Reducing ad libitum calorie intake by 20–40% while maintaining adequate nutrients and vitamins",
+      "B": "Eliminating all dietary fats",
+      "C": "Fasting without water",
+      "D": "Increasing calories by 20–40%"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w12_q10",
+    "week": 12,
+    "num": 10,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Who conducted the early mouse studies of caloric restriction in the 1930s?",
+    "options": {
+      "A": "Kimura and colleagues",
+      "B": "McCay and colleagues",
+      "C": "Calment and colleagues",
+      "D": "Tanaka and colleagues"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w12_q11",
+    "week": 12,
+    "num": 11,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "What outcome was reported in the early caloric-restriction studies?",
+    "options": {
+      "A": "Only weight gain",
+      "B": "Reduced maximum lifespan",
+      "C": "Increased mean and maximal lifespan",
+      "D": "No change in lifespan"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w12_q12",
+    "week": 12,
+    "num": 12,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which set contains organisms the lecture says can live longer on a low-calorie diet?",
+    "options": {
+      "A": "Dogs, cats, cattle, horses",
+      "B": "Only humans",
+      "C": "Only fish",
+      "D": "Mice, rats, worms, flies, and yeast"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w12_q13",
+    "week": 12,
+    "num": 13,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which protein family is discussed in connection with aging and calorie-restriction mimicking?",
+    "options": {
+      "A": "Sirtuins",
+      "B": "Hemoglobins",
+      "C": "Collagens",
+      "D": "Immunoglobulins"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w12_q14",
+    "week": 12,
+    "num": 14,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "What is the primary structural role of telomeres?",
+    "options": {
+      "A": "Digest dietary proteins",
+      "B": "Protect chromosome ends and maintain chromosome structure",
+      "C": "Transport oxygen",
+      "D": "Produce insulin"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w12_q15",
+    "week": 12,
+    "num": 15,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "What can happen to chromosomes when protective telomere caps are absent?",
+    "options": {
+      "A": "They become mitochondria",
+      "B": "They stop containing DNA",
+      "C": "They can stick together and undergo structural changes",
+      "D": "They become immune cells"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w12_q16",
+    "week": 12,
+    "num": 16,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which enzyme is described as helping address the chromosome end-replication problem?",
+    "options": {
+      "A": "Amylase",
+      "B": "Pepsin",
+      "C": "Lipase",
+      "D": "Telomerase"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w12_q17",
+    "week": 12,
+    "num": 17,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "What approximate telomere length in newborn humans is given in the slides?",
+    "options": {
+      "A": "15–20 kb",
+      "B": "1–2 kb",
+      "C": "50–60 kb",
+      "D": "100–120 kb"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w12_q18",
+    "week": 12,
+    "num": 18,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Why is telomere length discussed as a surrogate marker of aging?",
+    "options": {
+      "A": "It always increases with age",
+      "B": "It generally shortens throughout life",
+      "C": "It is unrelated to cell division",
+      "D": "It measures blood glucose"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w12_q19",
+    "week": 12,
+    "num": 19,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which herb is also called Indian ginseng and is discussed for stress and skin rejuvenation?",
+    "options": {
+      "A": "Ginkgo biloba",
+      "B": "Fo-ti",
+      "C": "Ashwagandha",
+      "D": "Green tea"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w12_q20",
+    "week": 12,
+    "num": 20,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which concept is explicitly presented as an anti-aging target alongside telomeres?",
+    "options": {
+      "A": "Food fermentation",
+      "B": "Blood typing",
+      "C": "Photosynthesis",
+      "D": "Cellular senescence"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w12_q21",
+    "week": 12,
+    "num": 21,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which food/herb is described as a source of vitamin C and antioxidants with relevance to eye health?",
+    "options": {
+      "A": "Indian gooseberry (Amla)",
+      "B": "Ginseng",
+      "C": "Fo-ti",
+      "D": "Cordyceps"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w12_q22",
+    "week": 12,
+    "num": 22,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which herb is highlighted as a memory enhancer for age-related memory loss?",
+    "options": {
+      "A": "Giloy",
+      "B": "Brahmi (Bacopa)",
+      "C": "Ashwagandha",
+      "D": "Amla"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w12_q23",
+    "week": 12,
+    "num": 23,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which organism is also called caterpillar mushroom and is discussed for immune and energy-related effects?",
+    "options": {
+      "A": "Ginkgo biloba",
+      "B": "Green tea",
+      "C": "Cordyceps",
+      "D": "Fo-ti"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w12_q24",
+    "week": 12,
+    "num": 24,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which pairing correctly matches the lecture’s descriptions?",
+    "options": {
+      "A": "Ginkgo—vitamin C source; Ginseng—telomere enzyme",
+      "B": "Green tea—qi tonic; Amla—hair darkening",
+      "C": "Giloy—caterpillar mushroom; Bacopa—circulation",
+      "D": "Ginkgo—circulation and cognition; Ginseng—energy and vitality"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w12_q25",
+    "week": 12,
+    "num": 25,
+    "weekTitleEn": "Diet & Healthy Aging",
+    "weekTitleZh": "健康老化飲食與營養介入",
+    "question": "Which statement correctly matches the remaining anti-aging foods/herbs discussed?",
+    "options": {
+      "A": "Green tea—polyphenols and skin protection; Giloy—anti-inflammatory skin effects; Fo-ti—traditional association with premature greying",
+      "B": "Green tea—telomere enzyme; Giloy—caterpillar mushroom; Fo-ti—vitamin C",
+      "C": "Green tea—qi tonic; Giloy—oldest verified man; Fo-ti—caloric restriction",
+      "D": "Green tea—memory herb Bacopa; Giloy—fish oil; Fo-ti—vitamin D"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w14_q01",
+    "week": 14,
+    "num": 1,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which combination contains three metabolic syndrome criteria listed in the lecture?",
+    "options": {
+      "A": "Abdominal obesity, elevated triglycerides and elevated fasting glucose",
+      "B": "Low triglycerides, high HDL and normal waist circumference",
+      "C": "High HDL, low blood pressure and low fasting glucose",
+      "D": "Low fasting glucose, low triglycerides and low blood pressure"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w14_q02",
+    "week": 14,
+    "num": 2,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "In the metabolic diagrams, dysfunctional adipose tissue promotes which sequence?",
+    "options": {
+      "A": "Pro-inflammatory adipokine signaling, insulin resistance and cardiometabolic disease",
+      "B": "Reduced fatty acid release and improved vascular signaling",
+      "C": "Reduced inflammation and increased muscle glucose uptake",
+      "D": "Increased insulin sensitivity and reduced glucose production"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w14_q03",
+    "week": 14,
+    "num": 3,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which statement best summarizes the global CVD burden illustrated in the lecture?",
+    "options": {
+      "A": "Physical inactivity is unrelated to CVD prevention",
+      "B": "CVDs are a leading global cause of death, with a disproportionate burden in low- and middle-income countries",
+      "C": "CVDs have no substantial economic impact",
+      "D": "CVDs affect only high-income countries"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w14_q04",
+    "week": 14,
+    "num": 4,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which interpretation agrees with the Taiwan mortality figures and news excerpts shown in the lecture?",
+    "options": {
+      "A": "Heart disease was reported as the second leading cause of death, and the male rate shown exceeds the female rate",
+      "B": "The female rate shown exceeds the male rate",
+      "C": "Heart disease was absent from the leading causes of death",
+      "D": "Heart disease mortality remained unchanged throughout the plotted years"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w14_q05",
+    "week": 14,
+    "num": 5,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "What does the coronary artery progression diagram illustrate?",
+    "options": {
+      "A": "A blockage originating in the heart valves alone",
+      "B": "Progressive plaque accumulation and possible plaque rupture with clot formation",
+      "C": "Complete disappearance of arterial deposits with age",
+      "D": "Progressive widening of the artery due to plaque"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w14_q06",
+    "week": 14,
+    "num": 6,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "In the heart failure etiology chart from 21 hospitals, which cause accounts for the largest proportion?",
+    "options": {
+      "A": "Hypertensive disease (8.1%)",
+      "B": "Valvular disease (7.3%)",
+      "C": "Dilated cardiomyopathy (34.2%)",
+      "D": "Ischemic disease (42.9%)"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w14_q07",
+    "week": 14,
+    "num": 7,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which pair consists of one modifiable and one non-modifiable cardiovascular risk factor, respectively?",
+    "options": {
+      "A": "Gender and age",
+      "B": "Age and high blood pressure",
+      "C": "Family history and ethnicity",
+      "D": "Smoking and family history"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w14_q08",
+    "week": 14,
+    "num": 8,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which sequence is shown in the endogenous cholesterol synthesis diagram?",
+    "options": {
+      "A": "Acetate → lanosterol → HMG-CoA → cholesterol",
+      "B": "Acetate → HMG-CoA → mevalonate → squalene → lanosterol → cholesterol",
+      "C": "Diet → HDL → glucose → cholesterol",
+      "D": "Mevalonate → acetate → cholesterol → squalene"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w14_q09",
+    "week": 14,
+    "num": 9,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which statement correctly distinguishes LDL from HDL in the lecture?",
+    "options": {
+      "A": "HDL is the major plaque-forming lipoprotein",
+      "B": "LDL contributes to arterial plaque, whereas HDL helps remove cholesterol from arteries",
+      "C": "LDL and HDL have identical roles",
+      "D": "HDL increases arterial plaque while LDL removes it"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w14_q10",
+    "week": 14,
+    "num": 10,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which pattern illustrated in the obesity and inactivity slides is associated with greater cardiovascular risk?",
+    "options": {
+      "A": "Regular exercise and reduced abdominal fat",
+      "B": "Fat concentrated around hips and thighs combined with regular activity",
+      "C": "Abdominal fat accumulation combined with sedentary behavior",
+      "D": "Active living with reduced sedentary time"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w14_q11",
+    "week": 14,
+    "num": 11,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which combination describes cardiovascular effects of cigarette smoking?",
+    "options": {
+      "A": "Increased HDL and reduced plaque formation",
+      "B": "Decreased blood pressure, increased HDL and arterial repair",
+      "C": "Increased blood pressure, decreased HDL and arterial damage",
+      "D": "Reduced heart attack risk and improved vascular function"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w14_q12",
+    "week": 14,
+    "num": 12,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which organ is the principal site of alcohol metabolism in the illustrated oxidative and non-oxidative pathways?",
+    "options": {
+      "A": "Heart",
+      "B": "Liver",
+      "C": "Lung",
+      "D": "Kidney"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w14_q13",
+    "week": 14,
+    "num": 13,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "At a given cholesterol level, how does diabetes affect cardiovascular risk according to the lecture?",
+    "options": {
+      "A": "It increases the risk of heart attack or stroke",
+      "B": "It reduces the risk of heart attack",
+      "C": "It has no relationship with cardiovascular risk",
+      "D": "It eliminates the risk of stroke"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w14_q14",
+    "week": 14,
+    "num": 14,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which presentation is most consistent with the heart failure symptom infographic?",
+    "options": {
+      "A": "Isolated sudden chest pain from an acute coronary blockage",
+      "B": "Improved exercise capacity and reduced fluid retention",
+      "C": "Increased appetite without any other symptoms",
+      "D": "Breathlessness, ankle swelling and reduced exercise tolerance"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w14_q15",
+    "week": 14,
+    "num": 15,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "What distinguishes a heart attack from heart failure in the comparison diagram?",
+    "options": {
+      "A": "Heart failure always involves sudden coronary blockage",
+      "B": "Both conditions are defined exclusively by high cholesterol",
+      "C": "A heart attack involves blocked coronary blood supply, while heart failure involves inadequate pumping",
+      "D": "A heart attack is defined by gradual loss of pumping ability alone"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w14_q16",
+    "week": 14,
+    "num": 16,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which medication pairing correctly matches the treatment with its intended action?",
+    "options": {
+      "A": "Statins increase LDL; beta blockers increase heart rate",
+      "B": "Beta blockers increase blood pressure; blood thinners increase clot formation",
+      "C": "Statins lower LDL; beta blockers reduce heart rate and blood pressure",
+      "D": "Blood thinners increase clot formation; statins raise LDL"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w14_q17",
+    "week": 14,
+    "num": 17,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which example best represents secondary prevention as defined in the lecture?",
+    "options": {
+      "A": "Preventing initial disease onset in an asymptomatic person",
+      "B": "Preventing recurrence in a patient with established heart disease",
+      "C": "Preventing the emergence of risk factors in healthy children",
+      "D": "Avoiding all screening in healthy adults"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w14_q18",
+    "week": 14,
+    "num": 18,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which dietary pattern reflects the primary prevention slides and colored produce illustrations?",
+    "options": {
+      "A": "Only white refined foods and no vegetables",
+      "B": "Fried snacks in place of vegetables",
+      "C": "A variety of colorful fruits and vegetables, with five servings daily as taught",
+      "D": "Fruit-flavored soft drinks instead of whole fruits"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w14_q19",
+    "week": 14,
+    "num": 19,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which combination contains foods and associated nutrients shown in the heart-healthy food illustrations?",
+    "options": {
+      "A": "Tomatoes with lycopene, carrots with beta-carotene, and whole grains such as oats and barley",
+      "B": "Tomatoes with trans fat, carrots with cholesterol, and candy as a whole grain",
+      "C": "Garlic with added sugar, carrots with caffeine, and soft drinks as grains",
+      "D": "Apples with saturated fat, broccoli with alcohol, and butter as a grain"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w14_q20",
+    "week": 14,
+    "num": 20,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which selection agrees with the lean-protein illustrations and extra-lean beef definition?",
+    "options": {
+      "A": "Candy, soft drinks, and butter",
+      "B": "Fatty processed meat and beef with 15 g saturated fat per portion",
+      "C": "Chicken skin, fried snacks, and beef with 20 g fat per portion",
+      "D": "Skinless chicken breast, salmon, and beef with less than 5 g total fat per 3.5-ounce portion"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w14_q21",
+    "week": 14,
+    "num": 21,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which feature is highlighted as a benefit of skimmed milk?",
+    "options": {
+      "A": "Low fat with protein and minerals such as calcium and potassium",
+      "B": "High cholesterol with no calcium",
+      "C": "High fiber with no minerals",
+      "D": "High saturated fat with no protein"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w14_q22",
+    "week": 14,
+    "num": 22,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which comparison is supported by the beverage and burger infographics?",
+    "options": {
+      "A": "Mountain Dew has 37.5 g sugar in the displayed serving, and the turkey burger has less fat than the beef burger",
+      "B": "Sprite has zero calories, and the beef burger has less fat",
+      "C": "Coca-Cola Light has 37.5 g sugar, and the turkey burger has more fat",
+      "D": "Pepsi has zero sugar, and both burgers have identical fat content"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w14_q23",
+    "week": 14,
+    "num": 23,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which lifestyle combination agrees with the dietary and physical activity slides?",
+    "options": {
+      "A": "Replace vegetables with candy and increase salt intake",
+      "B": "Increase sedentary time and sugary drink intake",
+      "C": "Limit saturated and trans fats, reduce salty foods, and exercise regularly",
+      "D": "Increase trans fat intake and avoid exercise"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w14_q24",
+    "week": 14,
+    "num": 24,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which outcome is associated with regular physical activity and smoking cessation in the lecture?",
+    "options": {
+      "A": "Exercise lowers HDL, and quitting smoking increases cardiovascular risk",
+      "B": "Exercise increases obesity, and quitting smoking damages arteries",
+      "C": "Neither behavior affects cardiovascular health",
+      "D": "Exercise helps increase HDL, and quitting smoking reduces cardiovascular risk"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w14_q25",
+    "week": 14,
+    "num": 25,
+    "weekTitleEn": "Diet & Nutrition for Healthy Heart",
+    "weekTitleZh": "護心飲食與心血管營養",
+    "question": "Which combination matches the lecture's desirable cholesterol values and summary prevention strategies?",
+    "options": {
+      "A": "LDL above 200 mg/dL, smoking, and increased trans fat intake",
+      "B": "Total cholesterol above 300 mg/dL, no monitoring, and increased salt intake",
+      "C": "Total cholesterol above 300 mg/dL, LDL above 200 mg/dL, and no exercise",
+      "D": "Total cholesterol below 200 mg/dL, LDL below 100 mg/dL, and appropriate diet, exercise and prescribed treatment"
+    },
+    "answer": "D"
+  }
+]

@@ -1,0 +1,377 @@
+[
+  {
+    "id": "ind_w03_q01",
+    "week": 3,
+    "num": 1,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "In Sanskrit, the term “Ayurveda” is formed from which two words?",
+    "options": {
+      "A": "Ayu and Veda",
+      "B": "Atma and Veda",
+      "C": "Rasa and Ayu",
+      "D": "Yoga and Veda"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w03_q02",
+    "week": 3,
+    "num": 2,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "What does “Ayu” mean in the word Ayurveda?",
+    "options": {
+      "A": "Healing",
+      "B": "Life",
+      "C": "Knowledge",
+      "D": "Medicine"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w03_q03",
+    "week": 3,
+    "num": 3,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "The root “vid,” from which “Veda” is derived, means:",
+    "options": {
+      "A": "To heal",
+      "B": "To live",
+      "C": "To know",
+      "D": "To worship"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w03_q04",
+    "week": 3,
+    "num": 4,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "According to the Ayurvedic theory of life diagram, which set represents the components associated with life (Ayu)?",
+    "options": {
+      "A": "Sharira, Indriya, Sattva and Atma",
+      "B": "Rasa, Rakta, Mamsa and Meda",
+      "C": "Vata, Pitta, Kapha and Agni",
+      "D": "Akash, Vayu, Teja and Jal"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w03_q05",
+    "week": 3,
+    "num": 5,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "Which Veda is described as dealing with everyday life and spells, including medicine, healing practices and remedies?",
+    "options": {
+      "A": "Rigveda",
+      "B": "Yajurveda",
+      "C": "Samaveda",
+      "D": "Atharvaveda"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w03_q06",
+    "week": 3,
+    "num": 6,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "In the origin-of-Ayurveda diagram, who is identified as the creator?",
+    "options": {
+      "A": "Indra",
+      "B": "Brahma",
+      "C": "Dhanvantari",
+      "D": "Bharadwaja"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w03_q07",
+    "week": 3,
+    "num": 7,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "According to the progress-of-Ayurveda timeline, which event is associated with 1921?",
+    "options": {
+      "A": "Charaka joins a royal court",
+      "B": "Ayurveda is abolished",
+      "C": "Mahatma Gandhi inaugurated an Ayurvedic and Unani Tibbi College in Delhi",
+      "D": "Sushruta Samhita was written"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w03_q08",
+    "week": 3,
+    "num": 8,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "The global Ayurveda market chart shows a CAGR (2015–2022) of approximately:",
+    "options": {
+      "A": "6.2%",
+      "B": "9.7%",
+      "C": "16.2%",
+      "D": "20.0%"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w03_q09",
+    "week": 3,
+    "num": 9,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "The world map shown in the lecture indicates Ayurveda buyers from more than how many countries?",
+    "options": {
+      "A": "50",
+      "B": "80",
+      "C": "100",
+      "D": "120"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w03_q10",
+    "week": 3,
+    "num": 10,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "Ayurveda is considered an Upaveda of:",
+    "options": {
+      "A": "Rig Veda",
+      "B": "Yajur Veda",
+      "C": "Sama Veda",
+      "D": "Atharva Veda"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w03_q11",
+    "week": 3,
+    "num": 11,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "Which major Ayurvedic literature is described as the first recorded book with the concept and practice of Ayurveda?",
+    "options": {
+      "A": "Sushruta Samhita",
+      "B": "Charaka Samhita",
+      "C": "Rigveda",
+      "D": "Samaveda"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w03_q12",
+    "week": 3,
+    "num": 12,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "Which Ayurvedic text has special emphasis on surgery?",
+    "options": {
+      "A": "Charaka Samhita",
+      "B": "Atharvaveda",
+      "C": "Sushruta Samhita",
+      "D": "Yajurveda"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w03_q13",
+    "week": 3,
+    "num": 13,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "“Swasthasya swasthya rakshanam” refers to:",
+    "options": {
+      "A": "Completely eradicating disease and dysfunction",
+      "B": "Prolonging life and promoting perfect health",
+      "C": "Studying medicinal plants only",
+      "D": "Performing surgical procedures"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w03_q14",
+    "week": 3,
+    "num": 14,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "Which branch of Ayurveda deals with diseases of the eye, ear, nose and throat?",
+    "options": {
+      "A": "Shalakya Tantra",
+      "B": "Agada Tantra",
+      "C": "Kaya Chikitsa",
+      "D": "Vajikarana"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w03_q15",
+    "week": 3,
+    "num": 15,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "Which branch of Ayurveda is concerned with toxicology?",
+    "options": {
+      "A": "Rasayana",
+      "B": "Shalya Tantra",
+      "C": "Agada Tantra",
+      "D": "Griha Chikitsa"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w03_q16",
+    "week": 3,
+    "num": 16,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "Which of the following is NOT one of the three basic principles of Ayurveda listed in the lecture?",
+    "options": {
+      "A": "Panchamahabhuta Siddhanta",
+      "B": "Tridosha theory",
+      "C": "Guna-Rasa-Virya-Vipaka-Prabhava Siddhanta",
+      "D": "Germ theory"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "ind_w03_q17",
+    "week": 3,
+    "num": 17,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "In Panchamahabhuta Siddhanta, Akash represents:",
+    "options": {
+      "A": "Earth or solid",
+      "B": "Space or void",
+      "C": "Water or liquid",
+      "D": "Energy or fire"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w03_q18",
+    "week": 3,
+    "num": 18,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "According to the Panchamahabhuta diagram, Vata is formed primarily from:",
+    "options": {
+      "A": "Fire + Water",
+      "B": "Water + Earth",
+      "C": "Space + Air",
+      "D": "Fire + Earth"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w03_q19",
+    "week": 3,
+    "num": 19,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "According to the Panchamahabhuta diagram, Kapha is formed primarily from:",
+    "options": {
+      "A": "Water + Earth",
+      "B": "Space + Air",
+      "C": "Fire + Water",
+      "D": "Air + Fire"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w03_q20",
+    "week": 3,
+    "num": 20,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "According to Tridosha theory, health is maintained when:",
+    "options": {
+      "A": "Vata is dominant",
+      "B": "Pitta is eliminated",
+      "C": "The doshas are in harmony with each other",
+      "D": "Kapha is always reduced"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w03_q21",
+    "week": 3,
+    "num": 21,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "Which Sapta Dhatu refers to muscular tissue?",
+    "options": {
+      "A": "Rakta",
+      "B": "Mamsa",
+      "C": "Meda",
+      "D": "Majja"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w03_q22",
+    "week": 3,
+    "num": 22,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "Which of the following correctly lists the three Trimalas?",
+    "options": {
+      "A": "Rasa, Rakta and Mamsa",
+      "B": "Vata, Pitta and Kapha",
+      "C": "Mutra, Purisha and Sveda",
+      "D": "Akash, Vayu and Teja"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w03_q23",
+    "week": 3,
+    "num": 23,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "According to the functions-of-Tridoshas figure, which dosha is associated with kinetic energy, movement and the nervous system?",
+    "options": {
+      "A": "Vata",
+      "B": "Pitta",
+      "C": "Kapha",
+      "D": "Ojas"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w03_q24",
+    "week": 3,
+    "num": 24,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "Which characteristic is listed as a quality of Pitta?",
+    "options": {
+      "A": "Strong muscles and heavy bones",
+      "B": "Early graying or loss of hair",
+      "C": "Constipation is the most common ailment",
+      "D": "Slow in everything"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w03_q25",
+    "week": 3,
+    "num": 25,
+    "weekTitleEn": "An Introduction to Ayurveda (Part I)",
+    "weekTitleZh": "阿育吠陀導論（一）",
+    "question": "In the Guna-Rasa-Virya-Vipaka-Prabhava table, pungent (katu) taste is shown as having which effect on the doshas?",
+    "options": {
+      "A": "Increases Kapha",
+      "B": "Increases Pitta",
+      "C": "Increases Vata",
+      "D": "Decreases all doshas"
+    },
+    "answer": "C"
+  }
+]

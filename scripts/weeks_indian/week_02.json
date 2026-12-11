@@ -1,0 +1,377 @@
+[
+  {
+    "id": "ind_w02_q01",
+    "week": 2,
+    "num": 1,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "India is ranked approximately what position in the world by land mass?",
+    "options": {
+      "A": "5th",
+      "B": "6th",
+      "C": "7th",
+      "D": "8th"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w02_q02",
+    "week": 2,
+    "num": 2,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "The Vedic Age shown in the document is approximately:",
+    "options": {
+      "A": "2500-1500 BC",
+      "B": "1500-500 BC",
+      "C": "500 BC-500 AD",
+      "D": "1000-1500 AD"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w02_q03",
+    "week": 2,
+    "num": 3,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "Who established the Mughal Empire in India after defeating the Delhi Sultanate?",
+    "options": {
+      "A": "Akbar",
+      "B": "Shah Jahan",
+      "C": "Babur",
+      "D": "Aurangzeb"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w02_q04",
+    "week": 2,
+    "num": 4,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "Which Mughal ruler is described as 'The Great' in the document?",
+    "options": {
+      "A": "Humayun",
+      "B": "Akbar",
+      "C": "Jehangir",
+      "D": "Shah Jahan"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w02_q05",
+    "week": 2,
+    "num": 5,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "Vasco da Gama arrived in India on:",
+    "options": {
+      "A": "20 May 1498",
+      "B": "24 August 1608",
+      "C": "15 August 1947",
+      "D": "26 January 1950"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w02_q06",
+    "week": 2,
+    "num": 6,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "The British Raj in India lasted from:",
+    "options": {
+      "A": "1612-1757",
+      "B": "1757-1858",
+      "C": "1858-1947",
+      "D": "1824-1948"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w02_q07",
+    "week": 2,
+    "num": 7,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "According to the document, the Indian health system operates mainly at which three levels?",
+    "options": {
+      "A": "Federal, provincial and village",
+      "B": "Central, state and local/peripheral",
+      "C": "Public, private and charity",
+      "D": "Urban, rural and tribal"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w02_q08",
+    "week": 2,
+    "num": 8,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "What is one of the main responsibilities of the Central Government in India's health system?",
+    "options": {
+      "A": "Directly managing all state hospitals",
+      "B": "Policy making, planning and coordination",
+      "C": "Running only private hospitals",
+      "D": "Providing only traditional medicine"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w02_q09",
+    "week": 2,
+    "num": 9,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "Which sector includes for-profit multispeciality hospitals, specialty hospitals, nursing homes and private clinics?",
+    "options": {
+      "A": "Public sector",
+      "B": "Private sector",
+      "C": "Defence sector",
+      "D": "Railway sector"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w02_q10",
+    "week": 2,
+    "num": 10,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "In the 2025 inpatient-treatment chart, which hospital type was used more often in urban India?",
+    "options": {
+      "A": "Public/government hospitals",
+      "B": "Private hospitals",
+      "C": "Military hospitals",
+      "D": "Railway hospitals"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w02_q11",
+    "week": 2,
+    "num": 11,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "According to the chart comparing selected countries, India has approximately how many hospital beds per 10,000 people?",
+    "options": {
+      "A": "9",
+      "B": "16",
+      "C": "24",
+      "D": "42"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w02_q12",
+    "week": 2,
+    "num": 12,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "According to the same comparison chart, India has approximately how many physicians per 10,000 people?",
+    "options": {
+      "A": "5",
+      "B": "7",
+      "C": "14",
+      "D": "20"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w02_q13",
+    "week": 2,
+    "num": 13,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "Which two medical systems are described as truly Indian in origin?",
+    "options": {
+      "A": "Unani and Homeopathy",
+      "B": "Ayurveda and Siddha",
+      "C": "Naturopathy and Allopathy",
+      "D": "Homeopathy and Siddha"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w02_q14",
+    "week": 2,
+    "num": 14,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "Ayurveda is practiced:",
+    "options": {
+      "A": "Only in Tamil Nadu",
+      "B": "Only in North India",
+      "C": "In all parts of India",
+      "D": "Only outside India"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w02_q15",
+    "week": 2,
+    "num": 15,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "The word 'Ayurveda' literally refers to:",
+    "options": {
+      "A": "Knowledge of surgery",
+      "B": "Knowledge of life",
+      "C": "Knowledge of herbs only",
+      "D": "Knowledge of religion"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w02_q16",
+    "week": 2,
+    "num": 16,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "In Sanskrit, 'Ayu' means:",
+    "options": {
+      "A": "Knowledge",
+      "B": "Medicine",
+      "C": "Life",
+      "D": "Body"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w02_q17",
+    "week": 2,
+    "num": 17,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "In the word Ayurveda, 'Veda' means:",
+    "options": {
+      "A": "Knowledge or science",
+      "B": "Long life",
+      "C": "Physical body",
+      "D": "Healing herb"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w02_q18",
+    "week": 2,
+    "num": 18,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "The origin of Ayurveda is traced in the document to approximately:",
+    "options": {
+      "A": "5000 BC",
+      "B": "1500 BC",
+      "C": "500 BC",
+      "D": "500 AD"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w02_q19",
+    "week": 2,
+    "num": 19,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "Which of the following is shown as one component of the Ayurvedic theory of life (Ayu)?",
+    "options": {
+      "A": "Sharira",
+      "B": "Antibiotic",
+      "C": "Vaccine",
+      "D": "Surgery"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w02_q20",
+    "week": 2,
+    "num": 20,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "Which medical system is described as being rooted in Dravidian culture and originating in the pre-Vedic period?",
+    "options": {
+      "A": "Unani",
+      "B": "Homeopathy",
+      "C": "Siddha",
+      "D": "Allopathy"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w02_q21",
+    "week": 2,
+    "num": 21,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "The term 'Siddha' is associated with:",
+    "options": {
+      "A": "Achievements",
+      "B": "Agriculture",
+      "C": "Astronomy only",
+      "D": "Trade"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "ind_w02_q22",
+    "week": 2,
+    "num": 22,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "Siddha medicine is described in the document as being primarily linked with:",
+    "options": {
+      "A": "Bengali culture",
+      "B": "Dravidian/Tamil culture",
+      "C": "Persian culture",
+      "D": "European culture"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "ind_w02_q23",
+    "week": 2,
+    "num": 23,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "According to the traditional account in the document, Siddha knowledge was passed from Parvati to:",
+    "options": {
+      "A": "Agasthiyar directly",
+      "B": "Dhanvanthiri",
+      "C": "Nandidevar",
+      "D": "Bharadwaja"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w02_q24",
+    "week": 2,
+    "num": 24,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "How many levels of Astanga Yogam are described as being practiced by Siddhars?",
+    "options": {
+      "A": "Four",
+      "B": "Six",
+      "C": "Eight",
+      "D": "Ten"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "ind_w02_q25",
+    "week": 2,
+    "num": 25,
+    "weekTitleEn": "An Overview of Indian Medical System",
+    "weekTitleZh": "印度醫學體系概論",
+    "question": "Which of the following is presented as a reason for choosing healthcare in India for medical tourism?",
+    "options": {
+      "A": "Longer waiting times",
+      "B": "Limited treatment options",
+      "C": "Affordable medical treatment",
+      "D": "Lack of specialist doctors"
+    },
+    "answer": "C"
+  }
+]
