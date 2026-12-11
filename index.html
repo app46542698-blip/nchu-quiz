@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1E6B52">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>大二期末 50 題刷題系統 | 營養與保健・印度傳統保健法</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E6B52'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif' font-weight='800' font-size='26' fill='%23ffffff'%3E50%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- ==================== VIEW: HOME ==================== -->
+    <section id="view-home" class="view active" aria-label="首頁與測驗設定">
+      <header class="top-bar">
+        <div class="brand">
+          <div class="brand-badge">NCHU</div>
+          <div>
+            <h1 class="brand-title">大二期末 50 題刷題系統</h1>
+            <p class="brand-sub">營養與保健（250 題）・印度傳統保健法（225 題）</p>
+          </div>
+        </div>
+        <button id="btn-open-pool" class="btn btn-outline btn-sm" type="button">
+          題庫分區管理
+        </button>
+      </header>
+
+      <main class="container home-layout">
+        <!-- Subject Switcher -->
+        <section class="card subject-card" aria-label="切換科目">
+          <div class="subject-header">
+            <h2 class="section-title">選擇練習科目</h2>
+            <span class="section-sub">兩科進度、分區與作答草稿完全獨立儲存</span>
+          </div>
+          <div id="subject-switcher" class="subject-switcher" role="tablist" aria-label="科目列表">
+            <button id="subj-btn-nutrition" class="subject-tab active" data-subject="nutrition" type="button" role="tab" aria-selected="true">
+              <div class="subject-tab-top">
+                <span class="subject-tab-name">營養與保健</span>
+                <span id="subj-badge-nutrition" class="pill pill-teal">0 / 250</span>
+              </div>
+              <span class="subject-tab-sub">Nutrition &amp; Health Care・10 週</span>
+            </button>
+            <button id="subj-btn-indian" class="subject-tab" data-subject="indian" type="button" role="tab" aria-selected="false">
+              <div class="subject-tab-top">
+                <span class="subject-tab-name">印度傳統保健法</span>
+                <span id="subj-badge-indian" class="pill pill-neutral">0 / 225</span>
+              </div>
+              <span class="subject-tab-sub">Indian Traditional Health・9 週</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Resume unfinished quiz banner -->
+        <div id="resume-banner" class="card resume-card hidden" role="region" aria-label="繼續上次測驗">
+          <div class="resume-info">
+            <span class="pill pill-amber">尚有未完成測驗</span>
+            <p id="resume-desc" class="resume-text"></p>
+          </div>
+          <div class="resume-actions">
+            <button id="btn-resume-quiz" class="btn btn-primary" type="button">繼續作答</button>
+            <button id="btn-discard-session" class="btn btn-ghost btn-sm" type="button">放棄這次</button>
+          </div>
+        </div>
+
+        <!-- Mastery Progress Card -->
+        <section class="card stats-card" aria-label="題庫完成進度">
+          <div class="stats-header">
+            <div>
+              <h2 class="section-title"><span id="home-subject-title">營養與保健</span>・題庫進度</h2>
+              <p class="section-sub">答對進「已完成區」，答錯進「未完成區」</p>
+            </div>
+            <div class="mastery-pct" id="home-mastery-pct">0%</div>
+          </div>
+
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill" id="home-progress-fill" style="width: 0%"></div>
+          </div>
+
+          <div class="stats-grid">
+            <button id="stat-unfinished-btn" class="stat-box stat-unfinished" type="button" title="檢視未完成區">
+              <span class="stat-label">未完成區（待刷題庫）</span>
+              <span class="stat-value" id="home-unfinished-count">250</span>
+              <span class="stat-hint">點擊查看題目 →</span>
+            </button>
+            <button id="stat-completed-btn" class="stat-box stat-completed" type="button" title="檢視已完成區">
+              <span class="stat-label">已完成區（已答對）</span>
+              <span class="stat-value" id="home-completed-count">0</span>
+              <span class="stat-hint">點擊查看題目 →</span>
+            </button>
+            <div class="stat-box stat-accuracy">
+              <span class="stat-label">累計作答／正確率</span>
+              <span class="stat-value" id="home-accuracy">—</span>
+              <span class="stat-hint" id="home-attempts-hint">尚未作答</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Mode & Start Card -->
+        <section class="card start-card" aria-label="測驗模式與抽題">
+          <h2 class="section-title">選擇測驗模式</h2>
+          <div class="mode-grid" role="radiogroup" aria-label="測驗模式">
+            <label class="mode-option" id="mode-card-instant">
+              <input type="radio" name="quizMode" value="instant" checked>
+              <div class="mode-content">
+                <div class="mode-title-row">
+                  <span class="mode-name">即時刷題模式</span>
+                  <span class="pill pill-teal">預設</span>
+                </div>
+                <p class="mode-desc">點選選項立刻顯示對錯與正解，即時更新已完成／未完成區。</p>
+              </div>
+            </label>
+
+            <label class="mode-option" id="mode-card-mock">
+              <input type="radio" name="quizMode" value="mock">
+              <div class="mode-content">
+                <div class="mode-title-row">
+                  <span class="mode-name">模擬考模式</span>
+                </div>
+                <p class="mode-desc">50 題可自由跳題與修改答案，按「交卷批改」後統一結算與分類。</p>
+              </div>
+            </label>
+          </div>
+
+          <div class="draw-preview" id="draw-preview">
+            <!-- Populated dynamically -->
+          </div>
+
+          <button id="btn-start-quiz" class="btn btn-primary btn-lg btn-block" type="button">
+            開始 50 題測驗
+          </button>
+
+          <ul class="rule-notes">
+            <li>每次出題皆會隨機打亂 A–D 選項順序，避免死背字母位置。</li>
+            <li>題目與選項預設以英文呈現，作答時可隨時展開內建繁體中文翻譯對照。</li>
+          </ul>
+        </section>
+
+        <!-- Data Backup & Management Card -->
+        <section class="card backup-card" aria-label="進度備份與管理">
+          <div class="backup-header">
+            <div>
+              <h2 class="section-title">進度保存與備份</h2>
+              <p class="section-sub">進度自動儲存在此瀏覽器，匯出 JSON 會一次備份兩科完整進度。</p>
+            </div>
+          </div>
+          <div class="backup-actions">
+            <button id="btn-export-json" class="btn btn-outline btn-sm" type="button">匯出進度 JSON</button>
+            <button id="btn-import-json" class="btn btn-outline btn-sm" type="button">匯入進度 JSON</button>
+            <input id="input-import-file" type="file" accept=".json,application/json" class="sr-only">
+            <button id="btn-reset-all-home" class="btn btn-danger-outline btn-sm" type="button">重置本科進度</button>
+          </div>
+        </section>
+      </main>
+    </section>
+
+    <!-- ==================== VIEW: QUIZ ==================== -->
+    <section id="view-quiz" class="view hidden" aria-label="測驗作答區">
+      <header class="quiz-header">
+        <div class="quiz-header-inner">
+          <button id="btn-quiz-back" class="btn btn-ghost btn-sm" type="button" aria-label="返回首頁">
+            ← 首頁
+          </button>
+          <div class="quiz-progress-meta">
+            <span id="quiz-subject-badge" class="pill pill-neutral">營養與保健</span>
+            <span id="quiz-mode-badge" class="pill pill-teal">即時刷題</span>
+            <span id="quiz-counter" class="quiz-counter">1 / 50</span>
+          </div>
+          <div class="quiz-header-tools">
+            <button id="btn-global-zh" class="btn btn-outline btn-xs" type="button" aria-pressed="false">
+              中譯：關
+            </button>
+            <button id="btn-open-grid" class="btn btn-outline btn-xs" type="button">
+              題目總覽
+            </button>
+          </div>
+        </div>
+        <div class="quiz-progress-track">
+          <div id="quiz-progress-fill" class="quiz-progress-fill" style="width: 2%"></div>
+        </div>
+      </header>
+
+      <main class="container quiz-main">
+        <div id="quiz-deck-summary" class="deck-summary"></div>
+
+        <article class="card question-card" id="question-card">
+          <div class="q-meta-row">
+            <span id="q-week-tag" class="pill pill-neutral"></span>
+            <span id="q-source-tag" class="pill"></span>
+            <button id="btn-toggle-q-zh" class="btn btn-ghost btn-xs q-zh-btn" type="button">
+              顯示中文翻譯
+            </button>
+          </div>
+
+          <h2 id="q-text-en" class="q-text-en"></h2>
+          <p id="q-text-zh" class="q-text-zh hidden"></p>
+
+          <div id="options-list" class="options-list" role="radiogroup" aria-label="題目選項">
+            <!-- 4 option buttons rendered dynamically -->
+          </div>
+
+          <div id="instant-feedback" class="feedback-banner hidden" role="status" aria-live="polite">
+            <div id="feedback-title" class="feedback-title"></div>
+            <div id="feedback-detail" class="feedback-detail"></div>
+          </div>
+        </article>
+      </main>
+
+      <footer class="quiz-footer">
+        <div class="quiz-footer-inner">
+          <button id="btn-prev-q" class="btn btn-outline" type="button">上一題</button>
+          <button id="btn-footer-grid" class="btn btn-ghost btn-sm mobile-only" type="button">總覽</button>
+          <button id="btn-next-q" class="btn btn-primary" type="button">下一題</button>
+          <button id="btn-submit-exam" class="btn btn-accent hidden" type="button">交卷批改</button>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== VIEW: RESULT ==================== -->
+    <section id="view-result" class="view hidden" aria-label="測驗結果與檢討">
+      <header class="top-bar">
+        <button id="btn-result-home" class="btn btn-ghost btn-sm" type="button">← 返回首頁</button>
+        <h1 class="top-bar-title"><span id="res-subject-badge">營養與保健</span>・測驗結算</h1>
+        <button id="btn-result-pool" class="btn btn-outline btn-sm" type="button">題庫分區</button>
+      </header>
+
+      <main class="container result-layout">
+        <section class="card result-summary-card">
+          <div class="score-hero">
+            <div class="score-circle">
+              <span id="res-score-num" class="score-num">0</span>
+              <span class="score-den">/ 50</span>
+            </div>
+            <div class="score-details">
+              <div id="res-pct" class="score-pct">正確率 0%</div>
+              <p id="res-summary-text" class="score-sub"></p>
+              <div class="res-badges" id="res-badges"></div>
+            </div>
+          </div>
+
+          <div class="result-cta-row">
+            <button id="btn-retry-50" class="btn btn-primary" type="button">再抽 50 題</button>
+            <button id="btn-res-to-home" class="btn btn-outline" type="button">回首頁看進度</button>
+          </div>
+        </section>
+
+        <section class="card review-section">
+          <div class="review-toolbar">
+            <div class="segmented" role="tablist" aria-label="檢討篩選">
+              <button class="seg-btn active" data-filter="all" type="button">全部 (50)</button>
+              <button class="seg-btn" data-filter="wrong" type="button">只看錯題</button>
+              <button class="seg-btn" data-filter="correct" type="button">只看答對</button>
+            </div>
+            <button id="btn-review-zh-all" class="btn btn-outline btn-xs" type="button">展開全部中譯</button>
+          </div>
+          <div id="review-list" class="review-list"></div>
+        </section>
+      </main>
+    </section>
+
+    <!-- ==================== VIEW: POOL MANAGER ==================== -->
+    <section id="view-pool" class="view hidden" aria-label="已完成與未完成題庫管理">
+      <header class="top-bar">
+        <button id="btn-pool-home" class="btn btn-ghost btn-sm" type="button">← 返回首頁</button>
+        <h1 class="top-bar-title">題庫分區管理</h1>
+        <button id="btn-pool-reset" class="btn btn-danger-outline btn-xs" type="button">重置本科</button>
+      </header>
+
+      <main class="container pool-layout">
+        <div class="pool-tabs card" id="pool-subject-switch" role="tablist" aria-label="切換分區檢視科目">
+          <button id="pool-subj-nutrition" class="pool-tab active" data-subject="nutrition" type="button">營養與保健 (250)</button>
+          <button id="pool-subj-indian" class="pool-tab" data-subject="indian" type="button">印度傳統保健法 (225)</button>
+        </div>
+
+        <div class="pool-tabs card">
+          <button id="tab-unfinished" class="pool-tab active" type="button">
+            未完成區 <span id="tab-unfinished-count" class="tab-count">250</span>
+          </button>
+          <button id="tab-completed" class="pool-tab" type="button">
+            已完成區 <span id="tab-completed-count" class="tab-count">0</span>
+          </button>
+        </div>
+
+        <div class="card pool-filters">
+          <input id="pool-search" class="input" type="search" placeholder="搜尋英文或中文題目關鍵字...">
+          <div class="filter-row">
+            <select id="pool-week-filter" class="select" aria-label="篩選週次">
+              <option value="all">全部週次</option>
+            </select>
+            <select id="pool-sort" class="select" aria-label="排序方式">
+              <option value="order">依週次與題號</option>
+              <option value="wrong_desc">錯題次數高到低</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="pool-list" class="pool-list"></div>
+      </main>
+    </section>
+
+    <!-- ==================== MODAL: QUESTION NAVIGATOR ==================== -->
+    <div id="nav-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="nav-modal-title">
+      <div class="modal-backdrop" id="nav-modal-backdrop"></div>
+      <div class="modal-sheet">
+        <div class="modal-header">
+          <div>
+            <h2 id="nav-modal-title" class="modal-title">50 題作答總覽</h2>
+            <p id="nav-modal-sub" class="modal-sub"></p>
+          </div>
+          <button id="btn-close-grid" class="btn btn-ghost btn-sm" type="button">關閉</button>
+        </div>
+        <div id="nav-grid" class="nav-grid"></div>
+        <div class="modal-footer">
+          <div class="legend">
+            <span class="legend-item"><i class="dot dot-current"></i>目前題</span>
+            <span class="legend-item"><i class="dot dot-answered"></i>已作答</span>
+            <span class="legend-item"><i class="dot dot-correct"></i>答對</span>
+            <span class="legend-item"><i class="dot dot-wrong"></i>答錯</span>
+            <span class="legend-item"><i class="dot dot-empty"></i>未作答</span>
+          </div>
+          <button id="btn-modal-submit" class="btn btn-accent hidden" type="button">交卷批改</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast notification -->
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="./questions.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
