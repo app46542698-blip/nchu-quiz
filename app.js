@@ -84,7 +84,7 @@
       )
     ) {
       activeSession = {
-        mode: rawSubj.activeSession.mode === "mock" ? "mock" : "instant",
+        mode: "instant",
         items: rawSubj.activeSession.items,
         answers: rawSubj.activeSession.answers && typeof rawSubj.activeSession.answers === "object"
           ? rawSubj.activeSession.answers
@@ -121,7 +121,7 @@
           });
           const curSubj = SUBJECTS[parsed.currentSubject] ? parsed.currentSubject : (SUBJECT_ORDER[0] || "nutrition");
           const prefs = {
-            lastMode: parsed.prefs && parsed.prefs.lastMode === "mock" ? "mock" : "instant",
+            lastMode: "instant",
             globalShowZh: Boolean(parsed.prefs && parsed.prefs.globalShowZh),
           };
           return { version: 2, currentSubject: curSubj, subjects: subjectsState, prefs };
@@ -136,7 +136,7 @@
           fallback.subjects.nutrition = sanitizeSubjectState(parsedV1, QUESTION_MAPS.nutrition);
           if (parsedV1.prefs) {
             fallback.prefs = {
-              lastMode: parsedV1.prefs.lastMode === "mock" ? "mock" : "instant",
+              lastMode: "instant",
               globalShowZh: Boolean(parsedV1.prefs.globalShowZh),
             };
           }
@@ -339,13 +339,6 @@
       document.getElementById("home-attempts-hint").textContent = "尚未作答";
     }
 
-    // Mode radio sync
-    const radios = document.querySelectorAll('input[name="quizMode"]');
-    radios.forEach((r) => {
-      r.checked = r.value === state.prefs.lastMode;
-    });
-    updateModeCardHighlight();
-
     // Draw preview
     const drawUnfinished = Math.min(quizSize, unfinishedCount);
     const drawBackfill = Math.max(0, quizSize - drawUnfinished);
@@ -365,20 +358,12 @@
     if (subjState.activeSession && subjState.activeSession.items.length > 0) {
       const s = subjState.activeSession;
       const answeredCount = Object.keys(s.answers).length;
-      const modeLabel = s.mode === "mock" ? "模擬考模式" : "即時刷題模式";
       document.getElementById("resume-desc").textContent =
-        `【${subj.nameZh}】${modeLabel}・已作答 ${answeredCount} / ${s.items.length} 題（目前停在第 ${s.currentIndex + 1} 題）`;
+        `【${subj.nameZh}】即時刷題模式・已作答 ${answeredCount} / ${s.items.length} 題（目前停在第 ${s.currentIndex + 1} 題）`;
       banner.classList.remove("hidden");
     } else {
       banner.classList.add("hidden");
     }
-  }
-
-  function updateModeCardHighlight() {
-    const selected = document.querySelector('input[name="quizMode"]:checked');
-    const mode = selected ? selected.value : state.prefs.lastMode;
-    document.getElementById("mode-card-instant").classList.toggle("selected", mode === "instant");
-    document.getElementById("mode-card-mock").classList.toggle("selected", mode === "mock");
   }
 
   // ==================== QUIZ START & RENDER ====================
@@ -398,8 +383,7 @@
       if (!ok) return;
     }
 
-    const selectedRadio = document.querySelector('input[name="quizMode"]:checked');
-    const mode = selectedRadio && selectedRadio.value === "mock" ? "mock" : "instant";
+    const mode = "instant";
     state.prefs.lastMode = mode;
 
     const unfinishedIds = getUnfinishedIds();
@@ -1279,14 +1263,6 @@
     });
 
     // Home
-    document.querySelectorAll('input[name="quizMode"]').forEach((r) => {
-      r.addEventListener("change", () => {
-        state.prefs.lastMode = r.value === "mock" ? "mock" : "instant";
-        saveState();
-        updateModeCardHighlight();
-      });
-    });
-
     document.getElementById("btn-start-quiz").addEventListener("click", startNewQuiz);
     document.getElementById("btn-resume-quiz").addEventListener("click", resumeQuiz);
     document.getElementById("btn-discard-session").addEventListener("click", () => {

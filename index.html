@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#1E6B52">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <title>大二期末 50 題刷題系統 | 營養與保健・印度傳統保健法</title>
+  <title>古山吉 | 營養與保健・印度傳統保健法</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E6B52'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif' font-weight='800' font-size='26' fill='%23ffffff'%3E50%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="./styles.css">
 </head>
@@ -18,7 +18,7 @@
         <div class="brand">
           <div class="brand-badge">NCHU</div>
           <div>
-            <h1 class="brand-title">大二期末 50 題刷題系統</h1>
+            <h1 class="brand-title">古山吉</h1>
             <p class="brand-sub">營養與保健（250 題）・印度傳統保健法（225 題）</p>
           </div>
         </div>
@@ -103,30 +103,9 @@
         </section>
 
         <!-- Mode & Start Card -->
-        <section class="card start-card" aria-label="測驗模式與抽題">
-          <h2 class="section-title">選擇測驗模式</h2>
-          <div class="mode-grid" role="radiogroup" aria-label="測驗模式">
-            <label class="mode-option" id="mode-card-instant">
-              <input type="radio" name="quizMode" value="instant" checked>
-              <div class="mode-content">
-                <div class="mode-title-row">
-                  <span class="mode-name">即時刷題模式</span>
-                  <span class="pill pill-teal">預設</span>
-                </div>
-                <p class="mode-desc">點選選項立刻顯示對錯與正解，即時更新已完成／未完成區。</p>
-              </div>
-            </label>
-
-            <label class="mode-option" id="mode-card-mock">
-              <input type="radio" name="quizMode" value="mock">
-              <div class="mode-content">
-                <div class="mode-title-row">
-                  <span class="mode-name">模擬考模式</span>
-                </div>
-                <p class="mode-desc">50 題可自由跳題與修改答案，按「交卷批改」後統一結算與分類。</p>
-              </div>
-            </label>
-          </div>
+        <section class="card start-card" aria-label="開始測驗與抽題">
+          <h2 class="section-title">開始測驗（即時刷題）</h2>
+          <p class="section-sub">點選選項立刻顯示對錯與正解，答對移入「已完成區」、答錯留在或退回「未完成區」。</p>
 
           <div class="draw-preview" id="draw-preview">
             <!-- Populated dynamically -->
@@ -369,7 +348,6 @@
         <div class="modal-footer">
           <div class="legend">
             <span class="legend-item"><i class="dot dot-current"></i>目前題</span>
-            <span class="legend-item"><i class="dot dot-answered"></i>已作答</span>
             <span class="legend-item"><i class="dot dot-correct"></i>答對</span>
             <span class="legend-item"><i class="dot dot-wrong"></i>答錯</span>
             <span class="legend-item"><i class="dot dot-empty"></i>未作答</span>
