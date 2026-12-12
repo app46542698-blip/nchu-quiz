@@ -77,6 +77,23 @@ window.ELECTRONICS_CH6_DATA = {
         "飽和區邊界"
       ],
       "keywords": "6.1 NMOS amplifier Fig 6.2 VTC active region saturation coordinates A B V_DD 5 V V_t 0.5 V k_n 10 mA/V^2 R_D 20 kΩ 電壓轉換特性 飽和區 端點座標",
+      "enProblem": "For the MOS amplifier of Fig. 6.2(a) with <span class='math'><i>V</i><sub>DD</sub> = 5 V</span>, <span class='math'><i>V</i><sub>t</sub> = 0.5 V</span>, <span class='math'><i>k</i><sub>n</sub> = 10 mA/V<sup>2</sup></span>, and <span class='math'><i>R</i><sub>D</sub> = 20 kΩ</span>, determine the coordinates of the active-region segment (AB) of the VTC [Fig. 6.2(b)].",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_2.webp",
+          "caption": "參考課本原圖 Figure 6.2"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_1_prob.webp",
+          "caption": "課本原題 Problem 6.1"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_1_prob_2.webp",
+          "caption": "課本原題 Problem 6.1（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_1_prob.webp",
@@ -136,6 +153,19 @@ window.ELECTRONICS_CH6_DATA = {
         "輸出負向擺幅"
       ],
       "keywords": "6.2 MOS amplifier bias point Q Fig 6.3 V_OV 0.2 V V_DS 1 V R_D point B small-signal voltage gain negative signal swing peak input signal 偏壓 增益 擺幅",
+      "enProblem": "It is required to bias the MOS amplifier of Fig. 6.3 at point Q for which <span class='math'><i>V</i><sub>OV</sub> = 0.2 V</span> and <span class='math'><i>V</i><sub>DS</sub> = 1 V</span>. Find the required value of <span class='math'><i>R</i><sub>D</sub></span> when <span class='math'><i>V</i><sub>DD</sub> = 5 V</span>, <span class='math'><i>V</i><sub>t</sub> = 0.5 V</span>, and <span class='math'><i>k</i><sub>n</sub> = 10 mA/V<sup>2</sup></span>. Also specify the coordinates of the VTC end point B. What is the small-signal voltage gain of this amplifier? Assuming linear operation, what is the maximum allowable negative signal swing at the output? What is the corresponding peak input signal?",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_3.webp",
+          "caption": "參考課本原圖 Figure 6.3"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_2_prob.webp",
+          "caption": "課本原題 Problem 6.2"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_2_prob.webp",
@@ -199,6 +229,27 @@ window.ELECTRONICS_CH6_DATA = {
         "元件尺寸 W/L 設計"
       ],
       "keywords": "6.3 design MOS amplifier Fig 6.4 maximum gain output voltage swing 0.2 V V_DD 2 V V_OV 0.2 V V_DS I_D 100 uA R_D k_n' 400 uA/V^2 W/L 放大器設計 擺幅 寬長比",
+      "enProblem": "Design the MOS amplifier of Fig. 6.4(a) to obtain maximum gain while allowing for an output voltage swing of at least ±0.2 V. Let <span class='math'><i>V</i><sub>DD</sub> = 2 V</span>, and use an overdrive voltage of approximately 0.2 V.<div class='en-subparts'><div><b>(a)</b> Specify <span class='math'><i>V</i><sub>DS</sub></span> at the bias point.</div><div><b>(b)</b> What is the gain achieved? What is the signal amplitude <span class='math'><i>v̂</i><sub>gs</sub></span> that results in the 0.2-V signal amplitude at the output?</div><div><b>(c)</b> If the dc bias current in the drain is to be 100 μA, what value of <span class='math'><i>R</i><sub>D</sub></span> is needed?</div><div><b>(d)</b> If <span class='math'><i>k</i>′<sub>n</sub> = 400 μA/V<sup>2</sup></span>, what <span class='math'><i>W</i>/<i>L</i></span> ratio is required for the MOSFET?</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_6.webp",
+          "caption": "原題電路圖 Figure P6.6"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_4.webp",
+          "caption": "參考課本原圖 Figure 6.4"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_6.webp",
+          "caption": "參考課本原圖 Figure 6.6"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_3_prob.webp",
+          "caption": "課本原題 Problem 6.3"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_3_prob.webp",
@@ -278,6 +329,19 @@ window.ELECTRONICS_CH6_DATA = {
         "輸出擺幅與飽和極限"
       ],
       "keywords": "6.4 BJT amplifier Fig 6.6 V_CC 5 V V_CE 1 V voltage gain negative swing saturation input signal 集射極 增益 飽和區 擺幅",
+      "enProblem": "A BJT amplifier circuit such as that in Fig. 6.6 is operated with <span class='math'><i>V</i><sub>CC</sub> = +5 V</span> and is biased at <span class='math'><i>V</i><sub>CE</sub> = +1 V</span>. Find the voltage gain, the maximum allowed output negative swing without the transistor entering saturation, and the corresponding maximum input signal permitted.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_6.webp",
+          "caption": "參考課本原圖 Figure 6.6"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_4_prob.webp",
+          "caption": "課本原題 Problem 6.4"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_4_prob.webp",
@@ -337,6 +401,14 @@ window.ELECTRONICS_CH6_DATA = {
         "電源電壓影響"
       ],
       "keywords": "6.5 low-voltage BJT amplifier V_CC 1.0 1.5 2.0 3.0 V saturate 0.3 V largest voltage gain V_CC/2 negative swing 0.4 V 低壓放大器 最大增益",
+      "enProblem": "A designer considers a number of low-voltage BJT amplifier designs utilizing power supplies with voltage <span class='math'><i>V</i><sub>CC</sub></span> of 1.0, 1.5, 2.0, or 3.0 V. For transistors that saturate at <span class='math'><i>V</i><sub>CE</sub> = 0.3 V</span>, what is the largest possible voltage gain achievable with each of these supply voltages? If in each case biasing is adjusted so that <span class='math'><i>V</i><sub>CE</sub> = <i>V</i><sub>CC</sub>/2</span>, what gains are achieved? If a negative-going output signal swing of 0.4 V is required, at what <span class='math'><i>V</i><sub>CE</sub></span> should the transistor be biased to obtain maximum gain? What is the gain achieved with each of the supply voltages? (Notice that all of these gains are independent of the value of <span class='math'><i>I</i><sub>C</sub></span> chosen!)",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_5_prob.webp",
+          "caption": "課本原題 Problem 6.5"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_5_prob.webp",
@@ -392,6 +464,23 @@ window.ELECTRONICS_CH6_DATA = {
         "小訊號電壓增益"
       ],
       "keywords": "6.6 BJT collector current 0.2 mA voltage gain Thevenin Fig P6.6 Fig 6.6 共射極 戴維寧 增益",
+      "enProblem": "The transistor in the circuit of Fig. P6.6 is biased at a dc collector current of 0.2 mA. What is the voltage gain? (Hint: Use Thévenin’s theorem to convert the circuit to the form in Fig. 6.6.)",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_6.webp",
+          "caption": "原題電路圖 Figure P6.6"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_6.webp",
+          "caption": "參考課本原圖 Figure 6.6"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_6_prob.webp",
+          "caption": "課本原題 Problem 6.6"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_6_prob.webp",
@@ -455,6 +544,19 @@ window.ELECTRONICS_CH6_DATA = {
         "輸入電阻 r_π"
       ],
       "keywords": "6.7 Fig 6.6 V_CC 3 V theoretical maximum gain -60 V/V I_C 0.5 mA R_C V_BE I_S 10^-15 v_be 5 mV v_ce i_c I_B beta 100 i_b input resistance graphs 相位 波形 輸入電阻",
+      "enProblem": "Consider the amplifier circuit of Fig. 6.6 when operated with a supply voltage <span class='math'><i>V</i><sub>CC</sub> = +3 V</span>.<div class='en-subparts'><div><b>(a)</b> What is the theoretical maximum voltage gain that this amplifier can provide?</div><div><b>(b)</b> What value of <span class='math'><i>V</i><sub>CE</sub></span> must this amplifier be biased at to provide a gain of −60 V/V?</div><div><b>(c)</b> If the dc collector current <span class='math'><i>I</i><sub>C</sub></span> at the bias point in (b) is to be 0.5 mA, what value of <span class='math'><i>R</i><sub>C</sub></span> should be used?</div><div><b>(d)</b> What is the value of <span class='math'><i>V</i><sub>BE</sub></span> required to provide this bias point mentioned above? Assume that the BJT has <span class='math'><i>I</i><sub>S</sub> = 10<sup>−15</sup> A</span>.</div><div><b>(e)</b> If a sine-wave signal <span class='math'><i>v</i><sub>be</sub></span> with a 5-mV peak amplitude is superimposed on <span class='math'><i>V</i><sub>BE</sub></span>, find the corresponding output voltage signal <span class='math'><i>v</i><sub>ce</sub></span> that will be superimposed on <span class='math'><i>V</i><sub>CE</sub></span> assuming linear operation around the bias point.</div><div><b>(f)</b> Characterize the signal current <span class='math'><i>i</i><sub>c</sub></span> that will be superimposed on the dc bias current <span class='math'><i>I</i><sub>C</sub></span>.</div><div><b>(g)</b> What is the value of the base current <span class='math'><i>I</i><sub>B</sub></span> at the bias point? Assume <span class='math'>β = 100</span>. Characterize the signal current <span class='math'><i>i</i><sub>b</sub></span> that will be superimposed on the base current <span class='math'><i>I</i><sub>B</sub></span>.</div><div><b>(h)</b> Dividing the amplitude of <span class='math'><i>v</i><sub>be</sub></span> by the amplitude of <span class='math'><i>i</i><sub>b</sub></span>, evaluate the incremental (or small-signal) input resistance of the amplifier.</div><div><b>(i)</b> Sketch and clearly label correlated graphs for <span class='math'><i>v</i><sub>BE</sub></span>, <span class='math'><i>v</i><sub>CE</sub></span>, <span class='math'><i>i</i><sub>C</sub></span>, and <span class='math'><i>i</i><sub>B</sub></span> versus time. Note that each graph consists of a dc or average value and a superimposed sine wave. Be careful of the phase relationships of the sine waves.</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_6.webp",
+          "caption": "參考課本原圖 Figure 6.6"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_7_prob.webp",
+          "caption": "課本原題 Problem 6.7"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_7_prob.webp",
@@ -522,6 +624,23 @@ window.ELECTRONICS_CH6_DATA = {
         "轉導參數比例縮放"
       ],
       "keywords": "6.8 MOS amplifier Fig 6.2 V_DD 5 V k_n 5 mA/V^2 point B V_DS 0.5 V R_D twice k_n 端點 B 電阻設計",
+      "enProblem": "For the MOS amplifier of Fig. 6.2(a) with <span class='math'><i>V</i><sub>DD</sub> = 5 V</span> and <span class='math'><i>k</i><sub>n</sub> = 5 mA/V<sup>2</sup></span>, it is required to have the end point of the VTC, point B, at <span class='math'><i>V</i><sub>DS</sub> = 0.5 V</span>. What value of <span class='math'><i>R</i><sub>D</sub></span> is required? If the transistor is replaced with another having twice the value of the transconductance parameter <span class='math'><i>k</i><sub>n</sub></span>, what new value of <span class='math'><i>R</i><sub>D</sub></span> is needed?",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_2.webp",
+          "caption": "參考課本原圖 Figure 6.2"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_8_prob.webp",
+          "caption": "課本原題 Problem 6.8"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_8_prob_2.webp",
+          "caption": "課本原題 Problem 6.8（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_8_prob.webp",
@@ -585,6 +704,23 @@ window.ELECTRONICS_CH6_DATA = {
         "小訊號增益公式"
       ],
       "keywords": "6.9 MOS amplifier Fig 6.4 V_DD 2 V maximum gain 14 V/V V_OV V_DS bias point Q -12 V/V 反推偏壓點",
+      "enProblem": "The MOS amplifier of Fig. 6.4(a), when operated with <span class='math'><i>V</i><sub>DD</sub> = 2 V</span>, has a maximum small-signal voltage gain magnitude of 14 V/V. Find <span class='math'><i>V</i><sub>OV</sub></span> and <span class='math'><i>V</i><sub>DS</sub></span> for bias point Q at which a voltage gain of −12 V/V is obtained.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_9.webp",
+          "caption": "原題電路圖 Figure P6.9"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_4.webp",
+          "caption": "參考課本原圖 Figure 6.4"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_9_prob.webp",
+          "caption": "課本原題 Problem 6.9"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_9_prob.webp",
@@ -648,6 +784,19 @@ window.ELECTRONICS_CH6_DATA = {
         "平方律特性"
       ],
       "keywords": "6.10 Fig 6.4 V_DD 5 V R_D 24 kΩ k_n'(W/L) 1 mA/V^2 V_t 1 V points A B Q V_OV 0.5 V I_D A_v sine wave amplitude large-signal gain square-law distortion 平方律 大訊號增益",
+      "enProblem": "For the MOS amplifier of Fig. 6.4(a) for the case <span class='math'><i>V</i><sub>DD</sub> = 5 V</span>, <span class='math'><i>R</i><sub>D</sub> = 24 kΩ</span>, <span class='math'><i>k</i>′<sub>n</sub>(<i>W</i>/<i>L</i>) = 1 mA/V<sup>2</sup></span>, and <span class='math'><i>V</i><sub>t</sub> = 1 V</span>.<div class='en-subparts'><div><b>(a)</b> Find the coordinates of the two end points of the saturation-region segment of the amplifier transfer characteristic, that is, points A and B in Fig. 6.4(b).</div><div><b>(b)</b> If the amplifier is biased to operate at an overdrive voltage <span class='math'><i>V</i><sub>OV</sub></span> of 0.5 V, find the coordinates of the bias point Q on the transfer characteristic. Also, find the value of <span class='math'><i>I</i><sub>D</sub></span> and of the incremental gain <span class='math'><i>A</i><sub>v</sub></span> at this bias point.</div><div><b>(c)</b> For the situation in (b), and disregarding the distortion caused by the MOSFET’s square-law characteristic, what is the largest amplitude of a sine-wave voltage signal that can be applied at the input while the transistor remains in saturation? What is the amplitude of the output voltage signal that results? What gain value does the combination of these amplitudes imply? By what percentage is this gain value different from the incremental gain value calculated above? Why is there a difference?</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_4.webp",
+          "caption": "參考課本原圖 Figure 6.4"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_10_prob.webp",
+          "caption": "課本原題 Problem 6.10"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_10_prob.webp",
@@ -711,6 +860,14 @@ window.ELECTRONICS_CH6_DATA = {
         "寬長比 W/L"
       ],
       "keywords": "6.11 NMOS amplifier measurements R_D 20 kΩ V_RD 1.5 V V_GS 0.7 V A_v -10 V/V V_t k_n' 200 uA/V^2 W/L 實測 反推 臨界電壓",
+      "enProblem": "Various measurements are made on an NMOS amplifier for which the drain resistor <span class='math'><i>R</i><sub>D</sub></span> is 20 kΩ. First, dc measurements show the voltage across the drain resistor, <span class='math'><i>V</i><sub>RD</sub></span>, to be 1.5 V and the gate-to-source bias voltage to be 0.7 V. Then, ac measurements with small signals show the voltage gain to be −10 V/V. What is the value of <span class='math'><i>V</i><sub>t</sub></span> for this transistor? If the process transconductance parameter <span class='math'><i>k</i>′<sub>n</sub></span> is 200 μA/V<sup>2</sup>, what is the MOSFET’s <span class='math'><i>W</i>/<i>L</i></span>?",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_11_prob.webp",
+          "caption": "課本原題 Problem 6.11"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_11_prob.webp",
@@ -762,6 +919,18 @@ window.ELECTRONICS_CH6_DATA = {
         "偏壓表分析"
       ],
       "keywords": "6.12 incremental voltage gain Eq 6.16 V_DS V_OV negative output signal peak v_o table V_DD 5 V V_OV 0.5 V k_n'(W/L) 1 mA/V^2 I_D R_D 擺幅推導 增益權衡",
+      "enProblem": "The expression for the incremental voltage gain <span class='math'><i>A</i><sub>v</sub></span> given in Eq. (6.16) can be written as <span class='math'><i>A</i><sub>v</sub> = −<span class='frac'><span>2(<i>V</i><sub>DD</sub> − <i>V</i><sub>DS</sub>)</span><span><i>V</i><sub>OV</sub></span></span></span> where <span class='math'><i>V</i><sub>DS</sub></span> is the bias voltage at the drain. This indicates that for given values of <span class='math'><i>V</i><sub>DD</sub></span> and <span class='math'><i>V</i><sub>OV</sub></span>, the gain magnitude can be increased by biasing the transistor at a lower <span class='math'><i>V</i><sub>DS</sub></span>. This, however, reduces the allowable output signal swing in the negative direction. Assuming linear operation around the bias point, show that the largest possible negative output signal peak <span class='math'><i>v̂</i><sub>o</sub></span> achievable while the transistor remains saturated is <span class='math'><i>v̂</i><sub>o</sub> = <span class='frac'><span>(<i>V</i><sub>DS</sub> − <i>V</i><sub>OV</sub>)</span><span>(1 + <span class='frac'><span>1</span><span>|<i>A</i><sub>v</sub>|</span></span>)</span></span></span> For <span class='math'><i>V</i><sub>DD</sub> = 5 V</span> and <span class='math'><i>V</i><sub>OV</sub> = 0.5 V</span>, provide a table of values for <span class='math'><i>A</i><sub>v</sub></span>, <span class='math'><i>v̂</i><sub>o</sub></span>, and the corresponding <span class='math'><i>v̂</i><sub>i</sub></span> for <span class='math'><i>V</i><sub>DS</sub> = 1 V, 1.5 V, 2 V, and 2.5 V</span>. If <span class='math'><i>k</i>′<sub>n</sub>(<i>W</i>/<i>L</i>) = 1 mA/V<sup>2</sup></span>, find <span class='math'><i>I</i><sub>D</sub></span> and <span class='math'><i>R</i><sub>D</sub></span> for the design for which <span class='math'><i>V</i><sub>DS</sub> = 1 V</span>.",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_12_prob.webp",
+          "caption": "課本原題 Problem 6.12"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_12_prob_2.webp",
+          "caption": "課本原題 Problem 6.12（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_12_prob.webp",
@@ -825,6 +994,23 @@ window.ELECTRONICS_CH6_DATA = {
         "大訊號轉換特性"
       ],
       "keywords": "6.13 Fig P6.9 NMOS Q2 diode-connected load active load linear amplifier saturation W/L 50/0.5 5/0.5 voltage gain sqrt 10 -3.16 主動負載 線性放大器",
+      "enProblem": "Figure P6.9 shows an amplifier in which the load resistor <span class='math'><i>R</i><sub>D</sub></span> has been replaced with another NMOS transistor <span class='math'><i>Q</i><sub>2</sub></span> connected as a two-terminal device. Note that because <span class='math'><i>v</i><sub>DG</sub></span> of <span class='math'><i>Q</i><sub>2</sub></span> is zero it will be operating in saturation at all times, even when <span class='math'><i>v</i><sub>i</sub> = 0</span> and <span class='math'><i>i</i><sub>D2</sub> = <i>i</i><sub>D1</sub> = 0</span>. Note also that the two transistors conduct equal drain currents. Using <span class='math'><i>i</i><sub>D1</sub> = <i>i</i><sub>D2</sub></span>, show that for the range of <span class='math'><i>v</i><sub>i</sub></span> over which <span class='math'><i>Q</i><sub>1</sub></span> is operating in saturation, that is, for the output voltage given by <span class='math'><i>V</i><sub>t1</sub> ≤ <i>v</i><sub>i</sub> ≤ <i>v</i><sub>o</sub> + <i>V</i><sub>t1</sub></span>, <span class='math'><i>v</i><sub>o</sub> = <i>V</i><sub>DD</sub> − <i>V</i><sub>t</sub> + √<span class='frac'><span>(<i>W</i>/<i>L</i>)<sub>1</sub></span><span>(<i>W</i>/<i>L</i>)<sub>2</sub></span></span> <i>V</i><sub>t</sub> − √<span class='frac'><span>(<i>W</i>/<i>L</i>)<sub>1</sub></span><span>(<i>W</i>/<i>L</i>)<sub>2</sub></span></span> <i>v</i><sub>i</sub></span> where we have assumed <span class='math'><i>V</i><sub>t1</sub> = <i>V</i><sub>t2</sub> = <i>V</i><sub>t</sub></span>. Thus the circuit functions as a linear amplifier, even for large input signals. For <span class='math'>(<i>W</i>/<i>L</i>)<sub>1</sub> = (50 μm/0.5 μm)</span> and <span class='math'>(<i>W</i>/<i>L</i>)<sub>2</sub> = (5 μm/0.5 μm)</span>, find the voltage gain.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_9.webp",
+          "caption": "原題電路圖 Figure P6.9"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_13_prob.webp",
+          "caption": "課本原題 Problem 6.13"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_13_prob_2.webp",
+          "caption": "課本原題 Problem 6.13（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_13_prob.webp",
@@ -892,6 +1078,23 @@ window.ELECTRONICS_CH6_DATA = {
         "正負向輸出擺幅"
       ],
       "keywords": "6.14 Fig 6.6 V_CC 5 V R_C 1 kΩ V_CE voltage gain I_C 0.5 1 2.5 4 4.5 mA positive negative swings active region table 輸出擺幅 表格",
+      "enProblem": "For the amplifier circuit in Fig. 6.6 with <span class='math'><i>V</i><sub>CC</sub> = +5 V</span> and <span class='math'><i>R</i><sub>C</sub> = 1 kΩ</span>, find <span class='math'><i>V</i><sub>CE</sub></span> and the voltage gain at the following dc collector bias currents: 0.5 mA, 1 mA, 2.5 mA, 4 mA, and 4.5 mA. For each, give the maximum possible positive- and negative-output signal swings as determined by the need to keep the transistor in the active region. Present your results in a table.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_6.webp",
+          "caption": "參考課本原圖 Figure 6.6"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_14_prob.webp",
+          "caption": "課本原題 Problem 6.14"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_14_prob_2.webp",
+          "caption": "課本原題 Problem 6.14（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_14_prob.webp",
@@ -951,6 +1154,19 @@ window.ELECTRONICS_CH6_DATA = {
         "聯立求解增益"
       ],
       "keywords": "6.15 CE amplifier Fig 6.6 V_CC 5 V V_CE v_be 5 mV maximum output sine wave magnitude gain linear operation saturation 0.3 V 最佳偏壓 最大輸出振幅",
+      "enProblem": "Consider the CE amplifier circuit of Fig. 6.6 when operated with a dc supply <span class='math'><i>V</i><sub>CC</sub> = +5 V</span>. It is required to find the point at which the transistor should be biased; that is, find the value of <span class='math'><i>V</i><sub>CE</sub></span> so that the output sine-wave signal <span class='math'><i>v</i><sub>ce</sub></span> resulting from an input sine-wave signal <span class='math'><i>v</i><sub>be</sub></span> of 5-mV peak amplitude has the maximum possible amplitude. What is the amplitude of the output sine wave and the value of the gain obtained? Assume linear operation around the bias point. (Hint: To obtain the maximum possible output amplitude for a given input, you need to bias the transistor as close to the edge of saturation as possible without entering saturation at any time, that is, without <span class='math'><i>v</i><sub>CE</sub></span> decreasing below 0.3 V.)",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_6.webp",
+          "caption": "參考課本原圖 Figure 6.6"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_15_prob.webp",
+          "caption": "課本原題 Problem 6.15"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_15_prob.webp",
@@ -1006,6 +1222,19 @@ window.ELECTRONICS_CH6_DATA = {
         "最小電源電壓"
       ],
       "keywords": "6.16 BJT amplifier design minimum supply voltage VCC VCEsat swing saturation cutoff 最小電源電壓 輸出擺幅 飽和 截止",
+      "enProblem": "<p>A BJT amplifier such as that in Fig. 6.6 is to be designed to support relatively undistorted sine-wave output signals of peak amplitudes <span class=\"math\"><i>P</i></span> volts without the BJT entering saturation or cutoff and to have the largest possible voltage gain, denoted <span class=\"math\"><i>A</i><sub>v</sub></span>, V/V. Show that the minimum supply voltage <span class=\"math\"><i>V</i><sub>CC</sub></span> needed is given by</p><p><span class=\"math\"><i>V</i><sub>CC</sub> = <i>V</i><sub>CEsat</sub> + <i>P</i> + |<i>A</i><sub>v</sub>|<i>V</i><sub>T</sub></span></p><p>Also, find <span class=\"math\"><i>V</i><sub>CC</sub></span>, specified to the nearest 0.5 V, for the following situations:</p><div class=\"en-subparts\"><div><b>(a)</b> <span class=\"math\"><i>A</i><sub>v</sub> = −20 V/V, <i>P</i> = 0.2 V</span></div><div><b>(b)</b> <span class=\"math\"><i>A</i><sub>v</sub> = −50 V/V, <i>P</i> = 0.5 V</span></div><div><b>(c)</b> <span class=\"math\"><i>A</i><sub>v</sub> = −100 V/V, <i>P</i> = 0.5 V</span></div><div><b>(d)</b> <span class=\"math\"><i>A</i><sub>v</sub> = −100 V/V, <i>P</i> = 1.0 V</span></div><div><b>(e)</b> <span class=\"math\"><i>A</i><sub>v</sub> = −200 V/V, <i>P</i> = 1.0 V</span></div><div><b>(f)</b> <span class=\"math\"><i>A</i><sub>v</sub> = −500 V/V, <i>P</i> = 1.0 V</span></div><div><b>(g)</b> <span class=\"math\"><i>A</i><sub>v</sub> = −500 V/V, <i>P</i> = 2.0 V</span></div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_6.webp",
+          "caption": "參考課本原圖 Figure 6.6"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_16_prob.webp",
+          "caption": "課本原題 Problem 6.16"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_16_prob.webp",
@@ -1065,6 +1294,23 @@ window.ELECTRONICS_CH6_DATA = {
         "工作區轉折點"
       ],
       "keywords": "6.17 pnp BJT voltage-transfer characteristic VTC cutoff active saturation 電壓轉移特性曲線 截止區 主動區 飽和區",
+      "enProblem": "<p>Sketch and label the voltage-transfer characteristic of the <i>pnp</i> amplifier shown in Fig. P6.17.</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_17.webp",
+          "caption": "原題電路圖 Figure P6.17"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_17_prob.webp",
+          "caption": "課本原題 Problem 6.17"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_17_prob_2.webp",
+          "caption": "課本原題 Problem 6.17（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_17_prob.webp",
@@ -1132,6 +1378,14 @@ window.ELECTRONICS_CH6_DATA = {
         "輸出電阻影響"
       ],
       "keywords": "6.18 Early effect small-signal voltage gain VA Av 爾利效應 小訊號電壓增益 推導",
+      "enProblem": "<p>In deriving the expression for small-signal voltage gain <span class=\"math\"><i>A</i><sub>v</sub></span> in Eq. (6.21) we neglected the Early effect. Derive this expression including the Early effect by substituting</p><p><span class=\"math\"><i>i</i><sub>C</sub> = <i>I</i><sub>S</sub><i>e</i><sup><span class=\"frac\"><span><i>v</i><sub>BE</sub></span><span><i>V</i><sub>T</sub></span></span></sup>(1 + <span class=\"frac\"><span><i>v</i><sub>CE</sub></span><span><i>V</i><sub>A</sub></span></span>)</span></p><p>in Eq. (6.4) and including the factor <span class=\"math\">(1 + <span class=\"frac\"><span><i>V</i><sub>CE</sub></span><span><i>V</i><sub>A</sub></span></span>)</span> in Eq. (6.11). Show that the gain expression changes to</p><p><span class=\"math\"><i>A</i><sub>v</sub> = <span class=\"frac\"><span>−<i>I</i><sub>C</sub><i>R</i><sub>C</sub>/<i>V</i><sub>T</sub></span><span>1 + <i>I</i><sub>C</sub><i>R</i><sub>C</sub>/(<i>V</i><sub>A</sub> + <i>V</i><sub>CE</sub>)</span></span> = <span class=\"frac\"><span>−(<i>V</i><sub>CC</sub> − <i>V</i><sub>CE</sub>)/<i>V</i><sub>T</sub></span><span>1 + (<i>V</i><sub>CC</sub> − <i>V</i><sub>CE</sub>)/(<i>V</i><sub>A</sub> + <i>V</i><sub>CE</sub>)</span></span></span></p><p>For the case <span class=\"math\"><i>V</i><sub>CC</sub> = 5 V</span> and <span class=\"math\"><i>V</i><sub>CE</sub> = 3 V</span>, what is the gain without and with the Early effect taken into account? Let <span class=\"math\"><i>V</i><sub>A</sub> = 100 V</span>.</p>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_18_prob.webp",
+          "caption": "課本原題 Problem 6.18"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_18_prob.webp",
@@ -1191,6 +1445,19 @@ window.ELECTRONICS_CH6_DATA = {
         "線性度誤差比較"
       ],
       "keywords": "6.19 BJT exponential characteristic small-signal approximation gain delta vBE delta vO 指數特性 小訊號近似 電壓增益",
+      "enProblem": "<p>When the amplifier circuit of Fig. 6.6 is biased with a certain <span class=\"math\"><i>V</i><sub>BE</sub></span>, the dc voltage at the collector is found to be +1 V. For <span class=\"math\"><i>V</i><sub>CC</sub> = +3 V</span> and <span class=\"math\"><i>R</i><sub>C</sub> = 2 kΩ</span>, find <span class=\"math\"><i>I</i><sub>C</sub></span> and the small-signal voltage gain. For a change <span class=\"math\">Δ<i>v</i><sub>BE</sub> = +5 mV</span>, calculate the resulting <span class=\"math\">Δ<i>v</i><sub>o</sub></span>. Calculate it two ways: by using the transistor exponential characteristic <span class=\"math\">Δ<i>i</i><sub>C</sub></span>, and approximately, using the small-signal voltage gain. Repeat for <span class=\"math\">Δ<i>v</i><sub>BE</sub> = −5 mV</span>. Summarize your results in a table.</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_6.webp",
+          "caption": "參考課本原圖 Figure 6.6"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_19_prob.webp",
+          "caption": "課本原題 Problem 6.19"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_19_prob.webp",
@@ -1253,6 +1520,14 @@ window.ELECTRONICS_CH6_DATA = {
         "小訊號增益關係"
       ],
       "keywords": "6.20 BJT transconductance gm small-signal voltage gain IC VT 轉導 小訊號增益",
+      "enProblem": "<p>The essence of transistor operation is that a change in <span class=\"math\"><i>v</i><sub>BE</sub></span>, <span class=\"math\">Δ<i>v</i><sub>BE</sub></span>, produces a change in <span class=\"math\"><i>i</i><sub>C</sub></span>, <span class=\"math\">Δ<i>i</i><sub>C</sub></span>. By keeping <span class=\"math\">Δ<i>v</i><sub>BE</sub></span> small, <span class=\"math\">Δ<i>i</i><sub>C</sub></span> is approximately linearly related to <span class=\"math\">Δ<i>v</i><sub>BE</sub></span>: <span class=\"math\">Δ<i>i</i><sub>C</sub> = <i>g</i><sub>m</sub>Δ<i>v</i><sub>BE</sub></span>, where <span class=\"math\"><i>g</i><sub>m</sub></span> is known as the transistor transconductance. By passing <span class=\"math\">Δ<i>i</i><sub>C</sub></span> through <span class=\"math\"><i>R</i><sub>C</sub></span>, an output voltage signal <span class=\"math\">Δ<i>v</i><sub>o</sub></span> is obtained. Use the expression for the small-signal voltage gain in Eq. (6.20) to derive an expression for <span class=\"math\"><i>g</i><sub>m</sub></span>. Find the value of <span class=\"math\"><i>g</i><sub>m</sub></span> for a transistor biased at <span class=\"math\"><i>I</i><sub>C</sub> = 0.5 mA</span>.</p>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_20_prob.webp",
+          "caption": "課本原題 Problem 6.20"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_20_prob.webp",
@@ -1303,6 +1578,22 @@ window.ELECTRONICS_CH6_DATA = {
         "直流偏壓設計"
       ],
       "keywords": "6.21 graphical analysis load line iC vCE beta swing VBB 圖解法 負載線 峰對峰值 偏壓設計",
+      "enProblem": "<p>The purpose of this problem is to illustrate the application of graphical analysis to the circuit shown in Fig. P6.21. Sketch <span class=\"math\"><i>i</i><sub>C</sub>−<i>v</i><sub>CE</sub></span> characteristic curves for the BJT for <span class=\"math\"><i>i</i><sub>B</sub> = 10 μA, 20 μA, 30 μA, and 40 μA</span>. Assume the lines to be horizontal (i.e., neglect the Early effect), and let <span class=\"math\">β = 100</span>. For <span class=\"math\"><i>V</i><sub>CC</sub> = 5 V</span> and <span class=\"math\"><i>R</i><sub>C</sub> = 1 kΩ</span>, sketch the load line. What peak-to-peak collector voltage swing will result for <span class=\"math\"><i>i</i><sub>B</sub></span> varying over the range 10 μA to 40 μA? If the BJT is biased at <span class=\"math\"><i>V</i><sub>CE</sub> = <span class=\"frac\"><span>1</span><span>2</span></span><i>V</i><sub>CC</sub></span>, find the value of <span class=\"math\"><i>I</i><sub>C</sub></span> and <span class=\"math\"><i>I</i><sub>B</sub></span>. If at this current <span class=\"math\"><i>V</i><sub>BE</sub> = 0.7 V</span> and <span class=\"math\"><i>R</i><sub>B</sub> = 100 kΩ</span>, find the required value of <span class=\"math\"><i>V</i><sub>BB</sub></span>.</p>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_21_prob.webp",
+          "caption": "課本原題 Problem 6.21"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_21_prob_2.webp",
+          "caption": "課本原題 Problem 6.21（續 2）"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_21_prob_3.webp",
+          "caption": "課本原題 Problem 6.21（續 3）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_21_prob.webp",
@@ -1366,6 +1657,19 @@ window.ELECTRONICS_CH6_DATA = {
         "非線性失真分析"
       ],
       "keywords": "6.22 BJT iC vCE Early effect load line Q point signal components 圖解法 爾利效應 負載線 訊號分量",
+      "enProblem": "<p>Sketch the <span class=\"math\"><i>i</i><sub>C</sub>−<i>v</i><sub>CE</sub></span> characteristics for an <i>npn</i> transistor having <span class=\"math\">β = 100</span> and <span class=\"math\"><i>V</i><sub>A</sub> = 100 V</span>. Sketch characteristic curves for <span class=\"math\"><i>i</i><sub>B</sub> = 20 μA, 50 μA, 80 μA, and 100 μA</span>. For the purpose of this sketch, assume that <span class=\"math\"><i>i</i><sub>C</sub> = β<i>i</i><sub>B</sub></span> at <span class=\"math\"><i>v</i><sub>CE</sub> = 0</span>. Also, sketch the load line obtained for <span class=\"math\"><i>V</i><sub>CC</sub> = 10 V</span> and <span class=\"math\"><i>R</i><sub>C</sub> = 1 kΩ</span>. If the dc bias current into the base is 50 μA, write the equation for the corresponding <span class=\"math\"><i>i</i><sub>C</sub>−<i>v</i><sub>CE</sub></span> curve. Also, write the equation for the load line, and solve the two equations to obtain <span class=\"math\"><i>V</i><sub>CE</sub></span> and <span class=\"math\"><i>I</i><sub>C</sub></span>. If the input signal causes a sinusoidal signal of 30-μA peak amplitude to be superimposed on <span class=\"math\"><i>i</i><sub>B</sub></span>, find the corresponding signal components of <span class=\"math\"><i>i</i><sub>C</sub></span> and <span class=\"math\"><i>v</i><sub>CE</sub></span>.</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_22.webp",
+          "caption": "原題電路圖 Figure P6.22"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_22_prob.webp",
+          "caption": "課本原題 Problem 6.22"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_22_prob.webp",
@@ -1433,6 +1737,19 @@ window.ELECTRONICS_CH6_DATA = {
         "二次諧波失真 (HD2)"
       ],
       "keywords": "6.23 MOSFET small-signal gm voltage gain vds second-harmonic distortion 轉導 電壓增益 二次諧波失真",
+      "enProblem": "<p>For the amplifier in Fig. 6.10, let <span class=\"math\"><i>V</i><sub>DD</sub> = 2 V</span>, <span class=\"math\"><i>R</i><sub>D</sub> = 15 kΩ</span>, <span class=\"math\"><i>V</i><sub>t</sub> = 0.5 V</span>, <span class=\"math\"><i>k</i>′<sub>n</sub> = 0.4 mA/V<sup>2</sup></span>, <span class=\"math\"><i>W</i>/<i>L</i> = 12.5</span>, <span class=\"math\"><i>V</i><sub>GS</sub> = 0.7 V</span>, and <span class=\"math\">λ = 0</span>.</p><div class=\"en-subparts\"><div><b>(a)</b> Find the dc current <span class=\"math\"><i>I</i><sub>D</sub></span> and the dc voltage <span class=\"math\"><i>V</i><sub>DS</sub></span>.</div><div><b>(b)</b> Find <span class=\"math\"><i>g</i><sub>m</sub></span>.</div><div><b>(c)</b> Find the voltage gain.</div><div><b>(d)</b> If <span class=\"math\"><i>v</i><sub>gs</sub> = 0.015 sin ω<i>t</i></span> volts, find <span class=\"math\"><i>v</i><sub>ds</sub></span> assuming that the small-signal approximation holds. What are the minimum and maximum values of <span class=\"math\"><i>v</i><sub>DS</sub></span>?</div><div><b>(e)</b> Use Eq. (6.28) to determine the various components of <span class=\"math\"><i>i</i><sub>D</sub></span>. Using the identity <span class=\"math\">sin<sup>2</sup> ω<i>t</i> = <span class=\"frac\"><span>1</span><span>2</span></span> − <span class=\"frac\"><span>1</span><span>2</span></span> cos 2ω<i>t</i></span>, determine the second-harmonic distortion defined as the ratio of the component of <span class=\"math\"><i>i</i><sub>D</sub></span> of frequency 2ω to the component of <span class=\"math\"><i>i</i><sub>D</sub></span> of frequency ω, multiplied by 100.</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_10.webp",
+          "caption": "參考課本原圖 Figure 6.10"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_23_prob.webp",
+          "caption": "課本原題 Problem 6.23"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_23_prob.webp",
@@ -1500,6 +1817,23 @@ window.ELECTRONICS_CH6_DATA = {
         "W/L 寬長比設計"
       ],
       "keywords": "6.24 NMOS amplifier design swing edge of saturation VOV ID W/L VGS 放大器設計 飽和邊界 寬長比",
+      "enProblem": "<p>The NMOS amplifier of Fig. 6.10 is to be designed to provide a 0.2-V peak output signal. Assume <span class=\"math\"><i>V</i><sub>DD</sub> = 1.8 V</span> and <span class=\"math\"><i>R</i><sub>D</sub> = 10 kΩ</span>. If the gain is to be −10 V/V, what <span class=\"math\"><i>g</i><sub>m</sub></span> is required? Bias the amplifier as close to the edge of the saturation region as possible consistent with the required signal swing. Specify the required values of <span class=\"math\"><i>V</i><sub>OV</sub></span> and <span class=\"math\"><i>I</i><sub>D</sub></span>. If <span class=\"math\"><i>k</i>′<sub>n</sub> = 380 μA/V<sup>2</sup></span> what <span class=\"math\"><i>W</i>/<i>L</i></span> ratio is required? If <span class=\"math\"><i>V</i><sub>t</sub> = 0.4 V</span>, find <span class=\"math\"><i>V</i><sub>GS</sub></span>.</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_10.webp",
+          "caption": "參考課本原圖 Figure 6.10"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_24_prob.webp",
+          "caption": "課本原題 Problem 6.24"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_24_prob_2.webp",
+          "caption": "課本原題 Problem 6.24（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_24_prob.webp",
@@ -1563,6 +1897,19 @@ window.ELECTRONICS_CH6_DATA = {
         "分壓與雙端輸出增益"
       ],
       "keywords": "6.25 NMOS T equivalent circuit source degeneration vs/vi vd/vi T型等效電路 源極電阻 電壓增益",
+      "enProblem": "<p>For the NMOS amplifier in Fig. P6.25, replace the transistor with its T equivalent circuit, assuming <span class=\"math\">λ = 0</span>. Derive expressions for the voltage gains <span class=\"math\"><i>v</i><sub>s</sub>/<i>v</i><sub>i</sub></span>, and <span class=\"math\"><i>v</i><sub>o</sub>/<i>v</i><sub>i</sub></span>.</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_25.webp",
+          "caption": "原題電路圖 Figure P6.25"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_25_prob.webp",
+          "caption": "課本原題 Problem 6.25"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_25_prob.webp",
@@ -1622,6 +1969,19 @@ window.ELECTRONICS_CH6_DATA = {
         "電流源負載放大器"
       ],
       "keywords": "6.26 NMOS current source bias drain feedback RG ro RL gain 電壓增益 電流源偏壓 輸出電阻",
+      "enProblem": "<p>In the circuit of Fig. P6.26, the NMOS transistor has <span class=\"math\">|<i>V</i><sub>t</sub>| = 0.8 V</span> and <span class=\"math\"><i>V</i><sub>A</sub> = 20 V</span> and operates with <span class=\"math\"><i>V</i><sub>D</sub> = 1 V</span>. What is the voltage gain <span class=\"math\"><i>v</i><sub>o</sub>/<i>v</i><sub>i</sub></span>? What do <span class=\"math\"><i>V</i><sub>D</sub></span> and the gain become for <span class=\"math\"><i>I</i></span> increased to 1 mA?</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_26.webp",
+          "caption": "原題電路圖 Figure P6.26"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_26_prob.webp",
+          "caption": "課本原題 Problem 6.26"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_26_prob.webp",
@@ -1681,6 +2041,27 @@ window.ELECTRONICS_CH6_DATA = {
         "輸入電阻與整體增益"
       ],
       "keywords": "6.27 discrete NMOS amplifier Rin vgs/vsig vo/vgs vo/vsig 分立式放大器 小訊號等效電路 整體增益",
+      "enProblem": "<p>Figure P6.27 shows a discrete-circuit amplifier. The input signal <span class=\"math\"><i>v</i><sub>sig</sub></span> is coupled to the gate through a very large capacitor (shown as infinite). The transistor source is connected to ground at signal frequencies via a very large capacitor (shown as infinite). The output voltage signal that develops at the drain is coupled to a load resistance via a very large capacitor (shown as infinite). All capacitors behave as short circuits for signals and as open circuits for dc.</p><div class=\"en-subparts\"><div><b>(a)</b> If the transistor has <span class=\"math\"><i>V</i><sub>t</sub> = 1 V</span> and <span class=\"math\"><i>k</i><sub>n</sub> = 4 mA/V<sup>2</sup></span>, verify that the bias circuit establishes <span class=\"math\"><i>V</i><sub>GS</sub> = 1.5 V</span>, <span class=\"math\"><i>I</i><sub>D</sub> = 0.5 mA</span>, and <span class=\"math\"><i>V</i><sub>D</sub> = +7.0 V</span>. That is, assume these values, and verify that they are consistent with the values of the circuit components and the device parameters.</div><div><b>(b)</b> Find <span class=\"math\"><i>g</i><sub>m</sub></span> and <span class=\"math\"><i>r</i><sub>o</sub></span> if <span class=\"math\"><i>V</i><sub>A</sub> = 100 V</span>.</div><div><b>(c)</b> Draw a more formal small-signal equivalent circuit for the amplifier, assuming all capacitors behave as short circuits at signal frequencies.</div><div><b>(d)</b> Find <span class=\"math\"><i>R</i><sub>in</sub></span>, <span class=\"math\"><i>v</i><sub>gs</sub>/<i>v</i><sub>sig</sub></span>, <span class=\"math\"><i>v</i><sub>o</sub>/<i>v</i><sub>gs</sub></span>, and <span class=\"math\"><i>v</i><sub>o</sub>/<i>v</i><sub>sig</sub></span>.</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_27.webp",
+          "caption": "原題電路圖 Figure P6.27"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_27_prob.webp",
+          "caption": "課本原題 Problem 6.27"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_27_prob_2.webp",
+          "caption": "課本原題 Problem 6.27（續 2）"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_27_prob_3.webp",
+          "caption": "課本原題 Problem 6.27（續 3）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_27_prob.webp",
@@ -1756,6 +2137,18 @@ window.ELECTRONICS_CH6_DATA = {
         "近似誤差計算"
       ],
       "keywords": "6.28 npn BJT grounded emitter exponential vc/vbe gmRC error 指數關係 小訊號近似 誤差比較",
+      "enProblem": "<p>An <i>npn</i> BJT with grounded emitter is operated with <span class=\"math\"><i>V</i><sub>BE</sub> = 0.700 V</span>, at which the collector current is 0.5 mA. A 5-kΩ resistor connects the collector to a +5-V supply. What is the resulting collector voltage <span class=\"math\"><i>v</i><sub>C</sub></span>? Now, if a signal applied to the base raises <span class=\"math\"><i>v</i><sub>BE</sub></span> to 705 mV, find the resulting total collector current <span class=\"math\"><i>i</i><sub>C</sub></span> and total collector voltage <span class=\"math\"><i>v</i><sub>C</sub></span> using the exponential <span class=\"math\"><i>i</i><sub>C</sub>−<i>v</i><sub>BE</sub></span> relationship. For this situation, what are <span class=\"math\"><i>v</i><sub>be</sub></span> and <span class=\"math\"><i>v</i><sub>c</sub></span>? Calculate the voltage gain <span class=\"math\"><i>v</i><sub>c</sub>/<i>v</i><sub>be</sub></span>. Compare with the value obtained using the small-signal approximation, that is, <span class=\"math\">−<i>g</i><sub>m</sub><i>R</i><sub>C</sub></span>.</p>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_28_prob.webp",
+          "caption": "課本原題 Problem 6.28"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_28_prob_2.webp",
+          "caption": "課本原題 Problem 6.28（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_28_prob.webp",
@@ -1819,6 +2212,14 @@ window.ELECTRONICS_CH6_DATA = {
         "共射極放大輸出"
       ],
       "keywords": "6.29 pnp BJT gm re rpi small-signal output voltage 轉導 射極電阻 基極電阻 小訊號參數",
+      "enProblem": "<p>A <i>pnp</i> BJT is biased to operate at <span class=\"math\"><i>I</i><sub>C</sub> = 1.0 mA</span>. What is the associated value of <span class=\"math\"><i>g</i><sub>m</sub></span>? If <span class=\"math\">β = 100</span>, what is the value of the small-signal resistance seen looking into the emitter (<span class=\"math\"><i>r</i><sub>e</sub></span>)? Into the base (<span class=\"math\"><i>r</i><sub>π</sub></span>)? If the collector is connected to a 5-kΩ load, with a signal of 5-mV peak applied between base and emitter, what output signal voltage results?</p>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_29_prob.webp",
+          "caption": "課本原題 Problem 6.29"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_29_prob.webp",
@@ -1870,6 +2271,14 @@ window.ELECTRONICS_CH6_DATA = {
         "小訊號參數關係"
       ],
       "keywords": "6.30 BJT table alpha beta IC IE IB gm re rpi 參數換算表 綜合練習",
+      "enProblem": "<p>The table above summarizes some of the basic attributes of a number of BJTs of different types, operating as amplifiers under various conditions. Provide the missing entries.</p><div class=\"formula-table-wrap\"><table class=\"formula-table\"><thead><tr><th>Transistor</th><th>a</th><th>b</th><th>c</th><th>d</th><th>e</th><th>f</th><th>g</th></tr></thead><tbody><tr><th>α</th><td>1.000</td><td></td><td></td><td></td><td></td><td>0.90</td><td></td></tr><tr><th>β</th><td></td><td>100</td><td></td><td>∞</td><td></td><td></td><td></td></tr><tr><th><span class=\"math\"><i>I</i><sub>C</sub></span> (mA)</th><td>1.00</td><td></td><td>1.00</td><td></td><td></td><td>5</td><td></td></tr><tr><th><span class=\"math\"><i>I</i><sub>E</sub></span> (mA)</th><td></td><td>1.00</td><td></td><td></td><td></td><td></td><td>1.10</td></tr><tr><th><span class=\"math\"><i>I</i><sub>B</sub></span> (mA)</th><td></td><td></td><td>0.020</td><td></td><td></td><td></td><td></td></tr><tr><th><span class=\"math\"><i>g</i><sub>m</sub></span> (mA/V)</th><td></td><td></td><td></td><td>25</td><td></td><td></td><td></td></tr><tr><th><span class=\"math\"><i>r</i><sub>e</sub></span> (Ω)</th><td></td><td></td><td></td><td></td><td>100</td><td></td><td></td></tr><tr><th><span class=\"math\"><i>r</i><sub>π</sub></span> (Ω)</th><td></td><td></td><td></td><td></td><td>10.1 kΩ</td><td></td><td>700</td></tr></tbody></table></div>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_30_prob.webp",
+          "caption": "課本原題 Problem 6.30"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_30_prob.webp",
@@ -1925,6 +2334,18 @@ window.ELECTRONICS_CH6_DATA = {
         "T 型模型"
       ],
       "keywords": "BJT small-signal model hybrid-pi T-model gm rpi ro re alpha beta Early voltage 小訊號模型 參數計算",
+      "enProblem": "A BJT is biased to operate in the active mode at a dc collector current of <span class=\"math\">1 mA</span>. It has a <span class=\"math\"><i>β</i></span> of 100 and <span class=\"math\"><i>V</i><sub>A</sub></span> of <span class=\"math\">100 V</span>. Give the four small-signal models (Figs. 6.26 and 6.28) of the BJT complete with the values of their parameters.",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_31_prob.webp",
+          "caption": "課本原題 Problem 6.31"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_31_prob_2.webp",
+          "caption": "課本原題 Problem 6.31（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_31_prob.webp",
@@ -1988,6 +2409,27 @@ window.ELECTRONICS_CH6_DATA = {
         "直流工作點與增益"
       ],
       "keywords": "common-base amplifier CB T-model re dc collector voltage gain 共基極 直流集極電壓 電壓增益",
+      "enProblem": "The transistor amplifier in Fig. P6.32 is biased with a current source <span class=\"math\"><i>I</i></span> and has a very high <span class=\"math\"><i>β</i></span>. Find the dc voltage at the collector, <span class=\"math\"><i>V</i><sub>C</sub></span>. Also, find the value of <span class=\"math\"><i>r</i><sub>e</sub></span>. Replace the transistor with the T model of Fig. 6.27(b) (note that the dc current source <span class=\"math\"><i>I</i></span> should be replaced with an open circuit). Hence find the voltage gain <span class=\"math\"><i>v</i><sub>c</sub>/<i>v</i><sub>i</sub></span>.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_32.webp",
+          "caption": "原題電路圖 Figure P6.32"
+        },
+        {
+          "src": "./assets/electronics-ch6/fig_p6_34.webp",
+          "caption": "原題電路圖 Figure P6.34"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_27.webp",
+          "caption": "參考課本原圖 Figure 6.27"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_32_prob.webp",
+          "caption": "課本原題 Problem 6.32"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_32_prob.webp",
@@ -2055,6 +2497,31 @@ window.ELECTRONICS_CH6_DATA = {
         "總電壓增益推導"
       ],
       "keywords": "common-emitter hybrid-pi Rin transmission overall voltage gain Rsig 共射極 混合π 輸入電阻 總增益",
+      "enProblem": "Figure P6.33 shows the circuit of an amplifier fed with a signal source <span class=\"math\"><i>v</i><sub>sig</sub></span> with a source resistance <span class=\"math\"><i>R</i><sub>sig</sub></span>. The bias circuitry is not shown. Replace the BJT with its hybrid-<span class=\"math\"><i>π</i></span> equivalent circuit of Fig. 6.25(a). Find the input resistance <span class=\"math\"><i>R</i><sub>in</sub> ≡ <i>v</i><sub>π</sub>/<i>i</i><sub>b</sub></span>, the voltage transmission from source to amplifier input, <span class=\"math\"><i>v</i><sub>π</sub>/<i>v</i><sub>sig</sub></span>, and the voltage gain from base to collector, <span class=\"math\"><i>v</i><sub>o</sub>/<i>v</i><sub>π</sub></span>. Use these to show that the overall voltage gain <span class=\"math\"><i>v</i><sub>o</sub>/<i>v</i><sub>sig</sub></span> is given by<span class=\"math-block\"><span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>sig</sub></span></span> = −<span class=\"frac\"><span><i>βR</i><sub>C</sub></span><span><i>r</i><sub>π</sub> + <i>R</i><sub>sig</sub></span></span></span>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_33.webp",
+          "caption": "原題電路圖 Figure P6.33"
+        },
+        {
+          "src": "./assets/electronics-ch6/fig_p6_35.webp",
+          "caption": "原題電路圖 Figure P6.35"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_25.webp",
+          "caption": "參考課本原圖 Figure 6.25"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_33_prob.webp",
+          "caption": "課本原題 Problem 6.33"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_33_prob_2.webp",
+          "caption": "課本原題 Problem 6.33（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_33_prob.webp",
@@ -2134,6 +2601,31 @@ window.ELECTRONICS_CH6_DATA = {
         "小訊號電阻"
       ],
       "keywords": "diode-connected transistor T-model small-signal resistance re vBC=0 二極體接法 小訊號電阻",
+      "enProblem": "Figure P6.34 shows a transistor with the collector connected to the base. The bias arrangement is not shown. Since a zero <span class=\"math\"><i>v</i><sub>BC</sub></span> implies operation in the active mode, the BJT can be replaced by one of the small-signal models of Figs. 6.25 and 6.27. Use the model of Fig. 6.27(b) and show that the resulting two-terminal device, known as a diode-connected transistor, has a small-signal resistance <span class=\"math\"><i>r</i></span> equal to <span class=\"math\"><i>r</i><sub>e</sub></span>.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_34.webp",
+          "caption": "原題電路圖 Figure P6.34"
+        },
+        {
+          "src": "./assets/electronics-ch6/fig_p6_32.webp",
+          "caption": "原題電路圖 Figure P6.32"
+        },
+        {
+          "src": "./assets/electronics-ch6/fig_p6_33.webp",
+          "caption": "原題電路圖 Figure P6.33"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_27.webp",
+          "caption": "參考課本原圖 Figure 6.27"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_34_prob.webp",
+          "caption": "課本原題 Problem 6.34"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_34_prob.webp",
@@ -2204,6 +2696,35 @@ window.ELECTRONICS_CH6_DATA = {
         "輸入電阻與電壓增益"
       ],
       "keywords": "common-base T-model alpha 0.99 Rin overall voltage gain RL RC 共基極 T型模型 總增益",
+      "enProblem": "For the circuit shown in Fig. P6.35, draw a complete small-signal equivalent circuit using an appropriate T model for the BJT (use <span class=\"math\"><i>α</i> = 0.99</span>). You should show the values of all components, including the model parameters. What is the input resistance <span class=\"math\"><i>R</i><sub>in</sub></span>? Calculate the overall voltage gain <span class=\"math\">(<i>v</i><sub>o</sub>/<i>v</i><sub>sig</sub>)</span>.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_35.webp",
+          "caption": "原題電路圖 Figure P6.35"
+        },
+        {
+          "src": "./assets/electronics-ch6/fig_p6_33.webp",
+          "caption": "原題電路圖 Figure P6.33"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_25.webp",
+          "caption": "參考課本原圖 Figure 6.25"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_35_prob.webp",
+          "caption": "課本原題 Problem 6.35"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_35_prob_2.webp",
+          "caption": "課本原題 Problem 6.35（續 2）"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_35_prob_3.webp",
+          "caption": "課本原題 Problem 6.35（續 3）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_35_prob.webp",
@@ -2279,6 +2800,19 @@ window.ELECTRONICS_CH6_DATA = {
         "最大線性輸出擺幅"
       ],
       "keywords": "PNP common-base design impedance matching 50 ohm RE RC active region swing 共基極設計 阻抗匹配 線性操作",
+      "enProblem": "Design an amplifier using the configuration of Fig. 6.31(a). The power supplies available are <span class=\"math\">±5 V</span>. The input signal source has a resistance of <span class=\"math\">50 Ω</span>, and it is required that the amplifier input resistance match this value. (Note that <span class=\"math\"><i>R</i><sub>in</sub> = <i>r</i><sub>e</sub> ∥ <i>R</i><sub>E</sub> ≃ <i>r</i><sub>e</sub></span>.) The amplifier is to have the greatest possible voltage gain and the largest possible output signal but retain small-signal linear operation (i.e., the signal component across the base–emitter junction should be limited to no more than <span class=\"math\">10 mV</span>). Find appropriate values for <span class=\"math\"><i>R</i><sub>E</sub></span> and <span class=\"math\"><i>R</i><sub>C</sub></span>. What is the value of voltage gain realized from signal source to output?",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_3.webp",
+          "caption": "參考課本原圖 Figure 6.3"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_36_prob.webp",
+          "caption": "課本原題 Problem 6.36"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_36_prob.webp",
@@ -2342,6 +2876,14 @@ window.ELECTRONICS_CH6_DATA = {
         "過驅動電壓限制"
       ],
       "keywords": "MOSFET nonlinear distortion second-harmonic distortion Vov Vgs Eq.6.28 非線性失真 二次諧波 過驅動電壓",
+      "enProblem": "This problem investigates the nonlinear distortion introduced by a MOSFET amplifier. Let the signal <span class=\"math\"><i>v</i><sub>gs</sub></span> be a sine wave with amplitude <span class=\"math\"><i>V</i><sub>gs</sub></span>, and substitute <span class=\"math\"><i>v</i><sub>gs</sub> = <i>V</i><sub>gs</sub> sin <i>ωt</i></span> in Eq. (6.28). Using the trigonometric identity <span class=\"math\">sin<sup>2</sup> <i>θ</i> = <span class=\"frac\"><span>1</span><span>2</span></span> − <span class=\"frac\"><span>1</span><span>2</span></span> cos 2<i>θ</i></span>, show that the ratio of the signal at frequency <span class=\"math\">2<i>ω</i></span> to that at frequency <span class=\"math\"><i>ω</i></span>, expressed as a percentage (known as the second-harmonic distortion) is<span class=\"math-block\">Second-harmonic distortion = <span class=\"frac\"><span>1</span><span>4</span></span><span class=\"frac\"><span><i>V</i><sub>gs</sub></span><span><i>V</i><sub>OV</sub></span></span> × 100</span>If in a particular application <span class=\"math\"><i>V</i><sub>gs</sub></span> is <span class=\"math\">10 mV</span>, find the minimum overdrive voltage at which the transistor should be operated so that the second-harmonic distortion is kept to less than <span class=\"math\">1%</span>.",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_37_prob.webp",
+          "caption": "課本原題 Problem 6.37"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_37_prob.webp",
@@ -2397,6 +2939,19 @@ window.ELECTRONICS_CH6_DATA = {
         "厄利效應與電壓增益"
       ],
       "keywords": "FET amplifier Fig. 6.10 ID VDS gm ro lambda voltage gain 汲極電流 轉導 通道長度調變",
+      "enProblem": "Consider the FET amplifier of Fig. 6.10 for the case <span class=\"math\"><i>V</i><sub>t</sub> = 0.4 V</span>, <span class=\"math\"><i>k</i><sub>n</sub> = 5 mA/V<sup>2</sup></span>, <span class=\"math\"><i>V</i><sub>GS</sub> = 0.6 V</span>, <span class=\"math\"><i>V</i><sub>DD</sub> = 1.8 V</span>, and <span class=\"math\"><i>R</i><sub>D</sub> = 10 kΩ</span>.<div class=\"en-subparts\"><div><b>(a)</b> Find the dc quantities <span class=\"math\"><i>I</i><sub>D</sub></span> and <span class=\"math\"><i>V</i><sub>DS</sub></span>.</div><div><b>(b)</b> Calculate the value of <span class=\"math\"><i>g</i><sub>m</sub></span> at the bias point.</div><div><b>(c)</b> Calculate the value of the voltage gain.</div><div><b>(d)</b> If the MOSFET has <span class=\"math\"><i>λ</i> = 0.1 V<sup>−1</sup></span>, find <span class=\"math\"><i>r</i><sub>o</sub></span> at the bias point and calculate the voltage gain.</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_10.webp",
+          "caption": "參考課本原圖 Figure 6.10"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_38_prob.webp",
+          "caption": "課本原題 Problem 6.38"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_38_prob.webp",
@@ -2456,6 +3011,14 @@ window.ELECTRONICS_CH6_DATA = {
         "輸出電阻 ro"
       ],
       "keywords": "NMOS gm ro VGS ID unCox W/L VA 小訊號參數 轉導 輸出電阻",
+      "enProblem": "An NMOS transistor has <span class=\"math\"><i>μ</i><sub>n</sub><i>C</i><sub>ox</sub> = 400 μA/V<sup>2</sup></span>, <span class=\"math\"><i>W</i>/<i>L</i> = 20</span>, <span class=\"math\"><i>V</i><sub>t</sub> = 0.5 V</span>, and <span class=\"math\"><i>V</i><sub>A</sub> = 5 V</span>. Find <span class=\"math\"><i>g</i><sub>m</sub></span> and <span class=\"math\"><i>r</i><sub>o</sub></span> when <b>(a)</b> the bias voltage <span class=\"math\"><i>V</i><sub>GS</sub> = 0.75 V</span>, <b>(b)</b> the bias current <span class=\"math\"><i>I</i><sub>D</sub> = 0.5 mA</span>.",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_39_prob.webp",
+          "caption": "課本原題 Problem 6.39"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_39_prob.webp",
@@ -2507,6 +3070,14 @@ window.ELECTRONICS_CH6_DATA = {
         "直流偏壓 VGS"
       ],
       "keywords": "NMOS sizing W/L gm ID VGS VOV 尺寸設計 寬長比 轉導",
+      "enProblem": "An NMOS technology has <span class=\"math\"><i>μ</i><sub>n</sub><i>C</i><sub>ox</sub> = 250 μA/V<sup>2</sup></span> and <span class=\"math\"><i>V</i><sub>t</sub> = 0.5 V</span>. For a transistor with <span class=\"math\"><i>L</i> = 0.5 μm</span>, find the value of <span class=\"math\"><i>W</i></span> that results in <span class=\"math\"><i>g</i><sub>m</sub> = 2 mA/V</span> at <span class=\"math\"><i>I</i><sub>D</sub> = 0.25 mA</span>. Also, find the required <span class=\"math\"><i>V</i><sub>GS</sub></span>.",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_40_prob.webp",
+          "caption": "課本原題 Problem 6.40"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_40_prob.webp",
@@ -2562,6 +3133,18 @@ window.ELECTRONICS_CH6_DATA = {
         "過驅動電壓"
       ],
       "keywords": "0.18um CMOS NMOS PMOS gm ro VOV VA 5L 6L 製程比較 小訊號參數",
+      "enProblem": "For a <span class=\"math\">0.18-μm</span> CMOS fabrication process: <span class=\"math\"><i>V</i><sub>tn</sub> = 0.5 V</span>, <span class=\"math\"><i>V</i><sub>tp</sub> = −0.5 V</span>, <span class=\"math\"><i>μ</i><sub>n</sub><i>C</i><sub>ox</sub> = 400 μA/V<sup>2</sup></span>, <span class=\"math\"><i>μ</i><sub>p</sub><i>C</i><sub>ox</sub> = 100 μA/V<sup>2</sup></span>, <span class=\"math\"><i>C</i><sub>ox</sub> = 8.6 fF/μm<sup>2</sup></span>, <span class=\"math\"><i>V</i><sub>A</sub> (<i>n</i>-channel devices) = 5<i>L</i> (μm)</span>, and <span class=\"math\">|<i>V</i><sub>A</sub>| (<i>p</i>-channel devices) = 6<i>L</i> (μm)</span>. Find the small-signal model parameters (<span class=\"math\"><i>g</i><sub>m</sub></span> and <span class=\"math\"><i>r</i><sub>o</sub></span>) for both an NMOS and a PMOS transistor having <span class=\"math\"><i>W</i>/<i>L</i> = 10 μm/0.5 μm</span> and operating at <span class=\"math\"><i>I</i><sub>D</sub> = 100 μA</span>. Also, find the overdrive voltage at which each device must be operating.",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_41_prob.webp",
+          "caption": "課本原題 Problem 6.41"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_41_prob_2.webp",
+          "caption": "課本原題 Problem 6.41（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_41_prob.webp",
@@ -2617,6 +3200,14 @@ window.ELECTRONICS_CH6_DATA = {
         "小訊號適用範圍"
       ],
       "keywords": "BJT exponential characteristic small-signal approximation error validity vbe VT 指數特性 小訊號近似誤差",
+      "enProblem": "Consider a transistor biased to operate in the active mode at a dc collector current <span class=\"math\"><i>I</i><sub>C</sub></span>. Calculate the collector signal current as a fraction of <span class=\"math\"><i>I</i><sub>C</sub></span> (i.e., <span class=\"math\"><i>i</i><sub>c</sub>/<i>I</i><sub>C</sub></span>) for input signals <span class=\"math\"><i>v</i><sub>be</sub></span> of <span class=\"math\">+1 mV</span>, <span class=\"math\">−1 mV</span>, <span class=\"math\">+2 mV</span>, <span class=\"math\">−2 mV</span>, <span class=\"math\">+5 mV</span>, <span class=\"math\">−5 mV</span>, <span class=\"math\">+8 mV</span>, <span class=\"math\">−8 mV</span>, <span class=\"math\">+10 mV</span>, <span class=\"math\">−10 mV</span>, <span class=\"math\">+12 mV</span>, and <span class=\"math\">−12 mV</span>. In each case do the calculation two ways:<div class=\"en-subparts\"><div><b>(a)</b> using the exponential characteristic, and</div><div><b>(b)</b> using the small-signal approximation.</div></div>Present your results in the form of a table that includes a column for the error introduced by the small-signal approximation. Comment on the range of validity of the small-signal approximation.",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_42_prob.webp",
+          "caption": "課本原題 Problem 6.42"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_42_prob.webp",
@@ -2674,6 +3265,14 @@ window.ELECTRONICS_CH6_DATA = {
         "偏壓電流影響"
       ],
       "keywords": "BJT gm rpi re beta 100 0.5mA 50uA 小訊號參數 偏壓電流相依性",
+      "enProblem": "A transistor with <span class=\"math\"><i>β</i> = 100</span> is biased to operate at a dc collector current of <span class=\"math\">0.5 mA</span>. Find the values of <span class=\"math\"><i>g</i><sub>m</sub></span>, <span class=\"math\"><i>r</i><sub>π</sub></span>, and <span class=\"math\"><i>r</i><sub>e</sub></span>. Repeat for a bias current of <span class=\"math\">50 μA</span>.",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_43_prob.webp",
+          "caption": "課本原題 Problem 6.43"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_43_prob.webp",
@@ -2725,6 +3324,14 @@ window.ELECTRONICS_CH6_DATA = {
         "最小 β 規格"
       ],
       "keywords": "BJT design gm 30mA/V base input resistance 3000 ohm minimum beta IC 設計 偏壓電流 最小beta",
+      "enProblem": "A designer wishes to create a BJT amplifier with a <span class=\"math\"><i>g</i><sub>m</sub></span> of <span class=\"math\">30 mA/V</span> and a base input resistance of <span class=\"math\">3000 Ω</span> or more. What collector-bias current should he choose? What is the minimum <span class=\"math\"><i>β</i></span> he can tolerate for the transistor used?",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_44_prob.webp",
+          "caption": "課本原題 Problem 6.44"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_44_prob.webp",
@@ -2776,6 +3383,14 @@ window.ELECTRONICS_CH6_DATA = {
         "rπ 範圍"
       ],
       "keywords": "BJT rpi extreme values beta 50 to 150 IC variation 20% worst-case 輸入電阻極值 製程變異 偏壓漂移",
+      "enProblem": "A transistor operating with nominal <span class=\"math\"><i>g</i><sub>m</sub></span> of <span class=\"math\">40 mA/V</span> has a <span class=\"math\"><i>β</i></span> that ranges from 50 to 150. Also, the bias circuit, being less than ideal, allows a <span class=\"math\">±20%</span> variation in <span class=\"math\"><i>I</i><sub>C</sub></span>. What are the extreme values found of the resistance looking into the base?",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_45_prob.webp",
+          "caption": "課本原題 Problem 6.45"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_45_prob.webp",
@@ -2830,6 +3445,19 @@ window.ELECTRONICS_CH6_DATA = {
         "共射極電壓增益"
       ],
       "keywords": "6.46 BJT Fig 6.21 iC vC iB instantaneous quantities voltage gain 總瞬時電流 電壓增益 共射極",
+      "enProblem": "In the circuit of Fig. 6.21, <span class=\"math\"><i>V</i><sub><i>BE</i></sub></span> is adjusted so that <span class=\"math\"><i>V</i><sub><i>C</i></sub> = 1 V</span>. If <span class=\"math\"><i>V</i><sub><i>CC</i></sub> = 3 V</span>, <span class=\"math\"><i>R</i><sub><i>C</i></sub> = 2 kΩ</span>, and a signal <span class=\"math\"><i>v</i><sub><i>be</i></sub> = 0.005 sin <i>ωt</i></span> volts is applied, find expressions for the total instantaneous quantities <span class=\"math\"><i>i</i><sub><i>C</i></sub>(<i>t</i>)</span>, <span class=\"math\"><i>v</i><sub><i>C</i></sub>(<i>t</i>)</span>, and <span class=\"math\"><i>i</i><sub><i>B</i></sub>(<i>t</i>)</span>. Assume linear operation. The transistor has <span class=\"math\"><i>β</i> = 100</span>. What is the voltage gain?",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_21.webp",
+          "caption": "參考課本原圖 Figure 6.21"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_46_prob.webp",
+          "caption": "課本原題 Problem 6.46"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_46_prob.webp",
@@ -2889,6 +3517,23 @@ window.ELECTRONICS_CH6_DATA = {
         "主動區邊界條件"
       ],
       "keywords": "6.47 BJT design Fig 6.21 maximum signal collector active region VCEsat 0.3 V voltage gain 最大輸出訊號 主動區 設計",
+      "enProblem": "We wish to design the amplifier circuit of Fig. 6.21 under the constraint that <span class=\"math\"><i>V</i><sub><i>CC</i></sub></span> is fixed. Let the input signal <span class=\"math\"><i>v</i><sub><i>be</i></sub> = <i>V̂</i><sub><i>be</i></sub> sin <i>ωt</i></span>, where <span class=\"math\"><i>V̂</i><sub><i>be</i></sub></span> is the maximum value for acceptable linearity. For the design that results in the largest signal at the collector, without the BJT leaving the active region, show that<div class=\"math-block\"><i>R</i><sub><i>C</i></sub><i>I</i><sub><i>C</i></sub> = (<i>V</i><sub><i>CC</i></sub> − 0.3)/(1 + <span class=\"frac\"><span><i>V̂</i><sub><i>be</i></sub></span><span><i>V</i><sub><i>T</i></sub></span></span>)</div>and find an expression for the voltage gain obtained. For <span class=\"math\"><i>V</i><sub><i>CC</i></sub> = 3 V</span> and <span class=\"math\"><i>V̂</i><sub><i>be</i></sub> = 5 mV</span>, find the dc voltage at the collector, the amplitude of the output voltage signal, and the voltage gain.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_2.webp",
+          "caption": "參考課本原圖 Figure 6.2"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_47_prob.webp",
+          "caption": "課本原題 Problem 6.47"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_47_prob_2.webp",
+          "caption": "課本原題 Problem 6.47（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_47_prob.webp",
@@ -2956,6 +3601,19 @@ window.ELECTRONICS_CH6_DATA = {
         "模型等效證明"
       ],
       "keywords": "6.48 BJT T model Fig 6.27(a) input resistance r_pi base emitter T模型 輸入電阻 證明",
+      "enProblem": "Using the T model of Fig. 6.27(a), show that the input resistance between base and emitter, looking into the base, is equal to <span class=\"math\"><i>r</i><sub><i>π</i></sub></span>.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_27.webp",
+          "caption": "參考課本原圖 Figure 6.27"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_48_prob.webp",
+          "caption": "課本原題 Problem 6.48"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_48_prob.webp",
@@ -3010,6 +3668,19 @@ window.ELECTRONICS_CH6_DATA = {
         "小訊號模型等價性"
       ],
       "keywords": "6.49 BJT T model Fig 6.27(b) Fig 6.27(a) collector current ic alpha ie gm vbe T模型 集極電流 等價",
+      "enProblem": "Show that the collector current provided by the model of Fig. 6.27(b) is equal to that provided by the model in Fig. 6.27(a).",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_27.webp",
+          "caption": "參考課本原圖 Figure 6.27"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_49_prob.webp",
+          "caption": "課本原題 Problem 6.49"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_49_prob.webp",
@@ -3064,6 +3735,19 @@ window.ELECTRONICS_CH6_DATA = {
         "增量等效電路"
       ],
       "keywords": "6.50 BJT hybrid-pi model Fig 6.25(b) large-signal model Fig 4.5(d) incremental version 混合π模型 大訊號 增量",
+      "enProblem": "Show that the hybrid-<span class=\"math\"><i>π</i></span> model of Fig. 6.25(b) is the incremental version of the large-signal model of Fig. 4.5(d).",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_25.webp",
+          "caption": "參考課本原圖 Figure 6.25"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_50_prob.webp",
+          "caption": "課本原題 Problem 6.50"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_50_prob.webp",
@@ -3119,6 +3803,19 @@ window.ELECTRONICS_CH6_DATA = {
         "增量等效電路"
       ],
       "keywords": "6.51 BJT T model Fig 6.27(b) large-signal model Fig 4.5(b) incremental version T模型 大訊號 增量",
+      "enProblem": "Show that the T model of Fig. 6.27(b) is the incremental version of the large-signal model of Fig. 4.5(b).",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_27.webp",
+          "caption": "參考課本原圖 Figure 6.27"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_51_prob.webp",
+          "caption": "課本原題 Problem 6.51"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_51_prob.webp",
@@ -3178,6 +3875,19 @@ window.ELECTRONICS_CH6_DATA = {
         "峰對峰值換算"
       ],
       "keywords": "6.52 BJT Fig 6.24 peak-to-peak vbe ib gm RC beta r_pi 峰對峰值 電壓增益",
+      "enProblem": "For the conceptual circuit shown in Fig. 6.24, <span class=\"math\"><i>R</i><sub><i>C</i></sub> = 2 kΩ</span>, <span class=\"math\"><i>g</i><sub><i>m</i></sub> = 50 mA/V</span>, and <span class=\"math\"><i>β</i> = 100</span>. If a peak-to-peak output voltage of 1 V is measured at the collector, what are the peak-to-peak values of <span class=\"math\"><i>v</i><sub><i>be</i></sub></span> and <span class=\"math\"><i>i</i><sub><i>b</i></sub></span>?",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_24.webp",
+          "caption": "參考課本原圖 Figure 6.24"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_52_prob.webp",
+          "caption": "課本原題 Problem 6.52"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_52_prob.webp",
@@ -3233,6 +3943,23 @@ window.ELECTRONICS_CH6_DATA = {
         "T 等效模型"
       ],
       "keywords": "6.53 BJT emitter follower Fig P6.53 T model Fig 6.27(b) Rin vo/vi 射極隨耦器 共集極 輸入電阻 電壓增益",
+      "enProblem": "Figure P6.53 shows a particular configuration of BJT amplifiers known as “emitter follower.” The bias arrangement is not shown. Replace the BJT with its T equivalent-circuit model of Fig. 6.27(b). Show that<div class=\"math-block\"><i>R</i><sub>in</sub> ≡ <span class=\"frac\"><span><i>v</i><sub><i>i</i></sub></span><span><i>i</i><sub><i>b</i></sub></span></span> = (<i>β</i> + 1)(<i>r</i><sub><i>e</i></sub> + <i>R</i><sub><i>e</i></sub>)</div><div class=\"math-block\"><span class=\"frac\"><span><i>v</i><sub><i>o</i></sub></span><span><i>v</i><sub><i>i</i></sub></span></span> = <span class=\"frac\"><span><i>R</i><sub><i>e</i></sub></span><span><i>R</i><sub><i>e</i></sub> + <i>r</i><sub><i>e</i></sub></span></span></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_53.webp",
+          "caption": "原題電路圖 Figure P6.53"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_27.webp",
+          "caption": "參考課本原圖 Figure 6.27"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_53_prob.webp",
+          "caption": "課本原題 Problem 6.53"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_53_prob.webp",
@@ -3296,6 +4023,23 @@ window.ELECTRONICS_CH6_DATA = {
         "總電壓增益"
       ],
       "keywords": "6.54 PNP BJT Fig P6.54 hybrid-pi Rib Rin vo/vsig collector voltage 共射極 混合π模型 總增益",
+      "enProblem": "In the circuit shown in Fig. P6.54, the transistor has a <span class=\"math\"><i>β</i></span> of 200. What is the dc voltage at the collector? Replacing the BJT with one of the hybrid-<span class=\"math\"><i>π</i></span> models (neglecting <span class=\"math\"><i>r</i><sub><i>o</i></sub></span>), draw the equivalent circuit of the amplifier. Find the input resistances <span class=\"math\"><i>R</i><sub><i>ib</i></sub></span> and <span class=\"math\"><i>R</i><sub>in</sub></span> and the overall voltage gain (<span class=\"math\"><i>v</i><sub><i>o</i></sub>/<i>v</i><sub>sig</sub></span>). For an output signal of ±0.4 V, what values of <span class=\"math\"><i>v</i><sub>sig</sub></span> and <span class=\"math\"><i>v</i><sub><i>b</i></sub></span> are required?",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_54.webp",
+          "caption": "原題電路圖 Figure P6.54"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_54_prob.webp",
+          "caption": "課本原題 Problem 6.54"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_54_prob_2.webp",
+          "caption": "課本原題 Problem 6.54（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_54_prob.webp",
@@ -3367,6 +4111,19 @@ window.ELECTRONICS_CH6_DATA = {
         "擴增混合 π 模型"
       ],
       "keywords": "6.55 BJT augmented hybrid-pi model Fig 6.26(a) ro VA intrinsic gain maximum voltage gain 本質增益 爾利電壓",
+      "enProblem": "Consider the augmented hybrid-<span class=\"math\"><i>π</i></span> model shown in Fig. 6.26(a). Disregarding how biasing is to be done, what is the largest possible voltage gain available for a signal source connected directly to the base and a very-high-resistance load? Calculate the value of the maximum possible gain for <span class=\"math\"><i>V</i><sub><i>A</i></sub> = 25 V</span> and <span class=\"math\"><i>V</i><sub><i>A</i></sub> = 125 V</span>.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_26.webp",
+          "caption": "參考課本原圖 Figure 6.26"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_55_prob.webp",
+          "caption": "課本原題 Problem 6.55"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_55_prob.webp",
@@ -3426,6 +4183,19 @@ window.ELECTRONICS_CH6_DATA = {
         "電阻縮放設計"
       ],
       "keywords": "6.56 BJT Fig 6.31(a) common base grounded-base 75 ohm matching voltage gain 共基極 阻抗匹配 電阻縮放",
+      "enProblem": "Redesign the circuit of Fig. 6.31(a) by raising the resistor values by a factor of <span class=\"math\"><i>n</i></span> to increase the resistance seen by the input <span class=\"math\"><i>v</i><sub><i>i</i></sub></span> to 75 Ω. What value of voltage gain results? Grounded-base circuits of this kind are used in systems such as cable TV, in which, for highest-quality signaling, load resistances need to be “matched” to the equivalent resistances of the interconnecting cables.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_3.webp",
+          "caption": "參考課本原圖 Figure 6.3"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_56_prob.webp",
+          "caption": "課本原題 Problem 6.56"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_56_prob.webp",
@@ -3489,6 +4259,23 @@ window.ELECTRONICS_CH6_DATA = {
         "射極退化與旁路"
       ],
       "keywords": "6.57 BJT Fig P6.57 IC T model vo1/vi vo2/vi emitter degeneration bypass 分壓偏壓 射極退化 旁路接地",
+      "enProblem": "The transistor in the circuit shown in Fig. P6.57 (see page 465) is biased to operate in the active mode. Assuming that <span class=\"math\"><i>β</i></span> is very large, find the collector bias current <span class=\"math\"><i>I</i><sub><i>C</i></sub></span>. Replace the transistor with the small-signal equivalent-circuit model of Fig. 6.27(b) (remember to replace the dc power supply with a short circuit). Analyze the resulting amplifier equivalent circuit to show that<div class=\"math-block\"><span class=\"frac\"><span><i>v</i><sub><i>o</i>1</sub></span><span><i>v</i><sub><i>i</i></sub></span></span> = <span class=\"frac\"><span><i>R</i><sub><i>E</i></sub></span><span><i>R</i><sub><i>E</i></sub> + <i>r</i><sub><i>e</i></sub></span></span></div><div class=\"math-block\"><span class=\"frac\"><span><i>v</i><sub><i>o</i>2</sub></span><span><i>v</i><sub><i>i</i></sub></span></span> = <span class=\"frac\"><span>−<i>αR</i><sub><i>C</i></sub></span><span><i>R</i><sub><i>E</i></sub> + <i>r</i><sub><i>e</i></sub></span></span></div>Find the values of these voltage gains (for <span class=\"math\"><i>α</i> ≃ 1</span>). Now, if the terminal labeled <span class=\"math\"><i>v</i><sub><i>o</i>1</sub></span> is connected to ground, what does the voltage gain <span class=\"math\"><i>v</i><sub><i>o</i>2</sub>/<i>v</i><sub><i>i</i></sub></span> become?",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_57.webp",
+          "caption": "原題電路圖 Figure P6.57"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_27.webp",
+          "caption": "參考課本原圖 Figure 6.27"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_57_prob.webp",
+          "caption": "課本原題 Problem 6.57"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_57_prob.webp",
@@ -3558,6 +4345,27 @@ window.ELECTRONICS_CH6_DATA = {
         "放大器規格設計"
       ],
       "keywords": "6.58 amplifier specification Rin Avo Ro 100k source 2k load 5% loss nominal gain 10 雙埠模型 輸入電阻 輸出電阻 開路增益",
+      "enProblem": "Specify the parameters <span class=\"math\"><i>R</i><sub>in</sub></span>, <span class=\"math\"><i>A</i><sub><i>vo</i></sub></span>, and <span class=\"math\"><i>R</i><sub><i>o</i></sub></span> of an amplifier that is to be connected between a 100-kΩ source and a 2-kΩ load and is required to meet the following specifications:<div class=\"en-subparts\"><div><b>(a)</b> No more than 5% of the signal strength is lost in the connection to the amplifier input;</div><div><b>(b)</b> If the load resistance changes from the nominal value of 2 kΩ to a low value of 1 kΩ, the change in output voltage is limited to 5% of nominal value; and</div><div><b>(c)</b> The nominal overall voltage gain is 10 V/V.</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_57.webp",
+          "caption": "原題電路圖 Figure P6.57"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_58_prob.webp",
+          "caption": "課本原題 Problem 6.58"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_58_prob_2.webp",
+          "caption": "課本原題 Problem 6.58（續 2）"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_58_prob_3.webp",
+          "caption": "課本原題 Problem 6.58（續 3）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_58_prob.webp",
@@ -3631,6 +4439,14 @@ window.ELECTRONICS_CH6_DATA = {
         "總電壓增益"
       ],
       "keywords": "6.59 amplifier Gm 10 mA/V Rin 100k Ro 100k Rsig 100k RL 100k Avo Gv 轉導模型 開路增益 總增益",
+      "enProblem": "An amplifier has an input resistance of 100 kΩ, a short-circuit transconductance of 10 mA/V, and an output resistance of 100 kΩ. Find the open-circuit voltage gain <span class=\"math\"><i>A</i><sub><i>vo</i></sub></span>, and the overall voltage gain <span class=\"math\"><i>G</i><sub><i>v</i></sub></span> when the amplifier is fed with a voltage source having <span class=\"math\"><i>R</i><sub>sig</sub> = 100 kΩ</span>, and a load resistance <span class=\"math\"><i>R</i><sub><i>L</i></sub> = 100 kΩ</span> is connected at the output.",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_59_prob.webp",
+          "caption": "課本原題 Problem 6.59"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_59_prob.webp",
@@ -3686,6 +4502,14 @@ window.ELECTRONICS_CH6_DATA = {
         "負載效應與輸入峰值"
       ],
       "keywords": "6.60 MOSFET CS amplifier unCox 400 W/L 10 ID 320 uA RD 10k Rin Avo Ro Gv vsig 共源極 雙埠參數 總增益",
+      "enProblem": "A CS amplifier utilizes a MOSFET with <span class=\"math\"><i>μ</i><sub><i>n</i></sub><i>C</i><sub><i>ox</i></sub> = 400 μA/V<sup>2</sup></span> and <span class=\"math\"><i>W</i>/<i>L</i> = 10</span>. It is biased at <span class=\"math\"><i>I</i><sub><i>D</i></sub> = 320 μA</span> and uses <span class=\"math\"><i>R</i><sub><i>D</i></sub> = 10 kΩ</span>. Find <span class=\"math\"><i>R</i><sub>in</sub></span>, <span class=\"math\"><i>A</i><sub><i>vo</i></sub></span>, and <span class=\"math\"><i>R</i><sub><i>o</i></sub></span>. Also, if a load resistance of 10 kΩ is connected to the output, what overall voltage gain <span class=\"math\"><i>G</i><sub><i>v</i></sub></span> is realized? Now, if a 0.2-V peak sine-wave signal is required at the output, what must the peak amplitude of <span class=\"math\"><i>v</i><sub>sig</sub></span> be?",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_60_prob.webp",
+          "caption": "課本原題 Problem 6.60"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_60_prob.webp",
@@ -3745,6 +4569,14 @@ window.ELECTRONICS_CH6_DATA = {
         "總電壓增益 G_v"
       ],
       "keywords": "6.61 MOSFET cascade CS amplifier two-stage R_sig 200k R_D 10k R_L 10k I_D 0.3mA V_OV 0.2V G_v 450 串接 共源極 兩級放大器",
+      "enProblem": "Two identical CS amplifiers are connected in cascade. The first stage is fed with a source <span class=\"math\"><i>v</i><sub>sig</sub></span> having a resistance <span class=\"math\"><i>R</i><sub>sig</sub> = 200 kΩ</span>. A load resistance <span class=\"math\"><i>R</i><sub>L</sub> = 10 kΩ</span> is connected to the drain of the second stage. Each MOSFET is biased at <span class=\"math\"><i>I</i><sub>D</sub> = 0.3 mA</span> and operates with <span class=\"math\"><i>V</i><sub>OV</sub> = 0.2 V</span>. Each stage utilizes a drain resistance <span class=\"math\"><i>R</i><sub>D</sub> = 10 kΩ</span>.<div class=\"en-subparts\"><div><b>(a)</b> Sketch the equivalent circuit of the two-stage amplifier.</div><div><b>(b)</b> Calculate the overall voltage gain <span class=\"math\"><i>G</i><sub>v</sub></span>.</div></div>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_61_prob.webp",
+          "caption": "課本原題 Problem 6.61"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_61_prob.webp",
@@ -3804,6 +4636,18 @@ window.ELECTRONICS_CH6_DATA = {
         "輸入輸出阻抗與訊號擺幅"
       ],
       "keywords": "6.62 BJT CE amplifier beta 100 I_C 0.5mA R_C 10k R_in R_o A_vo A_v G_v 5mV v_sig 共射極 輸入電阻 輸出電阻 增益",
+      "enProblem": "A CE amplifier utilizes a BJT with <span class=\"math\">β = 100</span> biased at <span class=\"math\"><i>I</i><sub>C</sub> = 0.5 mA</span>; it has a collector resistance <span class=\"math\"><i>R</i><sub>C</sub> = 10 kΩ</span>. Find <span class=\"math\"><i>R</i><sub>in</sub></span>, <span class=\"math\"><i>R</i><sub>o</sub></span>, and <span class=\"math\"><i>A</i><sub>vo</sub></span>. If the amplifier is fed with a signal source having a resistance of 10 kΩ, and a load resistance <span class=\"math\"><i>R</i><sub>L</sub> = 10 kΩ</span> is connected to the output terminal, find the resulting overall voltage gain <span class=\"math\"><i>G</i><sub>v</sub></span>. If the peak voltage between base and emitter is to be limited to 5 mV, what <span class=\"math\"><i>v̂</i><sub>sig</sub></span> is allowed, and what output voltage signal appears across the load?",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_62_prob.webp",
+          "caption": "課本原題 Problem 6.62"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_62_prob_2.webp",
+          "caption": "課本原題 Problem 6.62（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_62_prob.webp",
@@ -3863,6 +4707,14 @@ window.ELECTRONICS_CH6_DATA = {
         "增益設計"
       ],
       "keywords": "6.63 MOSFET CS amplifier source degeneration R_s 200 ohm -10 V/V -20 V/V -16 V/V g_m R_D 共源極 源極電阻 退化",
+      "enProblem": "The overall voltage gain of a CS amplifier with a resistance <span class=\"math\"><i>R</i><sub>s</sub> = 200 Ω</span> in the source lead is measured and found to be −10 V/V. When <span class=\"math\"><i>R</i><sub>s</sub></span> is shorted, but the circuit operation remains linear, the gain doubles. What must <span class=\"math\"><i>g</i><sub>m</sub></span> and <span class=\"math\"><i>R</i><sub>D</sub></span> be? What value of <span class=\"math\"><i>R</i><sub>s</sub></span> is needed to obtain an overall voltage gain of −16 V/V?",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_63_prob.webp",
+          "caption": "課本原題 Problem 6.63"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_63_prob.webp",
@@ -3917,6 +4769,14 @@ window.ELECTRONICS_CH6_DATA = {
         "輸入阻抗提升與增益"
       ],
       "keywords": "6.64 BJT CE amplifier emitter degeneration R_e 200 ohm beta 100 I_C 0.5mA R_C 15k R_L 15k R_in A_vo A_v G_v v_sig 共射極 射極電阻",
+      "enProblem": "A CE amplifier uses a BJT with <span class=\"math\">β = 100</span> biased at <span class=\"math\"><i>I</i><sub>C</sub> = 0.5 mA</span> and has a collector resistance <span class=\"math\"><i>R</i><sub>C</sub> = 15 kΩ</span> and a resistance <span class=\"math\"><i>R</i><sub>e</sub> = 200 Ω</span> connected in the emitter. Find <span class=\"math\"><i>R</i><sub>in</sub></span>, <span class=\"math\"><i>A</i><sub>vo</sub></span>, and <span class=\"math\"><i>R</i><sub>o</sub></span>. If the amplifier is fed with a signal source having a resistance of 10 kΩ, and a load resistance <span class=\"math\"><i>R</i><sub>L</sub> = 15 kΩ</span> is connected to the output terminal, find the resulting <span class=\"math\"><i>A</i><sub>v</sub></span> and <span class=\"math\"><i>G</i><sub>v</sub></span>. If the peak voltage of the sine wave appearing between base and emitter is to be limited to 5 mV, what <span class=\"math\"><i>v̂</i><sub>sig</sub></span> is allowed, and what output voltage signal appears across the load?",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_64_prob.webp",
+          "caption": "課本原題 Problem 6.64"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_64_prob.webp",
@@ -3976,6 +4836,14 @@ window.ELECTRONICS_CH6_DATA = {
         "過驅動電壓 V_OV"
       ],
       "keywords": "6.65 MOSFET CG amplifier R_sig 100 ohm 12 V/V 10 V/V g_m I_D 0.25mA V_OV 0.2V 共閘極 輸入電阻 過驅動電壓",
+      "enProblem": "A CG amplifier when fed with a signal source having <span class=\"math\"><i>R</i><sub>sig</sub> = 100 Ω</span> is found to have an overall voltage gain of 12 V/V. When a 100-Ω resistance is added in series with the signal generator, the overall voltage gain decreases to 10 V/V. What must <span class=\"math\"><i>g</i><sub>m</sub></span> of the MOSFET be? If the MOSFET is biased at <span class=\"math\"><i>I</i><sub>D</sub> = 0.25 mA</span>, at what overdrive voltage must it operate?",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_65_prob.webp",
+          "caption": "課本原題 Problem 6.65"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_65_prob.webp",
@@ -4026,6 +4894,23 @@ window.ELECTRONICS_CH6_DATA = {
         "電流緩衝器"
       ],
       "keywords": "6.66 BJT CB common base current source i_sig R_sig r_e alpha v_o R_C 共基極 電流輸入 轉阻放大",
+      "enProblem": "For the circuit in Fig. P6.66, let <span class=\"math\"><i>R</i><sub>sig</sub> ≫ <i>r</i><sub>e</sub></span> and <span class=\"math\">α ≃ 1</span>. Find <span class=\"math\"><i>v</i><sub>o</sub></span>.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_66.webp",
+          "caption": "原題電路圖 Figure P6.66"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_66_prob.webp",
+          "caption": "課本原題 Problem 6.66"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_66_prob_2.webp",
+          "caption": "課本原題 Problem 6.66（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_66_prob.webp",
@@ -4084,6 +4969,18 @@ window.ELECTRONICS_CH6_DATA = {
         "線性訊號擺幅設計"
       ],
       "keywords": "6.67 MOSFET source follower 0.5V peak 2k load v_gs 50mV k_n 5 mA/V^2 I_D max min current v_sig 源極隨耦器 共汲極",
+      "enProblem": "A source follower is required to deliver a 0.5-V peak sinusoid to a 2-kΩ load. If the peak amplitude of <span class=\"math\"><i>v</i><sub>gs</sub></span> is to be limited to 50 mV, and the MOSFET transconductance [text cropped in the supplied image] which the MOSFET can be biased? At this bias current, what are the maximum and minimum currents that the MOSFET will be conducting (at the positive and negative peaks of the output sine wave)? What must the peak amplitude of <span class=\"math\"><i>v</i><sub>sig</sub></span> be?",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_67_prob.webp",
+          "caption": "課本原題 Problem 6.67"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_67_prob_2.webp",
+          "caption": "課本原題 Problem 6.67（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_67_prob.webp",
@@ -4142,6 +5039,14 @@ window.ELECTRONICS_CH6_DATA = {
         "R_sig 反射至射極"
       ],
       "keywords": "6.68 BJT emitter follower CC 0.5V peak 2k load v_be 5mV I_E R_sig 200k beta 100 G_v v_sig 射極隨耦器 共集極",
+      "enProblem": "An emitter follower is required to deliver a 0.5-V peak sinusoid to a 2-kΩ load. If the peak amplitude of <span class=\"math\"><i>v</i><sub>be</sub></span> is to be limited to 5 mV, what is the lowest value of <span class=\"math\"><i>I</i><sub>E</sub></span> at which the BJT can be biased? At this bias current, what are the maximum and minimum currents that the BJT will be conducting (at the positive and negative peaks of the output sine wave)? If the resistance of the signal source is 200 kΩ, what is the value of <span class=\"math\"><i>G</i><sub>v</sub></span> if obtained? Thus determine the required amplitude of <span class=\"math\"><i>v</i><sub>sig</sub></span>. Assume <span class=\"math\">β = 100</span>.",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_68_prob.webp",
+          "caption": "課本原題 Problem 6.68"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_68_prob.webp",
@@ -4200,6 +5105,19 @@ window.ELECTRONICS_CH6_DATA = {
         "高輸入阻抗與 R_out"
       ],
       "keywords": "6.69 BJT Darlington follower Fig 6.48(b) Q2 10mA beta 100 R_sig 1M R_L 1k G_vo R_out G_v 達靈頓對 電壓隨耦器",
+      "enProblem": "For the Darlington follower in Fig. 6.48(b) let <span class=\"math\"><i>Q</i><sub>2</sub></span> be biased at a collector current of 10 mA and let <span class=\"math\">β<sub>1</sub> = β<sub>2</sub> = 100</span>. If <span class=\"math\"><i>R</i><sub>sig</sub> = 1 MΩ</span> and <span class=\"math\"><i>R</i><sub>L</sub> = 1 kΩ</span>, find <span class=\"math\"><i>G</i><sub>vo</sub></span>, <span class=\"math\"><i>R</i><sub>out</sub></span>, and <span class=\"math\"><i>G</i><sub>v</sub></span>.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_48.webp",
+          "caption": "參考課本原圖 Figure 6.48"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_69_prob.webp",
+          "caption": "課本原題 Problem 6.69"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_69_prob.webp",
@@ -4259,6 +5177,23 @@ window.ELECTRONICS_CH6_DATA = {
         "小訊號 T 模型"
       ],
       "keywords": "6.70 BJT general amplifier Fig P6.70 R_B R_E R_C v_c/v_sig v_e/v_sig node X node Y CE CB 一般化放大器",
+      "enProblem": "For the general amplifier circuit shown in Fig. P6.70 neglect the Early effect.<div class=\"en-subparts\"><div><b>(a)</b> Find expressions for <span class=\"math\"><span class=\"frac\"><span><i>v</i><sub>L</sub></span><span><i>v</i><sub>sig</sub></span></span></span> and <span class=\"math\"><span class=\"frac\"><span><i>v</i><sub>L</sub></span><span><i>v</i>′<sub>sig</sub></span></span></span>.</div><div><b>(b)</b> If <span class=\"math\"><i>v</i><sub>sig</sub></span> is disconnected from node X, node X is grounded, and node Y is disconnected from ground and connected to <span class=\"math\"><i>v</i><sub>sig</sub></span>, find the new expression for <span class=\"math\"><span class=\"frac\"><span><i>v</i><sub>L</sub></span><span><i>v</i><sub>sig</sub></span></span></span>.</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_70.webp",
+          "caption": "原題電路圖 Figure P6.70"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_70_prob.webp",
+          "caption": "課本原題 Problem 6.70"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_70_prob_2.webp",
+          "caption": "課本原題 Problem 6.70（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_70_prob.webp",
@@ -4322,6 +5257,18 @@ window.ELECTRONICS_CH6_DATA = {
         "電流增益 A_i"
       ],
       "keywords": "6.71 two-port amplifier R_in 100k A_vo 100 R_o 100 R_sig 20k R_L 2k G_v 79.4 current gain 4762 雙埠模型 電壓增益 電流增益",
+      "enProblem": "An amplifier with an input resistance of 100 kΩ, an open-circuit voltage gain of 100 V/V, and an output resistance of 100 Ω is connected between a 20-kΩ signal source and a 2-kΩ load. Find the overall voltage gain <span class=\"math\"><i>G</i><sub>v</sub></span>. Also find the current gain, defined as the ratio of the load current to the current drawn from the signal source.",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_71_prob.webp",
+          "caption": "課本原題 Problem 6.71"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_71_prob_2.webp",
+          "caption": "課本原題 Problem 6.71（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_71_prob.webp",
@@ -4386,6 +5333,19 @@ window.ELECTRONICS_CH6_DATA = {
         "G_vo 與 R_out 證明"
       ],
       "keywords": "6.72 alternative equivalent circuit Fig P6.72 G_vo R_out R_i A_vo G_v 替代等效電路 開路總增益 輸出電阻 證明",
+      "enProblem": "An alternative equivalent circuit of an amplifier fed with a signal source <span class=\"math\">(<i>v</i><sub>sig</sub>, <i>R</i><sub>sig</sub>)</span> and connected to a load <span class=\"math\"><i>R</i><sub>L</sub></span> is shown in Fig. P6.72. Here <span class=\"math\"><i>G</i><sub>vo</sub></span> is the open-circuit overall voltage gain, <span class=\"math\"><i>G</i><sub>vo</sub> ≡ <span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>sig</sub></span></span> | <i>R</i><sub>L</sub> = ∞</span>, and <span class=\"math\"><i>R</i><sub>out</sub></span> is the output resistance with <span class=\"math\"><i>v</i><sub>sig</sub></span> set to zero. This is different from <span class=\"math\"><i>R</i><sub>o</sub></span>. Show that <span class=\"math\"><i>G</i><sub>vo</sub> = <span class=\"frac\"><span><i>R</i><sub>i</sub></span><span><i>R</i><sub>i</sub> + <i>R</i><sub>sig</sub></span></span><i>A</i><sub>vo</sub></span> where <span class=\"math\"><i>R</i><sub>i</sub> = <i>R</i><sub>in</sub> | <i>R</i><sub>L</sub> = ∞</span>. Also show that the overall voltage gain is <span class=\"math\"><i>G</i><sub>v</sub> = <i>G</i><sub>vo</sub><span class=\"frac\"><span><i>R</i><sub>L</sub></span><span><i>R</i><sub>L</sub> + <i>R</i><sub>out</sub></span></span></span>.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_72.webp",
+          "caption": "原題電路圖 Figure P6.72"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_72_prob.webp",
+          "caption": "課本原題 Problem 6.72"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_72_prob.webp",
@@ -4445,6 +5405,19 @@ window.ELECTRONICS_CH6_DATA = {
         "密勒效應與參數靈敏度"
       ],
       "keywords": "6.73 non-unilateral amplifier feedback resistance R_f Fig P6.73 R_in A_vo R_o G_v Miller effect 非單向 內部回授 密勒效應",
+      "enProblem": "Most practical amplifiers have internal feedback that makes them non-unilateral. In such a case, <span class=\"math\"><i>R</i><sub>in</sub></span> depends on <span class=\"math\"><i>R</i><sub>L</sub></span>. To illustrate this point we show in Fig. P6.73 the equivalent circuit of an amplifier where a feedback resistance <span class=\"math\"><i>R</i><sub>f</sub></span> models the internal feedback mechanism that is present in this amplifier. It is <span class=\"math\"><i>R</i><sub>f</sub></span> that makes the amplifier non-unilateral. Show that <span class=\"math\"><i>R</i><sub>in</sub> = <i>R</i><sub>1</sub> ∥ <span class=\"frac\"><span><i>R</i><sub>f</sub> + (<i>R</i><sub>2</sub> ∥ <i>R</i><sub>L</sub>)</span><span>1 + <i>g</i><sub>m</sub>(<i>R</i><sub>2</sub> ∥ <i>R</i><sub>L</sub>)</span></span></span>, <span class=\"math\"><i>A</i><sub>vo</sub> = −<i>g</i><sub>m</sub><i>R</i><sub>2</sub><span class=\"frac\"><span>1 − <span class=\"frac\"><span>1</span><span><i>g</i><sub>m</sub><i>R</i><sub>f</sub></span></span></span><span>1 + <span class=\"frac\"><span><i>R</i><sub>2</sub></span><span><i>R</i><sub>f</sub></span></span></span></span></span>, and <span class=\"math\"><i>R</i><sub>o</sub> = <i>R</i><sub>2</sub> ∥ <i>R</i><sub>f</sub></span>. Evaluate <span class=\"math\"><i>R</i><sub>in</sub></span>, <span class=\"math\"><i>A</i><sub>vo</sub></span>, and <span class=\"math\"><i>R</i><sub>o</sub></span> for the case <span class=\"math\"><i>R</i><sub>1</sub> = 100 kΩ</span>, <span class=\"math\"><i>R</i><sub>f</sub> = 1 MΩ</span>, <span class=\"math\"><i>g</i><sub>m</sub> = 100 mA/V</span>, <span class=\"math\"><i>R</i><sub>2</sub> = 100 Ω</span>, and <span class=\"math\"><i>R</i><sub>L</sub> = 1 kΩ</span>. Which of the amplifier characteristic parameters is most affected by <span class=\"math\"><i>R</i><sub>f</sub></span> (that is, relative to the case with <span class=\"math\"><i>R</i><sub>f</sub> = ∞</span>)? For <span class=\"math\"><i>R</i><sub>sig</sub> = 100 kΩ</span> determine the overall voltage gain, <span class=\"math\"><i>G</i><sub>v</sub></span>, with and without <span class=\"math\"><i>R</i><sub>f</sub></span> present.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_73.webp",
+          "caption": "原題電路圖 Figure P6.73"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_73_prob.webp",
+          "caption": "課本原題 Problem 6.73"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_73_prob.webp",
@@ -4516,6 +5489,27 @@ window.ELECTRONICS_CH6_DATA = {
         "無輸入衰減特性"
       ],
       "keywords": "6.74 MOSFET CS amplifier 1M source 10k load g_m 2 mA/V R_D 10k G_v -10 V/V 共源極 總電壓增益",
+      "enProblem": "Calculate the overall voltage gain of a CS amplifier fed with a 1-MΩ source and connected to a 10-kΩ load. The MOSFET has <span class=\"math\"><i>g</i><sub>m</sub> = 2 mA/V</span>, and a drain resistance <span class=\"math\"><i>R</i><sub>D</sub> = 10 kΩ</span> is utilized.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_72.webp",
+          "caption": "原題電路圖 Figure P6.72"
+        },
+        {
+          "src": "./assets/electronics-ch6/fig_p6_73.webp",
+          "caption": "原題電路圖 Figure P6.73"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_74_prob.webp",
+          "caption": "課本原題 Problem 6.74"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_74_prob_2.webp",
+          "caption": "課本原題 Problem 6.74（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_74_prob.webp",
@@ -4578,6 +5572,14 @@ window.ELECTRONICS_CH6_DATA = {
         "增益與輸出擺幅取捨"
       ],
       "keywords": "6.75 MOSFET CS amplifier design V_OV 0.25V R_L 15k R_D 2R_L G_v -10 V/V g_m I_D 125uA -7.5 V/V 共源極 設計 輸出擺幅",
+      "enProblem": "A common-source amplifier utilizes a MOSFET operated at <span class=\"math\"><i>V</i><sub>OV</sub> = 0.25 V</span>. The amplifier feeds a load resistance <span class=\"math\"><i>R</i><sub>L</sub> = 15 kΩ</span>. The designer selects <span class=\"math\"><i>R</i><sub>D</sub> = 2<i>R</i><sub>L</sub></span>. If it is required to realize an overall voltage gain <span class=\"math\"><i>G</i><sub>v</sub></span> of −10 V/V, what <span class=\"math\"><i>g</i><sub>m</sub></span> is needed? Also specify the bias current <span class=\"math\"><i>I</i><sub>D</sub></span>. If, to increase the output signal swing, <span class=\"math\"><i>R</i><sub>D</sub></span> is reduced to <span class=\"math\"><i>R</i><sub>D</sub> = <i>R</i><sub>L</sub></span>, what does <span class=\"math\"><i>G</i><sub>v</sub></span> become?",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_75_prob.webp",
+          "caption": "課本原題 Problem 6.75"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_75_prob.webp",
@@ -4632,6 +5634,18 @@ window.ELECTRONICS_CH6_DATA = {
         "偏壓電流設計"
       ],
       "keywords": "6.76 BJT CE amplifier beta variability sensitivity overall gain Gv IC 共射極 增益 變異 穩定度",
+      "enProblem": "<p>In this problem we investigate the effect of the inevitable variability of β on the realized gain of the CE amplifier. For this purpose, use the overall gain expression in Eq. (6.114).</p><p><span class=\"math\">|<i>G</i><sub>v</sub>| = <span class=\"frac\"><span><i>R</i>′<sub>L</sub></span><span>(<span class=\"frac\"><span><i>R</i><sub>sig</sub></span><span>β</span></span>) + (<span class=\"frac\"><span>1</span><span><i>g</i><sub>m</sub></span></span>)</span></span></span></p><p>where <span class=\"math\"><i>R</i>′<sub>L</sub> = <i>R</i><sub>L</sub> ∥ <i>R</i><sub>C</sub></span>.</p><p>Consider the case <span class=\"math\"><i>R</i>′<sub>L</sub> = 10 kΩ</span> and <span class=\"math\"><i>R</i><sub>sig</sub> = 10 kΩ</span>, and let the BJT be biased at <span class=\"math\"><i>I</i><sub>C</sub> = 1 mA</span>. The BJT has a nominal β of 100.</p><div class=\"en-subparts\"><div><b>(a)</b> What is the nominal value of <span class=\"math\">|<i>G</i><sub>v</sub>|</span>?</div><div><b>(b)</b> If β can be anywhere between 50 and 150, what is the corresponding range of <span class=\"math\">|<i>G</i><sub>v</sub>|</span>?</div><div><b>(c)</b> If in a particular design, it is required to maintain <span class=\"math\">|<i>G</i><sub>v</sub>|</span> within ±20% of its nominal value, what is the maximum allowable range of β?</div><div><b>(d)</b> If it is not possible to restrict β to the range found in (c), and the designer has to contend with β in the range 50 to 150, what value of bias current <span class=\"math\"><i>I</i><sub>C</sub></span> would result in <span class=\"math\">|<i>G</i><sub>v</sub>|</span> falling in a range of ±20% of a new nominal value? What is the nominal value of <span class=\"math\">|<i>G</i><sub>v</sub>|</span> in this case?</div></div>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_76_prob.webp",
+          "caption": "課本原題 Problem 6.76"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_76_prob_2.webp",
+          "caption": "課本原題 Problem 6.76（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_76_prob.webp",
@@ -4699,6 +5713,14 @@ window.ELECTRONICS_CH6_DATA = {
         "級間負載效應"
       ],
       "keywords": "6.77 BJT cascade CE amplifier two-stage overall voltage gain hybrid-pi 共射極 串級 級聯 總增益",
+      "enProblem": "<p>Two identical CE amplifiers are connected in cascade. The first stage is fed with a source <span class=\"math\"><i>v</i><sub>sig</sub></span> having a resistance <span class=\"math\"><i>R</i><sub>sig</sub> = 10 kΩ</span>. A load resistance <span class=\"math\"><i>R</i><sub>L</sub> = 10 kΩ</span> is connected to the collector of the second stage. Each BJT is biased at <span class=\"math\"><i>I</i><sub>C</sub> = 0.25 mA</span> and has <span class=\"math\">β = 100</span>. Each stage utilizes a collector resistance <span class=\"math\"><i>R</i><sub>C</sub> = 10 kΩ</span>.</p><div class=\"en-subparts\"><div><b>(a)</b> Sketch the equivalent circuit of the two-stage amplifier.</div><div><b>(b)</b> Find the overall voltage gain, <span class=\"math\"><i>v</i><sub>o</sub>/<i>v</i><sub>sig</sub></span>.</div></div>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_77_prob.webp",
+          "caption": "課本原題 Problem 6.77"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_77_prob.webp",
@@ -4758,6 +5780,14 @@ window.ELECTRONICS_CH6_DATA = {
         "等效轉導"
       ],
       "keywords": "6.78 MOSFET CS source resistance effective transconductance gm Rs 共源極 源極電阻 等效轉導",
+      "enProblem": "<p>A MOSFET connected in the CS configuration has a transconductance <span class=\"math\"><i>g</i><sub>m</sub> = 5 mA/V</span>. When a resistance <span class=\"math\"><i>R</i><sub>s</sub></span> is connected in the source lead, the effective transconductance is reduced to 2 mA/V. What do you estimate the value of <span class=\"math\"><i>R</i><sub>s</sub></span> to be?</p>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_78_prob.webp",
+          "caption": "課本原題 Problem 6.78"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_78_prob.webp",
@@ -4804,6 +5834,14 @@ window.ELECTRONICS_CH6_DATA = {
         "電壓增益"
       ],
       "keywords": "6.79 NMOS CS amplifier source resistance voltage gain gm Rs 共源極 源極電阻 增益衰減",
+      "enProblem": "<p>A CS amplifier using an NMOS transistor with <span class=\"math\"><i>g</i><sub>m</sub> = 2 mA/V</span> is found to have an overall voltage gain of −10 V/V. What value should a resistance <span class=\"math\"><i>R</i><sub>s</sub></span> inserted in the source lead have to reduce the overall voltage gain to −5 V/V?</p>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_79_prob.webp",
+          "caption": "課本原題 Problem 6.79"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_79_prob.webp",
@@ -4850,6 +5888,18 @@ window.ELECTRONICS_CH6_DATA = {
         "放大器設計與訊號擺幅"
       ],
       "keywords": "6.80 BJT CE amplifier emitter resistance Re Rin bias current IC Gv peak amplitude 共射極 射極電阻 設計",
+      "enProblem": "<p>Design a CE amplifier with a resistance <span class=\"math\"><i>R</i><sub>e</sub></span> in the emitter to meet the following specifications:</p><div class=\"en-subparts\"><div><b>(i)</b> Input resistance <span class=\"math\"><i>R</i><sub>in</sub> = 15 kΩ</span>.</div><div><b>(ii)</b> When fed from a signal source with a peak amplitude of 0.15 V and a source resistance of 30 kΩ, the peak amplitude of <span class=\"math\"><i>v</i><sub>o</sub></span> is 5 mV.</div></div><p>Specify <span class=\"math\"><i>R</i><sub>e</sub></span> and the bias current <span class=\"math\"><i>I</i><sub>C</sub></span>. The BJT has <span class=\"math\">β = 74</span>. If the total resistance in the collector is 6 kΩ, find the overall voltage gain <span class=\"math\"><i>G</i><sub>v</sub></span>, and the peak amplitude of the output signal <span class=\"math\"><i>v</i><sub>o</sub></span>.</p>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_80_prob.webp",
+          "caption": "課本原題 Problem 6.80"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_80_prob_2.webp",
+          "caption": "課本原題 Problem 6.80（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_80_prob.webp",
@@ -4909,6 +5959,14 @@ window.ELECTRONICS_CH6_DATA = {
         "增益穩定度設計"
       ],
       "keywords": "6.81 BJT CE amplifier emitter resistance Re beta variability Gv design 共射極 射極電阻 增益穩定度",
+      "enProblem": "<p>Including an emitter resistance <span class=\"math\"><i>R</i><sub>e</sub></span> reduces the variability of the gain <span class=\"math\"><i>G</i><sub>v</sub></span> due to the inevitable wide variance in the value of β. Consider a CE amplifier operating between a signal source with <span class=\"math\"><i>R</i><sub>sig</sub> = 10 kΩ</span> and a total collector resistance <span class=\"math\"><i>R</i><sub>C</sub> ∥ <i>R</i><sub>L</sub></span> of 10 kΩ. The BJT is biased at <span class=\"math\"><i>I</i><sub>C</sub> = 1 mA</span> and its β is specified to be nominally 100 but can lie in the range of 50 to 150. First determine the nominal value and the range of <span class=\"math\">|<i>G</i><sub>v</sub>|</span> without resistance <span class=\"math\"><i>R</i><sub>e</sub></span>. Then select a value for <span class=\"math\"><i>R</i><sub>e</sub></span> that will ensure that <span class=\"math\">|<i>G</i><sub>v</sub>|</span> will be within ±20% of its new nominal value. Specify the value of <span class=\"math\"><i>R</i><sub>e</sub></span>, the new nominal value of <span class=\"math\">|<i>G</i><sub>v</sub>|</span>, and the expected range of <span class=\"math\">|<i>G</i><sub>v</sub>|</span>.</p>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_81_prob.webp",
+          "caption": "課本原題 Problem 6.81"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_81_prob.webp",
@@ -4967,6 +6025,14 @@ window.ELECTRONICS_CH6_DATA = {
         "小訊號電壓增益"
       ],
       "keywords": "6.82 NMOS CG common gate input resistance Rin Gv bias current ID match 共閘極 輸入電阻 阻抗匹配",
+      "enProblem": "<p>A CG amplifier using an NMOS transistor for which <span class=\"math\"><i>g</i><sub>m</sub> = 5 mA/V</span> has a 5-kΩ drain resistance <span class=\"math\"><i>R</i><sub>D</sub></span>, and a 5-kΩ load resistance <span class=\"math\"><i>R</i><sub>L</sub></span>. The amplifier is driven by a voltage source with a 250-Ω resistance. What is the input resistance of the amplifier? What is the overall voltage gain <span class=\"math\"><i>G</i><sub>v</sub></span>? By what factor must the bias current <span class=\"math\"><i>I</i><sub>D</sub></span> of the MOSFET be changed so that <span class=\"math\"><i>R</i><sub>in</sub></span> matches <span class=\"math\"><i>R</i><sub>sig</sub></span>?</p>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_82_prob.webp",
+          "caption": "課本原題 Problem 6.82"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_82_prob.webp",
@@ -5022,6 +6088,14 @@ window.ELECTRONICS_CH6_DATA = {
         "偏壓電流設計"
       ],
       "keywords": "6.83 BJT CB common base Rin Rsig bias current IC voltage gain Gv 共基極 阻抗匹配 偏壓設計",
+      "enProblem": "<p>A CB amplifier is operating with <span class=\"math\"><i>R</i><sub>L</sub> = 5 kΩ</span>, <span class=\"math\"><i>R</i><sub>C</sub> = 5 kΩ</span>, and <span class=\"math\"><i>R</i><sub>sig</sub> = 50 Ω</span>. At what current <span class=\"math\"><i>I</i><sub>C</sub></span> should the transistor be biased for the input resistance <span class=\"math\"><i>R</i><sub>in</sub></span> to equal that of the signal source? What is the resulting overall voltage gain? Assume <span class=\"math\">α ≃ 1</span>.</p>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_83_prob.webp",
+          "caption": "課本原題 Problem 6.83"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_83_prob.webp",
@@ -5072,6 +6146,14 @@ window.ELECTRONICS_CH6_DATA = {
         "總電壓增益"
       ],
       "keywords": "6.84 BJT CB common base IE 0.2mA Gv vsig vo vbe amplitude 共基極 電壓增益 線性擺幅",
+      "enProblem": "<p>A CB amplifier biased at <span class=\"math\"><i>I</i><sub>E</sub> = 0.2 mA</span> with <span class=\"math\"><i>R</i><sub>C</sub> = <i>R</i><sub>L</sub> = 10 kΩ</span> is driven by a signal source with <span class=\"math\"><i>R</i><sub>sig</sub> = 0.5 kΩ</span>. Find the overall voltage gain <span class=\"math\"><i>G</i><sub>v</sub></span>. If the maximum signal amplitude of the voltage between base and emitter is limited to 10 mV, what are the corresponding amplitudes of <span class=\"math\"><i>v</i><sub>sig</sub></span> and <span class=\"math\"><i>v</i><sub>o</sub></span>? Assume <span class=\"math\">α ≃ 1</span>.</p>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_84_prob.webp",
+          "caption": "課本原題 Problem 6.84"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_84_prob.webp",
@@ -5122,6 +6204,18 @@ window.ELECTRONICS_CH6_DATA = {
         "負載變動穩定度"
       ],
       "keywords": "6.85 MOSFET source follower CD output resistance Ro ID Vov load variation 源極隨耦器 共汲極 輸出電阻 過驅動電壓",
+      "enProblem": "<p>A source follower is required to connect a high-resistance source to a load whose resistance is nominally 2 kΩ but can be as low as 1.5 kΩ and as high as 5 kΩ. What is the maximum output resistance that the source follower must have if the output voltage is to remain within ±10% of nominal value? If the MOSFET has <span class=\"math\"><i>k</i><sub>n</sub> = 10 mA/V<sup>2</sup></span>, at what current <span class=\"math\"><i>I</i><sub>D</sub></span> must it be biased? At what overdrive voltage is the MOSFET operating?</p>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_85_prob.webp",
+          "caption": "課本原題 Problem 6.85"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_85_prob_2.webp",
+          "caption": "課本原題 Problem 6.85（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_85_prob.webp",
@@ -5180,6 +6274,14 @@ window.ELECTRONICS_CH6_DATA = {
         "小訊號擺幅與戴維寧驗證"
       ],
       "keywords": "6.86 BJT emitter follower CC Rin Rout Gvo Gv vbe amplitude 共集極 射極隨耦器 輸出電阻 開路增益",
+      "enProblem": "<p>An emitter follower with a BJT biased at <span class=\"math\"><i>I</i><sub>C</sub> = 5 mA</span> and having <span class=\"math\">β = 200</span> is connected between a source with <span class=\"math\"><i>R</i><sub>sig</sub> = 10 kΩ</span> and a load <span class=\"math\"><i>R</i><sub>L</sub> = 200 Ω</span>.</p><div class=\"en-subparts\"><div><b>(a)</b> Find <span class=\"math\"><i>R</i><sub>in</sub></span>, <span class=\"math\"><i>v</i><sub>i</sub>/<i>v</i><sub>sig</sub></span>, and <span class=\"math\"><i>v</i><sub>o</sub>/<i>v</i><sub>i</sub></span>.</div><div><b>(b)</b> If the signal amplitude across the base–emitter junction is to be limited to 10 mV, what is the corresponding amplitude of <span class=\"math\"><i>v</i><sub>sig</sub></span> and <span class=\"math\"><i>v</i><sub>o</sub></span>?</div><div><b>(c)</b> Find the open-circuit voltage gain <span class=\"math\"><i>G</i><sub>vo</sub></span> and the output resistance <span class=\"math\"><i>R</i><sub>out</sub></span>. Use these values to verify the value of <span class=\"math\"><i>G</i><sub>v</sub></span> obtained in (a), then to find the value of <span class=\"math\"><i>G</i><sub>v</sub></span> obtained with <span class=\"math\"><i>R</i><sub>L</sub></span> reduced to 150 Ω.</div></div>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_86_prob.webp",
+          "caption": "課本原題 Problem 6.86"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_86_prob.webp",
@@ -5238,6 +6340,14 @@ window.ELECTRONICS_CH6_DATA = {
         "整體電壓增益"
       ],
       "keywords": "6.87 BJT emitter follower Rout source resistance doubled overall voltage gain 射極隨耦器 輸出電阻 參數反推",
+      "enProblem": "<p>An emitter follower, when driven from a 10-kΩ source, was found to have an output resistance <span class=\"math\"><i>R</i><sub>out</sub></span> of 125 Ω. The output resistance increased to 225 Ω when the source resistance was doubled. Find the overall voltage gain when the follower is driven by a 10-kΩ source and loaded with a 1-kΩ resistor.</p>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_87_prob.webp",
+          "caption": "課本原題 Problem 6.87"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_87_prob.webp",
@@ -5292,6 +6402,14 @@ window.ELECTRONICS_CH6_DATA = {
         "輸出電阻 r_o 修正"
       ],
       "keywords": "6.88 BJT CE amplifier Early effect VA ro collector resistance Gv 共射極 爾利效應 輸出電阻 增益修正",
+      "enProblem": "<p>When the Early effect is neglected, the overall voltage gain of a CE amplifier with a collector resistance <span class=\"math\"><i>R</i><sub>C</sub> = 10 kΩ</span> is calculated to be −100 V/V. If the BJT is biased at <span class=\"math\"><i>I</i><sub>C</sub> = 1 mA</span> and the Early voltage is 125 V, provide a better estimate of the voltage gain <span class=\"math\"><i>G</i><sub>v</sub></span>.</p>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_88_prob.webp",
+          "caption": "課本原題 Problem 6.88"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_88_prob.webp",
@@ -5342,6 +6460,14 @@ window.ELECTRONICS_CH6_DATA = {
         "參數萃取"
       ],
       "keywords": "6.89 MOSFET source follower ro open circuit gain halved gm 源極隨耦器 輸出電阻 參數萃取",
+      "enProblem": "<p>Show that when <span class=\"math\"><i>r</i><sub>o</sub></span> is taken into account, the voltage gain of the source follower becomes</p><p><span class=\"math\"><i>G</i><sub>v</sub> = <span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>sig</sub></span></span> = <span class=\"frac\"><span><i>R</i><sub>L</sub> ∥ <i>r</i><sub>o</sub></span><span>(<i>R</i><sub>L</sub> ∥ <i>r</i><sub>o</sub>) + <span class=\"frac\"><span>1</span><span><i>g</i><sub>m</sub></span></span></span></span></span></p><p>Now, with <span class=\"math\"><i>R</i><sub>L</sub></span> removed, the voltage gain is carefully measured and found to be 0.98. Then, when <span class=\"math\"><i>R</i><sub>L</sub></span> is connected and its value is varied, it is found that the gain is halved at <span class=\"math\"><i>R</i><sub>L</sub> = 500 Ω</span>. If the amplifier remained linear throughout this measurement, what must the values of <span class=\"math\"><i>g</i><sub>m</sub></span> and <span class=\"math\"><i>r</i><sub>o</sub></span> be?</p>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_89_prob.webp",
+          "caption": "課本原題 Problem 6.89"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_89_prob.webp",
@@ -5396,6 +6522,18 @@ window.ELECTRONICS_CH6_DATA = {
         "最佳電流設計"
       ],
       "keywords": "6.90 BJT CE amplifier bias current IC Early effect VA ro Gv optimization 共射極 偏壓電流 爾利效應 增益極大值",
+      "enProblem": "<p>In this problem we investigate the effect of changing the bias current <span class=\"math\"><i>I</i><sub>C</sub></span> on the overall voltage gain <span class=\"math\"><i>G</i><sub>v</sub></span> of a CE amplifier. Consider a CE amplifier operating with a signal source <span class=\"math\"><i>R</i><sub>sig</sub> = 10 kΩ</span> and with <span class=\"math\"><i>R</i><sub>C</sub> ∥ <i>R</i><sub>L</sub> = 10 kΩ</span>. The BJT is specified to have <span class=\"math\">β = 100</span> and <span class=\"math\"><i>V</i><sub>A</sub> = 25 V</span>. Use Eq. (6.114) (with <span class=\"math\"><i>r</i><sub>o</sub></span> included in parallel with <span class=\"math\"><i>R</i><sub>C</sub></span> and <span class=\"math\"><i>R</i><sub>L</sub></span> in the numerator) to find <span class=\"math\">|<i>G</i><sub>v</sub>|</span> at <span class=\"math\"><i>I</i><sub>C</sub> = 0.1 mA, 0.2 mA, 0.5 mA, 1.0 mA, and 1.25 mA</span>. Observe the effect of <span class=\"math\"><i>r</i><sub>o</sub></span> on limiting <span class=\"math\">|<i>G</i><sub>v</sub>|</span> as <span class=\"math\"><i>I</i><sub>C</sub></span> is increased. Find the value of <span class=\"math\"><i>I</i><sub>C</sub></span> that results in <span class=\"math\">|<i>G</i><sub>v</sub>| = 50 V/V</span>.</p>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_90_prob.webp",
+          "caption": "課本原題 Problem 6.90"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_90_prob_2.webp",
+          "caption": "課本原題 Problem 6.90（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_90_prob.webp",
@@ -5458,6 +6596,19 @@ window.ELECTRONICS_CH6_DATA = {
         "飽和區邊界餘裕"
       ],
       "keywords": "MOSFET classical biasing voltage divider single supply Fig. 6.50(c) saturation edge 單電源分壓偏壓 飽和區邊界",
+      "enProblem": "<p>Consider the classical biasing scheme shown in Fig. 6.50(c), using a 9-V supply. For the MOSFET, <span class=\"math\"><i>V</i><sub>t</sub> = 0.7 V</span>, <span class=\"math\">λ = 0</span>, and <span class=\"math\"><i>k</i><sub>n</sub> = 5 mA/V<sup>2</sup></span>. Arrange that the drain current is 0.2 mA, with about one-third of the supply voltage across each of <span class=\"math\"><i>R</i><sub>S</sub></span> and <span class=\"math\"><i>R</i><sub>D</sub></span>. Use 22 MΩ for the larger of <span class=\"math\"><i>R</i><sub>G1</sub></span> and <span class=\"math\"><i>R</i><sub>G2</sub></span>. What are the values of <span class=\"math\"><i>R</i><sub>G1</sub></span>, <span class=\"math\"><i>R</i><sub>G2</sub></span>, <span class=\"math\"><i>R</i><sub>S</sub></span>, and <span class=\"math\"><i>R</i><sub>D</sub></span> you have chosen? Specify them to two significant digits. For your design, how far is the drain voltage from the edge of saturation?</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_50.webp",
+          "caption": "參考課本原圖 Figure 6.50"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_91_prob.webp",
+          "caption": "課本原題 Problem 6.91"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_91_prob.webp",
@@ -5525,6 +6676,19 @@ window.ELECTRONICS_CH6_DATA = {
         "最大對稱擺幅"
       ],
       "keywords": "MOSFET dual supply bias Fig. 6.50(e) midway cutoff triode 雙電源偏壓 截止區 三極管區中點",
+      "enProblem": "<p>Using the circuit topology displayed in Fig. 6.50(e), arrange to bias the NMOS transistor at <span class=\"math\"><i>I</i><sub>D</sub> = 0.5 mA</span> with <span class=\"math\"><i>V</i><sub>D</sub></span> midway between cutoff and the beginning of triode operation. The available supplies are ±5 V. For the NMOS transistor, <span class=\"math\"><i>V</i><sub>t</sub> = 1.0 V</span>, <span class=\"math\">λ = 0</span>, and <span class=\"math\"><i>k</i><sub>n</sub> = 1 mA/V<sup>2</sup></span>. Use a gate-bias resistor of 10 MΩ. Specify <span class=\"math\"><i>R</i><sub>S</sub></span> and <span class=\"math\"><i>R</i><sub>D</sub></span> to two significant digits.</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_50.webp",
+          "caption": "參考課本原圖 Figure 6.50"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_92_prob.webp",
+          "caption": "課本原題 Problem 6.92"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_92_prob.webp",
@@ -5588,6 +6752,23 @@ window.ELECTRONICS_CH6_DATA = {
         "元件參數變異"
       ],
       "keywords": "MOSFET bias analysis source resistance kn variation percentage increase 偏壓電流 參數變異 源極負回授",
+      "enProblem": "<p>An NMOS transistor is connected in the bias circuit of Fig. 6.50(c), with <span class=\"math\"><i>V</i><sub>G</sub> = 5 V</span> and <span class=\"math\"><i>R</i><sub>S</sub> = 3 kΩ</span>. The transistor has <span class=\"math\"><i>V</i><sub>t</sub> = 1 V</span> and <span class=\"math\"><i>k</i><sub>n</sub> = 2 mA/V<sup>2</sup></span>. What bias current results? If a transistor for which <span class=\"math\"><i>k</i><sub>n</sub></span> is 50% higher is used, what is the resulting percentage increase in <span class=\"math\"><i>I</i><sub>D</sub></span>?</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_50.webp",
+          "caption": "參考課本原圖 Figure 6.50"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_52.webp",
+          "caption": "參考課本原圖 Figure 6.52"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_93_prob.webp",
+          "caption": "課本原題 Problem 6.93"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_93_prob.webp",
@@ -5647,6 +6828,31 @@ window.ELECTRONICS_CH6_DATA = {
         "單電源分壓偏壓"
       ],
       "keywords": "PMOS biasing design Fig. P6.94 saturation edge V_SG voltage divider PMOS 偏壓設計 飽和區條件",
+      "enProblem": "<p>Design the circuit in Fig. P6.94 so that the transistor operates in saturation with <span class=\"math\"><i>V</i><sub>D</sub></span> biased 1 V from the edge of the triode region, with <span class=\"math\"><i>I</i><sub>D</sub> = 1 mA</span> and <span class=\"math\"><i>V</i><sub>D</sub> = 3 V</span>, for each of the following two devices (use a 10-μA current in the voltage divider):</p><div class=\"en-subparts\"><div><b>(a)</b> <span class=\"math\">|<i>V</i><sub>t</sub>| = 1 V</span> and <span class=\"math\"><i>k</i>′<sub>p</sub><span class=\"frac\"><span><i>W</i></span><span><i>L</i></span></span> = 0.5 mA/V<sup>2</sup></span></div><div><b>(b)</b> <span class=\"math\">|<i>V</i><sub>t</sub>| = 2 V</span> and <span class=\"math\"><i>k</i>′<sub>p</sub><span class=\"frac\"><span><i>W</i></span><span><i>L</i></span></span> = 1.25 mA/V<sup>2</sup></span></div></div><p>For each case, specify the values of <span class=\"math\"><i>V</i><sub>G</sub></span>, <span class=\"math\"><i>V</i><sub>D</sub></span>, <span class=\"math\"><i>V</i><sub>S</sub></span>, <span class=\"math\"><i>R</i><sub>1</sub></span>, <span class=\"math\"><i>R</i><sub>2</sub></span>, <span class=\"math\"><i>R</i><sub>S</sub></span>, and <span class=\"math\"><i>R</i><sub>D</sub></span>.</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_94.webp",
+          "caption": "原題電路圖 Figure P6.94"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_54.webp",
+          "caption": "參考課本原圖 Figure 6.54"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_94_prob.webp",
+          "caption": "課本原題 Problem 6.94"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_94_prob_2.webp",
+          "caption": "課本原題 Problem 6.94（續 2）"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_94_prob_3.webp",
+          "caption": "課本原題 Problem 6.94（續 3）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_94_prob.webp",
@@ -5722,6 +6928,23 @@ window.ELECTRONICS_CH6_DATA = {
         "飽和區信號擺幅"
       ],
       "keywords": "MOSFET feedback bias drain to gate Fig. P6.95 negative swing RG1 RG2 回授偏壓 汲極擺幅",
+      "enProblem": "<p>Fig. P6.95 shows a variation of the feedback-bias circuit of Fig. 6.52. Using a 5-V supply with an NMOS transistor for which <span class=\"math\"><i>V</i><sub>t</sub> = 0.8 V</span>, <span class=\"math\"><i>k</i><sub>n</sub> = 8 mA/V<sup>2</sup></span>, and <span class=\"math\">λ = 0</span>, provide a design that biases the transistor at <span class=\"math\"><i>I</i><sub>D</sub> = 1 mA</span> with <span class=\"math\"><i>V</i><sub>DS</sub></span> large enough to allow saturation operation for a 2-V negative signal swing at the drain. Use 22 MΩ as the largest resistor in the feedback-bias network. What values of <span class=\"math\"><i>R</i><sub>D</sub></span>, <span class=\"math\"><i>R</i><sub>G1</sub></span>, and <span class=\"math\"><i>R</i><sub>G2</sub></span> have you chosen? Specify all resistors to two significant digits.</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_94.webp",
+          "caption": "原題電路圖 Figure P6.94"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_52.webp",
+          "caption": "參考課本原圖 Figure 6.52"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_95_prob.webp",
+          "caption": "課本原題 Problem 6.95"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_95_prob.webp",
@@ -5784,6 +7007,19 @@ window.ELECTRONICS_CH6_DATA = {
         "β 變化影響評估"
       ],
       "keywords": "BJT single supply bias Fig. 6.54(a) 5% standard resistors Appendix J beta=90 單電源偏壓 分壓網路",
+      "enProblem": "<p>Consider the single-supply bias network shown in Fig. 6.54(a). Provide a design using a 9-V supply in which the supply voltage is equally split between <span class=\"math\"><i>R</i><sub>C</sub></span>, <span class=\"math\"><i>V</i><sub>CE</sub></span>, and <span class=\"math\"><i>R</i><sub>E</sub></span> with a collector current of 0.6 mA. The transistor β is specified to have a minimum value of 90. Use a voltage-divider current of <span class=\"math\"><span class=\"frac\"><span><i>I</i><sub>E</sub></span><span>10</span></span></span>, or slightly higher. Since a reasonable design should operate for the best transistors for which β is very high, do your initial design with <span class=\"math\">β = ∞</span>. Then choose suitable 5% resistors (see Appendix J), making the choice in a way that will result in a <span class=\"math\"><i>V</i><sub>BB</sub></span> that is slightly higher than the ideal value. Specify the values you have chosen for <span class=\"math\"><i>R</i><sub>E</sub></span>, <span class=\"math\"><i>R</i><sub>C</sub></span>, <span class=\"math\"><i>R</i><sub>1</sub></span>, and <span class=\"math\"><i>R</i><sub>2</sub></span>. Now, find <span class=\"math\"><i>V</i><sub>B</sub></span>, <span class=\"math\"><i>V</i><sub>E</sub></span>, <span class=\"math\"><i>V</i><sub>C</sub></span>, and <span class=\"math\"><i>I</i><sub>C</sub></span> for your final design using <span class=\"math\">β = 90</span>.</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_54.webp",
+          "caption": "參考課本原圖 Figure 6.54"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_96_prob.webp",
+          "caption": "課本原題 Problem 6.96"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_96_prob.webp",
@@ -5847,6 +7083,23 @@ window.ELECTRONICS_CH6_DATA = {
         "β 獨立性驗證"
       ],
       "keywords": "BJT two power supplies Fig. 6.55 beta=50 beta=inf 5% resistors 雙電源偏壓 射極穩定",
+      "enProblem": "<p>Design the circuit in Fig. 6.55 using ±1.5-V supplies, <span class=\"math\"><i>I</i><sub>C</sub> = 0.2 mA</span>, and <span class=\"math\"><i>V</i><sub>C</sub></span> placed 1 V above <span class=\"math\"><i>V</i><sub>E</sub></span>. The transistor to be used has a minimum β of 50. Design for the device with the lowest β and use the largest value for <span class=\"math\"><i>R</i><sub>C</sub></span> consistent with limiting the voltage drop across it to approximately one-tenth the voltage drop across <span class=\"math\"><i>R</i><sub>E</sub></span>. Use standard 5% resistors (see Appendix J). Evaluate your design by calculating <span class=\"math\"><i>I</i><sub>C</sub></span>, <span class=\"math\"><i>V</i><sub>E</sub></span>, <span class=\"math\"><i>V</i><sub>B</sub></span>, and <span class=\"math\"><i>V</i><sub>C</sub></span> for the two cases: <span class=\"math\">β = ∞</span> and <span class=\"math\">β = 50</span>.</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_55.webp",
+          "caption": "參考課本原圖 Figure 6.55"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_97_prob.webp",
+          "caption": "課本原題 Problem 6.97"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_97_prob_2.webp",
+          "caption": "課本原題 Problem 6.97（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_97_prob.webp",
@@ -5914,6 +7167,23 @@ window.ELECTRONICS_CH6_DATA = {
         "雙電阻分壓穩定改良"
       ],
       "keywords": "BJT collector-to-base feedback bias Fig. 6.56 Fig. P6.98 RB1 RB2 beta sensitivity 集極回授偏壓",
+      "enProblem": "<div class=\"en-subparts\"><div><b>(a)</b> Using a 3-V power supply, design the feedback bias circuit of Fig. 6.56 to provide <span class=\"math\"><i>I</i><sub>C</sub> = 1 mA</span> and <span class=\"math\"><i>V</i><sub>C</sub> = <span class=\"frac\"><span><i>V</i><sub>CC</sub></span><span>2</span></span></span> for <span class=\"math\">β = 100</span>.</div><div><b>(b)</b> Select standard 5% resistor values, and reevaluate <span class=\"math\"><i>V</i><sub>C</sub></span> and <span class=\"math\"><i>I</i><sub>C</sub></span> for <span class=\"math\">β = 100</span>.</div><div><b>(c)</b> Find <span class=\"math\"><i>V</i><sub>C</sub></span> and <span class=\"math\"><i>I</i><sub>C</sub></span> for <span class=\"math\">β = ∞</span>.</div><div><b>(d)</b> To improve the situation that occurs when high-β transistors are used, we have to arrange for an additional current to flow through <span class=\"math\"><i>R</i><sub>B</sub></span>. We can do this by connecting a resistor between base and emitter, as shown in Fig. P6.98. Design this circuit for <span class=\"math\">β = 100</span>. Use a current through <span class=\"math\"><i>R</i><sub>B2</sub></span> equal to the base current. Now, what values of <span class=\"math\"><i>V</i><sub>C</sub></span> and <span class=\"math\"><i>I</i><sub>C</sub></span> will result with <span class=\"math\">β = ∞</span>?</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_98.webp",
+          "caption": "原題電路圖 Figure P6.98"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_56.webp",
+          "caption": "參考課本原圖 Figure 6.56"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_98_prob.webp",
+          "caption": "課本原題 Problem 6.98"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_98_prob.webp",
@@ -5989,6 +7259,27 @@ window.ELECTRONICS_CH6_DATA = {
         "主動區電流公式推導"
       ],
       "keywords": "BJT constant current source Fig. P6.99 Thevenin equivalent active mode proof 恆流源 戴維寧等效 證明",
+      "enProblem": "The circuit in Fig. P6.99 provides a constant current <span class=\"math\"><i>I</i><sub>O</sub></span> as long as the circuit to which the collector is connected maintains the BJT in the active mode. Show that <span class=\"math\"><i>I</i><sub>O</sub> = <span class=\"frac\"><span><i>V</i><sub>CC</sub><span class=\"frac\"><span><i>R</i><sub>2</sub></span><span><i>R</i><sub>1</sub> + <i>R</i><sub>2</sub></span></span> − <i>V</i><sub>BE</sub></span><span><i>R</i><sub>E</sub> + <span class=\"frac\"><span><i>R</i><sub>1</sub> ∥ <i>R</i><sub>2</sub></span><span>β + 1</span></span></span></span></span>.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_99.webp",
+          "caption": "原題電路圖 Figure P6.99"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_99_prob.webp",
+          "caption": "課本原題 Problem 6.99"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_99_prob_2.webp",
+          "caption": "課本原題 Problem 6.99（續 2）"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_99_prob_3.webp",
+          "caption": "課本原題 Problem 6.99（續 3）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_99_prob.webp",
@@ -6051,6 +7342,19 @@ window.ELECTRONICS_CH6_DATA = {
         "主動區操作範圍"
       ],
       "keywords": "PNP current source Fig. P6.100 largest collector voltage V_ECsat 恆流源 PNP 集極最大電壓",
+      "enProblem": "<p>For the circuit in Fig. P6.100, find the value of <span class=\"math\"><i>R</i></span> that will result in <span class=\"math\"><i>I</i><sub>Q</sub> ≈ 0.5 mA</span>. What is the largest voltage that can be applied to the collector? Assume <span class=\"math\">|<i>V</i><sub>BE</sub>| = 0.7 V</span>.</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_100.webp",
+          "caption": "原題電路圖 Figure P6.100"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_100_prob.webp",
+          "caption": "課本原題 Problem 6.100"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_100_prob.webp",
@@ -6110,6 +7414,19 @@ window.ELECTRONICS_CH6_DATA = {
         "源極電阻設計"
       ],
       "keywords": "MOSFET bias error Rs=0 extreme I_D values 5% resistor 620 Ohm Fig. 6.50(c) 極值電流 5% 標準電阻",
+      "enProblem": "<p>In an electronic instrument using the biasing scheme of Fig. 6.50(c), a manufacturing error reduces <span class=\"math\"><i>R</i><sub>S</sub></span> to zero. Let <span class=\"math\"><i>V</i><sub>DD</sub> = 15 V</span>, <span class=\"math\"><i>R</i><sub>G1</sub> = 10 MΩ</span>, and <span class=\"math\"><i>R</i><sub>G2</sub> = 5.1 MΩ</span>. What is the value of <span class=\"math\"><i>V</i><sub>G</sub></span> created? If supplier specifications allow <span class=\"math\"><i>k</i><sub>n</sub></span> to vary from 0.2 to 0.3 mA/V<sup>2</sup> and <span class=\"math\"><i>V</i><sub>t</sub></span> to vary from 1.0 V to 1.5 V, what are the extreme values of <span class=\"math\"><i>I</i><sub>D</sub></span> that may result? What value of <span class=\"math\"><i>R</i><sub>S</sub></span> should have been installed to limit the maximum value of <span class=\"math\"><i>I</i><sub>D</sub></span> to 1.5 mA? Choose an appropriate standard 5% resistor value (refer to Appendix J). What extreme values of current now result?</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_50.webp",
+          "caption": "參考課本原圖 Figure 6.50"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_101_prob.webp",
+          "caption": "課本原題 Problem 6.101"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_101_prob.webp",
@@ -6173,6 +7490,19 @@ window.ELECTRONICS_CH6_DATA = {
         "源極負回授分析"
       ],
       "keywords": "MOSFET bias Fig. 6.50(c) threshold voltage Vt reduced 0.5V source voltage 臨界電壓 源極電壓",
+      "enProblem": "<p>The bias circuit of Fig. 6.50(c) is used in a design with <span class=\"math\"><i>V</i><sub>G</sub> = 5 V</span> and <span class=\"math\"><i>R</i><sub>S</sub> = 2 kΩ</span>. For a MOSFET with <span class=\"math\"><i>k</i><sub>n</sub> = 2 mA/V<sup>2</sup></span>, the source voltage is 2 V. What must <span class=\"math\"><i>V</i><sub>t</sub></span> be for this device? In a device for which <span class=\"math\"><i>V</i><sub>t</sub></span> is 0.5 V less, what does <span class=\"math\"><i>V</i><sub>S</sub></span> become? What bias current results?</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_50.webp",
+          "caption": "參考課本原圖 Figure 6.50"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_102_prob.webp",
+          "caption": "課本原題 Problem 6.102"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_102_prob.webp",
@@ -6232,6 +7562,19 @@ window.ELECTRONICS_CH6_DATA = {
         "峰對峰擺幅限制"
       ],
       "keywords": "MOSFET design Fig. 6.50(e) largest possible voltage gain largest RD 2-V peak-to-peak swing 雙電源偏壓 最大增益 擺幅限制",
+      "enProblem": "<p>Design the circuit of Fig. 6.50(e) for a MOSFET having <span class=\"math\"><i>V</i><sub>t</sub> = 1 V</span> and <span class=\"math\"><i>k</i><sub>n</sub> = 4 mA/V<sup>2</sup></span>. Let <span class=\"math\"><i>V</i><sub>DD</sub> = <i>V</i><sub>SS</sub> = 5 V</span>. Design for a dc bias current of 0.5 mA and for the largest possible voltage gain (and thus the largest possible <span class=\"math\"><i>R</i><sub>D</sub></span>) consistent with allowing a 2-V peak-to-peak voltage swing at the drain. Assume that the signal voltage on the source terminal of the FET is zero.</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_50.webp",
+          "caption": "參考課本原圖 Figure 6.50"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_103_prob.webp",
+          "caption": "課本原題 Problem 6.103"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_103_prob.webp",
@@ -6287,6 +7630,23 @@ window.ELECTRONICS_CH6_DATA = {
         "雙電源偏壓穩定設計"
       ],
       "keywords": "MOSFET bias sensitivity S_K^ID Fig. 6.50(e) variability tolerance 靈敏度函數 參數容差 偏壓設計",
+      "enProblem": "<p>A very useful way to characterize the stability of the bias current <span class=\"math\"><i>I</i><sub>D</sub></span> is to evaluate the sensitivity of <span class=\"math\"><i>I</i><sub>D</sub></span> relative to a particular transistor parameter whose variability might be large. The sensitivity of <span class=\"math\"><i>I</i><sub>D</sub></span> relative to the MOSFET parameter <span class=\"math\"><i>K</i> ≡ <span class=\"frac\"><span>1</span><span>2</span></span><i>k</i>′<sub>n</sub>(<span class=\"frac\"><span><i>W</i></span><span><i>L</i></span></span>)</span> is defined as</p><p><span class=\"math\"><i>S</i><sup>D</sup><sub>K</sub> ≡ <span class=\"frac\"><span>∂<i>I</i><sub>D</sub>/<i>I</i><sub>D</sub></span><span>∂<i>K</i>/<i>K</i></span></span> = <span class=\"frac\"><span>∂<i>I</i><sub>D</sub></span><span>∂<i>K</i></span></span><span class=\"frac\"><span><i>K</i></span><span><i>I</i><sub>D</sub></span></span></span></p><p>and its value, when multiplied by the variability (or tolerance) of <span class=\"math\"><i>K</i></span>, provides the corresponding expected variability of <span class=\"math\"><i>I</i><sub>D</sub></span>,</p><p><span class=\"math\"><span class=\"frac\"><span>Δ<i>I</i><sub>D</sub></span><span><i>I</i><sub>D</sub></span></span> = <i>S</i><sup>D</sup><sub>K</sub>(<span class=\"frac\"><span>Δ<i>K</i></span><span><i>K</i></span></span>)</span></p><p>The purpose of this problem is to investigate the use of the sensitivity function in the design of the bias circuit of Fig. 6.50(e).</p><div class=\"en-subparts\"><div><b>(a)</b> Show that when <span class=\"math\"><i>V</i><sub>t</sub></span> is constant, <span class=\"math\"><i>S</i><sup>D</sup><sub>K</sub> = <span class=\"frac\"><span>1</span><span>1 + 2√(<i>K</i><i>I</i><sub>D</sub>)<i>R</i><sub>S</sub></span></span></span></div><div><b>(b)</b> For a MOSFET having <span class=\"math\"><i>K</i> = 100 μA/V<sup>2</sup></span> with a variability of ±10% and <span class=\"math\"><i>V</i><sub>t</sub> = 1 V</span>, find the value of <span class=\"math\"><i>R</i><sub>S</sub></span> that would result in <span class=\"math\"><i>I</i><sub>D</sub> = 100 μA</span> with a variability of ±1%. Also, find <span class=\"math\"><i>V</i><sub>GS</sub></span> and the required value of <span class=\"math\"><i>V</i><sub>SS</sub></span>.</div><div><b>(c)</b> Using the same MOSFET as in (a), with the available supply <span class=\"math\"><i>V</i><sub>SS</sub> = 5 V</span>, find the value of <span class=\"math\"><i>R</i><sub>S</sub></span> for <span class=\"math\"><i>I</i><sub>D</sub> = 100 μA</span>. Evaluate the sensitivity function, and give the expected variability of <span class=\"math\"><i>I</i><sub>D</sub></span> in this case.</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_50.webp",
+          "caption": "參考課本原圖 Figure 6.50"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_104_prob.webp",
+          "caption": "課本原題 Problem 6.104"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_104_prob_2.webp",
+          "caption": "課本原題 Problem 6.104（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_104_prob.webp",
@@ -6353,6 +7713,18 @@ window.ELECTRONICS_CH6_DATA = {
         "偏壓穩定設計"
       ],
       "keywords": "MOSFET sensitivity threshold voltage Vt fixed VGS source resistor Rs 臨界電壓靈敏度 源極負回授",
+      "enProblem": "<p>The variability (<span class=\"math\"><span class=\"frac\"><span>Δ<i>I</i><sub>D</sub></span><span><i>I</i><sub>D</sub></span></span></span>) in the bias current <span class=\"math\"><i>I</i><sub>D</sub></span> due to the variability (<span class=\"math\"><span class=\"frac\"><span>Δ<i>V</i><sub>t</sub></span><span><i>V</i><sub>t</sub></span></span></span>) in the threshold voltage <span class=\"math\"><i>V</i><sub>t</sub></span> can be evaluated from</p><p><span class=\"math\"><span class=\"frac\"><span>Δ<i>I</i><sub>D</sub></span><span><i>I</i><sub>D</sub></span></span> = <i>S</i><sup>D</sup><sub>Vt</sub>(<span class=\"frac\"><span>Δ<i>V</i><sub>t</sub></span><span><i>V</i><sub>t</sub></span></span>)</span></p><p>where <span class=\"math\"><i>S</i><sup>D</sup><sub>Vt</sub></span>, the sensitivity of <span class=\"math\"><i>I</i><sub>D</sub></span> relative to <span class=\"math\"><i>V</i><sub>t</sub></span>, is defined as</p><p><span class=\"math\"><i>S</i><sup>D</sup><sub>Vt</sub> ≡ <span class=\"frac\"><span>∂<i>I</i><sub>D</sub></span><span>∂<i>V</i><sub>t</sub></span></span><span class=\"frac\"><span><i>V</i><sub>t</sub></span><span><i>I</i><sub>D</sub></span></span></span></p><div class=\"en-subparts\"><div><b>(a)</b> For a MOSFET biased with a fixed <span class=\"math\"><i>V</i><sub>GS</sub></span>, show that <span class=\"math\"><i>S</i><sup>D</sup><sub>Vt</sub> = −<span class=\"frac\"><span>2<i>V</i><sub>t</sub></span><span><i>V</i><sub>OV</sub></span></span></span> and find the variability in <span class=\"math\"><i>I</i><sub>D</sub></span> for <span class=\"math\"><i>V</i><sub>t</sub> = 0.5 V</span> and <span class=\"math\"><span class=\"frac\"><span>Δ<i>V</i><sub>t</sub></span><span><i>V</i><sub>t</sub></span></span> = ±5%</span>. Let the MOSFET be biased at <span class=\"math\"><i>V</i><sub>OV</sub> = 0.25 V</span>.</div><div><b>(b)</b> For a MOSFET biased with a fixed gate voltage <span class=\"math\"><i>V</i><sub>G</sub></span> and a resistance <span class=\"math\"><i>R</i><sub>S</sub></span> included in the source lead, show that <span class=\"math\"><i>S</i><sup>D</sup><sub>Vt</sub> = −<span class=\"frac\"><span>2<i>V</i><sub>t</sub></span><span><i>V</i><sub>OV</sub> + 2<i>I</i><sub>D</sub><i>R</i><sub>S</sub></span></span></span>. For the same parameters given in (a), find the required value of <span class=\"math\">(<i>I</i><sub>D</sub><i>R</i><sub>S</sub>)</span> and <span class=\"math\"><i>V</i><sub>G</sub></span> to limit <span class=\"math\"><span class=\"frac\"><span>Δ<i>I</i><sub>D</sub></span><span><i>I</i><sub>D</sub></span></span></span> to ±5%. What value of <span class=\"math\"><i>R</i><sub>S</sub></span> is needed if <span class=\"math\"><i>I</i><sub>D</sub></span> is 100 μA?</div></div>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_105_prob.webp",
+          "caption": "課本原題 Problem 6.105"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_105_prob_2.webp",
+          "caption": "課本原題 Problem 6.105（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_105_prob.webp",
@@ -6416,6 +7788,19 @@ window.ELECTRONICS_CH6_DATA = {
         "直流工作點求解"
       ],
       "keywords": "MOSFET feedback bias drain-to-gate RG RD saturation quadratic p6.106 汲極至閘極回授 直流偏壓",
+      "enProblem": "In the circuit of Fig. 6.52, let <span class='math'><i>R</i><sub>G</sub> = 10 MΩ</span>, <span class='math'><i>R</i><sub>D</sub> = 5 kΩ</span>, and <span class='math'><i>V</i><sub>DD</sub> = 5 V</span>. For each of the following two transistors, find the voltages <span class='math'><i>V</i><sub>D</sub></span> and <span class='math'><i>V</i><sub>G</sub></span>.<div class='en-subparts'><div><b>(a)</b> <span class='math'><i>V</i><sub>t</sub> = 0.7 V</span> and <span class='math'><i>k</i><sub>n</sub> = 5 mA/V<sup>2</sup></span></div><div><b>(b)</b> <span class='math'><i>V</i><sub>t</sub> = 1.5 V</span> and <span class='math'><i>k</i><sub>n</sub> = 10 mA/V<sup>2</sup></span></div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_52.webp",
+          "caption": "參考課本原圖 Figure 6.52"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_106_prob.webp",
+          "caption": "課本原題 Problem 6.106"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_106_prob.webp",
@@ -6479,6 +7864,19 @@ window.ELECTRONICS_CH6_DATA = {
         "MOSFET飽和區"
       ],
       "keywords": "MOSFET feedback bias design RD drain current 0.2mA p6.107 汲極至閘極回授 電阻設計",
+      "enProblem": "Using the feedback bias arrangement shown in Fig. 6.52 with a 5-V supply and an NMOS device for which <span class='math'><i>V</i><sub>t</sub> = 1 V</span> and <span class='math'><i>k</i><sub>n</sub> = 10 mA/V<sup>2</sup></span>, find <span class='math'><i>R</i><sub>D</sub></span> to establish a drain current of 0.2 mA.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_52.webp",
+          "caption": "參考課本原圖 Figure 6.52"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_107_prob.webp",
+          "caption": "課本原題 Problem 6.107"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_107_prob.webp",
@@ -6534,6 +7932,19 @@ window.ELECTRONICS_CH6_DATA = {
         "電阻公差影響"
       ],
       "keywords": "BJT fixed VBE bias sensitivity resistor tolerance saturation p6.108 固定VBE偏壓 電阻公差",
+      "enProblem": "For the circuit in Fig. 6.53(a), neglect the base current <span class='math'><i>I</i><sub>B</sub></span> in comparison with the current in the voltage divider. It is required to bias the transistor at <span class='math'><i>I</i><sub>C</sub> = 1 mA</span>, which requires selecting <span class='math'><i>R</i><sub>B1</sub></span> and <span class='math'><i>R</i><sub>B2</sub></span> so that <span class='math'><i>V</i><sub>BE</sub> = 0.710 V</span>. If <span class='math'><i>V</i><sub>CC</sub> = 3 V</span>, what must the ratio <span class='math'><span class='frac'><span><i>R</i><sub>B1</sub></span><span><i>R</i><sub>B2</sub></span></span></span> be? Now, if <span class='math'><i>R</i><sub>B1</sub></span> and <span class='math'><i>R</i><sub>B2</sub></span> are 1% resistors, that is, each can be in the range 0.99 to 1.01 of its nominal value, what is the range obtained for <span class='math'><i>V</i><sub>BE</sub></span>? What is the corresponding range of <span class='math'><i>I</i><sub>C</sub></span>? If <span class='math'><i>R</i><sub>C</sub> = 2 kΩ</span>, what is the range obtained for <span class='math'><i>V</i><sub>CE</sub></span>? Comment on the efficacy of this biasing arrangement.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_53.webp",
+          "caption": "參考課本原圖 Figure 6.53"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_108_prob.webp",
+          "caption": "課本原題 Problem 6.108"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_108_prob.webp",
@@ -6601,6 +8012,19 @@ window.ELECTRONICS_CH6_DATA = {
         "BJT 偏壓穩定性"
       ],
       "keywords": "BJT fixed base current bias beta variation sensitivity saturation p6.109 固定基極電流偏壓 β變異",
+      "enProblem": "It is required to bias the transistor in the circuit of Fig. 6.53(b) at <span class='math'><i>I</i><sub>C</sub> = 1 mA</span>. The transistor <span class='math'>β</span> is specified to be nominally 100, but it can fall in the range of 50 to 150. For <span class='math'><i>V</i><sub>CC</sub> = +3 V</span> and <span class='math'><i>R</i><sub>C</sub> = 2 kΩ</span>, find the required value of <span class='math'><i>R</i><sub>B</sub></span> to achieve <span class='math'><i>I</i><sub>C</sub> = 1 mA</span> for the “nominal” transistor. What is the expected range for <span class='math'><i>I</i><sub>C</sub></span> and <span class='math'><i>V</i><sub>CE</sub></span>? Comment on the efficacy of this bias design.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_53.webp",
+          "caption": "參考課本原圖 Figure 6.53"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_109_prob.webp",
+          "caption": "課本原題 Problem 6.109"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_109_prob.webp",
@@ -6660,6 +8084,19 @@ window.ELECTRONICS_CH6_DATA = {
         "BJT 直流工作點設計"
       ],
       "keywords": "BJT classical bias voltage divider design 5% resistors VCC 9V IC 0.5mA beta 80 p6.110 經典分壓偏壓",
+      "enProblem": "This problem investigates an alternative solution to the design problem specified in Problem 6.97. You are required to design the bias circuit of Fig. 6.54(a) for the case <span class='math'><i>V</i><sub>CC</sub> = 9 V</span>. Design for the supply voltage equally split between <span class='math'><i>R</i><sub>C</sub></span>, <span class='math'><i>V</i><sub>CE</sub></span>, and <span class='math'><i>R</i><sub>E</sub></span> with a collector current of <span class='math'><i>I</i><sub>C</sub> = 0.5 mA</span>. Your design should be based on a minimum value of 80 for the transistor <span class='math'>β</span>. Use a current in <span class='math'><i>R</i><sub>1</sub></span> equal to <span class='math'><span class='frac'><span><i>I</i><sub>C</sub></span><span>10</span></span></span>. Begin your design by finding <span class='math'><i>R</i><sub>E</sub> = <span class='frac'><span><i>V</i><sub>E</sub></span><span><i>I</i><sub>E</sub></span></span></span> and then find <span class='math'><i>R</i><sub>C</sub></span>, <span class='math'><i>R</i><sub>1</sub></span>, and <span class='math'><i>R</i><sub>2</sub></span>. Choose suitable 5% resistors (see Appendix J). Specify the values you have chosen for <span class='math'><i>R</i><sub>E</sub></span>, <span class='math'><i>R</i><sub>C</sub></span>, <span class='math'><i>R</i><sub>1</sub></span>, and <span class='math'><i>R</i><sub>2</sub></span>, and find <span class='math'><i>I</i><sub>E</sub></span>, <span class='math'><i>I</i><sub>C</sub></span>, <span class='math'><i>V</i><sub>B</sub></span>, and <span class='math'><i>V</i><sub>C</sub></span>.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_54.webp",
+          "caption": "參考課本原圖 Figure 6.54"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_110_prob.webp",
+          "caption": "課本原題 Problem 6.110"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_110_prob.webp",
@@ -6719,6 +8156,23 @@ window.ELECTRONICS_CH6_DATA = {
         "β 變動範圍分析"
       ],
       "keywords": "BJT bias stability RB/RE ratio ±5% beta 50 150 VCC 5V p6.111 偏壓穩定度",
+      "enProblem": "You are required to design the bias circuit of Fig. 6.54(a) for a BJT whose nominal <span class='math'>β = 100</span>.<div class='en-subparts'><div><b>(a)</b> Find the largest ratio <span class='math'><span class='frac'><span><i>R</i><sub>2</sub></span><span><i>R</i><sub>E</sub></span></span></span> that will guarantee <span class='math'><i>I</i><sub>E</sub></span> remains within ±5% of its nominal value for <span class='math'>β</span> as low as 50 and as high as 150.</div><div><b>(b)</b> If the resistance ratio found in (a) is used, find an expression for the voltage <span class='math'><i>V</i><sub>BB</sub> = <span class='frac'><span><i>V</i><sub>CC</sub><i>R</i><sub>2</sub></span><span><i>R</i><sub>1</sub> + <i>R</i><sub>2</sub></span></span></span> that will result in a voltage drop of <span class='math'><span class='frac'><span><i>V</i><sub>CC</sub></span><span>3</span></span></span> across <span class='math'><i>R</i><sub>E</sub></span>.</div><div><b>(c)</b> For <span class='math'><i>V</i><sub>CC</sub> = 5 V</span>, find the required values of <span class='math'><i>R</i><sub>1</sub></span>, <span class='math'><i>R</i><sub>2</sub></span>, and <span class='math'><i>R</i><sub>E</sub></span> to obtain <span class='math'><i>I</i><sub>E</sub> = 0.5 mA</span> and to satisfy the requirement for stability of <span class='math'><i>I</i><sub>E</sub></span> in (a).</div><div><b>(d)</b> Find <span class='math'><i>R</i><sub>C</sub></span> so that <span class='math'><i>V</i><sub>CE</sub> = 1.0 V</span> for <span class='math'>β</span> equal to its nominal value. Check your design by evaluating the resulting range of <span class='math'><i>I</i><sub>E</sub></span>.</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_54.webp",
+          "caption": "參考課本原圖 Figure 6.54"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_111_prob.webp",
+          "caption": "課本原題 Problem 6.111"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_111_prob_2.webp",
+          "caption": "課本原題 Problem 6.111（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_111_prob.webp",
@@ -6790,6 +8244,19 @@ window.ELECTRONICS_CH6_DATA = {
         "溫度對偏壓電流之影響"
       ],
       "keywords": "BJT dual supply ±3V RB=0 swing temperature drift -2mV/C beta 50 150 p6.112 雙電源偏壓 溫度漂移",
+      "enProblem": "Utilizing ±3-V power supplies, it is required to design a version of the circuit in Fig. 6.55 in which the signal will be coupled to the emitter and <span class='math'><i>R</i><sub>B</sub></span> can be set to zero. Find values for <span class='math'><i>R</i><sub>E</sub></span> and <span class='math'><i>R</i><sub>C</sub></span> so that a dc emitter current of 0.4 mA is obtained and so that the gain is maximized while allowing ±1 V of signal swing at the collector. If temperature increases from the nominal value of 25°C to 125°C, estimate the percentage change in collector bias current. In addition to the −2 mV/°C change in <span class='math'><i>V</i><sub>BE</sub></span>, assume that transistor <span class='math'>β</span> changes over this temperature range from 50 to 150.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_55.webp",
+          "caption": "參考課本原圖 Figure 6.55"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_112_prob.webp",
+          "caption": "課本原題 Problem 6.112"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_112_prob.webp",
@@ -6853,6 +8320,19 @@ window.ELECTRONICS_CH6_DATA = {
         "β 變動分析"
       ],
       "keywords": "BJT collector-to-base feedback bias design 5% resistors swing beta 50 150 p6.113 集極至基極回授",
+      "enProblem": "Using a 3-V power supply, design a version of the circuit of Fig. 6.56 to provide a dc emitter current of 0.5 mA and to allow a ±1-V signal swing at the collector. The BJT has a nominal <span class='math'>β = 100</span>. Use standard 5% resistor values (see Appendix J). If the actual BJT used has <span class='math'>β = 50</span>, what emitter current is obtained? Also, what is the allowable signal swing at the collector? Repeat for <span class='math'>β = 150</span>.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_56.webp",
+          "caption": "參考課本原圖 Figure 6.56"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_113_prob.webp",
+          "caption": "課本原題 Problem 6.113"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_113_prob.webp",
@@ -6916,6 +8396,31 @@ window.ELECTRONICS_CH6_DATA = {
         "直流工作點設計"
       ],
       "keywords": "BJT current source load feedback RB biasing IC 1mA VC 1.5V beta 100 p6.114 電流源負載",
+      "enProblem": "A circuit that can provide a very large voltage gain for a high-resistance load is shown in Fig. P6.114. Find the values of <span class=\"math\"><i>I</i></span> and <span class=\"math\"><i>R</i><sub>B</sub></span> to bias the BJT at <span class=\"math\"><i>I</i><sub>C</sub> = 1 mA</span> and <span class=\"math\"><i>V</i><sub>C</sub> = 1.5 V</span>. Let <span class=\"math\">β = 100</span>.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_114.webp",
+          "caption": "原題電路圖 Figure P6.114"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_57.webp",
+          "caption": "參考課本原圖 Figure 6.57"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_114_prob.webp",
+          "caption": "課本原題 Problem 6.114"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_114_prob_2.webp",
+          "caption": "課本原題 Problem 6.114（續 2）"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_114_prob_3.webp",
+          "caption": "課本原題 Problem 6.114（續 3）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_114_prob.webp",
@@ -6982,6 +8487,23 @@ window.ELECTRONICS_CH6_DATA = {
         "電路分析與推導"
       ],
       "keywords": "BJT current source independent of VBE diode-connected Q1 Q2 Q3 p6.115 與VBE無關之電流源",
+      "enProblem": "In the circuit in Fig. P6.115, assuming all transistors to be identical with <span class='math'>β</span> infinite, derive an expression for the output current <span class='math'><i>I</i><sub>O</sub></span>, and show that by selecting <span class='math'><i>R</i><sub>1</sub> = <i>R</i><sub>2</sub></span> and keeping the currents in all junctions equal, the current <span class='math'><i>I</i><sub>O</sub></span> will be <span class='math'><i>I</i><sub>O</sub> = <span class='frac'><span><i>V</i><sub>CC</sub></span><span>2<i>R</i><sub>E</sub></span></span></span>, which is independent of <span class='math'><i>V</i><sub>BE</sub></span>. What must the relationship of <span class='math'><i>R</i><sub>E</sub></span> to <span class='math'><i>R</i><sub>1</sub></span> and <span class='math'><i>R</i><sub>2</sub></span> be? For <span class='math'><i>V</i><sub>CC</sub> = 10 V</span> and <span class='math'><i>V</i><sub>BE</sub> = 0.7 V</span>, design the circuit to obtain an output current of 0.5 mA. What is the lowest voltage that can be applied to the collector of <span class='math'><i>Q</i><sub>3</sub></span>?",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_115.webp",
+          "caption": "原題電路圖 Figure P6.115"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_56.webp",
+          "caption": "參考課本原圖 Figure 6.56"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_115_prob.webp",
+          "caption": "課本原題 Problem 6.115"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_115_prob.webp",
@@ -7049,6 +8571,23 @@ window.ELECTRONICS_CH6_DATA = {
         "源極退化電阻與線性擺幅"
       ],
       "keywords": "NMOS CS amplifier Fig 6.57 Rin Gv max input swing source degeneration Rs p6.116 共源極放大器",
+      "enProblem": "The NMOS transistor in the CS amplifier shown in Fig. 6.57(a) has <span class='math'><i>V</i><sub>t</sub> = 0.75 V</span> and <span class='math'><i>V</i><sub>A</sub> = 50 V</span>. Also, <span class='math'><i>V</i><sub>DD</sub> = 5 V</span>, <span class='math'><i>R</i><sub>G1</sub> = 750 kΩ</span>, <span class='math'><i>R</i><sub>G2</sub> = 500 kΩ</span>, <span class='math'><i>R</i><sub>D</sub> = 10 kΩ</span>, <span class='math'><i>R</i><sub>S</sub> = 4 kΩ</span>, <span class='math'><i>R</i><sub>sig</sub> = 100 kΩ</span>, and <span class='math'><i>R</i><sub>L</sub> = 10 kΩ</span>.<div class='en-subparts'><div><b>(a)</b> Neglecting the Early effect, verify that the MOSFET is operating in saturation with <span class='math'><i>I</i><sub>D</sub> = 0.25 mA</span> and <span class='math'><i>V</i><sub>ov</sub> = 0.25 V</span>. What must the MOSFET’s <span class='math'><i>k</i><sub>n</sub></span> be? What is the voltage at the drain?</div><div><b>(b)</b> Find <span class='math'><i>R</i><sub>in</sub></span> and <span class='math'><i>G</i><sub>v</sub></span>.</div><div><b>(c)</b> If <span class='math'><i>v</i><sub>sig</sub></span> is a sinusoid with a peak amplitude <span class='math'><i>v̂</i><sub>sig</sub></span>, find the maximum allowable value of <span class='math'><i>v̂</i><sub>sig</sub></span> for which the transistor remains in saturation. What is the corresponding amplitude of the output voltage?</div><div><b>(d)</b> What is the value of resistance <span class='math'><i>R</i></span> that needs to be inserted in series with capacitor <span class='math'><i>C</i><sub>S</sub></span> in order to allow us to double the input signal <span class='math'><i>v̂</i><sub>sig</sub></span>? What output voltage now results?</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_57.webp",
+          "caption": "參考課本原圖 Figure 6.57"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_116_prob.webp",
+          "caption": "課本原題 Problem 6.116"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_116_prob_2.webp",
+          "caption": "課本原題 Problem 6.116（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_116_prob.webp",
@@ -7128,6 +8667,19 @@ window.ELECTRONICS_CH6_DATA = {
         "小訊號增益與輸出入電阻"
       ],
       "keywords": "MOSFET universal amplifier CS CD CG Fig P6.117 gm ro source follower common gate p6.117 三組態放大器",
+      "enProblem": "The MOSFET in the circuit of Fig. P6.117 has <span class='math'><i>V</i><sub>t</sub> = 0.8 V</span>, <span class='math'><i>k</i><sub>n</sub> = 5 mA/V<sup>2</sup></span>, and <span class='math'><i>V</i><sub>A</sub> = 40 V</span>.<div class='en-subparts'><div><b>(a)</b> Find the values of <span class='math'><i>R</i><sub>S</sub></span>, <span class='math'><i>R</i><sub>D</sub></span>, and <span class='math'><i>R</i><sub>G</sub></span> so that <span class='math'><i>I</i><sub>D</sub> = 0.4 mA</span>, the largest possible value for <span class='math'><i>R</i><sub>D</sub></span> is used while a maximum signal swing at the drain of ±0.8 V is possible, and the input resistance at the gate is 10 MΩ. Neglect the Early effect.</div><div><b>(b)</b> Find the values of <span class='math'><i>g</i><sub>m</sub></span> and <span class='math'><i>r</i><sub>o</sub></span> at the bias point.</div><div><b>(c)</b> If terminal Z is grounded, terminal X is connected to a signal source with a resistance of 1 MΩ, and terminal Y is connected to a load resistance of 10 kΩ, find the voltage gain from signal source to load.</div><div><b>(d)</b> If terminal Y is grounded, find the voltage gain from X to Z with Z open-circuited. What is the output resistance of the source follower?</div><div><b>(e)</b> If terminal X is grounded and terminal Z is connected to a current source delivering a signal current of 50 μA and having a resistance of 100 kΩ, find the voltage signal that can be measured at Y. For simplicity, neglect the effect of <span class='math'><i>r</i><sub>o</sub></span>.</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_117.webp",
+          "caption": "原題電路圖 Figure P6.117"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_117_prob.webp",
+          "caption": "課本原題 Problem 6.117"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_117_prob.webp",
@@ -7200,6 +8752,23 @@ window.ELECTRONICS_CH6_DATA = {
         "輸入與輸出電阻"
       ],
       "keywords": "MOSFET source follower common gate cascade buffer Fig P6.118 源極隨耦器 共閘極 串接增益",
+      "enProblem": "<div class='en-subparts'><div><b>(a)</b> The NMOS transistor in the source-follower circuit of Fig. P6.118(a) has <span class='math'><i>g</i><sub>m</sub> = 10 mA/V</span> and a large <span class='math'><i>r</i><sub>o</sub></span>. Find the open-circuit voltage gain and output resistance.</div><div><b>(b)</b> The NMOS transistor in the common-gate amplifier of Fig. P6.118(b) has <span class='math'><i>g</i><sub>m</sub> = 10 mA/V</span> and a large <span class='math'><i>r</i><sub>o</sub></span>. Find the input resistance and voltage gain.</div><div><b>(c)</b> If the output of the source follower in (a) is connected to the input of the common-gate amplifier in (b), use the results of (a) and (b) to obtain the overall voltage gain <span class='math'><span class='frac'><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>i</sub></span></span></span>.</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_118.webp",
+          "caption": "原題電路圖 Figure P6.118"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_118_prob.webp",
+          "caption": "課本原題 Problem 6.118"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_118_prob_2.webp",
+          "caption": "課本原題 Problem 6.118（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_118_prob.webp",
@@ -7267,6 +8836,19 @@ window.ELECTRONICS_CH6_DATA = {
         "負載與訊號源衰減考量"
       ],
       "keywords": "BJT CE amplifier design Fig 6.58 -40 V/V 15V 2mA 5% resistors p6.119 共射極放大器設計",
+      "enProblem": "Using the topology of Fig. 6.58(a), design an amplifier to operate between a 2-kΩ source and a 2-kΩ load with a gain <span class='math'><span class='frac'><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>sig</sub></span></span></span> of −40 V/V. The power supply available is 15 V. Use an emitter current of approximately 2 mA and a current of about one-tenth of that in the voltage divider that feeds the base, with the dc voltage at the base about one-third of the supply. The transistor available has <span class='math'>β = 100</span>. Use standard 5% resistors (see Appendix J).",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_58.webp",
+          "caption": "參考課本原圖 Figure 6.58"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_119_prob.webp",
+          "caption": "課本原題 Problem 6.119"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_119_prob.webp",
@@ -7330,6 +8912,19 @@ window.ELECTRONICS_CH6_DATA = {
         "總電壓增益計算"
       ],
       "keywords": "BJT CE amplifier Fig P6.120 ±3V small-signal equivalent circuit Gv p6.120 雙電源共射極",
+      "enProblem": "In the circuit of Fig. P6.120, <span class=\"math\"><i>v</i><sub>sig</sub></span> is a small sine-wave signal with zero average. The transistor <span class=\"math\">β</span> is 100. <div class=\"en-subparts\"><div><b>(a)</b> Find the value of <span class=\"math\"><i>R</i><sub>E</sub></span> to establish a dc emitter current of about 0.2 mA.</div><div><b>(b)</b> Find <span class=\"math\"><i>R</i><sub>C</sub></span> to establish a dc collector voltage of about +0.5 V.</div><div><b>(c)</b> For <span class=\"math\"><i>R</i><sub>L</sub> = 10 kΩ</span>, draw the small-signal equivalent circuit of the amplifier and determine its overall voltage gain.</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_120.webp",
+          "caption": "原題電路圖 Figure P6.120"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_120_prob.webp",
+          "caption": "課本原題 Problem 6.120"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_120_prob.webp",
@@ -7393,6 +8988,27 @@ window.ELECTRONICS_CH6_DATA = {
         "小訊號線性度"
       ],
       "keywords": "6.121 BJT common-emitter CE emitter degeneration Rin gain linearity vbe 5 mV 共射極 射極退化電阻 輸入電阻 電壓增益",
+      "enProblem": "In the circuit of Fig. P6.121, the BJT is biased with a constant-current source, and <span class=\"math\"><i>v</i><sub>sig</sub></span> is a small sine-wave signal. Find <span class=\"math\"><i>R</i><sub>in</sub></span> and the gain <span class=\"math\"><span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>sig</sub></span></span></span>. Assume <span class=\"math\">β = 100</span>. If the amplitude of the signal <span class=\"math\"><i>v</i><sub>be</sub></span> is to be limited to 5 mV, what is the largest signal at the input? What is the corresponding signal at the output?",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_121.webp",
+          "caption": "原題電路圖 Figure P6.121"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_121_prob.webp",
+          "caption": "課本原題 Problem 6.121"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_121_prob_2.webp",
+          "caption": "課本原題 Problem 6.121（續 2）"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_121_prob_3.webp",
+          "caption": "課本原題 Problem 6.121（續 3）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_121_prob.webp",
@@ -7460,6 +9076,19 @@ window.ELECTRONICS_CH6_DATA = {
         "輸入電阻與增益"
       ],
       "keywords": "6.122 BJT common-base CB T model Rin 50 ohm voltage gain 47.6 共基極 T模型 輸入電阻",
+      "enProblem": "For the circuit in Fig. P6.122, find the input resistance <span class=\"math\"><i>R</i><sub>in</sub></span> and the voltage gain <span class=\"math\"><span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>sig</sub></span></span></span>. Assume that the source provides a small signal <span class=\"math\"><i>v</i><sub>sig</sub></span> and that <span class=\"math\">β = 100</span>.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_122.webp",
+          "caption": "原題電路圖 Figure P6.122"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_122_prob.webp",
+          "caption": "課本原題 Problem 6.122"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_122_prob.webp",
@@ -7519,6 +9148,27 @@ window.ELECTRONICS_CH6_DATA = {
         "輸入電阻與增益"
       ],
       "keywords": "6.123 BJT emitter follower CC beta 50 200 Rin voltage gain 射極隨耦器 共集極 β變化",
+      "enProblem": "For the emitter-follower circuit shown in Fig. P6.123, the BJT used is specified to have <span class=\"math\">β</span> values in the range of 50 to 200 (a distressing situation for the circuit designer). For the two extreme values of <span class=\"math\">β</span> (<span class=\"math\">β = 50</span> and <span class=\"math\">β = 200</span>), find: <div class=\"en-subparts\"><div><b>(a)</b> <span class=\"math\"><i>I</i><sub>E</sub>, <i>V</i><sub>E</sub>,</span> and <span class=\"math\"><i>V</i><sub>B</sub></span></div><div><b>(b)</b> the input resistance <span class=\"math\"><i>R</i><sub>in</sub></span></div><div><b>(c)</b> the voltage gain <span class=\"math\"><i>v</i><sub>o</sub>/<i>v</i><sub>sig</sub></span></div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_123.webp",
+          "caption": "原題電路圖 Figure P6.123"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_123_prob.webp",
+          "caption": "課本原題 Problem 6.123"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_123_prob_2.webp",
+          "caption": "課本原題 Problem 6.123（續 2）"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_123_prob_3.webp",
+          "caption": "課本原題 Problem 6.123（續 3）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_123_prob.webp",
@@ -7590,6 +9240,14 @@ window.ELECTRONICS_CH6_DATA = {
         "厄利效應 r_o"
       ],
       "keywords": "6.124 MOSFET common-source CS overall voltage gain Gv ro 50k RG 10M 共源極 整體電壓增益",
+      "enProblem": "Calculate the overall voltage gain <span class=\"math\"><i>G</i><sub>v</sub></span> of a common-source amplifier for which <span class=\"math\"><i>g</i><sub>m</sub> = 5 mA/V</span>, <span class=\"math\"><i>r</i><sub>o</sub> = 50 kΩ</span>, <span class=\"math\"><i>R</i><sub>D</sub> = 10 kΩ</span>, and <span class=\"math\"><i>R</i><sub>G1</sub> ∥ <i>R</i><sub>G2</sub> = 10 MΩ</span>. The amplifier is fed from a signal source with a Thévenin resistance of 1 MΩ, and the amplifier output is coupled to a load resistance of 20 kΩ.",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_124_prob.webp",
+          "caption": "課本原題 Problem 6.124"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_124_prob.webp",
@@ -7641,6 +9299,23 @@ window.ELECTRONICS_CH6_DATA = {
         "飽和區擺幅限制"
       ],
       "keywords": "6.125 PMOS CS amplifier RS RD saturation swing Vtp -0.75 VOV 0.25 共源極 飽和區 擺幅",
+      "enProblem": "The PMOS transistor in the CS amplifier of Fig. P6.125 has <span class=\"math\"><i>V</i><sub>tp</sub> = −0.75 V</span> and a very large <span class=\"math\">|<i>V</i><sub>A</sub>|</span>. <div class=\"en-subparts\"><div><b>(a)</b> Select a value for <span class=\"math\"><i>R</i><sub>S</sub></span> to bias the transistor at <span class=\"math\"><i>I</i><sub>D</sub> = 0.5 mA</span> and <span class=\"math\">|<i>V</i><sub>ov</sub>| = 0.25 V</span>. Assume <span class=\"math\"><i>v</i><sub>sig</sub></span> to have a zero dc component.</div><div><b>(b)</b> Select a value for <span class=\"math\"><i>R</i><sub>D</sub></span> that results in <span class=\"math\"><i>G</i><sub>v</sub> = −12 V/V</span>.</div><div><b>(c)</b> Find the largest sinusoid <span class=\"math\"><i>v̂</i><sub>sig</sub></span> that the amplifier can handle while remaining in the saturation region. What is the corresponding signal at the output?</div><div><b>(d)</b> If, to obtain reasonably linear operation, <span class=\"math\"><i>v̂</i><sub>sig</sub></span> is limited to 50 mV, what value can <span class=\"math\"><i>R</i><sub>D</sub></span> be increased to while maintaining saturation-region operation? What is the new value of <span class=\"math\"><i>G</i><sub>v</sub></span>?</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_125.webp",
+          "caption": "原題電路圖 Figure P6.125"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_125_prob.webp",
+          "caption": "課本原題 Problem 6.125"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_125_prob_2.webp",
+          "caption": "課本原題 Problem 6.125（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_125_prob.webp",
@@ -7712,6 +9387,27 @@ window.ELECTRONICS_CH6_DATA = {
         "同軸電纜終端"
       ],
       "keywords": "6.126 MOSFET CS CG coaxial cable 50 ohm termination gm2 20 mA/V RD 10k 共源極 共閘極 阻抗匹配",
+      "enProblem": "Figure P6.126 shows a scheme for coupling and amplifying a high-frequency pulse signal. The circuit uses two MOSFETs whose bias details are not shown and a 50-Ω coaxial cable. Transistor <span class=\"math\"><i>Q</i><sub>1</sub></span> operates as a CS amplifier and <span class=\"math\"><i>Q</i><sub>2</sub></span> as a CG amplifier. For proper operation, transistor <span class=\"math\"><i>Q</i><sub>2</sub></span> is required to present a 50-Ω resistance to the cable. This situation is known as “proper termination” of the cable and ensures that there will be no signal reflection coming back on the cable. When the cable is properly terminated, its input resistance is 50 Ω. What must <span class=\"math\"><i>g</i><sub>m2</sub></span> be? If <span class=\"math\"><i>Q</i><sub>1</sub></span> is biased at the same point as <span class=\"math\"><i>Q</i><sub>2</sub></span>, what is the amplitude of the current pulses in the drain of <span class=\"math\"><i>Q</i><sub>1</sub></span>? What is the amplitude of the voltage pulses at the drain of <span class=\"math\"><i>Q</i><sub>1</sub></span>? What value of <span class=\"math\"><i>R</i><sub>D</sub></span> is required to provide 1-V pulses at the drain of <span class=\"math\"><i>Q</i><sub>2</sub></span>?",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_126.webp",
+          "caption": "原題電路圖 Figure P6.126"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_126_prob.webp",
+          "caption": "課本原題 Problem 6.126"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_126_prob_2.webp",
+          "caption": "課本原題 Problem 6.126（續 2）"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_126_prob_3.webp",
+          "caption": "課本原題 Problem 6.126（續 3）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_126_prob.webp",
@@ -7783,6 +9479,23 @@ window.ELECTRONICS_CH6_DATA = {
         "小訊號推導"
       ],
       "keywords": "6.127 MOSFET shunt feedback inverting op amp VA 60 V gm ro gain -3.65 並聯回授 反相放大器 厄利效應",
+      "enProblem": "The MOSFET in the amplifier circuit of Fig. P6.127 has <span class=\"math\"><i>V</i><sub>t</sub> = 0.6 V</span>, <span class=\"math\"><i>k</i><sub>n</sub> = 5 mA/V<sup>2</sup></span>, and <span class=\"math\"><i>V</i><sub>A</sub> = 60 V</span>. The signal <span class=\"math\"><i>v</i><sub>sig</sub></span> has a zero average. <div class=\"en-subparts\"><div><b>(a)</b> It is required to bias the transistor to operate at an overdrive voltage <span class=\"math\"><i>V</i><sub>OV</sub> = 0.2 V</span>. What must the dc voltage at the drain be? Calculate the dc drain current <span class=\"math\"><i>I</i><sub>D</sub></span> taking into account <span class=\"math\"><i>V</i><sub>A</sub></span>. Now, what value must the drain resistance <span class=\"math\"><i>R</i><sub>D</sub></span> have?</div><div><b>(b)</b> Calculate the values of <span class=\"math\"><i>g</i><sub>m</sub></span> and <span class=\"math\"><i>r</i><sub>o</sub></span> at the bias point established in (a).</div><div><b>(c)</b> Using the small-signal equivalent circuit of the amplifier, show that the voltage gain is given by <span class=\"math\"><span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>sig</sub></span></span> = −<span class=\"frac\"><span><span class=\"frac\"><span><i>R</i><sub>2</sub></span><span><i>R</i><sub>1</sub></span></span></span><span>1 + <span class=\"frac\"><span><i>R</i><sub>2</sub></span><span><i>R</i><sub>1</sub></span></span> + <span class=\"frac\"><span>1</span><span><i>g</i><sub>m</sub>(<i>R</i><sub>D</sub> ∥ <i>r</i><sub>o</sub> ∥ <i>R</i><sub>2</sub>)(1 − <span class=\"frac\"><span>1</span><span><i>g</i><sub>m</sub><i>R</i><sub>2</sub></span></span>)</span></span></span></span></span> and find the value of the gain.</div></div><p>P.S. This feedback amplifier and the gain expression should remind you of an op amp utilized in the inverting configuration. We will study feedback formally in Chapter 10.</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_127.webp",
+          "caption": "原題電路圖 Figure P6.127"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_127_prob.webp",
+          "caption": "課本原題 Problem 6.127"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_127_prob_2.webp",
+          "caption": "課本原題 Problem 6.127（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_127_prob.webp",
@@ -7858,6 +9571,23 @@ window.ELECTRONICS_CH6_DATA = {
         "非反相組態"
       ],
       "keywords": "6.128 MOSFET CG feedback noninverting T model Rin 39.1k gain 1.95 共閘極 回授 非反相",
+      "enProblem": "The MOSFET in the amplifier circuit of Fig. P6.128 has <span class=\"math\"><i>V</i><sub>t</sub> = 0.8 V</span> and <span class=\"math\"><i>k</i><sub>n</sub> = 3 mA/V<sup>2</sup></span>. We will assume that <span class=\"math\"><i>V</i><sub>A</sub></span> is sufficiently large so that we can ignore the Early effect. The input signal <span class=\"math\"><i>v</i><sub>sig</sub></span> has a zero average. <div class=\"en-subparts\"><div><b>(a)</b> It is required to bias the transistor to operate at an overdrive voltage <span class=\"math\"><i>V</i><sub>OV</sub> = 0.2 V</span>. What must the dc voltage at the drain be? Calculate the drain current <span class=\"math\"><i>I</i><sub>D</sub></span>. What value must <span class=\"math\"><i>R</i><sub>D</sub></span> have?</div><div><b>(b)</b> Calculate the value of <span class=\"math\"><i>g</i><sub>m</sub></span> at the bias point.</div><div><b>(c)</b> Use the small-signal equivalent circuit of the amplifier to show that <span class=\"math\"><span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>sig</sub></span></span> = <span class=\"frac\"><span>1 + <span class=\"frac\"><span><i>R</i><sub>f</sub></span><span><i>R</i><sub>1</sub></span></span></span><span>1 + <span class=\"frac\"><span>1 + <span class=\"frac\"><span><i>R</i><sub>f</sub></span><span><i>R</i><sub>1</sub></span></span></span><span><i>g</i><sub>m</sub><i>R</i>′<sub>D</sub></span></span></span></span></span> and <span class=\"math\"><i>R</i><sub>in</sub> = <span class=\"frac\"><span>1</span><span><i>g</i><sub>m</sub></span></span> (1 + <i>g</i><sub>m</sub><i>R</i>′<sub>D</sub><span class=\"frac\"><span><i>R</i><sub>1</sub></span><span><i>R</i><sub>1</sub> + <i>R</i><sub>f</sub></span></span>)</span> where <span class=\"math\"><i>R</i>′<sub>D</sub> = <i>R</i><sub>D</sub> ∥ (<i>R</i><sub>1</sub> + <i>R</i><sub>f</sub>)</span>.</div><div><b>(d)</b> Evaluate <span class=\"math\"><i>v</i><sub>o</sub>/<i>v</i><sub>sig</sub></span> and <span class=\"math\"><i>R</i><sub>in</sub></span>.</div></div><p>P.S. This feedback amplifier circuit and the gain formula should remind you of an op amp connected in the noninverting configuration. We will study feedback formally in Chapter 10.</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_128.webp",
+          "caption": "原題電路圖 Figure P6.128"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_128_prob.webp",
+          "caption": "課本原題 Problem 6.128"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_128_prob_2.webp",
+          "caption": "課本原題 Problem 6.128（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_128_prob.webp",
@@ -7929,6 +9659,23 @@ window.ELECTRONICS_CH6_DATA = {
         "混合-π 模型"
       ],
       "keywords": "6.129 BJT common-emitter CE voltage divider bias hybrid-pi Rin 1.18k gain -36.3 共射極 分壓偏壓 混合π模型",
+      "enProblem": "For the common-emitter amplifier shown in Fig. P6.129, let <span class=\"math\"><i>V</i><sub>CC</sub> = 15 V</span>, <span class=\"math\"><i>R</i><sub>1</sub> = 27 kΩ</span>, <span class=\"math\"><i>R</i><sub>2</sub> = 15 kΩ</span>, <span class=\"math\"><i>R</i><sub>E</sub> = 2.4 kΩ</span>, and <span class=\"math\"><i>R</i><sub>C</sub> = 3.9 kΩ</span>. The transistor has <span class=\"math\">β = 100</span>. Calculate the dc bias current <span class=\"math\"><i>I</i><sub>C</sub></span>. If the amplifier operates between a source for which <span class=\"math\"><i>R</i><sub>sig</sub> = 2 kΩ</span> and a load of 2 kΩ, replace the transistor with its hybrid-π model, and find the values of <span class=\"math\"><i>R</i><sub>in</sub></span> and the overall voltage gain <span class=\"math\"><i>v</i><sub>o</sub>/<i>v</i><sub>sig</sub></span>.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_129.webp",
+          "caption": "原題電路圖 Figure P6.129"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_129_prob.webp",
+          "caption": "課本原題 Problem 6.129"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_129_prob_2.webp",
+          "caption": "課本原題 Problem 6.129（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_129_prob.webp",
@@ -8000,6 +9747,14 @@ window.ELECTRONICS_CH6_DATA = {
         "負載效應"
       ],
       "keywords": "6.130 BJT CE scaling resistance 3x gain -27.5 Rin 3.5k impedance level 共射極 電阻放大 增益下降",
+      "enProblem": "A designer, having examined the situation described in Problem 6.129 and estimating the available gain to be approximately −36.3 V/V, wants to explore the possibility of improvement by reducing the loading of the source by the amplifier input. As an experiment, the designer varies the resistance levels by a factor of approximately 3: <span class=\"math\"><i>R</i><sub>1</sub></span> to 82 kΩ, <span class=\"math\"><i>R</i><sub>2</sub></span> to 47 kΩ, <span class=\"math\"><i>R</i><sub>E</sub></span> to 7.2 kΩ, and <span class=\"math\"><i>R</i><sub>C</sub></span> to 12 kΩ (standard values of 5%-tolerance resistors). With <span class=\"math\"><i>V</i><sub>CC</sub> = 15 V</span>, <span class=\"math\"><i>R</i><sub>sig</sub> = 2 kΩ</span>, <span class=\"math\"><i>R</i><sub>L</sub> = 2 kΩ</span>, and <span class=\"math\">β = 100</span>, what does the gain become?",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_130_prob.webp",
+          "caption": "課本原題 Problem 6.130"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_130_prob.webp",
@@ -8059,6 +9814,23 @@ window.ELECTRONICS_CH6_DATA = {
         "擺幅與飽和分析"
       ],
       "keywords": "6.131 BJT CE design 5% resistor RB 91k RC 22k I 0.2 mA Avo -176 Gv -29.7 共射極設計 標準電阻",
+      "enProblem": "The CE amplifier circuit of Fig. P6.131 is biased with a constant-current source <span class=\"math\"><i>I</i></span>. It is required to design the circuit (i.e., find values for <span class=\"math\"><i>I</i></span>, <span class=\"math\"><i>R</i><sub>B</sub></span>, and <span class=\"math\"><i>R</i><sub>C</sub></span>) to meet the following specifications: <div class=\"en-subparts\"><div><b>(a)</b> <span class=\"math\"><i>R</i><sub>in</sub> ≃ 10 kΩ</span>.</div><div><b>(b)</b> The dc voltage drop across <span class=\"math\"><i>R</i><sub>B</sub></span> is approximately 0.2 V.</div><div><b>(c)</b> The open-circuit voltage gain from base to collector is the maximum possible, consistent with the requirement that the collector voltage never fall by more than approximately 0.4 V below the base voltage with the signal between base and emitter being as high as 5 mV.</div></div>Assume that <span class=\"math\"><i>v</i><sub>sig</sub></span> is a sinusoidal source, the available supply <span class=\"math\"><i>V</i><sub>CC</sub> = 5 V</span>, and the transistor has <span class=\"math\">β = 100</span>. Use standard 5% resistance values, and specify the value of <span class=\"math\"><i>I</i></span> to one significant digit. What base-to-collector open-circuit voltage gain does your design provide? If <span class=\"math\"><i>R</i><sub>sig</sub> = <i>R</i><sub>L</sub> = 20 kΩ</span>, what is the overall voltage gain?",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_131.webp",
+          "caption": "原題電路圖 Figure P6.131"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_131_prob.webp",
+          "caption": "課本原題 Problem 6.131"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_131_prob_2.webp",
+          "caption": "課本原題 Problem 6.131（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_131_prob.webp",
@@ -8126,6 +9898,23 @@ window.ELECTRONICS_CH6_DATA = {
         "多級放大器"
       ],
       "keywords": "6.132 BJT cascade two-stage CE Rin1 Rin2 2.32k 1368.5 雙級串接 共射極 級間負載",
+      "enProblem": "The amplifier of Fig. P6.132 consists of two identical common-emitter amplifiers connected in cascade. Observe that the input resistance of the second stage, <span class=\"math\"><i>R</i><sub>in2</sub></span>, constitutes the load resistance of the first stage. <div class=\"en-subparts\"><div><b>(a)</b> For <span class=\"math\"><i>V</i><sub>CC</sub> = 15 V</span>, <span class=\"math\"><i>R</i><sub>1</sub> = 100 kΩ</span>, <span class=\"math\"><i>R</i><sub>2</sub> = 47 kΩ</span>, <span class=\"math\"><i>R</i><sub>E</sub> = 3.9 kΩ</span>, <span class=\"math\"><i>R</i><sub>C</sub> = 6.8 kΩ</span>, and <span class=\"math\">β = 100</span>, determine the dc collector current and dc collector voltage of each transistor.</div><div><b>(b)</b> Draw the small-signal equivalent circuit of the entire amplifier and give the values of all its components.</div><div><b>(c)</b> Find <span class=\"math\"><i>R</i><sub>in1</sub></span> and <span class=\"math\"><span class=\"frac\"><span><i>v</i><sub>b1</sub></span><span><i>v</i><sub>sig</sub></span></span></span> for <span class=\"math\"><i>R</i><sub>sig</sub> = 5 kΩ</span>.</div><div><b>(d)</b> Find <span class=\"math\"><i>R</i><sub>in2</sub></span> and <span class=\"math\"><span class=\"frac\"><span><i>v</i><sub>b2</sub></span><span><i>v</i><sub>b1</sub></span></span></span>.</div><div><b>(e)</b> For <span class=\"math\"><i>R</i><sub>L</sub> = 2 kΩ</span>, find <span class=\"math\"><span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>b2</sub></span></span></span>.</div><div><b>(f)</b> Find the overall voltage gain <span class=\"math\"><span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>sig</sub></span></span></span>.</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_132.webp",
+          "caption": "原題電路圖 Figure P6.132"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_132_prob.webp",
+          "caption": "課本原題 Problem 6.132"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_132_prob_2.webp",
+          "caption": "課本原題 Problem 6.132（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_132_prob.webp",
@@ -8197,6 +9986,23 @@ window.ELECTRONICS_CH6_DATA = {
         "T 型等效模型"
       ],
       "keywords": "6.133 BJT collector feedback emitter resistor T model 0.495 mA -71.9 集極回授 射極電阻 T模型",
+      "enProblem": "The BJT in the circuit of Fig. P6.133 has <span class=\"math\">β = 100</span>. <div class=\"en-subparts\"><div><b>(a)</b> Find the dc collector current and the dc voltage at the collector.</div><div><b>(b)</b> Replacing the transistor by its T model, draw the small-signal equivalent circuit of the amplifier. Analyze the resulting circuit to determine the voltage gain <span class=\"math\"><i>v</i><sub>o</sub>/<i>v</i><sub>i</sub></span>.</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_133.webp",
+          "caption": "原題電路圖 Figure P6.133"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_133_prob.webp",
+          "caption": "課本原題 Problem 6.133"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_133_prob_2.webp",
+          "caption": "課本原題 Problem 6.133（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_133_prob.webp",
@@ -8260,6 +10066,19 @@ window.ELECTRONICS_CH6_DATA = {
         "電流增益與輸出電阻"
       ],
       "keywords": "6.134 PNP emitter follower direct coupled Rin 130.4k gain 0.55 current gain 62.9 Rout 789 ohm PNP 射極隨耦器 輸出電阻",
+      "enProblem": "For the emitter follower in Fig. P6.134, the signal source is directly coupled to the transistor base. If the dc component of <span class=\"math\"><i>v</i><sub>sig</sub></span> is zero, find the dc emitter current. Assume <span class=\"math\">β = 100</span>. Neglecting <span class=\"math\"><i>r</i><sub>o</sub></span>, find <span class=\"math\"><i>R</i><sub>in</sub></span>, the voltage gain <span class=\"math\"><span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>sig</sub></span></span></span>, the current gain <span class=\"math\"><span class=\"frac\"><span><i>i</i><sub>o</sub></span><span><i>i</i><sub>i</sub></span></span></span>, and the output resistance <span class=\"math\"><i>R</i><sub>out</sub></span>.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_134.webp",
+          "caption": "原題電路圖 Figure P6.134"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_134_prob.webp",
+          "caption": "課本原題 Problem 6.134"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_134_prob.webp",
@@ -8319,6 +10138,19 @@ window.ELECTRONICS_CH6_DATA = {
         "T 型等效模型"
       ],
       "keywords": "6.135 BJT bootstrapped follower CB Rin 148.3k 18.21k gain 0.93 0.64 自舉隨耦器 自舉電路",
+      "enProblem": "For the circuit in Fig. P6.135, called a bootstrapped follower: <div class=\"en-subparts\"><div><b>(a)</b> Find the dc emitter current and <span class=\"math\"><i>g</i><sub>m</sub>, <i>r</i><sub>e</sub>,</span> and <span class=\"math\"><i>r</i><sub>π</sub></span>. Use <span class=\"math\">β = 100</span>.</div><div><b>(b)</b> Replace the BJT with its T model (neglecting <span class=\"math\"><i>r</i><sub>o</sub></span>), and analyze the circuit to determine the input resistance <span class=\"math\"><i>R</i><sub>in</sub></span> and the voltage gain <span class=\"math\"><i>v</i><sub>o</sub>/<i>v</i><sub>sig</sub></span>.</div><div><b>(c)</b> Repeat (b) for the case when capacitor <span class=\"math\"><i>C</i><sub>B</sub></span> is open-circuited. Compare the results with those obtained in (b) to find the advantages of bootstrapping.</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_135.webp",
+          "caption": "原題電路圖 Figure P6.135"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_135_prob.webp",
+          "caption": "課本原題 Problem 6.135"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_135_prob.webp",
@@ -8390,6 +10222,27 @@ window.ELECTRONICS_CH6_DATA = {
         "高輸入阻抗緩衝器"
       ],
       "keywords": "6.136 BJT two-stage emitter follower Darlington Rin 456k gain 0.814 雙級射極隨耦器 緩衝級",
+      "enProblem": "For the follower circuit in Fig. P6.136, let transistor <span class=\"math\"><i>Q</i><sub>1</sub></span> have <span class=\"math\">β = 50</span> and transistor <span class=\"math\"><i>Q</i><sub>2</sub></span> have <span class=\"math\">β = 100</span>, and neglect the effect of <span class=\"math\"><i>r</i><sub>o</sub></span>. Use <span class=\"math\"><i>V</i><sub>BE</sub> = 0.7 V</span>. <div class=\"en-subparts\"><div><b>(a)</b> Find the emitter currents of <span class=\"math\"><i>Q</i><sub>1</sub></span> and <span class=\"math\"><i>Q</i><sub>2</sub></span>. Also, find the dc voltages <span class=\"math\"><i>V</i><sub>B1</sub></span> and <span class=\"math\"><i>V</i><sub>B2</sub></span>.</div><div><b>(b)</b> If a load resistance <span class=\"math\"><i>R</i><sub>L</sub> = 1 kΩ</span> is connected to the output terminal, find the voltage gain from the base to the emitter of <span class=\"math\"><i>Q</i><sub>2</sub></span>, <span class=\"math\"><span class=\"frac\"><span><i>v</i><sub>e2</sub></span><span><i>v</i><sub>b2</sub></span></span></span>, and find the input resistance <span class=\"math\"><i>R</i><sub>in2</sub></span> looking into the base of <span class=\"math\"><i>Q</i><sub>2</sub></span>. (Hint: Consider <span class=\"math\"><i>Q</i><sub>2</sub></span> as an emitter follower fed by a voltage <span class=\"math\"><i>v</i><sub>b2</sub></span> at its base.)</div><div><b>(c)</b> Replacing <span class=\"math\"><i>Q</i><sub>2</sub></span> with its input resistance <span class=\"math\"><i>R</i><sub>in2</sub></span> found in (b), analyze the circuit of emitter follower <span class=\"math\"><i>Q</i><sub>1</sub></span> to determine its input resistance <span class=\"math\"><i>R</i><sub>in</sub></span> and the gain from its base to its emitter, <span class=\"math\"><span class=\"frac\"><span><i>v</i><sub>e1</sub></span><span><i>v</i><sub>b1</sub></span></span></span>.</div><div><b>(d)</b> If the circuit is fed with a source having a 100-kΩ resistance, find the transmission to the base of <span class=\"math\"><i>Q</i><sub>1</sub></span>, <span class=\"math\"><span class=\"frac\"><span><i>v</i><sub>b1</sub></span><span><i>v</i><sub>sig</sub></span></span></span>.</div><div><b>(e)</b> Find the overall voltage gain <span class=\"math\"><span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>sig</sub></span></span></span>.</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_136.webp",
+          "caption": "原題電路圖 Figure P6.136"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_136_prob.webp",
+          "caption": "課本原題 Problem 6.136"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_136_prob_2.webp",
+          "caption": "課本原題 Problem 6.136（續 2）"
+        },
+        {
+          "src": "./assets/electronics-ch6/p6_136_prob_3.webp",
+          "caption": "課本原題 Problem 6.136（續 3）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_136_prob.webp",
@@ -8461,6 +10314,14 @@ window.ELECTRONICS_CH6_DATA = {
         "3-dB 頻率"
       ],
       "keywords": "6.137 BJT CE midband gain 100 fL 100 Hz fH 500 kHz 2 MHz Re 75 ohm 25 Hz 25 V/V 頻寬 增益頻寬積",
+      "enProblem": "A CE amplifier has a midband voltage gain of <span class=\"math\">|<i>A</i><sub>M</sub>| = 100 V/V</span>, a lower 3-dB frequency of <span class=\"math\"><i>f</i><sub>L</sub> = 100 Hz</span>, and a higher 3-dB frequency <span class=\"math\"><i>f</i><sub>H</sub> = 500 kHz</span>. In Chapter 9 we will learn that connecting a resistance <span class=\"math\"><i>R</i><sub>e</sub></span> in the emitter of the BJT results in lowering <span class=\"math\"><i>f</i><sub>L</sub></span> and raising <span class=\"math\"><i>f</i><sub>H</sub></span> by the factor <span class=\"math\">(1 + <i>g</i><sub>m</sub><i>R</i><sub>e</sub>)</span>. If the BJT is biased at <span class=\"math\"><i>I</i><sub>C</sub> = 1 mA</span>, find <span class=\"math\"><i>R</i><sub>e</sub></span> that will result in <span class=\"math\"><i>f</i><sub>H</sub></span> at least equal to 2 MHz. What will the new values of <span class=\"math\"><i>f</i><sub>L</sub></span> and <span class=\"math\"><i>A</i><sub>M</sub></span> be?",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/p6_137_prob.webp",
+          "caption": "課本原題 Problem 6.137"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_137_prob.webp",
@@ -8514,6 +10375,19 @@ window.ELECTRONICS_CH6_DATA = {
         "對稱輸出擺幅與飽和區限制"
       ],
       "keywords": "Example 6.1 MOSFET amplifier VTC bias point VOV ID VDS Av swing saturation",
+      "enProblem": "Consider the amplifier circuit shown in Fig. 6.4(a). The transistor is specified to have <span class=\"math\"><i>V</i><sub>t</sub> = 0.4 V</span>, <span class=\"math\"><i>k</i>′<sub>n</sub> = 0.4 <span class=\"frac\"><span>mA</span><span>V<sup>2</sup></span></span></span>, <span class=\"math\"><span class=\"frac\"><span><i>W</i></span><span><i>L</i></span></span> = 10</span>, and <span class=\"math\">λ = 0</span>. Also, let <span class=\"math\"><i>V</i><sub>DD</sub> = 1.8 V</span>, <span class=\"math\"><i>R</i><sub>D</sub> = 17.5 kΩ</span>, and <span class=\"math\"><i>V</i><sub>GS</sub> = 0.6 V</span>.<div class=\"en-subparts\"><div><b>(a)</b> For <span class=\"math\"><i>v</i><sub>gs</sub> = 0</span> (and hence <span class=\"math\"><i>v</i><sub>ds</sub> = 0</span>), find <span class=\"math\"><i>V</i><sub>OV</sub></span>, <span class=\"math\"><i>I</i><sub>D</sub></span>, <span class=\"math\"><i>V</i><sub>DS</sub></span>, and <span class=\"math\"><i>A</i><sub>v</sub></span>.</div><div><b>(b)</b> Find the maximum symmetrical signal swing allowed at the drain? Hence, find the maximum allowable amplitude of a sinusoidal <span class=\"math\"><i>v</i><sub>gs</sub></span>.</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_4.webp",
+          "caption": "參考課本原圖 Figure 6.4"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/ex6_1_prob.webp",
+          "caption": "課本例題 Example 6.1"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/ex6_1_prob.webp",
@@ -8583,6 +10457,19 @@ window.ELECTRONICS_CH6_DATA = {
         "飽和與截止邊界"
       ],
       "keywords": "Example 6.2 BJT amplifier VBE IC Av saturation cutoff swing VCE",
+      "enProblem": "Consider an amplifier circuit using a BJT having <span class=\"math\"><i>I</i><sub>S</sub> = 10<sup>−15</sup> A</span>, a collector resistance <span class=\"math\"><i>R</i><sub>C</sub> = 6.8 kΩ</span>, and a power supply <span class=\"math\"><i>V</i><sub>CC</sub> = 10 V</span>.<div class=\"en-subparts\"><div><b>(a)</b> Determine the value of the bias voltage <span class=\"math\"><i>V</i><sub>BE</sub></span> required to operate the transistor at <span class=\"math\"><i>V</i><sub>CE</sub> = 3.2 V</span>. What is the corresponding value of <span class=\"math\"><i>I</i><sub>C</sub></span>?</div><div><b>(b)</b> Find the voltage gain <span class=\"math\"><i>A</i><sub>v</sub></span> at this bias point. If an input sine-wave signal of 5-mV peak amplitude is superimposed on <span class=\"math\"><i>V</i><sub>BE</sub></span>, find the amplitude of the output sine-wave signal (assume linear operation).</div><div><b>(c)</b> Find the positive increment in <span class=\"math\"><i>v</i><sub>BE</sub></span> (above <span class=\"math\"><i>V</i><sub>BE</sub></span>) that drives the transistor to the edge of saturation, where <span class=\"math\"><i>v</i><sub>CE</sub> = 0.3 V</span>.</div><div><b>(d)</b> Find the negative increment in <span class=\"math\"><i>v</i><sub>BE</sub></span> that drives the transistor to within 1% of cutoff (i.e., to <span class=\"math\"><i>v</i><sub>CE</sub> = 0.99<i>V</i><sub>CC</sub></span>).</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_6.webp",
+          "caption": "參考課本原圖 Figure 6.6"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/ex6_2_prob.webp",
+          "caption": "課本例題 Example 6.2"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/ex6_2_prob.webp",
@@ -8652,6 +10539,19 @@ window.ELECTRONICS_CH6_DATA = {
         "輸入電阻與最大輸入訊號"
       ],
       "keywords": "Example 6.3 drain-to-gate feedback RG Rin Av Miller effect saturation swing",
+      "enProblem": "Figure 6.16(a) shows a discrete MOSFET amplifier biased with a drain-to-gate resistance <span class=\"math\"><i>R</i><sub>G</sub></span>. We will study this biasing arrangement in Section 6.4. The input signal <span class=\"math\"><i>v</i><sub>i</sub></span> is coupled to the gate via a large capacitor, and the output signal at the drain is coupled to the load resistance <span class=\"math\"><i>R</i><sub>L</sub></span> via another large capacitor. We want to analyze this amplifier circuit to determine its small-signal voltage gain, its input resistance, and the largest allowable input signal. The transistor has <span class=\"math\"><i>V</i><sub>t</sub> = 1.5 V</span>, <span class=\"math\"><i>k</i>′<sub>n</sub>(<i>W</i>/<i>L</i>) = 0.25 mA/V<sup>2</sup></span>, and <span class=\"math\"><i>V</i><sub>A</sub> = 50 V</span>. Assume that the coupling capacitors are large enough that they act as short circuits at the signal frequencies of interest.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ex6_3_prob_2.webp",
+          "caption": "課本例題 Example 6.3（續 2）"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/ex6_3_prob.webp",
+          "caption": "課本例題 Example 6.3"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/ex6_3_prob.webp",
@@ -8721,6 +10621,19 @@ window.ELECTRONICS_CH6_DATA = {
         "輸入電阻與非反相增益"
       ],
       "keywords": "Example 6.4 common gate T model Rin 1/gm Av gm RD",
+      "enProblem": "Figure 6.19(a) shows a MOSFET amplifier biased by a constant-current source <span class=\"math\"><i>I</i></span>. Assume that the values of <span class=\"math\"><i>I</i></span> and <span class=\"math\"><i>R</i><sub>D</sub></span> are such that the MOSFET operates in the saturation region. The input signal <span class=\"math\"><i>v</i><sub>i</sub></span> is coupled to the source terminal by a large capacitor <span class=\"math\"><i>C</i><sub>C1</sub></span>. Similarly, the output signal at the drain is taken through a large coupling capacitor <span class=\"math\"><i>C</i><sub>C2</sub></span>. Find the input resistance <span class=\"math\"><i>R</i><sub>in</sub></span> and the voltage gain <span class=\"math\"><span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>i</sub></span></span></span>. Neglect channel-length modulation.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ex6_4_prob_2.webp",
+          "caption": "課本例題 Example 6.4（續 2）"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/ex6_4_prob.webp",
+          "caption": "課本例題 Example 6.4"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/ex6_4_prob.webp",
@@ -8778,6 +10691,19 @@ window.ELECTRONICS_CH6_DATA = {
         "基極串聯電阻分壓"
       ],
       "keywords": "Example 6.5 BJT amplifier hybrid-pi five-step analysis Av",
+      "enProblem": "We want to analyze the transistor amplifier shown in Fig. 6.29(a) to find its voltage gain <span class=\"math\"><span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>i</sub></span></span></span>. Assume <span class=\"math\">β = 100</span> and neglect the Early effect.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ex6_5_prob_2.webp",
+          "caption": "課本例題 Example 6.5（續 2）"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/ex6_5_prob.webp",
+          "caption": "課本例題 Example 6.5"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/ex6_5_prob.webp",
@@ -8847,6 +10773,14 @@ window.ELECTRONICS_CH6_DATA = {
         "放大器各節點波形"
       ],
       "keywords": "Example 6.6 waveforms iB vBE iC vC triangular linear limit",
+      "enProblem": "To learn more about the way transistor amplifiers operate, we can consider the waveforms at various points in the circuit analyzed in the previous example. For this purpose assume that <span class=\"math\"><i>v</i><sub>i</sub></span> has a triangular waveform. First determine the maximum amplitude that <span class=\"math\"><i>v</i><sub>i</sub></span> is allowed to have. Then, with the amplitude of <span class=\"math\"><i>v</i><sub>i</sub></span> set to this value, give the waveforms of the total quantities <span class=\"math\"><i>i</i><sub>B</sub>(<i>t</i>)</span>, <span class=\"math\"><i>v</i><sub>BE</sub>(<i>t</i>)</span>, <span class=\"math\"><i>i</i><sub>C</sub>(<i>t</i>)</span>, and <span class=\"math\"><i>v</i><sub>C</sub>(<i>t</i>)</span>.",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/ex6_6_prob.webp",
+          "caption": "課本例題 Example 6.6"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/ex6_6_prob.webp",
@@ -8904,6 +10838,14 @@ window.ELECTRONICS_CH6_DATA = {
         "同相高電壓增益與波形"
       ],
       "keywords": "Example 6.7 PNP common base CB T model re Av noninverting waveform",
+      "enProblem": "We need to analyze the circuit of Fig. 6.31(a) to determine the voltage gain and the signal waveforms at various points. Capacitor <span class=\"math\"><i>C</i><sub>C1</sub></span> couples the signal <span class=\"math\"><i>v</i><sub>i</sub></span> to the emitter while blocking dc. In this way the dc bias established by <span class=\"math\"><i>V</i><sup>+</sup></span> and <span class=\"math\"><i>V</i><sup>−</sup></span> together with <span class=\"math\"><i>R</i><sub>E</sub></span> and <span class=\"math\"><i>R</i><sub>C</sub></span> will not be disturbed when the signal <span class=\"math\"><i>v</i><sub>i</sub></span> is connected.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ex6_7_prob.webp",
+          "caption": "課本例題 Example 6.7"
+        }
+      ],
+      "rawProblemImages": [],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/ex6_7_prob.webp",
@@ -8965,6 +10907,14 @@ window.ELECTRONICS_CH6_DATA = {
         "線性度限制與最大輸出"
       ],
       "keywords": "Example 6.8 CE amplifier Rin Ro Avo Av Gv vpi vsig vo",
+      "enProblem": "A CE amplifier using a BJT with <span class=\"math\">β = 100</span> is biased at <span class=\"math\"><i>I</i><sub>C</sub> = 1 mA</span> and has a collector resistance <span class=\"math\"><i>R</i><sub>C</sub> = 5 kΩ</span>. Find <span class=\"math\"><i>R</i><sub>in</sub></span>, <span class=\"math\"><i>R</i><sub>o</sub></span>, and <span class=\"math\"><i>A</i><sub>vo</sub></span>. If the amplifier is fed with a signal source having a resistance of 5 kΩ, and a load resistance <span class=\"math\"><i>R</i><sub>L</sub> = 5 kΩ</span> is connected to the output terminal, find the resulting <span class=\"math\"><i>A</i><sub>v</sub></span> and <span class=\"math\"><i>G</i><sub>v</sub></span>. If <span class=\"math\"><i>v̂</i><sub>π</sub></span> is to be limited to 5 mV, what are the corresponding values of <span class=\"math\"><i>v̂</i><sub>sig</sub></span> and <span class=\"math\"><i>v̂</i><sub>o</sub></span> with the load connected?",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/ex6_8_prob.webp",
+          "caption": "課本例題 Example 6.8"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/ex6_8_prob.webp",
@@ -9026,6 +10976,14 @@ window.ELECTRONICS_CH6_DATA = {
         "增益與線性輸入範圍權衡"
       ],
       "keywords": "Example 6.9 CE amplifier emitter degeneration Re Rin Avo Av Gv trade-off",
+      "enProblem": "For the CE amplifier specified in Example 6.8, what value of <span class=\"math\"><i>R</i><sub>e</sub></span> is needed to raise <span class=\"math\"><i>R</i><sub>in</sub></span> to a value four times that of <span class=\"math\"><i>R</i><sub>in</sub></span>? With <span class=\"math\"><i>R</i><sub>e</sub></span> included, find <span class=\"math\"><i>A</i><sub>vo</sub></span>, <span class=\"math\"><i>R</i><sub>o</sub></span>, <span class=\"math\"><i>A</i><sub>v</sub></span>, and <span class=\"math\"><i>G</i><sub>v</sub></span>. Also, if <span class=\"math\"><i>v̂</i><sub>π</sub></span> is limited to 5 mV, what are the corresponding values of <span class=\"math\"><i>v̂</i><sub>sig</sub></span> and <span class=\"math\"><i>v̂</i><sub>o</sub></span>?",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/ex6_9_prob.webp",
+          "caption": "課本例題 Example 6.9"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/ex6_9_prob.webp",
@@ -9087,6 +11045,23 @@ window.ELECTRONICS_CH6_DATA = {
         "負載變動影響"
       ],
       "keywords": "Example 6.10 emitter follower CC buffer design IE beta Rout RL",
+      "enProblem": "We need to design an emitter follower to implement the buffer amplifier of Fig. 6.47(a). Specify the required bias current <span class=\"math\"><i>I</i><sub>E</sub></span> and the minimum value the transistor <span class=\"math\">β</span> must have. Determine the maximum allowed value of <span class=\"math\"><i>v</i><sub>sig</sub></span> if <span class=\"math\"><i>v̂</i><sub>π</sub></span> is to be limited to 5 mV in order to obtain reasonably linear operation. With <span class=\"math\"><i>v</i><sub>sig</sub> = 200 mV</span>, find the signal voltage at the output if <span class=\"math\"><i>R</i><sub>L</sub></span> is changed to 2 kΩ, and to 0.5 kΩ.",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ex6_10_prob_3.webp",
+          "caption": "課本例題 Example 6.10（續 3）"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/ex6_10_prob.webp",
+          "caption": "課本例題 Example 6.10"
+        },
+        {
+          "src": "./assets/electronics-ch6/ex6_10_prob_2.webp",
+          "caption": "課本例題 Example 6.10（續 2）"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/ex6_10_prob.webp",
@@ -9156,6 +11131,14 @@ window.ELECTRONICS_CH6_DATA = {
         "V_t 變異敏感度分析"
       ],
       "keywords": "Example 6.11 MOSFET biasing voltage divider source resistor RS stability Vt variation",
+      "enProblem": "We need to design the circuit of Fig. 6.50(c) to establish a dc drain current <span class=\"math\"><i>I</i><sub>D</sub> = 0.5 mA</span>. The MOSFET is specified to have <span class=\"math\"><i>V</i><sub>t</sub> = 1 V</span> and <span class=\"math\"><i>k</i>′<sub>n</sub><span class=\"frac\"><span><i>W</i></span><span><i>L</i></span></span> = 1 <span class=\"frac\"><span>mA</span><span>V<sup>2</sup></span></span></span>. For simplicity, neglect the Early effect (i.e., assume <span class=\"math\">λ = 0</span>). Use a power-supply <span class=\"math\"><i>V</i><sub>DD</sub> = 15 V</span>. Calculate the percentage change in the value of <span class=\"math\"><i>I</i><sub>D</sub></span> when the MOSFET is replaced with another unit having the same <span class=\"math\"><i>k</i>′<sub>n</sub><span class=\"frac\"><span><i>W</i></span><span><i>L</i></span></span></span> but <span class=\"math\"><i>V</i><sub>t</sub> = 1.5 V</span>.",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/ex6_11_prob.webp",
+          "caption": "課本例題 Example 6.11"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/ex6_11_prob.webp",
@@ -9217,6 +11200,14 @@ window.ELECTRONICS_CH6_DATA = {
         "戴維寧等效偏壓分析"
       ],
       "keywords": "Example 6.12 BJT classical biasing voltage divider emitter resistor RE base current compensation",
+      "enProblem": "We want to design the bias circuit of the amplifier in Fig. 6.54(a) to establish a current <span class=\"math\"><i>I</i><sub>E</sub> = 1 mA</span> using a power supply <span class=\"math\"><i>V</i><sub>CC</sub> = +12 V</span>. The transistor is specified to have a nominal <span class=\"math\">β</span> value of 100.",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/ex6_12_prob.webp",
+          "caption": "課本例題 Example 6.12"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/ex6_12_prob.webp",

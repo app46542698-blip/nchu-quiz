@@ -10,7 +10,15 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 APP_DIR = ROOT_DIR / "electronics-ch6"
 MANIFEST_PATH = ROOT_DIR / "scripts" / "ch6_manifest.json"
 CONTENT_DIR = ROOT_DIR / "scripts" / "ch6_content"
+EN_TEXT_DIR = ROOT_DIR / "scripts" / "ch6_en_text"
 OUT_JS_PATH = APP_DIR / "electronics-ch6-data.js"
+EXAMPLE_DIAGRAM_FILES = {
+    "ex6_3_prob_2.webp",
+    "ex6_4_prob_2.webp",
+    "ex6_5_prob_2.webp",
+    "ex6_7_prob.webp",
+    "ex6_10_prob_3.webp",
+}
 
 SECTIONS = [
     {"id": "6.1", "code": "6.1", "title": "Basic Principles", "zhTitle": "基本放大原理", "range": [1, 22]},
@@ -139,7 +147,38 @@ def load_all_batches() -> dict[str, dict]:
     return merged
 
 
-def merge_item(base: dict, authored: dict) -> dict:
+def load_all_en_texts() -> dict[str, str]:
+    merged: dict[str, str] = {}
+    for p in sorted(EN_TEXT_DIR.glob("batch_*.json")):
+        raw = p.read_text("utf-8").strip()
+        if raw.startswith("```"):
+            raw = re.sub(r"^```(?:json)?\s*", "", raw)
+            raw = re.sub(r"\s*```$", "", raw)
+        data = json.loads(raw)
+        for k, v in data.items():
+            assert k not in merged, f"Duplicate enProblem key {k} in {p.name}"
+            assert isinstance(v, str) and v.strip(), f"Empty enProblem for {k} in {p.name}"
+            assert "$" not in v, f"Found '$' character in enProblem for {k} in {p.name}"
+            merged[k] = v.strip()
+    return merged
+
+
+def split_problem_images(base: dict) -> tuple[list[dict], list[dict]]:
+    diagram_images: list[dict] = []
+    raw_problem_images: list[dict] = []
+    for img in base["problemImages"]:
+        fname = img["src"].split("/")[-1]
+        is_diagram = fname.startswith("fig_p6_") or fname.startswith("ref_fig_6_") or (
+            base["kind"] == "example" and fname in EXAMPLE_DIAGRAM_FILES
+        )
+        if is_diagram:
+            diagram_images.append(img)
+        else:
+            raw_problem_images.append(img)
+    return diagram_images, raw_problem_images
+
+
+def merge_item(base: dict, authored: dict, en_problem: str) -> dict:
     # Verify all image paths exist and are non-empty
     for img in base["problemImages"] + base["solutionImages"]:
         rel = img["src"].lstrip("./")
@@ -148,13 +187,17 @@ def merge_item(base: dict, authored: dict) -> dict:
 
     zh_trans = authored["zhTranslation"].strip()
     zh_hint = authored["zhHint"].strip()
+    en_clean = en_problem.strip()
     guide = authored["zhGuide"]
-    assert zh_trans and zh_hint
+    assert zh_trans and zh_hint and en_clean
     assert guide["concept"].strip() and len(guide["steps"]) >= 1 and len(guide["pitfalls"]) >= 1 and guide["finalAnswer"].strip()
 
     # Check zero raw LaTeX '$' leakage
     serialized = json.dumps(authored, ensure_ascii=False)
     assert "$" not in serialized, f"Found '$' character in authored content for {base['id']}"
+    assert "$" not in en_clean, f"Found '$' character in enProblem for {base['id']}"
+
+    diagram_images, raw_problem_images = split_problem_images(base)
 
     out = {
         "id": base["id"],
@@ -168,6 +211,9 @@ def merge_item(base: dict, authored: dict) -> dict:
         "devices": authored["devices"],
         "topics": authored["topics"],
         "keywords": authored["keywords"],
+        "enProblem": en_clean,
+        "diagramImages": diagram_images,
+        "rawProblemImages": raw_problem_images,
         "problemImages": base["problemImages"],
         "solutionImages": base["solutionImages"],
         "zhTranslation": zh_trans,
@@ -183,16 +229,19 @@ def merge_item(base: dict, authored: dict) -> dict:
 def main() -> None:
     manifest = json.loads(MANIFEST_PATH.read_text("utf-8"))
     authored_map = load_all_batches()
+    en_text_map = load_all_en_texts()
 
     problems = []
     for base in manifest["problems"]:
         assert base["id"] in authored_map, f"Missing authored content for {base['id']}"
-        problems.append(merge_item(base, authored_map[base["id"]]))
+        assert base["id"] in en_text_map, f"Missing enProblem for {base['id']}"
+        problems.append(merge_item(base, authored_map[base["id"]], en_text_map[base["id"]]))
 
     examples = []
     for base in manifest["examples"]:
         assert base["id"] in authored_map, f"Missing authored content for {base['id']}"
-        examples.append(merge_item(base, authored_map[base["id"]]))
+        assert base["id"] in en_text_map, f"Missing enProblem for {base['id']}"
+        examples.append(merge_item(base, authored_map[base["id"]], en_text_map[base["id"]]))
 
     assert len(problems) == 137, f"Expected 137 problems, got {len(problems)}"
     assert len(examples) == 12, f"Expected 12 examples, got {len(examples)}"

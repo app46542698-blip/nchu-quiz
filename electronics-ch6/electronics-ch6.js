@@ -28,8 +28,11 @@
     status: "all",
     tags: new Set(),
   };
-  let solutionExpandedForCurrent = Boolean(persisted.autoExpandSolution);
+  let solImgExpandedForCurrent = Boolean(persisted.autoExpandSolution);
+  let solGuideExpandedForCurrent = Boolean(persisted.autoExpandSolution);
   let hintExpandedForCurrent = false;
+  let rawScanExpandedForCurrent = false;
+  let zhExpandedForCurrent = Boolean(persisted.globalShowZh);
   let activeFormulaTabId = DATA.formulaSheet.tabs[0].id;
   let lbZoomScale = 1; // 1 means fit-to-screen
 
@@ -37,6 +40,8 @@
     return {
       statuses: {}, // { [id]: "unseen" | "review" | "mastered" }
       autoExpandSolution: false,
+      globalShowZh: false,
+      sidebarCollapsed: false,
       lastItemId: DEFAULT_ID,
     };
   }
@@ -56,6 +61,8 @@
           }
         }
         st.autoExpandSolution = Boolean(parsed.autoExpandSolution);
+        st.globalShowZh = Boolean(parsed.globalShowZh);
+        st.sidebarCollapsed = Boolean(parsed.sidebarCollapsed);
         if (typeof parsed.lastItemId === "string" && ITEM_MAP.has(parsed.lastItemId)) {
           st.lastItemId = parsed.lastItemId;
         }
@@ -92,9 +99,11 @@
   // ==================== DOM REFS ====================
   const elTabProblems = document.getElementById("tab-problems");
   const elTabExamples = document.getElementById("tab-examples");
+  const elBtnGlobalZh = document.getElementById("btn-global-zh");
   const elToggleAutoExpand = document.getElementById("toggle-auto-expand");
   const elBtnOpenFormulas = document.getElementById("btn-open-formulas");
 
+  const elWorkspaceShell = document.querySelector(".workspace-shell");
   const elSidebar = document.getElementById("sidebar-nav");
   const elDrawerBackdrop = document.getElementById("drawer-backdrop");
   const elBtnDrawerOpen = document.getElementById("btn-drawer-open");
@@ -158,7 +167,8 @@
         if (filters.tags.has("hard") && !(item.difficulty >= 1)) return false;
       }
       if (q) {
-        const hay = `${item.number} ${item.displayTitle || ""} ${item.keywords || ""} ${(item.topics || []).join(" ")} ${(item.devices || []).join(" ")}`.toLowerCase();
+        const enPlain = item.enProblem ? item.enProblem.replace(/<[^>]+>/g, " ") : "";
+        const hay = `${item.number} ${item.displayTitle || ""} ${item.keywords || ""} ${enPlain} ${(item.topics || []).join(" ")} ${(item.devices || []).join(" ")}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -171,6 +181,12 @@
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
+  }
+
+  function formatMathNotation(str) {
+    return escapeHtml(str)
+      .replace(/([A-Za-z]\u0302?)_([A-Za-z0-9\u03c0,]+)('?)/g, '<span class="math"><i>$1</i><sub>$2</sub>$3</span>')
+      .replace(/\^([0-9]+)/g, "<sup>$1</sup>");
   }
 
   // ==================== RENDERING ====================
@@ -318,9 +334,14 @@
     }
 
     // Full content for ready item
-    const probImgHtml = (item.problemImages || [])
-      .map(
-        (img) => `
+    const hasEnText = Boolean(item.enProblem);
+    const mainImgs = hasEnText ? (item.diagramImages || []) : (item.problemImages || []);
+    const rawScanImgs = hasEnText ? (item.rawProblemImages || []) : [];
+
+    const renderImgGrid = (imgs) =>
+      imgs
+        .map(
+          (img) => `
           <figure class="figure-frame">
             <button class="figure-img-btn" data-zoom-src="${escapeHtml(img.src)}" data-zoom-caption="${escapeHtml(img.caption)}" type="button">
               <img src="${escapeHtml(img.src)}" alt="${escapeHtml(img.caption)}">
@@ -329,8 +350,11 @@
             <figcaption class="figure-caption">${escapeHtml(img.caption)}</figcaption>
           </figure>
         `
-      )
-      .join("");
+        )
+        .join("");
+
+    const probImgHtml = renderImgGrid(mainImgs);
+    const rawScanImgHtml = renderImgGrid(rawScanImgs);
 
     const solImgHtml = (item.solutionImages || [])
       .map(
@@ -368,36 +392,86 @@
       `
       : "";
 
+    const probCardTitle = hasEnText
+      ? (mainImgs.length > 0 ? "📘 原書題目與電路圖" : "📘 原書題目")
+      : "📘 原書題目與電路圖";
+
+    const zhToggleBtnHtml = item.zhTranslation
+      ? `<button id="btn-toggle-zh" class="btn btn-ghost btn-xs q-zh-btn" type="button" aria-expanded="${zhExpandedForCurrent}">
+          ${zhExpandedForCurrent ? "隱藏中文翻譯" : "顯示中文翻譯"}
+        </button>`
+      : "";
+
+    const zhBoxHtml = item.zhTranslation
+      ? `<div id="zh-box" class="zh-box ${zhExpandedForCurrent ? "" : "hidden"}">
+          <div class="zh-box-label">繁體中文題意</div>
+          <p class="zh-box-text">${item.zhTranslation}</p>
+        </div>`
+      : "";
+
+    const enProblemHtml = hasEnText
+      ? `
+        <div class="en-problem-box">
+          <div class="en-problem-head">
+            <span class="en-problem-label">英文原題（可選取複製）</span>
+            ${zhToggleBtnHtml}
+          </div>
+          <div class="en-problem-text">${item.enProblem}</div>
+        </div>
+        ${zhBoxHtml}
+      `
+      : "";
+
     const bodyHtml = `
       ${headerHtml}
 
       <!-- Problem Statement Card -->
       <section class="card" aria-label="題目區">
         <div class="card-section-head">
-          <h3 class="card-section-title">📘 原書題目與電路圖</h3>
-          <span style="font-size:0.78rem;color:var(--text-muted);">點擊圖片可放大檢視</span>
+          <h3 class="card-section-title">${probCardTitle}</h3>
+          <div style="display:flex;align-items:center;gap:8px;">
+            ${!hasEnText ? zhToggleBtnHtml : ""}
+            ${mainImgs.length > 0 ? `<span style="font-size:0.78rem;color:var(--text-muted);">點擊圖片可放大檢視</span>` : ""}
+          </div>
         </div>
 
-        <div class="image-grid">
-          ${probImgHtml}
-        </div>
+        ${enProblemHtml}
 
-        <div class="zh-box">
-          <div class="zh-box-label">繁體中文題意</div>
-          <p class="zh-box-text">${item.zhTranslation}</p>
-        </div>
+        ${mainImgs.length > 0 ? `<div class="image-grid">${probImgHtml}</div>` : ""}
+
+        ${!hasEnText ? zhBoxHtml : ""}
 
         ${
-          item.zhHint
+          item.zhHint || rawScanImgs.length > 0
             ? `
             <div class="hint-toggle-row">
-              <button id="btn-toggle-hint" class="btn btn-outline btn-sm" type="button" aria-expanded="${hintExpandedForCurrent}">
-                ${hintExpandedForCurrent ? "隱藏解題提示" : "💡 查看解題提示（不破梗答案）"}
-              </button>
+              ${
+                item.zhHint
+                  ? `<button id="btn-toggle-hint" class="btn btn-outline btn-sm" type="button" aria-expanded="${hintExpandedForCurrent}">
+                      ${hintExpandedForCurrent ? "隱藏解題提示" : "💡 查看解題提示（不破梗答案）"}
+                    </button>`
+                  : ""
+              }
+              ${
+                rawScanImgs.length > 0
+                  ? `<button id="btn-toggle-raw-scan" class="btn btn-ghost btn-sm" type="button" aria-expanded="${rawScanExpandedForCurrent}">
+                      ${rawScanExpandedForCurrent ? "隱藏原書題目掃描圖" : "📷 檢視原書題目掃描圖"}
+                    </button>`
+                  : ""
+              }
             </div>
-            <div id="hint-box" class="hint-box ${hintExpandedForCurrent ? "" : "hidden"}">
-              ${item.zhHint}
-            </div>
+            ${
+              item.zhHint
+                ? `<div id="hint-box" class="hint-box ${hintExpandedForCurrent ? "" : "hidden"}">${item.zhHint}</div>`
+                : ""
+            }
+            ${
+              rawScanImgs.length > 0
+                ? `<div id="raw-scan-box" class="raw-scan-box ${rawScanExpandedForCurrent ? "" : "hidden"}">
+                    <div class="image-grid">${rawScanImgHtml}</div>
+                  </div>`
+                : ""
+            }
           `
             : ""
         }
@@ -406,25 +480,30 @@
       <!-- Solution Card -->
       <section class="card" aria-label="解答區">
         <div class="solution-bar">
-          <button id="btn-toggle-solution" class="btn ${solutionExpandedForCurrent ? "btn-outline" : "btn-primary"} btn-reveal-sol" type="button" aria-expanded="${solutionExpandedForCurrent}">
-            ${solutionExpandedForCurrent ? "▲ 收合官方解答與導讀" : "▼ 展開官方解答與解題導讀"}
-          </button>
+          <div class="solution-btn-group">
+            <button id="btn-toggle-sol-img" class="btn ${solImgExpandedForCurrent ? "btn-outline" : "btn-primary"} btn-reveal-sol" type="button" aria-expanded="${solImgExpandedForCurrent}">
+              ${solImgExpandedForCurrent ? "▲ 收合官方解答原圖" : "▼ 展開官方解答原圖"}
+            </button>
+            <button id="btn-toggle-sol-guide" class="btn ${solGuideExpandedForCurrent ? "btn-outline" : "btn-primary-soft"} btn-reveal-sol" type="button" aria-expanded="${solGuideExpandedForCurrent}">
+              ${solGuideExpandedForCurrent ? "▲ 收合繁中解題導讀" : "▼ 展開繁中解題導讀"}
+            </button>
+          </div>
           ${
-            solutionExpandedForCurrent && item.zhGuide && item.zhGuide.finalAnswer
-              ? `<span class="final-ans-pill">最終答案：${escapeHtml(item.zhGuide.finalAnswer)}</span>`
-              : `<span style="font-size:0.82rem;color:var(--text-muted);">預設遮蔽解答，先自行列式後再展開對照</span>`
+            (solImgExpandedForCurrent || solGuideExpandedForCurrent) && item.zhGuide && item.zhGuide.finalAnswer
+              ? `<span class="final-ans-pill">最終答案：${formatMathNotation(item.zhGuide.finalAnswer)}</span>`
+              : `<span style="font-size:0.82rem;color:var(--text-muted);">預設遮蔽解答，可分別展開官方原圖或繁中導讀</span>`
           }
         </div>
 
-        <div id="solution-body" class="solution-body ${solutionExpandedForCurrent ? "" : "hidden"}">
-          <div>
+        <div id="solution-body" class="solution-body ${solImgExpandedForCurrent || solGuideExpandedForCurrent ? "" : "hidden"}">
+          <div id="sol-img-block" class="${solImgExpandedForCurrent ? "" : "hidden"}">
             <h4 class="subblock-title">1. 官方解答手冊原圖（確保公式與數值零誤差）</h4>
             <div class="image-grid">
               ${solImgHtml}
             </div>
           </div>
 
-          <div>
+          <div id="sol-guide-block" class="${solGuideExpandedForCurrent ? "" : "hidden"}">
             <h4 class="subblock-title">2. 繁體中文解題重點導讀</h4>
             ${
               item.zhGuide && item.zhGuide.concept
@@ -462,11 +541,38 @@
     elTabExamples.classList.toggle("active", activeKind === "example");
     elTabExamples.setAttribute("aria-selected", String(activeKind === "example"));
     elToggleAutoExpand.checked = Boolean(persisted.autoExpandSolution);
+    if (elBtnGlobalZh) {
+      const zhOn = Boolean(persisted.globalShowZh);
+      elBtnGlobalZh.textContent = zhOn ? "中譯：開" : "中譯：關";
+      elBtnGlobalZh.setAttribute("aria-pressed", String(zhOn));
+      elBtnGlobalZh.classList.toggle("btn-primary-soft", zhOn);
+      elBtnGlobalZh.classList.toggle("btn-outline", !zhOn);
+    }
 
     const filtered = getFilteredItems();
+    applySidebarState();
     renderProgress();
     renderSidebarGrid(filtered);
     renderFocusCard(filtered);
+  }
+
+  function applySidebarState() {
+    const isDesktop = window.innerWidth > 960;
+    if (isDesktop) {
+      const collapsed = Boolean(persisted.sidebarCollapsed);
+      if (elWorkspaceShell) elWorkspaceShell.classList.toggle("sidebar-collapsed", collapsed);
+      const label = collapsed ? "展開題號欄" : "收合題號欄";
+      elBtnDrawerOpen.textContent = "☰";
+      elBtnDrawerOpen.title = label;
+      elBtnDrawerOpen.setAttribute("aria-label", label);
+      elBtnDrawerOpen.setAttribute("aria-expanded", String(!collapsed));
+    } else {
+      if (elWorkspaceShell) elWorkspaceShell.classList.remove("sidebar-collapsed");
+      elBtnDrawerOpen.textContent = "☰";
+      elBtnDrawerOpen.title = "開啟題號導覽";
+      elBtnDrawerOpen.setAttribute("aria-label", "開啟題號導覽");
+      elBtnDrawerOpen.setAttribute("aria-expanded", String(elSidebar.classList.contains("open")));
+    }
   }
 
   // ==================== NAVIGATION ====================
@@ -475,8 +581,11 @@
     const item = ITEM_MAP.get(id);
     activeKind = item.kind;
     activeId = id;
-    solutionExpandedForCurrent = Boolean(persisted.autoExpandSolution);
+    solImgExpandedForCurrent = Boolean(persisted.autoExpandSolution);
+    solGuideExpandedForCurrent = Boolean(persisted.autoExpandSolution);
     hintExpandedForCurrent = false;
+    rawScanExpandedForCurrent = false;
+    zhExpandedForCurrent = Boolean(persisted.globalShowZh);
     saveState();
     renderAll();
     if (closeDrawer) setDrawerOpen(false);
@@ -500,6 +609,7 @@
   function setDrawerOpen(open) {
     elSidebar.classList.toggle("open", open);
     elDrawerBackdrop.classList.toggle("hidden", !open);
+    applySidebarState();
   }
 
   // ==================== LIGHTBOX ====================
@@ -544,13 +654,13 @@
 
     const parts = [];
     if (tab.note) {
-      parts.push(`<p class="formula-note">${escapeHtml(tab.note)}</p>`);
+      parts.push(`<p class="formula-note">${formatMathNotation(tab.note)}</p>`);
     }
     if (tab.cards) {
       for (const card of tab.cards) {
         parts.push(`
           <div class="formula-card">
-            <h3 class="formula-card-title">${escapeHtml(card.title)}</h3>
+            <h3 class="formula-card-title">${formatMathNotation(card.title)}</h3>
             <div class="formula-table-wrap">
               <table class="formula-table">
                 <tbody>
@@ -558,8 +668,8 @@
                     .map(
                       ([k, v]) => `
                       <tr>
-                        <td class="formula-kv-name">${escapeHtml(k)}</td>
-                        <td class="formula-kv-expr">${escapeHtml(v)}</td>
+                        <td class="formula-kv-name">${formatMathNotation(k)}</td>
+                        <td class="formula-kv-expr">${formatMathNotation(v)}</td>
                       </tr>
                     `
                     )
@@ -578,7 +688,7 @@
             <table class="formula-table">
               <thead>
                 <tr>
-                  ${tab.table.headers.map((h) => `<th>${escapeHtml(h)}</th>`).join("")}
+                  ${tab.table.headers.map((h) => `<th>${formatMathNotation(h)}</th>`).join("")}
                 </tr>
               </thead>
               <tbody>
@@ -586,7 +696,7 @@
                   .map(
                     (row) => `
                     <tr>
-                      ${row.map((cell, ci) => `<td class="${ci > 0 ? "formula-kv-expr" : "formula-kv-name"}">${escapeHtml(cell)}</td>`).join("")}
+                      ${row.map((cell, ci) => `<td class="${ci > 0 ? "formula-kv-expr" : "formula-kv-name"}">${formatMathNotation(cell)}</td>`).join("")}
                     </tr>
                   `
                   )
@@ -617,8 +727,11 @@
     if (!ITEM_MAP.get(activeId) || ITEM_MAP.get(activeId).kind !== "problem") {
       activeId = ITEM_MAP.has("p6.6") ? "p6.6" : (list[0] && list[0].id) || "p6.1";
     }
-    solutionExpandedForCurrent = Boolean(persisted.autoExpandSolution);
+    solImgExpandedForCurrent = Boolean(persisted.autoExpandSolution);
+    solGuideExpandedForCurrent = Boolean(persisted.autoExpandSolution);
     hintExpandedForCurrent = false;
+    rawScanExpandedForCurrent = false;
+    zhExpandedForCurrent = Boolean(persisted.globalShowZh);
     renderAll();
   });
 
@@ -627,19 +740,41 @@
     activeKind = "example";
     const list = getFilteredItems();
     activeId = (list[0] && list[0].id) || "ex6.1";
-    solutionExpandedForCurrent = Boolean(persisted.autoExpandSolution);
+    solImgExpandedForCurrent = Boolean(persisted.autoExpandSolution);
+    solGuideExpandedForCurrent = Boolean(persisted.autoExpandSolution);
     hintExpandedForCurrent = false;
+    rawScanExpandedForCurrent = false;
+    zhExpandedForCurrent = Boolean(persisted.globalShowZh);
     renderAll();
   });
 
+  if (elBtnGlobalZh) {
+    elBtnGlobalZh.addEventListener("click", () => {
+      persisted.globalShowZh = !persisted.globalShowZh;
+      zhExpandedForCurrent = persisted.globalShowZh;
+      saveState();
+      renderAll();
+    });
+  }
+
   elToggleAutoExpand.addEventListener("change", () => {
     persisted.autoExpandSolution = elToggleAutoExpand.checked;
-    solutionExpandedForCurrent = persisted.autoExpandSolution;
+    solImgExpandedForCurrent = persisted.autoExpandSolution;
+    solGuideExpandedForCurrent = persisted.autoExpandSolution;
     saveState();
     renderAll();
   });
 
-  elBtnDrawerOpen.addEventListener("click", () => setDrawerOpen(true));
+  elBtnDrawerOpen.addEventListener("click", () => {
+    if (window.innerWidth > 960) {
+      persisted.sidebarCollapsed = !persisted.sidebarCollapsed;
+      saveState();
+      applySidebarState();
+    } else {
+      setDrawerOpen(true);
+    }
+  });
+  window.addEventListener("resize", applySidebarState);
   elBtnDrawerClose.addEventListener("click", () => setDrawerOpen(false));
   elDrawerBackdrop.addEventListener("click", () => setDrawerOpen(false));
 
@@ -703,6 +838,13 @@
       return;
     }
 
+    const zhBtn = e.target.closest("#btn-toggle-zh");
+    if (zhBtn) {
+      zhExpandedForCurrent = !zhExpandedForCurrent;
+      renderAll();
+      return;
+    }
+
     const hintBtn = e.target.closest("#btn-toggle-hint");
     if (hintBtn) {
       hintExpandedForCurrent = !hintExpandedForCurrent;
@@ -710,9 +852,23 @@
       return;
     }
 
-    const solBtn = e.target.closest("#btn-toggle-solution");
-    if (solBtn) {
-      solutionExpandedForCurrent = !solutionExpandedForCurrent;
+    const rawScanBtn = e.target.closest("#btn-toggle-raw-scan");
+    if (rawScanBtn) {
+      rawScanExpandedForCurrent = !rawScanExpandedForCurrent;
+      renderAll();
+      return;
+    }
+
+    const solImgBtn = e.target.closest("#btn-toggle-sol-img");
+    if (solImgBtn) {
+      solImgExpandedForCurrent = !solImgExpandedForCurrent;
+      renderAll();
+      return;
+    }
+
+    const solGuideBtn = e.target.closest("#btn-toggle-sol-guide");
+    if (solGuideBtn) {
+      solGuideExpandedForCurrent = !solGuideExpandedForCurrent;
       renderAll();
       return;
     }
@@ -806,8 +962,22 @@
       const item = ITEM_MAP.get(activeId);
       if (item && item.ready) {
         e.preventDefault();
-        solutionExpandedForCurrent = !solutionExpandedForCurrent;
+        const next = !(solImgExpandedForCurrent || solGuideExpandedForCurrent);
+        solImgExpandedForCurrent = next;
+        solGuideExpandedForCurrent = next;
         renderAll();
+      }
+    } else if (e.key === "t" || e.key === "T") {
+      const item = ITEM_MAP.get(activeId);
+      if (item && item.zhTranslation) {
+        zhExpandedForCurrent = !zhExpandedForCurrent;
+        renderAll();
+      }
+    } else if (e.key === "[") {
+      if (window.innerWidth > 960) {
+        persisted.sidebarCollapsed = !persisted.sidebarCollapsed;
+        saveState();
+        applySidebarState();
       }
     } else if (e.key === "1") {
       setStatus(activeId, "unseen");

@@ -14,8 +14,8 @@
     <header class="top-bar">
       <div class="top-bar-left">
         <a class="btn btn-outline btn-sm" href="../" style="text-decoration:none;" title="返回總入口首頁">← 首頁</a>
-        <button id="btn-drawer-open" class="btn btn-outline btn-sm mobile-only" type="button" aria-label="開啟題號導覽">
-          ☰ 題號導覽
+        <button id="btn-drawer-open" class="btn btn-outline btn-sm btn-icon" type="button" aria-label="收合題號欄" title="收合題號欄" aria-expanded="true">
+          ☰
         </button>
         <div class="brand">
           <div class="brand-badge">Ch.6</div>
@@ -38,6 +38,10 @@
             課本例題 <span class="tab-count">12</span>
           </button>
         </div>
+
+        <button id="btn-global-zh" class="btn btn-outline btn-sm" type="button" aria-pressed="false" title="切換是否預設展開每題繁體中文翻譯">
+          中譯：關
+        </button>
 
         <label class="switch-control" title="開啟後，切換題目時解答會預設展開">
           <input id="toggle-auto-expand" type="checkbox">

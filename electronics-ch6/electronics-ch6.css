@@ -78,6 +78,20 @@ input {
   font-size: 0.84rem;
 }
 
+.btn-xs {
+  padding: 4px 10px;
+  font-size: 0.78rem;
+  border-radius: 8px;
+}
+
+.btn-icon {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  font-size: 1.05rem;
+  line-height: 1;
+}
+
 .btn-primary {
   background: var(--primary);
   color: #ffffff;
@@ -779,13 +793,79 @@ input {
   border-top: 1px solid var(--border);
 }
 
+.en-problem-box {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  margin-bottom: 14px;
+}
+
+.en-problem-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.en-problem-label {
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: var(--text-muted);
+  letter-spacing: 0.02em;
+}
+
+.q-zh-btn {
+  color: var(--primary);
+  border-color: #c5dfd4;
+  background: var(--primary-soft);
+}
+
+.q-zh-btn:hover {
+  background: #d7ebe2;
+  color: var(--primary);
+}
+
+.en-problem-text {
+  font-size: 0.98rem;
+  line-height: 1.72;
+  color: var(--text);
+  user-select: text;
+}
+
+.en-subparts {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding-left: 4px;
+}
+
+.en-problem-text .formula-table-wrap {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin: 10px 0 4px;
+}
+
+.raw-scan-box {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--border);
+}
+
+.raw-scan-box .image-grid {
+  margin-bottom: 0;
+}
+
 .zh-box {
   background: #f8fbf9;
   border: 1px solid #d5e6dc;
   border-left: 4px solid var(--primary);
   border-radius: var(--radius-sm);
   padding: 13px 15px;
-  margin-bottom: 12px;
+  margin-bottom: 14px;
 }
 
 .zh-box-label {
@@ -807,6 +887,7 @@ input {
   display: flex;
   align-items: center;
   gap: 10px;
+  flex-wrap: wrap;
 }
 
 .hint-box {
@@ -825,6 +906,13 @@ input {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
+  flex-wrap: wrap;
+}
+
+.solution-btn-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   flex-wrap: wrap;
 }
 
@@ -1249,9 +1337,38 @@ code {
   font-size: 0.96rem;
 }
 
-/* ==================== RESPONSIVE MOBILE DRAWER ==================== */
+.formula-body .math sub,
+.final-ans-pill .math sub {
+  font-size: 0.74em;
+  line-height: 0;
+}
+
+.formula-card-title .math,
+.formula-note .math,
+.formula-kv-name .math,
+.formula-table th .math,
+.final-ans-pill .math {
+  font-size: 1.03em;
+}
+
+/* ==================== RESPONSIVE MOBILE DRAWER & COLLAPSIBLE SIDEBAR ==================== */
 .mobile-only {
   display: none;
+}
+
+@media (min-width: 961px) {
+  .workspace-shell.sidebar-collapsed {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .workspace-shell.sidebar-collapsed .sidebar {
+    display: none;
+  }
+
+  .workspace-shell.sidebar-collapsed .focus-container,
+  .workspace-shell.sidebar-collapsed .focus-nav-bar {
+    max-width: 960px;
+  }
 }
 
 @media (max-width: 960px) {
