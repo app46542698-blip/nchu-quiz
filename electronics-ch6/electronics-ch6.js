@@ -42,6 +42,7 @@
       autoExpandSolution: false,
       globalShowZh: false,
       sidebarCollapsed: false,
+      solutionLayout: "side",
       lastItemId: DEFAULT_ID,
     };
   }
@@ -63,6 +64,7 @@
         st.autoExpandSolution = Boolean(parsed.autoExpandSolution);
         st.globalShowZh = Boolean(parsed.globalShowZh);
         st.sidebarCollapsed = Boolean(parsed.sidebarCollapsed);
+        st.solutionLayout = parsed.solutionLayout === "stack" ? "stack" : "side";
         if (typeof parsed.lastItemId === "string" && ITEM_MAP.has(parsed.lastItemId)) {
           st.lastItemId = parsed.lastItemId;
         }
@@ -422,99 +424,110 @@
       `
       : "";
 
+    const anySolOpen = solImgExpandedForCurrent || solGuideExpandedForCurrent;
+    const isSideLayout = persisted.solutionLayout !== "stack";
+
     const bodyHtml = `
       ${headerHtml}
 
-      <!-- Problem Statement Card -->
-      <section class="card" aria-label="題目區">
-        <div class="card-section-head">
-          <h3 class="card-section-title">${probCardTitle}</h3>
-          <div style="display:flex;align-items:center;gap:8px;">
-            ${!hasEnText ? zhToggleBtnHtml : ""}
-            ${mainImgs.length > 0 ? `<span style="font-size:0.78rem;color:var(--text-muted);">點擊圖片可放大檢視</span>` : ""}
+      <div class="study-split ${isSideLayout ? "layout-side" : "layout-stack"} ${anySolOpen ? "has-solution-open" : ""}">
+        <!-- Problem Statement Card -->
+        <section class="card problem-card" aria-label="題目區">
+          <div class="card-section-head">
+            <h3 class="card-section-title">${probCardTitle}</h3>
+            <div style="display:flex;align-items:center;gap:8px;">
+              ${!hasEnText ? zhToggleBtnHtml : ""}
+              ${mainImgs.length > 0 ? `<span style="font-size:0.78rem;color:var(--text-muted);">點擊圖片可放大檢視</span>` : ""}
+            </div>
           </div>
-        </div>
 
-        ${enProblemHtml}
+          ${enProblemHtml}
 
-        ${mainImgs.length > 0 ? `<div class="image-grid">${probImgHtml}</div>` : ""}
+          ${mainImgs.length > 0 ? `<div class="image-grid">${probImgHtml}</div>` : ""}
 
-        ${!hasEnText ? zhBoxHtml : ""}
+          ${!hasEnText ? zhBoxHtml : ""}
 
-        ${
-          item.zhHint || rawScanImgs.length > 0
-            ? `
-            <div class="hint-toggle-row">
+          ${
+            item.zhHint || rawScanImgs.length > 0
+              ? `
+              <div class="hint-toggle-row">
+                ${
+                  item.zhHint
+                    ? `<button id="btn-toggle-hint" class="btn btn-outline btn-sm" type="button" aria-expanded="${hintExpandedForCurrent}">
+                        ${hintExpandedForCurrent ? "隱藏解題提示" : "💡 查看解題提示（不破梗答案）"}
+                      </button>`
+                    : ""
+                }
+                ${
+                  rawScanImgs.length > 0
+                    ? `<button id="btn-toggle-raw-scan" class="btn btn-ghost btn-sm" type="button" aria-expanded="${rawScanExpandedForCurrent}">
+                        ${rawScanExpandedForCurrent ? "隱藏原書題目掃描圖" : "📷 檢視原書題目掃描圖"}
+                      </button>`
+                    : ""
+                }
+              </div>
               ${
                 item.zhHint
-                  ? `<button id="btn-toggle-hint" class="btn btn-outline btn-sm" type="button" aria-expanded="${hintExpandedForCurrent}">
-                      ${hintExpandedForCurrent ? "隱藏解題提示" : "💡 查看解題提示（不破梗答案）"}
-                    </button>`
+                  ? `<div id="hint-box" class="hint-box ${hintExpandedForCurrent ? "" : "hidden"}">${item.zhHint}</div>`
                   : ""
               }
               ${
                 rawScanImgs.length > 0
-                  ? `<button id="btn-toggle-raw-scan" class="btn btn-ghost btn-sm" type="button" aria-expanded="${rawScanExpandedForCurrent}">
-                      ${rawScanExpandedForCurrent ? "隱藏原書題目掃描圖" : "📷 檢視原書題目掃描圖"}
-                    </button>`
+                  ? `<div id="raw-scan-box" class="raw-scan-box ${rawScanExpandedForCurrent ? "" : "hidden"}">
+                      <div class="image-grid">${rawScanImgHtml}</div>
+                    </div>`
                   : ""
               }
-            </div>
-            ${
-              item.zhHint
-                ? `<div id="hint-box" class="hint-box ${hintExpandedForCurrent ? "" : "hidden"}">${item.zhHint}</div>`
-                : ""
-            }
-            ${
-              rawScanImgs.length > 0
-                ? `<div id="raw-scan-box" class="raw-scan-box ${rawScanExpandedForCurrent ? "" : "hidden"}">
-                    <div class="image-grid">${rawScanImgHtml}</div>
-                  </div>`
-                : ""
-            }
-          `
-            : ""
-        }
-      </section>
-
-      <!-- Solution Card -->
-      <section class="card" aria-label="解答區">
-        <div class="solution-bar">
-          <div class="solution-btn-group">
-            <button id="btn-toggle-sol-img" class="btn ${solImgExpandedForCurrent ? "btn-outline" : "btn-primary"} btn-reveal-sol" type="button" aria-expanded="${solImgExpandedForCurrent}">
-              ${solImgExpandedForCurrent ? "▲ 收合官方解答原圖" : "▼ 展開官方解答原圖"}
-            </button>
-            <button id="btn-toggle-sol-guide" class="btn ${solGuideExpandedForCurrent ? "btn-outline" : "btn-primary-soft"} btn-reveal-sol" type="button" aria-expanded="${solGuideExpandedForCurrent}">
-              ${solGuideExpandedForCurrent ? "▲ 收合繁中解題導讀" : "▼ 展開繁中解題導讀"}
-            </button>
-          </div>
-          ${
-            (solImgExpandedForCurrent || solGuideExpandedForCurrent) && item.zhGuide && item.zhGuide.finalAnswer
-              ? `<span class="final-ans-pill">最終答案：${formatMathNotation(item.zhGuide.finalAnswer)}</span>`
-              : `<span style="font-size:0.82rem;color:var(--text-muted);">預設遮蔽解答，可分別展開官方原圖或繁中導讀</span>`
+            `
+              : ""
           }
-        </div>
+        </section>
 
-        <div id="solution-body" class="solution-body ${solImgExpandedForCurrent || solGuideExpandedForCurrent ? "" : "hidden"}">
-          <div id="sol-img-block" class="${solImgExpandedForCurrent ? "" : "hidden"}">
-            <h4 class="subblock-title">1. 官方解答手冊原圖（確保公式與數值零誤差）</h4>
-            <div class="image-grid">
-              ${solImgHtml}
+        <!-- Solution Card -->
+        <section class="card solution-card ${anySolOpen ? "is-expanded" : "is-collapsed"}" aria-label="解答區">
+          <div class="solution-card-head">
+            <h3 class="card-section-title">✅ 解答與導讀</h3>
+            <button id="btn-toggle-sol-layout" class="btn btn-ghost btn-xs desktop-only" type="button" title="切換解答並排或上下排列">
+              ${isSideLayout ? "⬍ 改上下排" : "◫ 移至右側"}
+            </button>
+          </div>
+          <div class="solution-bar">
+            <div class="solution-btn-group">
+              <button id="btn-toggle-sol-img" class="btn ${solImgExpandedForCurrent ? "btn-outline" : "btn-primary"} btn-reveal-sol" type="button" aria-expanded="${solImgExpandedForCurrent}">
+                ${solImgExpandedForCurrent ? "▲ 收合官方解答原圖" : "▼ 展開官方解答原圖"}
+              </button>
+              <button id="btn-toggle-sol-guide" class="btn ${solGuideExpandedForCurrent ? "btn-outline" : "btn-primary-soft"} btn-reveal-sol" type="button" aria-expanded="${solGuideExpandedForCurrent}">
+                ${solGuideExpandedForCurrent ? "▲ 收合繁中解題導讀" : "▼ 展開繁中解題導讀"}
+              </button>
+            </div>
+            ${
+              anySolOpen && item.zhGuide && item.zhGuide.finalAnswer
+                ? `<span class="final-ans-pill">最終答案：${formatMathNotation(item.zhGuide.finalAnswer)}</span>`
+                : `<span style="font-size:0.82rem;color:var(--text-muted);">預設遮蔽解答，可分別展開官方原圖或繁中導讀</span>`
+            }
+          </div>
+
+          <div id="solution-body" class="solution-body ${anySolOpen ? "" : "hidden"}">
+            <div id="sol-img-block" class="${solImgExpandedForCurrent ? "" : "hidden"}">
+              <h4 class="subblock-title">1. 官方解答手冊原圖（確保公式與數值零誤差）</h4>
+              <div class="image-grid">
+                ${solImgHtml}
+              </div>
+            </div>
+
+            <div id="sol-guide-block" class="${solGuideExpandedForCurrent ? "" : "hidden"}">
+              <h4 class="subblock-title">2. 繁體中文解題重點導讀</h4>
+              ${
+                item.zhGuide && item.zhGuide.concept
+                  ? `<div class="guide-concept"><b>核心觀念：</b>${item.zhGuide.concept}</div>`
+                  : ""
+              }
+              <div class="guide-steps">${stepsHtml}</div>
+              ${pitfallsHtml}
             </div>
           </div>
-
-          <div id="sol-guide-block" class="${solGuideExpandedForCurrent ? "" : "hidden"}">
-            <h4 class="subblock-title">2. 繁體中文解題重點導讀</h4>
-            ${
-              item.zhGuide && item.zhGuide.concept
-                ? `<div class="guide-concept"><b>核心觀念：</b>${item.zhGuide.concept}</div>`
-                : ""
-            }
-            <div class="guide-steps">${stepsHtml}</div>
-            ${pitfallsHtml}
-          </div>
-        </div>
-      </section>
+        </section>
+      </div>
     `;
 
     elFocusContent.innerHTML = bodyHtml;
@@ -557,22 +570,12 @@
   }
 
   function applySidebarState() {
-    const isDesktop = window.innerWidth > 960;
-    if (isDesktop) {
-      const collapsed = Boolean(persisted.sidebarCollapsed);
-      if (elWorkspaceShell) elWorkspaceShell.classList.toggle("sidebar-collapsed", collapsed);
-      const label = collapsed ? "展開題號欄" : "收合題號欄";
-      elBtnDrawerOpen.textContent = "☰";
-      elBtnDrawerOpen.title = label;
-      elBtnDrawerOpen.setAttribute("aria-label", label);
-      elBtnDrawerOpen.setAttribute("aria-expanded", String(!collapsed));
-    } else {
-      if (elWorkspaceShell) elWorkspaceShell.classList.remove("sidebar-collapsed");
-      elBtnDrawerOpen.textContent = "☰";
-      elBtnDrawerOpen.title = "開啟題號導覽";
-      elBtnDrawerOpen.setAttribute("aria-label", "開啟題號導覽");
-      elBtnDrawerOpen.setAttribute("aria-expanded", String(elSidebar.classList.contains("open")));
-    }
+    const isOpen = elSidebar.classList.contains("open");
+    const label = isOpen ? "關閉題號導覽" : "開啟題號導覽";
+    elBtnDrawerOpen.textContent = "☰";
+    elBtnDrawerOpen.title = label;
+    elBtnDrawerOpen.setAttribute("aria-label", label);
+    elBtnDrawerOpen.setAttribute("aria-expanded", String(isOpen));
   }
 
   // ==================== NAVIGATION ====================
@@ -766,15 +769,8 @@
   });
 
   elBtnDrawerOpen.addEventListener("click", () => {
-    if (window.innerWidth > 960) {
-      persisted.sidebarCollapsed = !persisted.sidebarCollapsed;
-      saveState();
-      applySidebarState();
-    } else {
-      setDrawerOpen(true);
-    }
+    setDrawerOpen(!elSidebar.classList.contains("open"));
   });
-  window.addEventListener("resize", applySidebarState);
   elBtnDrawerClose.addEventListener("click", () => setDrawerOpen(false));
   elDrawerBackdrop.addEventListener("click", () => setDrawerOpen(false));
 
@@ -869,6 +865,14 @@
     const solGuideBtn = e.target.closest("#btn-toggle-sol-guide");
     if (solGuideBtn) {
       solGuideExpandedForCurrent = !solGuideExpandedForCurrent;
+      renderAll();
+      return;
+    }
+
+    const solLayoutBtn = e.target.closest("#btn-toggle-sol-layout");
+    if (solLayoutBtn) {
+      persisted.solutionLayout = persisted.solutionLayout === "stack" ? "side" : "stack";
+      saveState();
       renderAll();
       return;
     }

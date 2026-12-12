@@ -359,28 +359,62 @@ input {
   color: var(--primary);
 }
 
-/* ==================== WORKSPACE 2-PANE LAYOUT ==================== */
+/* ==================== WORKSPACE & OVERLAY DRAWER LAYOUT ==================== */
 .workspace-shell {
   flex: 1;
   display: grid;
-  grid-template-columns: 320px minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   align-items: start;
-  max-width: 1380px;
+  max-width: 1520px;
   width: 100%;
   margin: 0 auto;
   gap: 18px;
   padding: 18px;
 }
 
-/* ==================== SIDEBAR NAVIGATOR ==================== */
+/* ==================== OVERLAY SIDEBAR NAVIGATOR ==================== */
 .sidebar {
-  position: sticky;
-  top: 78px;
-  max-height: calc(100vh - 96px);
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: min(350px, 88vw);
+  max-height: 100vh;
+  background: var(--bg);
+  padding: 14px;
+  z-index: 60;
   display: flex;
   flex-direction: column;
   gap: 12px;
   overflow: hidden;
+  transform: translateX(-105%);
+  transition: transform 0.22s ease;
+  box-shadow: 10px 0 32px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar.open {
+  transform: translateX(0);
+}
+
+.sidebar-drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2px 4px;
+  flex-shrink: 0;
+}
+
+.sidebar-mobile-title {
+  font-weight: 800;
+  font-size: 0.98rem;
+}
+
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: rgba(15, 25, 21, 0.42);
+  backdrop-filter: blur(1px);
 }
 
 .sidebar-card {
@@ -617,12 +651,42 @@ input {
 }
 
 .focus-container {
-  max-width: 880px;
+  max-width: 1440px;
   width: 100%;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
   gap: 16px;
+}
+
+.study-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.study-split.layout-stack {
+  max-width: 920px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.problem-card,
+.solution-card {
+  min-width: 0;
+}
+
+.solution-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.desktop-only {
+  display: inline-flex;
 }
 
 .card {
@@ -1085,7 +1149,7 @@ code {
 
 /* Bottom Focus Nav Bar */
 .focus-nav-bar {
-  max-width: 880px;
+  max-width: 1440px;
   width: 100%;
   margin: 0 auto;
   background: var(--surface);
@@ -1351,29 +1415,80 @@ code {
   font-size: 1.03em;
 }
 
-/* ==================== RESPONSIVE MOBILE DRAWER & COLLAPSIBLE SIDEBAR ==================== */
+/* ==================== RESPONSIVE DESKTOP SPLIT & MOBILE OVERRIDES ==================== */
 .mobile-only {
   display: none;
 }
 
 @media (min-width: 961px) {
-  .workspace-shell.sidebar-collapsed {
-    grid-template-columns: minmax(0, 1fr);
+  .study-split.layout-side:not(.has-solution-open) {
+    grid-template-columns: minmax(0, 1fr) 320px;
   }
 
-  .workspace-shell.sidebar-collapsed .sidebar {
-    display: none;
+  .study-split.layout-side:not(.has-solution-open) .solution-card.is-collapsed {
+    position: sticky;
+    top: 78px;
   }
 
-  .workspace-shell.sidebar-collapsed .focus-container,
-  .workspace-shell.sidebar-collapsed .focus-nav-bar {
-    max-width: 960px;
+  .study-split.layout-side:not(.has-solution-open) .solution-card.is-collapsed .solution-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .study-split.layout-side:not(.has-solution-open) .solution-card.is-collapsed .solution-btn-group {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .study-split.layout-side:not(.has-solution-open) .solution-card.is-collapsed .btn-reveal-sol {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .study-split.layout-side.has-solution-open {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  }
+
+  .study-split.layout-side.has-solution-open .problem-card {
+    position: sticky;
+    top: 78px;
+    max-height: calc(100vh - 96px);
+    overflow-y: auto;
+  }
+
+  .study-split.layout-side.has-solution-open .solution-card.is-expanded {
+    position: static;
+  }
+
+  .study-split.layout-side .problem-card .image-grid,
+  .study-split.layout-side .solution-card .image-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .study-split.layout-side .solution-card #sol-img-block .figure-img-btn img {
+    max-height: none;
+  }
+
+  .study-split.layout-side .solution-card .final-ans-pill {
+    border-radius: 10px;
+    line-height: 1.5;
+    width: 100%;
+  }
+
+  .study-split.layout-side .solution-card .btn-reveal-sol {
+    padding: 9px 13px;
+    font-size: 0.9rem;
   }
 }
 
 @media (max-width: 960px) {
   .mobile-only {
     display: inline-flex;
+  }
+
+  .desktop-only {
+    display: none !important;
   }
 
   .top-bar {
@@ -1402,41 +1517,8 @@ code {
   }
 
   .sidebar {
-    position: fixed;
-    top: 0;
-    left: 0;
-    bottom: 0;
     width: min(340px, 88vw);
-    max-height: 100vh;
-    background: var(--bg);
     padding: 12px;
-    z-index: 60;
-    transform: translateX(-105%);
-    transition: transform 0.22s ease;
-    box-shadow: 8px 0 28px rgba(0, 0, 0, 0.18);
-  }
-
-  .sidebar.open {
-    transform: translateX(0);
-  }
-
-  .sidebar-mobile-head {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 2px 4px;
-  }
-
-  .sidebar-mobile-title {
-    font-weight: 800;
-    font-size: 0.98rem;
-  }
-
-  .drawer-backdrop {
-    position: fixed;
-    inset: 0;
-    z-index: 50;
-    background: rgba(15, 25, 21, 0.45);
   }
 
   .card {
