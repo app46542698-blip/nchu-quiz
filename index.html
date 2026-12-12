@@ -4,372 +4,315 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#1E6B52">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <title>古山吉 | 營養與保健・印度傳統保健法</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E6B52'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif' font-weight='800' font-size='26' fill='%23ffffff'%3E50%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="./styles.css">
+  <title>大二期末急救｜NCHU 考前複習總入口</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E6B52'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif' font-weight='800' font-size='22' fill='%23ffffff'%3ENCHU%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #f5f7f4;
+      --surface: #ffffff;
+      --surface-soft: #f0f4f1;
+      --border: #dfe6e1;
+      --text: #18231e;
+      --text-muted: #56665e;
+      --primary: #1e6b52;
+      --primary-hover: #175440;
+      --primary-soft: #e6f2ed;
+      --amber: #b45309;
+      --amber-soft: #fef6e7;
+      --radius: 16px;
+      --shadow: 0 4px 16px rgba(24, 35, 30, 0.06);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page-wrap {
+      min-height: 100vh;
+      max-width: 940px;
+      margin: 0 auto;
+      padding: 28px 18px 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .hero-badge {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 1.05rem;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .hero-title {
+      margin: 0;
+      font-size: 1.45rem;
+      font-weight: 800;
+      line-height: 1.25;
+    }
+
+    .hero-sub {
+      margin: 4px 0 0;
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .portal-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 22px;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: transform 0.14s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .portal-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+      box-shadow: 0 8px 24px rgba(30, 107, 82, 0.12);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 1.35rem;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .pill-amber {
+      background: var(--amber-soft);
+      color: var(--amber);
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 1.25rem;
+      font-weight: 800;
+    }
+
+    .card-desc {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .feature-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .progress-note {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .enter-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 10px;
+    }
+
+    .portal-card:hover .enter-cta {
+      background: var(--primary-hover);
+    }
+
+    .foot-note {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 720px) {
+      .page-wrap {
+        padding: 16px 14px 36px;
+        gap: 16px;
+      }
+
+      .hero {
+        padding: 18px;
+      }
+
+      .hero-title {
+        font-size: 1.24rem;
+      }
+
+      .cards-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 <body>
-  <div id="app" class="app-shell">
-    <!-- ==================== VIEW: HOME ==================== -->
-    <section id="view-home" class="view active" aria-label="首頁與測驗設定">
-      <header class="top-bar">
-        <div class="brand">
-          <div class="brand-badge">NCHU</div>
-          <div>
-            <h1 class="brand-title">古山吉</h1>
-            <p class="brand-sub">營養與保健（250 題）・印度傳統保健法（225 題）</p>
-          </div>
-        </div>
-        <div class="top-bar-actions">
-          <button id="btn-open-study" class="btn btn-primary-soft btn-sm" type="button">
-            題庫複習區
-          </button>
-          <button id="btn-open-pool" class="btn btn-outline btn-sm" type="button">
-            題庫分區管理
-          </button>
-        </div>
-      </header>
-
-      <main class="container home-layout">
-        <!-- Subject Switcher -->
-        <section class="card subject-card" aria-label="切換科目">
-          <div class="subject-header">
-            <h2 class="section-title">選擇練習科目</h2>
-            <span class="section-sub">兩科進度、分區與作答草稿完全獨立儲存</span>
-          </div>
-          <div id="subject-switcher" class="subject-switcher" role="tablist" aria-label="科目列表">
-            <button id="subj-btn-nutrition" class="subject-tab active" data-subject="nutrition" type="button" role="tab" aria-selected="true">
-              <div class="subject-tab-top">
-                <span class="subject-tab-name">營養與保健</span>
-                <span id="subj-badge-nutrition" class="pill pill-teal">0 / 250</span>
-              </div>
-              <span class="subject-tab-sub">Nutrition &amp; Health Care・10 週</span>
-            </button>
-            <button id="subj-btn-indian" class="subject-tab" data-subject="indian" type="button" role="tab" aria-selected="false">
-              <div class="subject-tab-top">
-                <span class="subject-tab-name">印度傳統保健法</span>
-                <span id="subj-badge-indian" class="pill pill-neutral">0 / 225</span>
-              </div>
-              <span class="subject-tab-sub">Indian Traditional Health・9 週</span>
-            </button>
-          </div>
-        </section>
-
-        <!-- Resume unfinished quiz banner -->
-        <div id="resume-banner" class="card resume-card hidden" role="region" aria-label="繼續上次測驗">
-          <div class="resume-info">
-            <span class="pill pill-amber">尚有未完成測驗</span>
-            <p id="resume-desc" class="resume-text"></p>
-          </div>
-          <div class="resume-actions">
-            <button id="btn-resume-quiz" class="btn btn-primary" type="button">繼續作答</button>
-            <button id="btn-discard-session" class="btn btn-ghost btn-sm" type="button">放棄這次</button>
-          </div>
-        </div>
-
-        <!-- Mastery Progress Card -->
-        <section class="card stats-card" aria-label="題庫完成進度">
-          <div class="stats-header">
-            <div>
-              <h2 class="section-title"><span id="home-subject-title">營養與保健</span>・題庫進度</h2>
-              <p class="section-sub">答對進「已完成區」，答錯進「未完成區」</p>
-            </div>
-            <div class="mastery-pct" id="home-mastery-pct">0%</div>
-          </div>
-
-          <div class="progress-track" aria-hidden="true">
-            <div class="progress-fill" id="home-progress-fill" style="width: 0%"></div>
-          </div>
-
-          <div class="stats-grid">
-            <button id="stat-unfinished-btn" class="stat-box stat-unfinished" type="button" title="檢視未完成區">
-              <span class="stat-label">未完成區（待刷題庫）</span>
-              <span class="stat-value" id="home-unfinished-count">250</span>
-              <span class="stat-hint">點擊查看題目 →</span>
-            </button>
-            <button id="stat-completed-btn" class="stat-box stat-completed" type="button" title="檢視已完成區">
-              <span class="stat-label">已完成區（已答對）</span>
-              <span class="stat-value" id="home-completed-count">0</span>
-              <span class="stat-hint">點擊查看題目 →</span>
-            </button>
-            <div class="stat-box stat-accuracy">
-              <span class="stat-label">累計作答／正確率</span>
-              <span class="stat-value" id="home-accuracy">—</span>
-              <span class="stat-hint" id="home-attempts-hint">尚未作答</span>
-            </div>
-          </div>
-        </section>
-
-        <!-- Mode & Start Card -->
-        <section class="card start-card" aria-label="開始測驗與抽題">
-          <h2 class="section-title">開始測驗（即時刷題）</h2>
-          <p class="section-sub">點選選項立刻顯示對錯與正解，答對移入「已完成區」、答錯留在或退回「未完成區」。</p>
-
-          <div class="draw-preview" id="draw-preview">
-            <!-- Populated dynamically -->
-          </div>
-
-          <button id="btn-start-quiz" class="btn btn-primary btn-lg btn-block" type="button">
-            開始 50 題測驗
-          </button>
-
-          <button id="btn-open-study-cta" class="btn btn-outline btn-block study-cta-btn" type="button">
-            先看題庫複習（含正解與中譯）
-          </button>
-
-          <ul class="rule-notes">
-            <li>每次出題皆會隨機打亂 A–D 選項順序，避免死背字母位置。</li>
-            <li>作答時可勾選「這題是用猜的」，猜對的題目會自動歸入未完成區並計入錯題。</li>
-            <li>題目與選項預設以英文呈現，作答時可隨時展開內建繁體中文翻譯對照。</li>
-          </ul>
-        </section>
-
-        <!-- Data Backup & Management Card -->
-        <section class="card backup-card" aria-label="進度備份與管理">
-          <div class="backup-header">
-            <div>
-              <h2 class="section-title">進度保存與備份</h2>
-              <p class="section-sub">進度自動儲存在此瀏覽器，匯出 JSON 會一次備份兩科完整進度。</p>
-            </div>
-          </div>
-          <div class="backup-actions">
-            <button id="btn-export-json" class="btn btn-outline btn-sm" type="button">匯出進度 JSON</button>
-            <button id="btn-import-json" class="btn btn-outline btn-sm" type="button">匯入進度 JSON</button>
-            <input id="input-import-file" type="file" accept=".json,application/json" class="sr-only">
-            <button id="btn-reset-all-home" class="btn btn-danger-outline btn-sm" type="button">重置本科進度</button>
-          </div>
-        </section>
-      </main>
-    </section>
-
-    <!-- ==================== VIEW: QUIZ ==================== -->
-    <section id="view-quiz" class="view hidden" aria-label="測驗作答區">
-      <header class="quiz-header">
-        <div class="quiz-header-inner">
-          <button id="btn-quiz-back" class="btn btn-ghost btn-sm" type="button" aria-label="返回首頁">
-            ← 首頁
-          </button>
-          <div class="quiz-progress-meta">
-            <span id="quiz-subject-badge" class="pill pill-neutral">營養與保健</span>
-            <span id="quiz-mode-badge" class="pill pill-teal">即時刷題</span>
-            <span id="quiz-counter" class="quiz-counter">1 / 50</span>
-          </div>
-          <div class="quiz-header-tools">
-            <button id="btn-global-zh" class="btn btn-outline btn-xs" type="button" aria-pressed="false">
-              中譯：關
-            </button>
-            <button id="btn-open-grid" class="btn btn-outline btn-xs" type="button">
-              題目總覽
-            </button>
-          </div>
-        </div>
-        <div class="quiz-progress-track">
-          <div id="quiz-progress-fill" class="quiz-progress-fill" style="width: 2%"></div>
-        </div>
-      </header>
-
-      <main class="container quiz-main">
-        <div id="quiz-deck-summary" class="deck-summary"></div>
-
-        <article class="card question-card" id="question-card">
-          <div class="q-meta-row">
-            <span id="q-week-tag" class="pill pill-neutral"></span>
-            <span id="q-source-tag" class="pill"></span>
-            <button id="btn-toggle-q-zh" class="btn btn-ghost btn-xs q-zh-btn" type="button">
-              顯示中文翻譯
-            </button>
-          </div>
-
-          <h2 id="q-text-en" class="q-text-en"></h2>
-          <p id="q-text-zh" class="q-text-zh hidden"></p>
-
-          <div id="options-list" class="options-list" role="radiogroup" aria-label="題目選項">
-            <!-- 4 option buttons rendered dynamically -->
-          </div>
-
-          <div class="guess-row">
-            <button id="btn-toggle-guess" class="btn btn-outline btn-sm guess-toggle-btn" type="button" aria-pressed="false">
-              <span class="guess-check" aria-hidden="true">☐</span>
-              <span id="guess-btn-label">這題是用猜的（猜對也歸未完成區與錯題）</span>
-            </button>
-          </div>
-
-          <div id="instant-feedback" class="feedback-banner hidden" role="status" aria-live="polite">
-            <div id="feedback-title" class="feedback-title"></div>
-            <div id="feedback-detail" class="feedback-detail"></div>
-          </div>
-        </article>
-      </main>
-
-      <footer class="quiz-footer">
-        <div class="quiz-footer-inner">
-          <button id="btn-prev-q" class="btn btn-outline" type="button">上一題</button>
-          <button id="btn-footer-grid" class="btn btn-ghost btn-sm mobile-only" type="button">總覽</button>
-          <button id="btn-next-q" class="btn btn-primary" type="button">下一題</button>
-          <button id="btn-submit-exam" class="btn btn-accent hidden" type="button">交卷批改</button>
-        </div>
-      </footer>
-    </section>
-
-    <!-- ==================== VIEW: RESULT ==================== -->
-    <section id="view-result" class="view hidden" aria-label="測驗結果與檢討">
-      <header class="top-bar">
-        <button id="btn-result-home" class="btn btn-ghost btn-sm" type="button">← 返回首頁</button>
-        <h1 class="top-bar-title"><span id="res-subject-badge">營養與保健</span>・測驗結算</h1>
-        <button id="btn-result-pool" class="btn btn-outline btn-sm" type="button">題庫分區</button>
-      </header>
-
-      <main class="container result-layout">
-        <section class="card result-summary-card">
-          <div class="score-hero">
-            <div class="score-circle">
-              <span id="res-score-num" class="score-num">0</span>
-              <span class="score-den">/ 50</span>
-            </div>
-            <div class="score-details">
-              <div id="res-pct" class="score-pct">正確率 0%</div>
-              <p id="res-summary-text" class="score-sub"></p>
-              <div class="res-badges" id="res-badges"></div>
-            </div>
-          </div>
-
-          <div class="result-cta-row">
-            <button id="btn-retry-50" class="btn btn-primary" type="button">再抽 50 題</button>
-            <button id="btn-res-to-home" class="btn btn-outline" type="button">回首頁看進度</button>
-          </div>
-        </section>
-
-        <section class="card review-section">
-          <div class="review-toolbar">
-            <div class="segmented" role="tablist" aria-label="檢討篩選">
-              <button class="seg-btn active" data-filter="all" type="button">全部 (50)</button>
-              <button class="seg-btn" data-filter="wrong" type="button">只看錯題</button>
-              <button class="seg-btn" data-filter="correct" type="button">只看答對</button>
-            </div>
-            <button id="btn-review-zh-all" class="btn btn-outline btn-xs" type="button">展開全部中譯</button>
-          </div>
-          <div id="review-list" class="review-list"></div>
-        </section>
-      </main>
-    </section>
-
-    <!-- ==================== VIEW: POOL MANAGER ==================== -->
-    <section id="view-pool" class="view hidden" aria-label="已完成與未完成題庫管理">
-      <header class="top-bar">
-        <button id="btn-pool-home" class="btn btn-ghost btn-sm" type="button">← 返回首頁</button>
-        <h1 class="top-bar-title">題庫分區管理</h1>
-        <button id="btn-pool-reset" class="btn btn-danger-outline btn-xs" type="button">重置本科</button>
-      </header>
-
-      <main class="container pool-layout">
-        <div class="pool-tabs card" id="pool-subject-switch" role="tablist" aria-label="切換分區檢視科目">
-          <button id="pool-subj-nutrition" class="pool-tab active" data-subject="nutrition" type="button">營養與保健 (250)</button>
-          <button id="pool-subj-indian" class="pool-tab" data-subject="indian" type="button">印度傳統保健法 (225)</button>
-        </div>
-
-        <div class="pool-tabs card">
-          <button id="tab-unfinished" class="pool-tab active" type="button">
-            未完成區 <span id="tab-unfinished-count" class="tab-count">250</span>
-          </button>
-          <button id="tab-completed" class="pool-tab" type="button">
-            已完成區 <span id="tab-completed-count" class="tab-count">0</span>
-          </button>
-        </div>
-
-        <div class="card pool-filters">
-          <input id="pool-search" class="input" type="search" placeholder="搜尋英文或中文題目關鍵字...">
-          <div class="filter-row">
-            <select id="pool-week-filter" class="select" aria-label="篩選週次">
-              <option value="all">全部週次</option>
-            </select>
-            <select id="pool-sort" class="select" aria-label="排序方式">
-              <option value="order">依週次與題號</option>
-              <option value="wrong_desc">錯題次數高到低</option>
-            </select>
-          </div>
-        </div>
-
-        <div id="pool-list" class="pool-list"></div>
-      </main>
-    </section>
-
-    <!-- ==================== VIEW: STUDY / REVIEW ==================== -->
-    <section id="view-study" class="view hidden" aria-label="考前題庫複習區">
-      <header class="top-bar">
-        <button id="btn-study-home" class="btn btn-ghost btn-sm" type="button">← 返回首頁</button>
-        <h1 class="top-bar-title">題庫複習區</h1>
-        <button id="btn-study-start-quiz" class="btn btn-primary btn-xs" type="button">開始 50 題測驗</button>
-      </header>
-
-      <main class="container study-layout">
-        <div class="pool-tabs card" id="study-subject-switch" role="tablist" aria-label="切換複習科目">
-          <button id="study-subj-nutrition" class="pool-tab active" data-subject="nutrition" type="button">營養與保健 (250)</button>
-          <button id="study-subj-indian" class="pool-tab" data-subject="indian" type="button">印度傳統保健法 (225)</button>
-        </div>
-
-        <div class="card study-controls">
-          <input id="study-search" class="input" type="search" placeholder="搜尋英文、中文或題號...">
-          <div class="filter-row">
-            <select id="study-week-filter" class="select" aria-label="篩選複習週次">
-              <option value="all">全部週次</option>
-            </select>
-            <select id="study-scope-filter" class="select" aria-label="篩選複習範圍">
-              <option value="all">全部題目</option>
-              <option value="unfinished">只看未完成區</option>
-              <option value="wrong">只看曾答錯題</option>
-            </select>
-          </div>
-          <div class="study-toggles">
-            <button id="btn-study-show-ans" class="btn btn-outline btn-xs study-toggle-btn active" type="button" aria-pressed="true">
-              顯示正解：開
-            </button>
-            <button id="btn-study-only-ans" class="btn btn-outline btn-xs study-toggle-btn" type="button" aria-pressed="false">
-              只看正解：關
-            </button>
-            <button id="btn-study-show-zh" class="btn btn-outline btn-xs study-toggle-btn active" type="button" aria-pressed="true">
-              中文翻譯：開
-            </button>
-          </div>
-          <div id="study-count-info" class="study-count-info"></div>
-        </div>
-
-        <div id="study-list" class="study-list"></div>
-      </main>
-
-      <button id="btn-study-top" class="btn btn-primary btn-sm fab-top hidden" type="button">↑ 回到頂部</button>
-    </section>
-
-    <!-- ==================== MODAL: QUESTION NAVIGATOR ==================== -->
-    <div id="nav-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="nav-modal-title">
-      <div class="modal-backdrop" id="nav-modal-backdrop"></div>
-      <div class="modal-sheet">
-        <div class="modal-header">
-          <div>
-            <h2 id="nav-modal-title" class="modal-title">50 題作答總覽</h2>
-            <p id="nav-modal-sub" class="modal-sub"></p>
-          </div>
-          <button id="btn-close-grid" class="btn btn-ghost btn-sm" type="button">關閉</button>
-        </div>
-        <div id="nav-grid" class="nav-grid"></div>
-        <div class="modal-footer">
-          <div class="legend">
-            <span class="legend-item"><i class="dot dot-current"></i>目前題</span>
-            <span class="legend-item"><i class="dot dot-correct"></i>答對</span>
-            <span class="legend-item"><i class="dot dot-wrong"></i>答錯</span>
-            <span class="legend-item"><i class="dot dot-empty"></i>未作答</span>
-          </div>
-          <button id="btn-modal-submit" class="btn btn-accent hidden" type="button">交卷批改</button>
-        </div>
+  <main class="page-wrap">
+    <header class="hero">
+      <div class="hero-badge">NCHU</div>
+      <div>
+        <h1 class="hero-title">大二期末急救｜考前複習總入口</h1>
+        <p class="hero-sub">選擇要複習的科目，進度皆自動儲存在你的裝置瀏覽器中。</p>
       </div>
-    </div>
+    </header>
 
-    <!-- Toast notification -->
-    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
-  </div>
+    <section class="cards-grid" aria-label="科目複習入口">
+      <a class="portal-card" href="./kumar/">
+        <div class="card-top">
+          <div class="card-icon">🩺</div>
+          <span class="pill">選擇題刷題・475 題</span>
+        </div>
+        <div>
+          <h2 class="card-title">古山吉</h2>
+          <p class="card-desc">營養與保健（250 題）・印度傳統保健法（225 題）</p>
+        </div>
+        <ul class="feature-list">
+          <li>雙區循環 50 題即時測驗，答錯或「用猜的」自動退回未完成區</li>
+          <li>考前題庫複習區，支援搜尋、只看正解速讀與繁中翻譯對照</li>
+          <li>支援兩科獨立進度與 JSON 匯出／匯入備份</li>
+        </ul>
+        <div class="card-footer">
+          <span id="kumar-progress" class="progress-note">點擊進入刷題與題庫複習</span>
+          <span class="enter-cta">進入古山吉 →</span>
+        </div>
+      </a>
 
-  <script src="./questions.js"></script>
-  <script src="./app.js"></script>
+      <a class="portal-card" href="./electronics-ch6/">
+        <div class="card-top">
+          <div class="card-icon">⚡</div>
+          <span class="pill pill-amber">計算與電路・149 題</span>
+        </div>
+        <div>
+          <h2 class="card-title">電子學 Ch.6</h2>
+          <p class="card-desc">Sedra/Smith 8th Ed.｜Transistor Amplifiers（137 習題＋12 例題）</p>
+        </div>
+        <ul class="feature-list">
+          <li>無損去畫記原書題目與電路圖，引用內文圖自動附上</li>
+          <li>預設遮蔽解答，展開對照官方解答手冊原圖＋繁中分步驟導讀</li>
+          <li>依 6.1–6.5 小節、綠字必考、設計題 D 篩選，內建 Ch.6 公式速查表</li>
+        </ul>
+        <div class="card-footer">
+          <span id="elec-progress" class="progress-note">點擊進入單題專注複習</span>
+          <span class="enter-cta">進入電子學 Ch.6 →</span>
+        </div>
+      </a>
+    </section>
+
+    <p class="foot-note">所有作答紀錄與熟練度皆儲存於本機瀏覽器 <code>localStorage</code>，離線與手機皆可使用。</p>
+  </main>
+
+  <script>
+    (() => {
+      try {
+        const kRaw = localStorage.getItem("nchu_multi_quiz_v2");
+        if (kRaw) {
+          const k = JSON.parse(kRaw);
+          const nut = k.subjects && k.subjects.nutrition && Array.isArray(k.subjects.nutrition.completedIds)
+            ? k.subjects.nutrition.completedIds.length : 0;
+          const ind = k.subjects && k.subjects.indian && Array.isArray(k.subjects.indian.completedIds)
+            ? k.subjects.indian.completedIds.length : 0;
+          if (nut > 0 || ind > 0) {
+            document.getElementById("kumar-progress").textContent =
+              `進度：營養 ${nut}/250 · 印度 ${ind}/225`;
+          }
+        }
+      } catch {}
+
+      try {
+        const eRaw = localStorage.getItem("nchu_electronics_ch6_v1");
+        if (eRaw) {
+          const e = JSON.parse(eRaw);
+          if (e && e.statuses && typeof e.statuses === "object") {
+            const vals = Object.values(e.statuses);
+            const mastered = vals.filter((v) => v === "mastered").length;
+            const review = vals.filter((v) => v === "review").length;
+            if (mastered > 0 || review > 0) {
+              document.getElementById("elec-progress").textContent =
+                `進度：已精熟 ${mastered} · 待加強 ${review}`;
+            }
+          }
+        }
+      } catch {}
+    })();
+  </script>
 </body>
 </html>

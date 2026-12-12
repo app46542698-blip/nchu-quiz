@@ -1,0 +1,418 @@
+{
+  "p6.91": {
+    "devices": ["MOSFET"],
+    "topics": ["MOSFET 直流偏壓設計", "單電源分壓偏壓", "飽和區邊界餘裕"],
+    "keywords": "MOSFET classical biasing voltage divider single supply Fig. 6.50(c) saturation edge 單電源分壓偏壓 飽和區邊界",
+    "zhTranslation": "考慮圖 6.50(c) 所示之經典偏壓電路，使用 <span class=\"math\">9 V</span> 單電源。MOSFET 之參數為 <span class=\"math\"><i>V</i><sub>t</sub> = 0.7 V</span>、<span class=\"math\"><i>λ</i> = 0</span>、<span class=\"math\"><i>k</i><sub>n</sub> = 5 mA/V<sup>2</sup></span>。試設計電路使汲極電流為 <span class=\"math\">0.2 mA</span>，且 <span class=\"math\"><i>R</i><sub>S</sub></span> 與 <span class=\"math\"><i>R</i><sub>D</sub></span> 兩端壓降各約為電源電壓的三分之一；並取 <span class=\"math\"><i>R</i><sub>G1</sub></span> 與 <span class=\"math\"><i>R</i><sub>G2</sub></span> 中較大者為 <span class=\"math\">22 MΩ</span>。<br>請問你選用的 <span class=\"math\"><i>R</i><sub>G1</sub></span>、<span class=\"math\"><i>R</i><sub>G2</sub></span>、<span class=\"math\"><i>R</i><sub>S</sub></span> 與 <span class=\"math\"><i>R</i><sub>D</sub></span> 數值為何？請以兩位有效數字表示。依此設計，汲極電壓距離飽和區邊界（進入三極管區之臨界值）尚有多少電壓餘裕？",
+    "zhHint": "先由飽和區電流公式求出過驅動電壓 <i>V</i><sub>OV</sub> 與 <i>V</i><sub>GS</sub>，再依三分之一電源壓降分配求出 <i>R</i><sub>S</sub>、<i>R</i><sub>D</sub> 與 <i>V</i><sub>G</sub>，最後依壓降比例決定較大的閘極分壓電阻為 22 MΩ。",
+    "zhGuide": {
+      "concept": "單電源四電阻分壓偏壓利用 <i>R</i><sub>S</sub> 的負回授穩定靜態電流 <i>I</i><sub>D</sub>；將 <i>V</i><sub>DD</sub> 均分為三份（<i>R</i><sub>S</sub>、<i>V</i><sub>DS</sub>、<i>R</i><sub>D</sub>）可同時兼顧偏壓穩定度與輸出擺幅。",
+      "steps": [
+        {
+          "title": "步驟 1：求過驅動電壓與閘源極電壓",
+          "html": "假設電晶體工作於飽和區（<span class=\"math\"><i>λ</i> = 0</span>），由 <span class=\"math\"><i>I</i><sub>D</sub> = 0.2 mA</span> 得：<span class=\"math-block\"><i>I</i><sub>D</sub> = <span class=\"frac\"><span>1</span><span>2</span></span><i>k</i><sub>n</sub><i>V</i><sub>OV</sub><sup>2</sup> ⇒ 0.2 = <span class=\"frac\"><span>1</span><span>2</span></span> × 5 × <i>V</i><sub>OV</sub><sup>2</sup> ⇒ <i>V</i><sub>OV</sub> = 0.28 V</span>因此：<span class=\"math-block\"><i>V</i><sub>GS</sub> = <i>V</i><sub>t</sub> + <i>V</i><sub>OV</sub> = 0.7 + 0.28 = 0.98 ≈ 1 V</span>"
+        },
+        {
+          "title": "步驟 2：計算 <i>R</i><sub>S</sub>、<i>R</i><sub>D</sub> 與閘極電壓 <i>V</i><sub>G</sub>",
+          "html": "依題意使 <span class=\"math\"><i>R</i><sub>S</sub></span> 與 <span class=\"math\"><i>R</i><sub>D</sub></span> 壓降各為 <span class=\"math\"><i>V</i><sub>DD</sub> / 3 = 3 V</span>：<span class=\"math-block\"><i>V</i><sub>S</sub> = <i>I</i><sub>D</sub><i>R</i><sub>S</sub> = 3 V ⇒ <i>R</i><sub>S</sub> = <span class=\"frac\"><span>3</span><span>0.2</span></span> = 15 kΩ</span><span class=\"math-block\"><i>I</i><sub>D</sub><i>R</i><sub>D</sub> = 3 V ⇒ <i>R</i><sub>D</sub> = <span class=\"frac\"><span>3</span><span>0.2</span></span> = 15 kΩ</span>閘極直流電壓為：<span class=\"math-block\"><i>V</i><sub>G</sub> = <i>V</i><sub>S</sub> + <i>V</i><sub>GS</sub> = 3 + 1 = 4 V</span>"
+        },
+        {
+          "title": "步驟 3：設計分壓電阻 <i>R</i><sub>G1</sub> 與 <i>R</i><sub>G2</sub>",
+          "html": "<span class=\"math\"><i>R</i><sub>G1</sub></span> 兩端壓降為 <span class=\"math\">9 − 4 = 5 V</span>，大於 <span class=\"math\"><i>R</i><sub>G2</sub></span> 兩端壓降 <span class=\"math\">4 V</span>，故選用較大者 <span class=\"math\"><i>R</i><sub>G1</sub> = 22 MΩ</span>：<span class=\"math-block\"><span class=\"frac\"><span><i>R</i><sub>G2</sub></span><span><i>R</i><sub>G1</sub></span></span> = <span class=\"frac\"><span>4 V</span><span>5 V</span></span> ⇒ <i>R</i><sub>G2</sub> = 0.8 × 22 = 17.6 MΩ</span>取兩位有效數字得 <span class=\"math\"><i>R</i><sub>G2</sub> = 18 MΩ</span>。此時實際 <span class=\"math\"><i>V</i><sub>G</sub> = 9 × <span class=\"frac\"><span>18</span><span>22 + 18</span></span> = 4.05 V</span>，對應 <span class=\"math\"><i>I</i><sub>D</sub> = 0.204 mA</span>，極為接近設計目標 <span class=\"math\">0.2 mA</span>。"
+        },
+        {
+          "title": "步驟 4：求汲極與飽和區邊界之餘裕",
+          "html": "汲極電壓為 <span class=\"math\"><i>V</i><sub>D</sub> = <i>V</i><sub>DD</sub> − <i>I</i><sub>D</sub><i>R</i><sub>D</sub> ≈ 9 − 3 = +6 V</span>。MOSFET 維持飽和區需滿足 <span class=\"math\"><i>v</i><sub>D</sub> ≥ <i>V</i><sub>G</sub> − <i>V</i><sub>t</sub> = 4 − 0.7 = 3.3 V</span>，故汲極電壓距離飽和區邊界尚有：<span class=\"math-block\">6 − 3.3 = 2.7 V</span>"
+        }
+      ],
+      "pitfalls": [
+        "MOSFET 閘極電流為 0，故分壓電阻 <i>R</i><sub>G1</sub>、<i>R</i><sub>G2</sub> 壓降比例直接等於電阻比例；題目要求較大者為 22 MΩ，應先比較兩端壓降（5 V vs. 4 V）再指派 <i>R</i><sub>G1</sub>。",
+        "取兩位有效數字將 <i>R</i><sub>G2</sub> 選為 18 MΩ 後，若檢查實際 <i>I</i><sub>D</sub> 會略升至 0.204 mA。"
+      ],
+      "finalAnswer": "R_G1 = 22 MΩ, R_G2 = 18 MΩ, R_S = 15 kΩ, R_D = 15 kΩ；汲極電壓距離飽和區邊界尚有 2.7 V"
+    }
+  },
+  "p6.92": {
+    "devices": ["MOSFET"],
+    "topics": ["MOSFET 雙電源偏壓", "直流偏壓點設計", "最大對稱擺幅"],
+    "keywords": "MOSFET dual supply bias Fig. 6.50(e) midway cutoff triode 雙電源偏壓 截止區 三極管區中點",
+    "zhTranslation": "使用圖 6.50(e) 所示之電路拓撲，將 NMOS 電晶體偏壓於 <span class=\"math\"><i>I</i><sub>D</sub> = 0.5 mA</span>，且使 <span class=\"math\"><i>V</i><sub>D</sub></span> 位於截止點與進入三極管區起點之間的中點。可用電源為 <span class=\"math\">±5 V</span>，NMOS 參數為 <span class=\"math\"><i>V</i><sub>t</sub> = 1.0 V</span>、<span class=\"math\"><i>λ</i> = 0</span>、<span class=\"math\"><i>k</i><sub>n</sub> = 1 mA/V<sup>2</sup></span>，並使用 <span class=\"math\">10 MΩ</span> 的閘極偏壓電阻。試以兩位有效數字指定 <span class=\"math\"><i>R</i><sub>S</sub></span> 與 <span class=\"math\"><i>R</i><sub>D</sub></span>。",
+    "zhHint": "雙電源電路中閘極經 <i>R</i><sub>G</sub> 接地故 <i>V</i><sub>G</sub> = 0 V；分別寫出截止時汲極電壓 (+5 V) 與飽和區邊界 (<i>V</i><sub>G</sub> − <i>V</i><sub>t</sub>) 取平均即可定出 <i>V</i><sub>D</sub>。",
+    "zhGuide": {
+      "concept": "在 ±<i>V</i> 雙電源偏壓中，<i>V</i><sub>G</sub> = 0 V 使源極位於負電位 −<i>V</i><sub>GS</sub>；將直流工作點 <i>V</i><sub>D</sub> 設於截止點 (+<i>V</i><sub>DD</sub>) 與飽和邊界 (<i>V</i><sub>G</sub> − <i>V</i><sub>t</sub>) 之中點可獲得最大的對稱擺幅。",
+      "steps": [
+        {
+          "title": "步驟 1：求 <i>V</i><sub>OV</sub>、<i>V</i><sub>GS</sub> 與源極電壓 <i>V</i><sub>S</sub>",
+          "html": "由飽和區電流公式求過驅動電壓：<span class=\"math-block\"><i>I</i><sub>D</sub> = <span class=\"frac\"><span>1</span><span>2</span></span><i>k</i><sub>n</sub><i>V</i><sub>OV</sub><sup>2</sup> ⇒ 0.5 = <span class=\"frac\"><span>1</span><span>2</span></span> × 1 × <i>V</i><sub>OV</sub><sup>2</sup> ⇒ <i>V</i><sub>OV</sub> = 1 V</span><span class=\"math-block\"><i>V</i><sub>GS</sub> = <i>V</i><sub>t</sub> + <i>V</i><sub>OV</sub> = 1.0 + 1 = 2 V</span>因閘極無直流電流，故 <span class=\"math\"><i>V</i><sub>G</sub> = 0 V</span>，得源極電位：<span class=\"math-block\"><i>V</i><sub>S</sub> = −<i>V</i><sub>GS</sub> = −2 V</span>"
+        },
+        {
+          "title": "步驟 2：計算源極電阻 <i>R</i><sub>S</sub>",
+          "html": "負電源為 <span class=\"math\">−5 V</span>，故：<span class=\"math-block\"><i>R</i><sub>S</sub> = <span class=\"frac\"><span><i>V</i><sub>S</sub> − (−5)</span><span><i>I</i><sub>D</sub></span></span> = <span class=\"frac\"><span>−2 + 5</span><span>0.5</span></span> = 6.0 kΩ</span>"
+        },
+        {
+          "title": "步驟 3：求中點汲極電壓 <i>V</i><sub>D</sub> 與汲極電阻 <i>R</i><sub>D</sub>",
+          "html": "截止時電流為零，<span class=\"math\"><i>V</i><sub>D,cutoff</sub> = +5 V</span>；進入三極管區之邊界為 <span class=\"math\"><i>V</i><sub>D,sat</sub> = <i>V</i><sub>G</sub> − <i>V</i><sub>t</sub> = 0 − 1.0 = −1 V</span>。取兩者之中點：<span class=\"math-block\"><i>V</i><sub>D</sub> = <span class=\"frac\"><span>5 + (−1)</span><span>2</span></span> = +2 V</span>因此汲極電阻為：<span class=\"math-block\"><i>R</i><sub>D</sub> = <span class=\"frac\"><span>5 − 2</span><span>0.5</span></span> = 6.0 kΩ</span>"
+        }
+      ],
+      "pitfalls": [
+        "計算進入三極管區邊界 <i>V</i><sub>D</sub> = <i>V</i><sub>G</sub> − <i>V</i><sub>t</sub> 時，若閘極為固定偏壓（<i>V</i><sub>G</sub> = 0 V），邊界取決於 <i>V</i><sub>G</sub> − <i>V</i><sub>t</sub> = −1 V，切勿誤代入 <i>V</i><sub>S</sub>。",
+        "官方解答中計算 <i>R</i><sub>S</sub> 的分母誤植為 <i>I</i><sub>C</sub>，實際應為 MOSFET 汲極電流 <i>I</i><sub>D</sub> = 0.5 mA。"
+      ],
+      "finalAnswer": "R_S = 6.0 kΩ (6 kΩ), R_D = 6.0 kΩ (6 kΩ)"
+    }
+  },
+  "p6.93": {
+    "devices": ["MOSFET"],
+    "topics": ["MOSFET 偏壓分析", "電流穩定度", "元件參數變異"],
+    "keywords": "MOSFET bias analysis source resistance kn variation percentage increase 偏壓電流 參數變異 源極負回授",
+    "zhTranslation": "將一顆 NMOS 電晶體接成圖 6.50(c) 之偏壓電路，其中 <span class=\"math\"><i>V</i><sub>G</sub> = 5 V</span>、<span class=\"math\"><i>R</i><sub>S</sub> = 3 kΩ</span>。該電晶體具有 <span class=\"math\"><i>V</i><sub>t</sub> = 1 V</span> 與 <span class=\"math\"><i>k</i><sub>n</sub> = 2 mA/V<sup>2</sup></span>。試求所得之偏壓電流 <span class=\"math\"><i>I</i><sub>D</sub></span>。若改用一顆 <span class=\"math\"><i>k</i><sub>n</sub></span> 高出 <span class=\"math\">50%</span> 的電晶體，則 <span class=\"math\"><i>I</i><sub>D</sub></span> 將增加百分之多少？",
+    "zhHint": "以 <i>V</i><sub>GS</sub> = <i>V</i><sub>G</sub> − <i>I</i><sub>D</sub><i>R</i><sub>S</sub> 代入飽和區電流公式解一元二次方程式，並利用 <i>V</i><sub>GS</sub> > <i>V</i><sub>t</sub> 剔除不合理解。",
+    "zhGuide": {
+      "concept": "源極電阻 <i>R</i><sub>S</sub> 透過負回授大幅抑制元件跨導參數 <i>k</i><sub>n</sub> 變異對靜態電流 <i>I</i><sub>D</sub> 的影響；解二次方程式時必須檢驗 <i>V</i><sub>GS</sub> > <i>V</i><sub>t</sub>。",
+      "steps": [
+        {
+          "title": "步驟 1：求原始電晶體（<i>k</i><sub>n</sub> = 2 mA/V<sup>2</sup>）的偏壓電流",
+          "html": "源極電壓 <span class=\"math\"><i>V</i><sub>S</sub> = <i>I</i><sub>D</sub><i>R</i><sub>S</sub> = 3<i>I</i><sub>D</sub></span>，故 <span class=\"math\"><i>V</i><sub>GS</sub> = 5 − 3<i>I</i><sub>D</sub></span>。代入飽和區公式：<span class=\"math-block\"><i>I</i><sub>D</sub> = <span class=\"frac\"><span>1</span><span>2</span></span><i>k</i><sub>n</sub>(<i>V</i><sub>GS</sub> − <i>V</i><sub>t</sub>)<sup>2</sup> = <span class=\"frac\"><span>1</span><span>2</span></span> × 2 × (5 − 3<i>I</i><sub>D</sub> − 1)<sup>2</sup> = 16 − 24<i>I</i><sub>D</sub> + 9<i>I</i><sub>D</sub><sup>2</sup></span>整理得：<span class=\"math-block\">9<i>I</i><sub>D</sub><sup>2</sup> − 25<i>I</i><sub>D</sub> + 16 = 0 ⇒ <i>I</i><sub>D</sub> = 1.78 mA 或 1 mA</span>當 <span class=\"math\"><i>I</i><sub>D</sub> = 1.78 mA</span> 時，<span class=\"math\"><i>V</i><sub>S</sub> = 5.33 V &gt; <i>V</i><sub>G</sub></span>，電晶體已截止故不合理；因此 <span class=\"math\"><i>I</i><sub>D</sub> = 1 mA</span>。"
+        },
+        {
+          "title": "步驟 2：求 <i>k</i><sub>n</sub> 增加 50% 後的偏壓電流與增加百分比",
+          "html": "當 <span class=\"math\"><i>k</i><sub>n</sub> = 1.5 × 2 = 3 mA/V<sup>2</sup></span> 時：<span class=\"math-block\"><i>I</i><sub>D</sub> = <span class=\"frac\"><span>1</span><span>2</span></span> × 3 × (4 − 3<i>I</i><sub>D</sub>)<sup>2</sup> = 1.5(16 − 24<i>I</i><sub>D</sub> + 9<i>I</i><sub>D</sub><sup>2</sup>)</span>化簡得：<span class=\"math-block\">9<i>I</i><sub>D</sub><sup>2</sup> − 24.67<i>I</i><sub>D</sub> + 16 = 0</span>解得兩個根為 <span class=\"math\">1.69 mA</span>（不合理）與 <span class=\"math\">1.05 mA</span>（精確值 <span class=\"math\">1.054 mA</span>）。因此電流增加百分比為：<span class=\"math-block\"><span class=\"frac\"><span>1.05 − 1</span><span>1</span></span> × 100% = 5%</span>（若未四捨五入則約為 <span class=\"math\">5.4%</span>）。"
+        }
+      ],
+      "pitfalls": [
+        "解 <i>I</i><sub>D</sub> 的二次方程式一定會出現兩個正根，其中較大的根會使 <i>V</i><sub>S</sub> > <i>V</i><sub>G</sub> − <i>V</i><sub>t</sub>（即 <i>V</i><sub>GS</sub> < <i>V</i><sub>t</sub>），務必排除！",
+        "官方解答最後列到 <i>I</i><sub>D</sub> = 1.05 mA，別忘了進一步依題意算出電流增加百分比（5%）。"
+      ],
+      "finalAnswer": "原始 I_D = 1 mA；k_n 增加 50% 後 I_D = 1.05 mA，增加百分比為 5%（精確值約 5.4%）"
+    }
+  },
+  "p6.94": {
+    "devices": ["MOSFET"],
+    "topics": ["PMOS 直流偏壓設計", "飽和區邊界條件", "單電源分壓偏壓"],
+    "keywords": "PMOS biasing design Fig. P6.94 saturation edge V_SG voltage divider PMOS 偏壓設計 飽和區條件",
+    "zhTranslation": "設計圖 P6.94 所示之 PMOS 電路，使其在飽和區工作，且 <span class=\"math\"><i>V</i><sub>D</sub></span> 距離進入三極管區之邊界尚有 <span class=\"math\">1 V</span>，同時滿足 <span class=\"math\"><i>I</i><sub>D</sub> = 1 mA</span> 與 <span class=\"math\"><i>V</i><sub>D</sub> = 3 V</span>。針對下列兩種電晶體分別完成設計（分壓器電流請取 <span class=\"math\">10 μA</span>）：<br>(a) <span class=\"math\">|<i>V</i><sub>t</sub>| = 1 V</span> 且 <span class=\"math\"><i>k'</i><sub>p</sub>(<i>W</i>/<i>L</i>) = 0.5 mA/V<sup>2</sup></span><br>(b) <span class=\"math\">|<i>V</i><sub>t</sub>| = 2 V</span> 且 <span class=\"math\"><i>k'</i><sub>p</sub>(<i>W</i>/<i>L</i>) = 1.25 mA/V<sup>2</sup></span><br>對每一種情況，試求 <span class=\"math\"><i>V</i><sub>G</sub></span>、<span class=\"math\"><i>V</i><sub>D</sub></span>、<span class=\"math\"><i>V</i><sub>S</sub></span>、<span class=\"math\"><i>R</i><sub>1</sub></span>、<span class=\"math\"><i>R</i><sub>2</sub></span>、<span class=\"math\"><i>R</i><sub>S</sub></span> 與 <span class=\"math\"><i>R</i><sub>D</sub></span> 之值。",
+    "zhHint": "PMOS 進入飽和區條件為 <i>V</i><sub>SD</sub> ≥ <i>V</i><sub>SG</sub> − |<i>V</i><sub>t</sub>|，即 <i>V</i><sub>D</sub> ≤ <i>V</i><sub>G</sub> + |<i>V</i><sub>t</sub>|；距三極管區邊界 1 V 代表 <i>V</i><sub>D</sub> = <i>V</i><sub>G</sub> + |<i>V</i><sub>t</sub>| − 1。",
+    "zhGuide": {
+      "concept": "PMOS 的源極接正電位、汲極接負側（或接地電阻），其電流方向由源極流向汲極；飽和區判別條件為 <i>V</i><sub>D</sub> ≤ <i>V</i><sub>G</sub> + |<i>V</i><sub>t</sub>|。",
+      "steps": [
+        {
+          "title": "步驟 1：求共通之 <i>R</i><sub>D</sub> 與 <i>V</i><sub>G</sub> + |<i>V</i><sub>t</sub>| 條件",
+          "html": "由圖 P6.94 知電源 <span class=\"math\"><i>V</i><sub>DD</sub> = +10 V</span>，且 <span class=\"math\"><i>I</i><sub>D</sub> = 1 mA</span>、<span class=\"math\"><i>V</i><sub>D</sub> = 3 V</span>，故：<span class=\"math-block\"><i>R</i><sub>D</sub> = <span class=\"frac\"><span><i>V</i><sub>D</sub></span><span><i>I</i><sub>D</sub></span></span> = <span class=\"frac\"><span>3 V</span><span>1 mA</span></span> = 3 kΩ</span>欲使電晶體在距離三極管區邊界 <span class=\"math\">1 V</span> 處操作於飽和區：<span class=\"math-block\"><i>V</i><sub>D</sub> = <i>V</i><sub>G</sub> + |<i>V</i><sub>t</sub>| − 1 ⇒ 3 = <i>V</i><sub>G</sub> + |<i>V</i><sub>t</sub>| − 1 ⇒ <i>V</i><sub>G</sub> + |<i>V</i><sub>t</sub>| = 4 V</span>"
+        },
+        {
+          "title": "步驟 2：第 (a) 題（|<i>V</i><sub>t</sub>| = 1 V, <i>k</i><sub>p</sub> = 0.5 mA/V<sup>2</sup>）",
+          "html": "<span class=\"math\"><i>V</i><sub>G</sub> = 4 − 1 = 3 V</span>。分壓器電流 <span class=\"math\"><i>I</i><sub>G</sub> = 10 μA</span>，故：<span class=\"math-block\"><i>R</i><sub>2</sub> = <span class=\"frac\"><span>3 V</span><span>10 μA</span></span> = 0.3 MΩ (300 kΩ), <i>R</i><sub>1</sub> = <span class=\"frac\"><span>10 − 3</span><span>10 μA</span></span> = 0.7 MΩ (700 kΩ)</span>再由 PMOS 飽和電流求 <span class=\"math\"><i>V</i><sub>SG</sub></span>：<span class=\"math-block\">1 = <span class=\"frac\"><span>1</span><span>2</span></span> × 0.5(<i>V</i><sub>SG</sub> − 1)<sup>2</sup> ⇒ <i>V</i><sub>SG</sub> = 3 V</span>故 <span class=\"math\"><i>V</i><sub>S</sub> = <i>V</i><sub>G</sub> + <i>V</i><sub>SG</sub> = 3 + 3 = 6 V</span>，且：<span class=\"math-block\"><i>R</i><sub>S</sub> = <span class=\"frac\"><span>10 − 6</span><span>1</span></span> = 4 kΩ</span>"
+        },
+        {
+          "title": "步驟 3：第 (b) 題（|<i>V</i><sub>t</sub>| = 2 V, <i>k</i><sub>p</sub> = 1.25 mA/V<sup>2</sup>）",
+          "html": "<span class=\"math\"><i>V</i><sub>G</sub> = 4 − 2 = 2 V</span>。由分壓器電流 <span class=\"math\">10 μA</span> 得：<span class=\"math-block\"><i>R</i><sub>2</sub> = <span class=\"frac\"><span>2 V</span><span>10 μA</span></span> = 0.2 MΩ (200 kΩ), <i>R</i><sub>1</sub> = <span class=\"frac\"><span>10 − 2</span><span>10 μA</span></span> = 0.8 MΩ (800 kΩ)</span>由飽和電流求 <span class=\"math\"><i>V</i><sub>SG</sub></span>：<span class=\"math-block\">1 = <span class=\"frac\"><span>1</span><span>2</span></span> × 1.25(<i>V</i><sub>SG</sub> − 2)<sup>2</sup> ⇒ <i>V</i><sub>SG</sub> = 2 + √1.6 = 3.265 V</span>故 <span class=\"math\"><i>V</i><sub>S</sub> = 2 + 3.265 = 5.265 V</span>，且：<span class=\"math-block\"><i>R</i><sub>S</sub> = <span class=\"frac\"><span>10 − 5.265</span><span>1</span></span> ≈ 4.7 kΩ</span>"
+        }
+      ],
+      "pitfalls": [
+        "PMOS 的極性與 NMOS 相反：<i>V</i><sub>S</sub> > <i>V</i><sub>G</sub> > <i>V</i><sub>D</sub>，進入三極管區的臨界條件為 <i>V</i><sub>D</sub> = <i>V</i><sub>G</sub> + |<i>V</i><sub>t</sub>|，且飽和區要求 <i>V</i><sub>D</sub> ≤ <i>V</i><sub>G</sub> + |<i>V</i><sub>t</sub>|。",
+        "<i>R</i><sub>S</sub> 接在 +10 V 與 <i>V</i><sub>S</sub> 之間，<i>R</i><sub>D</sub> 接在 <i>V</i><sub>D</sub> 與地之間，列歐姆定律時切勿搞反。"
+      ],
+      "finalAnswer": "(a) V_G = 3 V, V_D = 3 V, V_S = 6 V, R_1 = 0.7 MΩ, R_2 = 0.3 MΩ, R_S = 4 kΩ, R_D = 3 kΩ；(b) V_G = 2 V, V_D = 3 V, V_S = 5.265 V, R_1 = 0.8 MΩ, R_2 = 0.2 MΩ, R_S = 4.7 kΩ, R_D = 3 kΩ"
+    }
+  },
+  "p6.95": {
+    "devices": ["MOSFET"],
+    "topics": ["汲極至閘極回授偏壓", "直流偏壓設計", "飽和區信號擺幅"],
+    "keywords": "MOSFET feedback bias drain to gate Fig. P6.95 negative swing RG1 RG2 回授偏壓 汲極擺幅",
+    "zhTranslation": "圖 P6.95 顯示圖 6.52 回授偏壓電路的變化型。使用 <span class=\"math\">5 V</span> 電源與一顆參數為 <span class=\"math\"><i>V</i><sub>t</sub> = 0.8 V</span>、<span class=\"math\"><i>k</i><sub>n</sub> = 8 mA/V<sup>2</sup></span>、<span class=\"math\"><i>λ</i> = 0</span> 的 NMOS 電晶體，試設計電路使電晶體偏壓於 <span class=\"math\"><i>I</i><sub>D</sub> = 1 mA</span>，且 <span class=\"math\"><i>V</i><sub>DS</sub></span> 足夠大以允許汲極處有 <span class=\"math\">2 V</span> 負向信號擺幅而仍保持於飽和區。回授偏壓網路中最大電阻請選用 <span class=\"math\">22 MΩ</span>。<br>請問你選用的 <span class=\"math\"><i>R</i><sub>D</sub></span>、<span class=\"math\"><i>R</i><sub>G1</sub></span> 與 <span class=\"math\"><i>R</i><sub>G2</sub></span> 數值為何？所有電阻值請以兩位有效數字表示。",
+    "zhHint": "由 <i>I</i><sub>D</sub> = 1 mA 求出 <i>V</i><sub>OV</sub> 與 <i>V</i><sub>GS</sub>；為允許 2 V 負向擺幅而不進入三極管區，需設定 <i>V</i><sub>D</sub> = <i>V</i><sub>OV</sub> + 2 V，再依 <i>R</i><sub>G1</sub>、<i>R</i><sub>G2</sub> 的壓降決定何者為 22 MΩ。",
+    "zhGuide": {
+      "concept": "此電路利用汲極經分壓網路 <i>R</i><sub>G1</sub>、<i>R</i><sub>G2</sub> 回授至閘極，可將 <i>V</i><sub>D</sub> 設定在與 <i>V</i><sub>GS</sub> 不同的理想電位，同時維持負回授穩壓效果，且微安培級以下的分壓電流可忽略不計。",
+      "steps": [
+        {
+          "title": "步驟 1：求 <i>V</i><sub>OV</sub>、<i>V</i><sub>D</sub> 與汲極電阻 <i>R</i><sub>D</sub>",
+          "html": "由飽和電流求過驅動電壓：<span class=\"math-block\"><i>I</i><sub>D</sub> = <span class=\"frac\"><span>1</span><span>2</span></span><i>k</i><sub>n</sub><i>V</i><sub>OV</sub><sup>2</sup> ⇒ 1 = <span class=\"frac\"><span>1</span><span>2</span></span> × 8 × <i>V</i><sub>OV</sub><sup>2</sup> ⇒ <i>V</i><sub>OV</sub> = 0.5 V</span>電晶體在 <span class=\"math\"><i>v</i><sub>D</sub> &lt; <i>V</i><sub>OV</sub></span> 時離開飽和區，欲允許 <span class=\"math\">2 V</span> 負向擺幅，選取：<span class=\"math-block\"><i>V</i><sub>D</sub> = <i>V</i><sub>OV</sub> + 2 = 0.5 + 2 = 2.5 V</span>因回授分支電流 <span class=\"math\"><i>I</i><sub>G</sub> ≪ <i>I</i><sub>D</sub></span>，可得：<span class=\"math-block\"><i>R</i><sub>D</sub> = <span class=\"frac\"><span><i>V</i><sub>DD</sub> − <i>V</i><sub>D</sub></span><span><i>I</i><sub>D</sub></span></span> = <span class=\"frac\"><span>5 − 2.5</span><span>1</span></span> = 2.5 kΩ</span>"
+        },
+        {
+          "title": "步驟 2：決定回授分壓電阻 <i>R</i><sub>G1</sub> 與 <i>R</i><sub>G2</sub>",
+          "html": "閘源極偏壓為：<span class=\"math-block\"><i>V</i><sub>GS</sub> = <i>V</i><sub>t</sub> + <i>V</i><sub>OV</sub> = 0.8 + 0.5 = 1.3 V</span>故 <span class=\"math\"><i>R</i><sub>G2</sub></span> 兩端壓降為 <span class=\"math\">1.3 V</span>，而 <span class=\"math\"><i>R</i><sub>G1</sub></span> 兩端壓降為 <span class=\"math\">2.5 − 1.3 = 1.2 V</span>。因此 <span class=\"math\"><i>R</i><sub>G2</sub></span> 較大，選取 <span class=\"math\"><i>R</i><sub>G2</sub> = 22 MΩ</span>，由分壓比例得：<span class=\"math-block\"><span class=\"frac\"><span><i>R</i><sub>G1</sub></span><span><i>R</i><sub>G2</sub></span></span> = <span class=\"frac\"><span>1.2</span><span>1.3</span></span> ⇒ <i>R</i><sub>G1</sub> = <span class=\"frac\"><span>1.2</span><span>1.3</span></span> × 22 = 20.3 MΩ</span>取兩位有效數字得 <span class=\"math\"><i>R</i><sub>G1</sub> = 20 MΩ</span>。"
+        }
+      ],
+      "pitfalls": [
+        "注意比較兩電阻上的壓降：<i>R</i><sub>G2</sub> 跨壓為 1.3 V，<i>R</i><sub>G1</sub> 跨壓為 1.2 V，故較大者為 <i>R</i><sub>G2</sub> = 22 MΩ（官方解答手冊末行誤將 <i>R</i><sub>G2</sub> = 22 MΩ 印成 <i>R</i><sub>G1</sub> = 22 MΩ，前文推導確認應為 <i>R</i><sub>G2</sub> = 22 MΩ、<i>R</i><sub>G1</sub> = 20 MΩ）。"
+      ],
+      "finalAnswer": "R_D = 2.5 kΩ, R_G1 = 20 MΩ, R_G2 = 22 MΩ"
+    }
+  },
+  "p6.96": {
+    "devices": ["BJT"],
+    "topics": ["BJT 單電源分壓偏壓", "5% 標準電阻選用", "β 變化影響評估"],
+    "keywords": "BJT single supply bias Fig. 6.54(a) 5% standard resistors Appendix J beta=90 單電源偏壓 分壓網路",
+    "zhTranslation": "考慮圖 6.54(a) 所示之單電源 BJT 偏壓網路。使用 <span class=\"math\">9 V</span> 電源設計電路，使電源電壓均分於 <span class=\"math\"><i>R</i><sub>C</sub></span>、<span class=\"math\"><i>V</i><sub>CE</sub></span> 與 <span class=\"math\"><i>R</i><sub>E</sub></span> 上，且集極電流 <span class=\"math\"><i>I</i><sub>C</sub> = 0.6 mA</span>。電晶體規定之最小 <span class=\"math\"><i>β</i></span> 值為 <span class=\"math\">90</span>，分壓器電流取 <span class=\"math\"><i>I</i><sub>E</sub> / 10</span> 或略高。由於合理設計應適用於 <span class=\"math\"><i>β</i></span> 極高的優良電晶體，請先以 <span class=\"math\"><i>β</i> = ∞</span> 進行初始設計，再選用適當的 <span class=\"math\">5%</span> 標準電阻（見附錄 J），選取方式應使 <span class=\"math\"><i>V</i><sub>BB</sub></span> 略高於理想值。試列出所選之 <span class=\"math\"><i>R</i><sub>E</sub></span>、<span class=\"math\"><i>R</i><sub>C</sub></span>、<span class=\"math\"><i>R</i><sub>1</sub></span> 與 <span class=\"math\"><i>R</i><sub>2</sub></span>，並計算此最終設計在 <span class=\"math\"><i>β</i> = 90</span> 時的 <span class=\"math\"><i>V</i><sub>B</sub></span>、<span class=\"math\"><i>V</i><sub>E</sub></span>、<span class=\"math\"><i>V</i><sub>C</sub></span> 與 <span class=\"math\"><i>I</i><sub>C</sub></span>。",
+    "zhHint": "依題意先令 <i>β</i> = ∞（<i>I</i><sub>E</sub> = <i>I</i><sub>C</sub> = 0.6 mA）算出理想 <i>R</i><sub>E</sub>、<i>R</i><sub>C</sub> 及 <i>I</i><sub>div</sub> = 0.06 mA 下的 <i>R</i><sub>1</sub>、<i>R</i><sub>2</sub>，再挑選使 <i>V</i><sub>BB</sub> 略高於 3.7 V 的 5% 電阻並以戴維寧等效驗算 <i>β</i> = 90。",
+    "zhGuide": {
+      "concept": "單電源 BJT 分壓偏壓先以 <i>β</i> = ∞ 完成理想設計，刻意使實際分壓比 <i>V</i><sub>BB</sub> 略高於理想值可補償有限 <i>β</i> 時基極電流在 <i>R</i><sub>B</sub> 上造成的壓降。",
+      "steps": [
+        {
+          "title": "步驟 1：以 <i>β</i> = ∞ 進行初始設計",
+          "html": "<span class=\"math\">9 V</span> 均分為三份，即 <span class=\"math\"><i>V</i><sub>E</sub> = 3 V</span>、<span class=\"math\"><i>V</i><sub>CE</sub> = 3 V</span>、<span class=\"math\"><i>I</i><sub>C</sub><i>R</i><sub>C</sub> = 3 V</span>。取 <span class=\"math\"><i>β</i> = ∞</span> 時 <span class=\"math\"><i>I</i><sub>E</sub> = <i>I</i><sub>C</sub> = 0.6 mA</span>：<span class=\"math-block\"><i>R</i><sub>E</sub> = <span class=\"frac\"><span>3 V</span><span>0.6 mA</span></span> = 5.0 kΩ, <i>R</i><sub>C</sub> = <span class=\"frac\"><span>3 V</span><span>0.6 mA</span></span> = 5.0 kΩ</span>基極理想電壓為 <span class=\"math\"><i>V</i><sub>B</sub> = <i>V</i><sub>E</sub> + 0.7 = 3.7 V</span>。取分壓電流 <span class=\"math\"><i>I</i><sub>div</sub> = <i>I</i><sub>E</sub> / 10 = 0.06 mA</span>：<span class=\"math-block\"><i>R</i><sub>1</sub> = <span class=\"frac\"><span>9 − 3.7</span><span>0.06</span></span> = 88.3 kΩ, <i>R</i><sub>2</sub> = <span class=\"frac\"><span>3.7</span><span>0.06</span></span> = 61.7 kΩ</span>"
+        },
+        {
+          "title": "步驟 2：選用 5% 標準電阻使 <i>V</i><sub>BB</sub> 略高於 3.7 V",
+          "html": "查附錄 J 之 5% 標準電阻表，最接近 <span class=\"math\">5.0 kΩ</span> 者為 <span class=\"math\"><i>R</i><sub>E</sub> = <i>R</i><sub>C</sub> = 5.1 kΩ</span>。分壓電阻選取 <span class=\"math\"><i>R</i><sub>1</sub> = 82 kΩ</span>、<span class=\"math\"><i>R</i><sub>2</sub> = 62 kΩ</span>，此時無載分壓與總電流為：<span class=\"math-block\"><i>V</i><sub>BB</sub> = 9 × <span class=\"frac\"><span>62</span><span>82 + 62</span></span> = 3.875 V (&gt; 3.7 V), <i>I</i><sub>div</sub> = <span class=\"frac\"><span>9</span><span>144 kΩ</span></span> = 0.0625 mA (&gt; 0.06 mA)</span><span class=\"math-block\"><i>R</i><sub>B</sub> = <i>R</i><sub>1</sub> ∥ <i>R</i><sub>2</sub> = 82 ∥ 62 = 35.31 kΩ</span>"
+        },
+        {
+          "title": "步驟 3：計算 <i>β</i> = 90 時之實際工作點",
+          "html": "利用圖 6.54(b) 戴維寧等效迴路公式（式 6.143）代入 <span class=\"math\"><i>β</i> = 90</span>（<span class=\"math\"><i>α</i> = 90/91 = 0.989</span>）：<span class=\"math-block\"><i>I</i><sub>E</sub> = <span class=\"frac\"><span><i>V</i><sub>BB</sub> − <i>V</i><sub>BE</sub></span><span><i>R</i><sub>E</sub> + <i>R</i><sub>B</sub> / (<i>β</i> + 1)</span></span> = <span class=\"frac\"><span>3.875 − 0.7</span><span>5.1 + 35.31 / 91</span></span> = <span class=\"frac\"><span>3.175</span><span>5.488</span></span> = 0.579 mA</span><span class=\"math-block\"><i>I</i><sub>C</sub> = <i>α</i><i>I</i><sub>E</sub> = <span class=\"frac\"><span>90</span><span>91</span></span> × 0.579 = 0.572 mA</span><span class=\"math-block\"><i>V</i><sub>E</sub> = <i>I</i><sub>E</sub><i>R</i><sub>E</sub> = 0.579 × 5.1 = 2.95 V</span><span class=\"math-block\"><i>V</i><sub>B</sub> = <i>V</i><sub>E</sub> + 0.7 = 3.65 V</span><span class=\"math-block\"><i>V</i><sub>C</sub> = 9 − <i>I</i><sub>C</sub><i>R</i><sub>C</sub> = 9 − 0.572 × 5.1 = 6.08 V</span>"
+        }
+      ],
+      "pitfalls": [
+        "版本差異提醒：第 8 版課本題目為 <i>I</i><sub>C</sub> = 0.6 mA、<i>β</i><sub>min</sub> = 90 且先以 <i>β</i> = ∞ 設計；本系統隨附之舊版解答圖片為 <i>I</i><sub>C</sub> = 0.5 mA、<i>β</i> = 80（對應 <i>R</i><sub>E</sub> = <i>R</i><sub>C</sub> = 6.2 kΩ、<i>R</i><sub>1</sub> = 100 kΩ、<i>R</i><sub>2</sub> = 82 kΩ），研讀時請以第 8 版題目推導為準。",
+        "若 5% 電阻改選 <i>R</i><sub>1</sub> = 75 kΩ、<i>R</i><sub>2</sub> = 56 kΩ 亦符合 <i>V</i><sub>BB</sub> = 3.85 V > 3.7 V 的條件，工程設計允許些微不同標準值組合。"
+      ],
+      "finalAnswer": "R_E = R_C = 5.1 kΩ, R_1 = 82 kΩ, R_2 = 62 kΩ；在 β = 90 時：I_C = 0.57 mA, V_E = 2.95 V, V_B = 3.65 V, V_C = 6.08 V"
+    }
+  },
+  "p6.97": {
+    "devices": ["BJT"],
+    "topics": ["BJT 雙電源偏壓", "5% 標準電阻設計", "β 獨立性驗證"],
+    "keywords": "BJT two power supplies Fig. 6.55 beta=50 beta=inf 5% resistors 雙電源偏壓 射極穩定",
+    "zhTranslation": "使用 <span class=\"math\">±1.5 V</span> 電源設計圖 6.55 之電路，使 <span class=\"math\"><i>I</i><sub>C</sub> = 0.2 mA</span>，且 <span class=\"math\"><i>V</i><sub>C</sub></span> 高於 <span class=\"math\"><i>V</i><sub>E</sub></span> <span class=\"math\">1 V</span>。所用電晶體之最小 <span class=\"math\"><i>β</i></span> 為 <span class=\"math\">50</span>。請針對最小 <span class=\"math\"><i>β</i></span> 進行設計，並選用滿足 <span class=\"math\"><i>R</i><sub>B</sub></span> 兩端壓降約為 <span class=\"math\"><i>R</i><sub>E</sub></span> 兩端壓降十分之一的最大 <span class=\"math\"><i>R</i><sub>B</sub></span> 值，電阻請採用標準 <span class=\"math\">5%</span> 電阻（見附錄 J）。<br>完成設計後，請分別計算 <span class=\"math\"><i>β</i> = ∞</span> 與 <span class=\"math\"><i>β</i> = 50</span> 兩種情況下的 <span class=\"math\"><i>I</i><sub>C</sub></span>、<span class=\"math\"><i>V</i><sub>E</sub></span>、<span class=\"math\"><i>V</i><sub>B</sub></span> 與 <span class=\"math\"><i>V</i><sub>C</sub></span>。",
+    "zhHint": "利用條件 <i>I</i><sub>B</sub><i>R</i><sub>B</sub> = 0.1<i>I</i><sub>E</sub><i>R</i><sub>E</sub> 可直接推得 <i>R</i><sub>B</sub> = 0.1(<i>β</i> + 1)<i>R</i><sub>E</sub> = 5.1<i>R</i><sub>E</sub>，再代入基極－射極迴路求理想 <i>R</i><sub>E</sub>、<i>R</i><sub>B</sub> 與 <i>R</i><sub>C</sub>。",
+    "zhGuide": {
+      "concept": "雙電源偏壓利用 <i>R</i><sub>E</sub> 建立幾乎與 <i>β</i> 無關的射極電流；限制 <i>I</i><sub>B</sub><i>R</i><sub>B</sub> ≤ 0.1<i>I</i><sub>E</sub><i>R</i><sub>E</sub> 即相當於讓 <i>R</i><sub>B</sub>/(<i>β</i>+1) ≤ 0.1<i>R</i><sub>E</sub>，確保偏壓穩定。",
+      "steps": [
+        {
+          "title": "步驟 1：針對 <i>β</i> = 50 求解理想電阻值",
+          "html": "於 <span class=\"math\"><i>β</i> = 50</span> 時，<span class=\"math\"><i>α</i> = 50/51</span>，故 <span class=\"math\"><i>I</i><sub>E</sub> = <i>I</i><sub>C</sub> / <i>α</i> = 0.2 / (50/51) = 0.204 mA</span>。由壓降限制條件：<span class=\"math-block\"><i>I</i><sub>B</sub><i>R</i><sub>B</sub> = 0.1<i>I</i><sub>E</sub><i>R</i><sub>E</sub> ⇒ <i>R</i><sub>B</sub> = 0.1 × <span class=\"frac\"><span><i>I</i><sub>E</sub></span><span><i>I</i><sub>B</sub></span></span> × <i>R</i><sub>E</sub> = 0.1 × 51 × <i>R</i><sub>E</sub> = 5.1<i>R</i><sub>E</sub></span>代入基射極迴路方程式：<span class=\"math-block\"><i>I</i><sub>E</sub> = <span class=\"frac\"><span>1.5 − 0.7</span><span><i>R</i><sub>E</sub> + <i>R</i><sub>B</sub> / 51</span></span> = <span class=\"frac\"><span>0.8</span><span>1.1<i>R</i><sub>E</sub></span></span> = 0.204 mA ⇒ <i>R</i><sub>E</sub> = 3.57 kΩ</span><span class=\"math-block\"><i>R</i><sub>B</sub> = 5.1 × 3.57 = 18.18 kΩ</span><span class=\"math-block\"><i>V</i><sub>E</sub> = −1.5 + 0.204 × 3.57 = −0.773 V, <i>V</i><sub>C</sub> = <i>V</i><sub>E</sub> + 1 = +0.227 V</span><span class=\"math-block\"><i>R</i><sub>C</sub> = <span class=\"frac\"><span>1.5 − 0.227</span><span>0.2</span></span> = 6.36 kΩ</span>"
+        },
+        {
+          "title": "步驟 2：選取 5% 標準電阻（附錄 J）",
+          "html": "查表選取最接近的 5% 電阻：<span class=\"math-block\"><i>R</i><sub>E</sub> = 3.6 kΩ, <i>R</i><sub>C</sub> = 6.2 kΩ, <i>R</i><sub>B</sub> = 18 kΩ</span>"
+        },
+        {
+          "title": "步驟 3：驗證 <i>β</i> = ∞ 與 <i>β</i> = 50 之工作點",
+          "html": "<b>當 <span class=\"math\"><i>β</i> = ∞</span> 時</b>（<span class=\"math\"><i>I</i><sub>B</sub> = 0</span>）：<span class=\"math-block\"><i>I</i><sub>E</sub> = <span class=\"frac\"><span>1.5 − 0.7</span><span>3.6</span></span> = 0.222 mA, <i>I</i><sub>C</sub> = 0.222 mA</span><span class=\"math-block\"><i>V</i><sub>E</sub> = −1.5 + 0.222 × 3.6 = −0.70 V, <i>V</i><sub>B</sub> = 0 V, <i>V</i><sub>C</sub> = 1.5 − 6.2 × 0.222 = +0.12 V</span><b>當 <span class=\"math\"><i>β</i> = 50</span> 時</b>：<span class=\"math-block\"><i>I</i><sub>E</sub> = <span class=\"frac\"><span>1.5 − 0.7</span><span>3.6 + 18/51</span></span> = 0.202 mA, <i>I</i><sub>C</sub> = <span class=\"frac\"><span>50</span><span>51</span></span> × 0.202 = 0.198 mA</span><span class=\"math-block\"><i>V</i><sub>E</sub> = −1.5 + 0.202 × 3.6 = −0.77 V, <i>V</i><sub>B</sub> = <i>V</i><sub>E</sub> + 0.7 = −0.07 V</span><span class=\"math-block\"><i>V</i><sub>C</sub> = 1.5 − 6.2 × 0.198 = +0.27 V</span>（此時 <span class=\"math\"><i>V</i><sub>C</sub> − <i>V</i><sub>E</sub> = 1.04 V ≈ 1 V</span>，且 <span class=\"math\"><i>I</i><sub>B</sub><i>R</i><sub>B</sub> = 0.07 V ≈ 0.1<i>I</i><sub>E</sub><i>R</i><sub>E</sub></span>）。"
+        }
+      ],
+      "pitfalls": [
+        "版本差異提醒：第 8 版課本題目指定 <i>I</i><sub>C</sub> = 0.2 mA；隨附舊版解答圖片使用 <i>I</i><sub>C</sub> = 0.5 mA（得到 <i>R</i><sub>E</sub> = 1.5 kΩ、<i>R</i><sub>C</sub> = 2.4 kΩ、<i>R</i><sub>B</sub> = 7.5 kΩ），考試請務必看清題目給定的電流數值。",
+        "基極經 <i>R</i><sub>B</sub> 接地，故當 <i>β</i> 有限時 <i>V</i><sub>B</sub> = −<i>I</i><sub>B</sub><i>R</i><sub>B</sub> 為微負電位，不可直接設 <i>V</i><sub>B</sub> = 0 V。"
+      ],
+      "finalAnswer": "R_E = 3.6 kΩ, R_C = 6.2 kΩ, R_B = 18 kΩ；β = ∞ 時：I_C = 0.222 mA, V_E = −0.70 V, V_B = 0 V, V_C = +0.12 V；β = 50 時：I_C = 0.198 mA, V_E = −0.77 V, V_B = −0.07 V, V_C = +0.27 V"
+    }
+  },
+  "p6.98": {
+    "devices": ["BJT"],
+    "topics": ["BJT 集極－基極回授偏壓", "5% 標準電阻分析", "雙電阻分壓穩定改良"],
+    "keywords": "BJT collector-to-base feedback bias Fig. 6.56 Fig. P6.98 RB1 RB2 beta sensitivity 集極回授偏壓",
+    "zhTranslation": "(a) 使用 <span class=\"math\">3 V</span> 電源設計圖 6.56 之回授偏壓電路，在 <span class=\"math\"><i>β</i> = 100</span> 時提供 <span class=\"math\"><i>I</i><sub>C</sub> = 1 mA</span> 與 <span class=\"math\"><i>V</i><sub>C</sub> = <i>V</i><sub>CC</sub> / 2</span>。<br>(b) 選用標準 <span class=\"math\">5%</span> 電阻值，並重新計算 <span class=\"math\"><i>β</i> = 100</span> 時的 <span class=\"math\"><i>V</i><sub>C</sub></span> 與 <span class=\"math\"><i>I</i><sub>C</sub></span>。<br>(c) 求 <span class=\"math\"><i>β</i> = ∞</span> 時的 <span class=\"math\"><i>V</i><sub>C</sub></span> 與 <span class=\"math\"><i>I</i><sub>C</sub></span>。<br>(d) 為了改善高 <span class=\"math\"><i>β</i></span> 電晶體造成的偏移，需安排額外電流流過 <span class=\"math\"><i>R</i><sub>B</sub></span>，可在基極與射極間跨接一顆電阻如圖 P6.98 所示。針對 <span class=\"math\"><i>β</i> = 100</span> 設計此電路，令流經 <span class=\"math\"><i>R</i><sub>B2</sub></span> 的電流等於基極電流。請問當 <span class=\"math\"><i>β</i> = ∞</span> 時，新的 <span class=\"math\"><i>V</i><sub>C</sub></span> 與 <span class=\"math\"><i>I</i><sub>C</sub></span> 各為何？",
+    "zhHint": "圖 6.56 中流經 <i>R</i><sub>C</sub> 的電流為 <i>I</i><sub>E</sub> = <i>I</i><sub>C</sub> + <i>I</i><sub>B</sub>；(d) 題加入 <i>R</i><sub>B2</sub> 後，<i>R</i><sub>B1</sub> 流過 2<i>I</i><sub>B</sub>，當 <i>β</i> = ∞ 時 <i>I</i><sub>B</sub> = 0，<i>R</i><sub>B1</sub> 與 <i>R</i><sub>B2</sub> 形成串聯使 <i>V</i><sub>C</sub> 維持在較高電位。",
+    "zhGuide": {
+      "concept": "單純集極回授電阻在 <i>β</i> → ∞ 時會退化為 <i>V</i><sub>C</sub> = <i>V</i><sub>BE</sub> = 0.7 V 導致 <i>I</i><sub>C</sub> 大增；在 B-E 間並聯分流電阻 <i>R</i><sub>B2</sub> 形成 V<sub>BE</sub> 倍增器偏壓架構，可顯著抑制高 <i>β</i> 造成的電流上升。",
+      "steps": [
+        {
+          "title": "步驟 1：(a) 設計理想 <i>R</i><sub>C</sub> 與 <i>R</i><sub>B</sub>（<i>β</i> = 100）",
+          "html": "當 <span class=\"math\"><i>I</i><sub>C</sub> = 1 mA</span>、<span class=\"math\"><i>β</i> = 100</span> 時，<span class=\"math\"><i>I</i><sub>B</sub> = 0.01 mA</span>，流經 <span class=\"math\"><i>R</i><sub>C</sub></span> 的電流為 <span class=\"math\">1.01 mA</span>，且 <span class=\"math\"><i>V</i><sub>C</sub> = 1.5 V</span>：<span class=\"math-block\"><i>R</i><sub>C</sub> = <span class=\"frac\"><span>3 − 1.5</span><span>1.01 mA</span></span> ≈ 1.5 kΩ</span><span class=\"math-block\">1.5 = 0.01<i>R</i><sub>B</sub> + <i>V</i><sub>BE</sub> = 0.01<i>R</i><sub>B</sub> + 0.7 ⇒ <i>R</i><sub>B</sub> = 80 kΩ</span>"
+        },
+        {
+          "title": "步驟 2：(b) 選用 5% 電阻並重算（<i>β</i> = 100）",
+          "html": "選用標準 5% 電阻：<span class=\"math\"><i>R</i><sub>C</sub> = 1.5 kΩ</span>、<span class=\"math\"><i>R</i><sub>B</sub> = 82 kΩ</span>。代入迴路方程式：<span class=\"math-block\"><i>I</i><sub>E</sub> = <span class=\"frac\"><span><i>V</i><sub>CC</sub> − <i>V</i><sub>BE</sub></span><span><i>R</i><sub>C</sub> + <i>R</i><sub>B</sub> / (<i>β</i> + 1)</span></span> = <span class=\"frac\"><span>3 − 0.7</span><span>1.5 + 82 / 101</span></span> = 0.99 mA</span><span class=\"math-block\"><i>I</i><sub>C</sub> = <i>α</i><i>I</i><sub>E</sub> = 0.99 × 0.99 = 0.98 mA, <i>V</i><sub>C</sub> = 3 − 1.5 × 0.99 = 1.52 V</span>"
+        },
+        {
+          "title": "步驟 3：(c) 評估 <i>β</i> = ∞ 時的工作點",
+          "html": "當 <span class=\"math\"><i>β</i> = ∞</span> 時，<span class=\"math\"><i>I</i><sub>B</sub> = 0</span>，故 <span class=\"math\"><i>R</i><sub>B</sub></span> 無壓降，<span class=\"math\"><i>V</i><sub>C</sub> = <i>V</i><sub>BE</sub> = 0.7 V</span>：<span class=\"math-block\"><i>I</i><sub>C</sub> = <i>I</i><sub>E</sub> = <span class=\"frac\"><span>3 − 0.7</span><span>1.5</span></span> = 1.53 mA, <i>V</i><sub>C</sub> = 0.7 V</span>"
+        },
+        {
+          "title": "步驟 4：(d) 加入 <i>R</i><sub>B2</sub> 改良設計並求 <i>β</i> = ∞ 結果",
+          "html": "在 <span class=\"math\"><i>β</i> = 100</span> 下設計（<span class=\"math\"><i>I</i><sub>B</sub> = 0.01 mA</span>、<span class=\"math\"><i>I</i><sub>B2</sub> = <i>I</i><sub>B</sub> = 0.01 mA</span>）：<span class=\"math-block\"><i>R</i><sub>B2</sub> = <span class=\"frac\"><span>0.7</span><span>0.01</span></span> = 70 kΩ</span>流經 <span class=\"math\"><i>R</i><sub>B1</sub></span> 電流為 <span class=\"math\">2<i>I</i><sub>B</sub> = 0.02 mA</span>，故：<span class=\"math-block\">1.5 = 2<i>I</i><sub>B</sub><i>R</i><sub>B1</sub> + 0.7 ⇒ <i>R</i><sub>B1</sub> = <span class=\"frac\"><span>0.8</span><span>0.02</span></span> = 40 kΩ</span><span class=\"math-block\"><i>R</i><sub>C</sub> = <span class=\"frac\"><span>3 − 1.5</span><span>1 + 0.02</span></span> = 1.47 kΩ</span>當 <span class=\"math\"><i>β</i> = ∞</span> 時，<span class=\"math\"><i>I</i><sub>B</sub> = 0</span>，<span class=\"math\"><i>I</i><sub>B1</sub> = <i>I</i><sub>B2</sub> = <span class=\"frac\"><span>0.7</span><span>70</span></span> = 0.01 mA</span>，得：<span class=\"math-block\"><i>V</i><sub>C</sub> = 0.01 × <i>R</i><sub>B1</sub> + 0.7 = 0.01 × 40 + 0.7 = 1.1 V</span><span class=\"math-block\"><i>I</i><sub>C</sub> + 0.01 = <span class=\"frac\"><span>3 − 1.1</span><span>1.47</span></span> = 1.29 mA ⇒ <i>I</i><sub>C</sub> = 1.28 mA</span>"
+        }
+      ],
+      "pitfalls": [
+        "在集極回授偏壓中，<i>R</i><sub>C</sub> 承載的是射極總電流（<i>I</i><sub>C</sub> + <i>I</i><sub>B</sub> 或 <i>I</i><sub>C</sub> + 2<i>I</i><sub>B</sub>），寫 <i>V</i><sub>C</sub> 壓降時不可漏掉基極分支電流。",
+        "第 (d) 小題藉由 <i>R</i><sub>B2</sub> 將原本 <i>β</i> = ∞ 時劇增至 1.53 mA 的電流成功壓低至 1.28 mA。"
+      ],
+      "finalAnswer": "(a) R_C = 1.5 kΩ, R_B = 80 kΩ；(b) R_C = 1.5 kΩ, R_B = 82 kΩ 時 I_C = 0.98 mA, V_C = 1.52 V；(c) I_C = 1.53 mA, V_C = 0.7 V；(d) R_B2 = 70 kΩ, R_B1 = 40 kΩ, R_C = 1.47 kΩ，β = ∞ 時 V_C = 1.1 V, I_C = 1.28 mA"
+    }
+  },
+  "p6.99": {
+    "devices": ["BJT"],
+    "topics": ["BJT 恆流源分析", "戴維寧等效電路", "主動區電流公式推導"],
+    "keywords": "BJT constant current source Fig. P6.99 Thevenin equivalent active mode proof 恆流源 戴維寧等效 證明",
+    "zhTranslation": "只要集極所連接之外接電路能使圖 P6.99 中之 BJT 維持於主動區工作，該電路便能提供一個恆定電流 <span class=\"math\"><i>I</i><sub>O</sub></span>。試證明：<span class=\"math-block\"><i>I</i><sub>O</sub> = <i>α</i><span class=\"frac\"><span><i>V</i><sub>CC</sub>[<i>R</i><sub>2</sub> / (<i>R</i><sub>1</sub> + <i>R</i><sub>2</sub>)] − <i>V</i><sub>BE</sub></span><span><i>R</i><sub>E</sub> + (<i>R</i><sub>1</sub> ∥ <i>R</i><sub>2</sub>) / (<i>β</i> + 1)</span></span></span>",
+    "zhHint": "將 <i>V</i><sub>CC</sub> 與分壓網路 (<i>R</i><sub>1</sub>, <i>R</i><sub>2</sub>) 轉換為戴維寧等效電壓源 <i>V</i><sub>BB</sub> 與等效電阻 <i>R</i><sub>B</sub>，再對基極－射極－地迴路寫 KVL。",
+    "zhGuide": {
+      "concept": "此恆流源即單電源分壓偏壓架構去掉集極電阻；利用戴維寧等效與基極電流關係 <i>I</i><sub>B</sub> = <i>I</i><sub>E</sub> / (<i>β</i> + 1)，即可直接解出射極電流與集極輸出電流 <i>I</i><sub>O</sub> = <i>αI</i><sub>E</sub>。",
+      "steps": [
+        {
+          "title": "步驟 1：求基極側戴維寧等效電路",
+          "html": "將電源 <span class=\"math\"><i>V</i><sub>CC</sub></span> 與分壓電阻 <span class=\"math\"><i>R</i><sub>1</sub></span>、<span class=\"math\"><i>R</i><sub>2</sub></span> 轉換為戴維寧等效電路：<span class=\"math-block\"><i>V</i><sub>BB</sub> = <i>V</i><sub>CC</sub><span class=\"frac\"><span><i>R</i><sub>2</sub></span><span><i>R</i><sub>1</sub> + <i>R</i><sub>2</sub></span></span>, <i>R</i><sub>B</sub> = (<i>R</i><sub>1</sub> ∥ <i>R</i><sub>2</sub>)</span>"
+        },
+        {
+          "title": "步驟 2：列寫基極－射極迴路 KVL 並求 <i>I</i><sub>O</sub>",
+          "html": "流經 <span class=\"math\"><i>R</i><sub>B</sub></span> 之基極電流為 <span class=\"math\"><i>I</i><sub>B</sub> = <span class=\"frac\"><span><i>I</i><sub>E</sub></span><span><i>β</i> + 1</span></span></span>，由迴路 KVL 得：<span class=\"math-block\"><i>V</i><sub>BB</sub> = <span class=\"frac\"><span><i>I</i><sub>E</sub></span><span><i>β</i> + 1</span></span><i>R</i><sub>B</sub> + <i>V</i><sub>BE</sub> + <i>I</i><sub>E</sub><i>R</i><sub>E</sub></span>解出射極電流 <span class=\"math\"><i>I</i><sub>E</sub></span>：<span class=\"math-block\"><i>I</i><sub>E</sub> = <span class=\"frac\"><span><i>V</i><sub>BB</sub> − <i>V</i><sub>BE</sub></span><span><i>R</i><sub>E</sub> + (<i>R</i><sub>1</sub> ∥ <i>R</i><sub>2</sub>) / (<i>β</i> + 1)</span></span></span>因電晶體位於主動區，集極電流 <span class=\"math\"><i>I</i><sub>O</sub> = <i>I</i><sub>C</sub> = <i>αI</i><sub>E</sub></span>，代入 <span class=\"math\"><i>V</i><sub>BB</sub></span> 即得：<span class=\"math-block\"><i>I</i><sub>O</sub> = <i>α</i><span class=\"frac\"><span><i>V</i><sub>CC</sub>[<i>R</i><sub>2</sub> / (<i>R</i><sub>1</sub> + <i>R</i><sub>2</sub>)] − <i>V</i><sub>BE</sub></span><span><i>R</i><sub>E</sub> + (<i>R</i><sub>1</sub> ∥ <i>R</i><sub>2</sub>) / (<i>β</i> + 1)</span></span></span>證畢。"
+        }
+      ],
+      "pitfalls": [
+        "切勿忘記最後一步的係數 <i>α</i>（因為輸出端是集極電流 <i>I</i><sub>C</sub> = <i>αI</i><sub>E</sub>，而迴路方程式直接解出的是射極電流 <i>I</i><sub>E</sub>）。"
+      ],
+      "finalAnswer": "I_O = α · [V_CC(R_2/(R_1+R_2)) − V_BE] / [R_E + (R_1 ∥ R_2)/(β + 1)]（證明如步驟所示）"
+    }
+  },
+  "p6.100": {
+    "devices": ["BJT"],
+    "topics": ["PNP 恆流源設計", "飽和極限電壓", "主動區操作範圍"],
+    "keywords": "PNP current source Fig. P6.100 largest collector voltage V_ECsat 恆流源 PNP 集極最大電壓",
+    "zhTranslation": "在圖 P6.100 所示之電路中，試求能使輸出電流 <span class=\"math\"><i>I</i><sub>O</sub> ≈ 0.5 mA</span> 的電阻值 <span class=\"math\"><i>R</i></span>。此電路集極端所能施加的最大電壓為何？假設 <span class=\"math\">|<i>V</i><sub>BE</sub>| = 0.7 V</span>。",
+    "zhHint": "此為共基極接法之 PNP 恆流源：基極接地故 <i>V</i><sub>E</sub> = +0.7 V；集極電壓過高會使 PNP 進入飽和區（以 <i>V</i><sub>ECsat</sub> = 0.3 V 作為進入深飽和之邊界）。",
+    "zhGuide": {
+      "concept": "PNP 射極接正電阻、基極固定接地可構成高輸出阻抗之拉電流（Current Source）恆流源；為避免電晶體飽和，集極電位不可高於 <i>V</i><sub>E</sub> − <i>V</i><sub>ECsat</sub>。",
+      "steps": [
+        {
+          "title": "步驟 1：計算電阻值 <i>R</i>",
+          "html": "PNP 基極接地（<span class=\"math\"><i>V</i><sub>B</sub> = 0 V</span>），且 <span class=\"math\">|<i>V</i><sub>BE</sub>| = 0.7 V</span>，故射極電位為 <span class=\"math\"><i>V</i><sub>E</sub> = +0.7 V</span>。令 <span class=\"math\"><i>I</i><sub>O</sub> = <i>αI</i><sub>E</sub> ≈ <i>I</i><sub>E</sub> = 0.5 mA</span>：<span class=\"math-block\"><i>R</i> = <span class=\"frac\"><span>5 − 0.7</span><span>0.5</span></span> = 8.6 kΩ</span>"
+        },
+        {
+          "title": "步驟 2：求集極端允許施加之最大電壓",
+          "html": "為維持 PNP 電晶體不進入飽和區（取飽和壓降 <span class=\"math\"><i>V</i><sub>ECsat</sub> = 0.3 V</span>），集極電壓最高不可超過：<span class=\"math-block\"><i>v</i><sub>Cmax</sub> = <i>V</i><sub>E</sub> − <i>V</i><sub>ECsat</sub> = 0.7 − 0.3 = +0.4 V</span>"
+        }
+      ],
+      "pitfalls": [
+        "PNP 電晶體的電壓關係與 NPN 相反：工作於主動區時 <i>V</i><sub>E</sub> > <i>V</i><sub>B</sub> ≥ <i>V</i><sub>C</sub>（或 <i>V</i><sub>CB</sub> 不得順偏超過約 0.4 V），集極電壓上限即為 +0.4 V。",
+        "題目問的是集極「最大」電壓（因為電壓再升高就會壓縮 <i>V</i><sub>EC</sub> 使 PNP 飽和），而非最小電壓。"
+      ],
+      "finalAnswer": "R = 8.6 kΩ；集極最大允許電壓 v_Cmax = +0.4 V"
+    }
+  },
+  "p6.101": {
+    "devices": ["MOSFET"],
+    "topics": ["MOSFET 偏壓穩定度", "元件參數離散極值", "源極電阻設計"],
+    "keywords": "MOSFET bias error Rs=0 extreme I_D values 5% resistor 620 Ohm Fig. 6.50(c) 極值電流 5% 標準電阻",
+    "zhTranslation": "某電子儀器採用圖 6.50(c) 之偏壓電路，因製造失誤導致 <span class=\"math\"><i>R</i><sub>S</sub></span> 變為零。已知 <span class=\"math\"><i>V</i><sub>DD</sub> = 15 V</span>、<span class=\"math\"><i>R</i><sub>G1</sub> = 10 MΩ</span>、<span class=\"math\"><i>R</i><sub>G2</sub> = 5.1 MΩ</span>。<br>試求此時產生之閘極電壓 <span class=\"math\"><i>V</i><sub>G</sub></span>？若供應商規格允許 <span class=\"math\"><i>k</i><sub>n</sub></span> 在 <span class=\"math\">0.2</span> 至 <span class=\"math\">0.3 mA/V<sup>2</sup></span> 間變化，且 <span class=\"math\"><i>V</i><sub>t</sub></span> 在 <span class=\"math\">1.0 V</span> 至 <span class=\"math\">1.5 V</span> 間變化，則可能產生之 <span class=\"math\"><i>I</i><sub>D</sub></span> 極大與極小值為何？原本應安裝多大的 <span class=\"math\"><i>R</i><sub>S</sub></span> 才能將最大 <span class=\"math\"><i>I</i><sub>D</sub></span> 限制在 <span class=\"math\">1.5 mA</span>？請選用適當之 <span class=\"math\">5%</span> 標準電阻（參考附錄 J），並求此電阻下所對應的電流極值範圍。",
+    "zhHint": "<i>I</i><sub>D</sub> 最大值發生在 <i>k</i><sub>n,max</sub> 且 <i>V</i><sub>t,min</sub>；最小值則在 <i>k</i><sub>n,min</sub> 且 <i>V</i><sub>t,max</sub>。加入 5% 標準電阻後需重新聯立求解二次方程式以驗證最大與最小 <i>I</i><sub>D</sub>。",
+    "zhGuide": {
+      "concept": "當沒有源極負回授電阻（<i>R</i><sub>S</sub> = 0）時，製程變異會使汲極電流劇烈飄移；適度加入 <i>R</i><sub>S</sub> 可壓縮電流離散範圍。",
+      "steps": [
+        {
+          "title": "步驟 1：求 <i>V</i><sub>G</sub> 與 <i>R</i><sub>S</sub> = 0 時之電流極值",
+          "html": "閘極偏壓為：<span class=\"math-block\"><i>V</i><sub>G</sub> = <i>V</i><sub>DD</sub><span class=\"frac\"><span><i>R</i><sub>G2</sub></span><span><i>R</i><sub>G1</sub> + <i>R</i><sub>G2</sub></span></span> = 15 × <span class=\"frac\"><span>5.1</span><span>10 + 5.1</span></span> = 5.07 V</span>當 <span class=\"math\"><i>R</i><sub>S</sub> = 0</span> 時，<span class=\"math\"><i>I</i><sub>D</sub> = <span class=\"frac\"><span>1</span><span>2</span></span><i>k</i><sub>n</sub>(<i>V</i><sub>G</sub> − <i>V</i><sub>t</sub>)<sup>2</sup></span>。最大電流取 <span class=\"math\"><i>k</i><sub>n,max</sub> = 0.3 mA/V<sup>2</sup></span> 與 <span class=\"math\"><i>V</i><sub>t,min</sub> = 1.0 V</span>；最小電流取 <span class=\"math\"><i>k</i><sub>n,min</sub> = 0.2 mA/V<sup>2</sup></span> 與 <span class=\"math\"><i>V</i><sub>t,max</sub> = 1.5 V</span>：<span class=\"math-block\"><i>I</i><sub>Dmax</sub> = <span class=\"frac\"><span>1</span><span>2</span></span> × 0.3(5.07 − 1)<sup>2</sup> = 2.48 mA</span><span class=\"math-block\"><i>I</i><sub>Dmin</sub> = <span class=\"frac\"><span>1</span><span>2</span></span> × 0.2(5.07 − 1.5)<sup>2</sup> = 1.27 mA</span>"
+        },
+        {
+          "title": "步驟 2：設計限制 <i>I</i><sub>Dmax</sub> ≤ 1.5 mA 所需之 <i>R</i><sub>S</sub> 與 5% 電阻",
+          "html": "在最壞上限（<span class=\"math\"><i>k</i><sub>n</sub> = 0.3 mA/V<sup>2</sup></span>、<span class=\"math\"><i>V</i><sub>t</sub> = 1.0 V</span>）令 <span class=\"math\"><i>I</i><sub>D</sub> = 1.5 mA</span>：<span class=\"math-block\">1.5 = <span class=\"frac\"><span>1</span><span>2</span></span> × 0.3(<i>V</i><sub>GS</sub> − 1)<sup>2</sup> ⇒ <i>V</i><sub>GS</sub> = 4.16 V</span><span class=\"math-block\"><i>V</i><sub>S</sub> = <i>V</i><sub>G</sub> − <i>V</i><sub>GS</sub> = 5.07 − 4.16 = 0.91 V ⇒ <i>R</i><sub>S</sub> = <span class=\"frac\"><span>0.91</span><span>1.5</span></span> = 607 Ω</span>查附錄 J 選用最接近且足以限制上限的 5% 標準電阻：<span class=\"math\"><i>R</i><sub>S</sub> = 620 Ω (0.62 kΩ)</span>。"
+        },
+        {
+          "title": "步驟 3：求安裝 620 Ω 後之新電流極值",
+          "html": "此時 <span class=\"math\"><i>V</i><sub>GS</sub> = 5.07 − 0.62<i>I</i><sub>D</sub></span>，代入 <span class=\"math\"><i>I</i><sub>D</sub> = <span class=\"frac\"><span>1</span><span>2</span></span><i>k</i><sub>n</sub>(5.07 − 0.62<i>I</i><sub>D</sub> − <i>V</i><sub>t</sub>)<sup>2</sup></span>：<br>• 對 <span class=\"math\"><i>k</i><sub>n</sub> = 0.3 mA/V<sup>2</sup>, <i>V</i><sub>t</sub> = 1 V</span>：<span class=\"math-block\">0.058<i>I</i><sub>D</sub><sup>2</sup> − 1.757<i>I</i><sub>D</sub> + 2.488 = 0 ⇒ <i>I</i><sub>Dmax</sub> = 1.49 mA ≈ 1.5 mA</span>（捨去不合理解 <span class=\"math\">28.8 mA</span>）。<br>• 對 <span class=\"math\"><i>k</i><sub>n</sub> = 0.2 mA/V<sup>2</sup>, <i>V</i><sub>t</sub> = 1.5 V</span>：<span class=\"math-block\">0.038<i>I</i><sub>D</sub><sup>2</sup> − 1.442<i>I</i><sub>D</sub> + 1.274 = 0 ⇒ <i>I</i><sub>Dmin</sub> = 0.91 mA</span>（捨去不合理解 <span class=\"math\">37 mA</span>）。因此電流範圍受限於 <span class=\"math\">0.91 mA</span> 至 <span class=\"math\">1.5 mA</span>。"
+        }
+      ],
+      "pitfalls": [
+        "計算最壞上限 <i>I</i><sub>Dmax</sub> 須配對最大 <i>k</i><sub>n</sub> 與最小 <i>V</i><sub>t</sub>；計算 <i>I</i><sub>Dmin</sub> 則配對最小 <i>k</i><sub>n</sub> 與最大 <i>V</i><sub>t</sub>。",
+        "607 Ω 最接近的 5% 電阻為 620 Ω（不可選 560 Ω，否則 <i>I</i><sub>Dmax</sub> 會超過 1.5 mA）。"
+      ],
+      "finalAnswer": "V_G = 5.07 V；R_S = 0 時 I_D 範圍為 1.27 mA 至 2.48 mA；所需 R_S = 607 Ω，選用 5% 標準電阻 620 Ω；此時 I_D 範圍為 0.91 mA 至 1.49 mA (≈ 1.5 mA)"
+    }
+  },
+  "p6.102": {
+    "devices": ["MOSFET"],
+    "topics": ["MOSFET 臨界電壓計算", "偏壓穩定度", "源極負回授分析"],
+    "keywords": "MOSFET bias Fig. 6.50(c) threshold voltage Vt reduced 0.5V source voltage 臨界電壓 源極電壓",
+    "zhTranslation": "將圖 6.50(c) 之偏壓電路設計為 <span class=\"math\"><i>V</i><sub>G</sub> = 5 V</span> 與 <span class=\"math\"><i>R</i><sub>S</sub> = 2 kΩ</span>。對於一顆 <span class=\"math\"><i>k</i><sub>n</sub> = 2 mA/V<sup>2</sup></span> 的 MOSFET，量得其源極電壓為 <span class=\"math\">2 V</span>。試問該元件的 <span class=\"math\"><i>V</i><sub>t</sub></span> 必為何值？若換用一顆 <span class=\"math\"><i>V</i><sub>t</sub></span> 少 <span class=\"math\">0.5 V</span> 的元件，則 <span class=\"math\"><i>V</i><sub>S</sub></span> 將變為何值？所產生的偏壓電流為何？",
+    "zhHint": "先由 <i>V</i><sub>S</sub> / <i>R</i><sub>S</sub> 算出 <i>I</i><sub>D</sub>，代回飽和公式反求 <i>V</i><sub>t</sub>；接著將 <i>V</i><sub>t</sub> 減去 0.5 V 後重新求解關於 <i>I</i><sub>D</sub> 的二次方程式。",
+    "zhGuide": {
+      "concept": "利用源極節點電壓 <i>V</i><sub>S</sub> 可直接推得偏壓電流 <i>I</i><sub>D</sub>，進而反推出元件的臨界電壓 <i>V</i><sub>t</sub>；當 <i>V</i><sub>t</sub> 下降 0.5 V 時，由於 <i>R</i><sub>S</sub> 的負回授作用，<i>V</i><sub>S</sub> 會隨之上升以抑制電流增幅。",
+      "steps": [
+        {
+          "title": "步驟 1：求原元件之臨界電壓 <i>V</i><sub>t</sub>",
+          "html": "由源極電壓與電阻得汲極電流：<span class=\"math-block\"><i>I</i><sub>D</sub> = <span class=\"frac\"><span>2 V</span><span>2 kΩ</span></span> = 1 mA</span>代入飽和區電流公式（<span class=\"math\"><i>V</i><sub>GS</sub> = <i>V</i><sub>G</sub> − <i>V</i><sub>S</sub> = 5 − 2 = 3 V</span>）：<span class=\"math-block\">1 = <span class=\"frac\"><span>1</span><span>2</span></span> × 2(5 − 2 − <i>V</i><sub>t</sub>)<sup>2</sup> ⇒ (3 − <i>V</i><sub>t</sub>)<sup>2</sup> = 1 ⇒ <i>V</i><sub>t</sub> = 2 V</span>（取使 <span class=\"math\"><i>V</i><sub>GS</sub> &gt; <i>V</i><sub>t</sub></span> 的解，故捨去 <span class=\"math\">4 V</span>）。"
+        },
+        {
+          "title": "步驟 2：求 <i>V</i><sub>t</sub> = 1.5 V 時之偏壓電流與源極電壓",
+          "html": "當 <span class=\"math\"><i>V</i><sub>t</sub> = 2 − 0.5 = 1.5 V</span> 時，<span class=\"math\"><i>V</i><sub>S</sub> = 2<i>I</i><sub>D</sub></span>，<span class=\"math\"><i>V</i><sub>GS</sub> = 5 − 2<i>I</i><sub>D</sub></span>，代入飽和公式：<span class=\"math-block\"><i>I</i><sub>D</sub> = <span class=\"frac\"><span>1</span><span>2</span></span> × 2(5 − 2<i>I</i><sub>D</sub> − 1.5)<sup>2</sup> = (3.5 − 2<i>I</i><sub>D</sub>)<sup>2</sup></span>整理成二次方程式：<span class=\"math-block\">4<i>I</i><sub>D</sub><sup>2</sup> − 15<i>I</i><sub>D</sub> + 12.25 = 0</span>解得合理解（滿足 <span class=\"math\"><i>V</i><sub>GS</sub> &gt; 1.5 V</span>）：<span class=\"math-block\"><i>I</i><sub>D</sub> = 1.2 mA, <i>V</i><sub>S</sub> = 2 × 1.2 = 2.4 V</span>"
+        }
+      ],
+      "pitfalls": [
+        "第一步開根號 (3 − <i>V</i><sub>t</sub>)<sup>2</sup> = 1 會得到 <i>V</i><sub>t</sub> = 2 V 或 4 V，因電晶體必須導通（<i>V</i><sub>GS</sub> = 3 V > <i>V</i><sub>t</sub>），故僅 <i>V</i><sub>t</sub> = 2 V 合理。",
+        "同樣在第二步解二次方程式時須剔除使 <i>V</i><sub>GS</sub> < <i>V</i><sub>t</sub> 的較大根（2.55 mA）。"
+      ],
+      "finalAnswer": "原元件 V_t = 2 V；當 V_t 減少 0.5 V（V_t = 1.5 V）時，V_S = 2.4 V, I_D = 1.2 mA"
+    }
+  },
+  "p6.103": {
+    "devices": ["MOSFET"],
+    "topics": ["MOSFET 雙電源偏壓設計", "最大電壓增益設計", "峰對峰擺幅限制"],
+    "keywords": "MOSFET design Fig. 6.50(e) largest possible voltage gain largest RD 2-V peak-to-peak swing 雙電源偏壓 最大增益 擺幅限制",
+    "zhTranslation": "針對一顆 <span class=\"math\"><i>V</i><sub>t</sub> = 1 V</span>、<span class=\"math\"><i>k</i><sub>n</sub> = 4 mA/V<sup>2</sup></span> 的 MOSFET 設計圖 6.50(e) 之電路，電源為 <span class=\"math\"><i>V</i><sub>DD</sub> = <i>V</i><sub>SS</sub> = 5 V</span>。設計目標為直流偏壓電流 <span class=\"math\">0.5 mA</span>，且在允許汲極有 <span class=\"math\">2 V</span> 峰對峰（peak-to-peak）電壓擺幅的前提下，獲得最大可能之電壓增益（亦即最大可能之 <span class=\"math\"><i>R</i><sub>D</sub></span>）。假設 FET 源極端的信號電壓為零。",
+    "zhHint": "2 V 峰對峰擺幅表示負向信號峰值為 −1 V；在源極信號為零且閘極小信號極小時，飽和區邊界 <i>v</i><sub>Dmin</sub> = <i>V</i><sub>G</sub> − <i>V</i><sub>t</sub> = −1 V，由此可定出最低允許直流 <i>V</i><sub>D</sub> 與最大 <i>R</i><sub>D</sub>。",
+    "zhGuide": {
+      "concept": "共源極放大器增益大小與 <i>R</i><sub>D</sub> 成正比，增大 <i>R</i><sub>D</sub> 會壓低靜態汲極電位 <i>V</i><sub>D</sub>；因此最大 <i>R</i><sub>D</sub> 受限於負向擺幅下仍不得進入三極管區的最低靜態 <i>V</i><sub>D</sub>。",
+      "steps": [
+        {
+          "title": "步驟 1：求 <i>V</i><sub>GS</sub>、<i>V</i><sub>S</sub> 與源極電阻 <i>R</i><sub>S</sub>",
+          "html": "由目標偏壓電流 <span class=\"math\"><i>I</i><sub>D</sub> = 0.5 mA</span>：<span class=\"math-block\"><i>I</i><sub>D</sub> = 0.5 = <span class=\"frac\"><span>1</span><span>2</span></span> × 4(<i>V</i><sub>GS</sub> − 1)<sup>2</sup> ⇒ <i>V</i><sub>GS</sub> = 1.5 V</span>因閘極無直流電流而接地（<span class=\"math\"><i>V</i><sub>G</sub> = 0 V</span>），故 <span class=\"math\"><i>V</i><sub>S</sub> = −1.5 V</span>：<span class=\"math-block\"><i>R</i><sub>S</sub> = <span class=\"frac\"><span>−1.5 − (−5)</span><span>0.5</span></span> = 7 kΩ</span>"
+        },
+        {
+          "title": "步驟 2：求最大允許 <i>R</i><sub>D</sub>",
+          "html": "欲使 <span class=\"math\"><i>R</i><sub>D</sub></span> 最大，需取滿足 <span class=\"math\">1 V</span> 負向信號擺幅（對應 <span class=\"math\">2 V</span> 峰對峰）之最低靜態 <span class=\"math\"><i>V</i><sub>D</sub></span>。假設閘極輸入信號極小，則汲極電壓最低點為飽和邊界 <span class=\"math\"><i>v</i><sub>Dmin</sub> = <i>V</i><sub>G</sub> − <i>V</i><sub>t</sub> = 0 − 1 = −1 V</span>：<span class=\"math-block\"><i>V</i><sub>D</sub> − 1 = <i>v</i><sub>Dmin</sub> = −1 V ⇒ <i>V</i><sub>D</sub> = 0 V</span>因此最大汲極電阻為：<span class=\"math-block\"><i>R</i><sub>D</sub> = <span class=\"frac\"><span><i>V</i><sub>DD</sub> − <i>V</i><sub>D</sub></span><span><i>I</i><sub>D</sub></span></span> = <span class=\"frac\"><span>5 − 0</span><span>0.5</span></span> = 10 kΩ</span>（閘極偏壓電阻 <i>R</i><sub>G</sub> 可任選大電阻如 10 MΩ）。"
+        }
+      ],
+      "pitfalls": [
+        "「2-V peak-to-peak（峰對峰）」代表對稱擺幅為 ±1 V，切勿誤當成負向擺幅 2 V。",
+        "題目假設源極交流信號為零（已被旁路電容接地）且閘極信號很小，故最低汲極瞬時電壓直接受限於 <i>V</i><sub>G</sub> − <i>V</i><sub>t</sub> = −1 V。"
+      ],
+      "finalAnswer": "R_S = 7 kΩ, R_D = 10 kΩ (V_D = 0 V, V_S = −1.5 V)"
+    }
+  },
+  "p6.104": {
+    "devices": ["MOSFET"],
+    "topics": ["偏壓電流靈敏度分析", "K 參數變異推導", "雙電源偏壓穩定設計"],
+    "keywords": "MOSFET bias sensitivity S_K^ID Fig. 6.50(e) variability tolerance 靈敏度函數 參數容差 偏壓設計",
+    "zhTranslation": "評估偏壓電流 <span class=\"math\"><i>I</i><sub>D</sub></span> 對某個可能大幅變異之電晶體參數的靈敏度，是刻畫 <span class=\"math\"><i>I</i><sub>D</sub></span> 穩定度非常有效的方法。<span class=\"math\"><i>I</i><sub>D</sub></span> 對 MOSFET 參數 <span class=\"math\"><i>K</i> ≡ <span class=\"frac\"><span>1</span><span>2</span></span><i>k'</i>(<i>W</i>/<i>L</i>)</span> 的靈敏度定義為：<span class=\"math-block\"><i>S</i><sub>K</sub><sup>I<sub>D</sub></sup> ≡ <span class=\"frac\"><span>∂<i>I</i><sub>D</sub> / <i>I</i><sub>D</sub></span><span>∂<i>K</i> / <i>K</i></span></span> = <span class=\"frac\"><span>∂<i>I</i><sub>D</sub></span><span>∂<i>K</i></span></span><span class=\"frac\"><span><i>K</i></span><span><i>I</i><sub>D</sub></span></span></span>將其乘上 <span class=\"math\"><i>K</i></span> 的相對變異量（容差），即可得預期的 <span class=\"math\"><i>I</i><sub>D</sub></span> 相對變異量：<span class=\"math-block\"><span class=\"frac\"><span>Δ<i>I</i><sub>D</sub></span><span><i>I</i><sub>D</sub></span></span> = <i>S</i><sub>K</sub><sup>I<sub>D</sub></sup>(<span class=\"frac\"><span>Δ<i>K</i></span><span><i>K</i></span></span>)</span>本題旨在探討如何利用此靈敏度函數來設計圖 6.50(e) 之偏壓電路。<br>(a) 試證明當 <span class=\"math\"><i>V</i><sub>t</sub></span> 為定值時：<span class=\"math-block\"><i>S</i><sub>K</sub><sup>I<sub>D</sub></sup> = 1 / (1 + 2√(<i>K</i><i>I</i><sub>D</sub>)<i>R</i><sub>S</sub>)</span>(b) 若 MOSFET 具有 <span class=\"math\"><i>K</i> = 100 μA/V<sup>2</sup></span>（變異為 <span class=\"math\">±10%</span>）且 <span class=\"math\"><i>V</i><sub>t</sub> = 1 V</span>，試求能使 <span class=\"math\"><i>I</i><sub>D</sub> = 100 μA</span> 之變異限制在 <span class=\"math\">±1%</span> 的 <span class=\"math\"><i>R</i><sub>S</sub></span> 值，並求 <span class=\"math\"><i>V</i><sub>GS</sub></span> 與所需之電源電壓 <span class=\"math\"><i>V</i><sub>SS</sub></span>。<br>(c) 使用與 (a) 相同之 MOSFET，若可用電源為 <span class=\"math\"><i>V</i><sub>SS</sub> = 5 V</span>，試求使 <span class=\"math\"><i>I</i><sub>D</sub> = 100 μA</span> 之 <span class=\"math\"><i>R</i><sub>S</sub></span> 值，計算此時之靈敏度函數值與預期的 <span class=\"math\"><i>I</i><sub>D</sub></span> 變異百分比。",
+    "zhHint": "在圖 6.50(e) 中 <i>V</i><sub>GS</sub> + <i>I</i><sub>D</sub><i>R</i><sub>S</sub> = <i>V</i><sub>SS</sub>，將 <i>V</i><sub>GS</sub> = <i>V</i><sub>t</sub> + √(<i>I</i><sub>D</sub>/<i>K</i>) 代入後對 <i>K</i> 隱函數微分即可證明 (a)。",
+    "zhGuide": {
+      "concept": "靈敏度 <i>S</i><sub>K</sub><sup>I<sub>D</sub></sup> 量化了 <i>K</i> 的相對誤差傳遞到 <i>I</i><sub>D</sub> 的倍數；當 <i>R</i><sub>S</sub> 增大時，靈敏度依 1/(1 + <i>g</i><sub>m</sub><i>R</i><sub>S</sub>) 下降，因為 <i>g</i><sub>m</sub> = 2√(<i>KI</i><sub>D</sub>)。",
+      "steps": [
+        {
+          "title": "步驟 1：(a) 推導靈敏度公式",
+          "html": "由圖 6.50(e) 迴路知 <span class=\"math\"><i>V</i><sub>GS</sub> + <i>I</i><sub>D</sub><i>R</i><sub>S</sub> = <i>V</i><sub>SS</sub></span>，且 <span class=\"math\"><i>I</i><sub>D</sub> = <i>K</i>(<i>V</i><sub>GS</sub> − <i>V</i><sub>t</sub>)<sup>2</sup> ⇒ <i>V</i><sub>GS</sub> = <i>V</i><sub>t</sub> + √(<i>I</i><sub>D</sub>/<i>K</i>)</span>，代入得：<span class=\"math-block\"><i>V</i><sub>t</sub> + √<span class=\"frac\"><span><i>I</i><sub>D</sub></span><span><i>K</i></span></span> + <i>I</i><sub>D</sub><i>R</i><sub>S</sub> = <i>V</i><sub>SS</sub></span>兩邊對 <span class=\"math\"><i>K</i></span> 微分（<span class=\"math\"><i>V</i><sub>t</sub></span> 與 <span class=\"math\"><i>V</i><sub>SS</sub></span> 為常數）：<span class=\"math-block\">0 + <span class=\"frac\"><span>1</span><span>2√(<i>I</i><sub>D</sub>/<i>K</i>)</span></span>[<span class=\"frac\"><span>1</span><span><i>K</i></span></span><span class=\"frac\"><span>∂<i>I</i><sub>D</sub></span><span>∂<i>K</i></span></span> − <span class=\"frac\"><span><i>I</i><sub>D</sub></span><span><i>K</i><sup>2</sup></span></span>] + <i>R</i><sub>S</sub><span class=\"frac\"><span>∂<i>I</i><sub>D</sub></span><span>∂<i>K</i></span></span> = 0</span>整理化簡即得：<span class=\"math-block\"><i>S</i><sub>K</sub><sup>I<sub>D</sub></sup> = <span class=\"frac\"><span>∂<i>I</i><sub>D</sub></span><span>∂<i>K</i></span></span><span class=\"frac\"><span><i>K</i></span><span><i>I</i><sub>D</sub></span></span> = <span class=\"frac\"><span>1</span><span>1 + 2√(<i>K</i><i>I</i><sub>D</sub>)<i>R</i><sub>S</sub></span></span></span>"
+        },
+        {
+          "title": "步驟 2：(b) 依 ±1% 變異規格設計 <i>R</i><sub>S</sub>、<i>V</i><sub>GS</sub> 與 <i>V</i><sub>SS</sub>",
+          "html": "已知 <span class=\"math\"><i>K</i> = 0.1 mA/V<sup>2</sup></span>、<span class=\"math\"><i>I</i><sub>D</sub> = 0.1 mA</span>，要求 <span class=\"math\">Δ<i>I</i><sub>D</sub>/<i>I</i><sub>D</sub> = ±1%</span> 且 <span class=\"math\">Δ<i>K</i>/<i>K</i> = ±10%</span>：<span class=\"math-block\"><i>S</i><sub>K</sub><sup>I<sub>D</sub></sup> = <span class=\"frac\"><span>0.01</span><span>0.10</span></span> = 0.1</span>代入 (a) 之結果：<span class=\"math-block\">0.1 = <span class=\"frac\"><span>1</span><span>1 + 2√(0.1 × 0.1)<i>R</i><sub>S</sub></span></span> = <span class=\"frac\"><span>1</span><span>1 + 0.2<i>R</i><sub>S</sub></span></span> ⇒ <i>R</i><sub>S</sub> = 45 kΩ</span>由 <span class=\"math\">100 = 100(<i>V</i><sub>GS</sub> − 1)<sup>2</sup></span> 得 <span class=\"math\"><i>V</i><sub>GS</sub> = 2 V</span>，故：<span class=\"math-block\"><i>V</i><sub>SS</sub> = <i>V</i><sub>GS</sub> + <i>I</i><sub>D</sub><i>R</i><sub>S</sub> = 2 + 0.1 × 45 = 6.5 V</span>"
+        },
+        {
+          "title": "步驟 3：(c) 固定 <i>V</i><sub>SS</sub> = 5 V 時之設計與靈敏度評估",
+          "html": "當 <span class=\"math\"><i>V</i><sub>SS</sub> = 5 V</span>、<span class=\"math\"><i>V</i><sub>GS</sub> = 2 V</span> 時：<span class=\"math-block\"><i>I</i><sub>D</sub><i>R</i><sub>S</sub> = 5 − 2 = 3 V ⇒ <i>R</i><sub>S</sub> = <span class=\"frac\"><span>3</span><span>0.1</span></span> = 30 kΩ</span>靈敏度與預期電流變異為：<span class=\"math-block\"><i>S</i><sub>K</sub><sup>I<sub>D</sub></sup> = <span class=\"frac\"><span>1</span><span>1 + 2√(0.1 × 0.1) × 30</span></span> = <span class=\"frac\"><span>1</span><span>7</span></span> ≈ 0.143</span><span class=\"math-block\"><span class=\"frac\"><span>Δ<i>I</i><sub>D</sub></span><span><i>I</i><sub>D</sub></span></span> = <span class=\"frac\"><span>1</span><span>7</span></span> × (±10%) = ±1.4%</span>"
+        }
+      ],
+      "pitfalls": [
+        "計算 √(<i>KI</i><sub>D</sub>)<i>R</i><sub>S</sub> 時單位務必統一：<i>K</i> 與 <i>I</i><sub>D</sub> 若取 mA/V<sup>2</sup> 與 mA，則 <i>R</i><sub>S</sub> 對應 kΩ（例如 0.1 mA/V<sup>2</sup> × 0.1 mA 乘以 kΩ 無因次）。"
+      ],
+      "finalAnswer": "(a) 證明略；(b) R_S = 45 kΩ, V_GS = 2 V, V_SS = 6.5 V；(c) R_S = 30 kΩ, S_K^ID = 1/7 (≈ 0.143), ΔI_D/I_D = ±1.4%"
+    }
+  },
+  "p6.105": {
+    "devices": ["MOSFET"],
+    "topics": ["臨界電壓靈敏度分析", "固定 VGS 與源極負回授比較", "偏壓穩定設計"],
+    "keywords": "MOSFET sensitivity threshold voltage Vt fixed VGS source resistor Rs 臨界電壓靈敏度 源極負回授",
+    "zhTranslation": "因臨界電壓 <span class=\"math\"><i>V</i><sub>t</sub></span> 之變異（<span class=\"math\">Δ<i>V</i><sub>t</sub> / <i>V</i><sub>t</sub></span>）所造成的偏壓電流變異（<span class=\"math\">Δ<i>I</i><sub>D</sub> / <i>I</i><sub>D</sub></span>）可由下式評估：<span class=\"math-block\"><span class=\"frac\"><span>Δ<i>I</i><sub>D</sub></span><span><i>I</i><sub>D</sub></span></span> = <i>S</i><sub>V<sub>t</sub></sub><sup>I<sub>D</sub></sup>(<span class=\"frac\"><span>Δ<i>V</i><sub>t</sub></span><span><i>V</i><sub>t</sub></span></span>)</span>其中 <span class=\"math\"><i>I</i><sub>D</sub></span> 對 <span class=\"math\"><i>V</i><sub>t</sub></span> 之靈敏度 <span class=\"math\"><i>S</i><sub>V<sub>t</sub></sub><sup>I<sub>D</sub></sup></span> 定義為：<span class=\"math-block\"><i>S</i><sub>V<sub>t</sub></sub><sup>I<sub>D</sub></sup> = <span class=\"frac\"><span>∂<i>I</i><sub>D</sub></span><span>∂<i>V</i><sub>t</sub></span></span><span class=\"frac\"><span><i>V</i><sub>t</sub></span><span><i>I</i><sub>D</sub></span></span></span>(a) 對固定 <span class=\"math\"><i>V</i><sub>GS</sub></span> 偏壓之 MOSFET，試證明：<span class=\"math-block\"><i>S</i><sub>V<sub>t</sub></sub><sup>I<sub>D</sub></sup> = −<span class=\"frac\"><span>2<i>V</i><sub>t</sub></span><span><i>V</i><sub>OV</sub></span></span></span>並求在 <span class=\"math\"><i>V</i><sub>t</sub> = 0.5 V</span>、<span class=\"math\">Δ<i>V</i><sub>t</sub> / <i>V</i><sub>t</sub> = ±5%</span> 且 <span class=\"math\"><i>V</i><sub>OV</sub> = 0.25 V</span> 時的 <span class=\"math\"><i>I</i><sub>D</sub></span> 變異百分比。<br>(b) 對固定閘極電壓 <span class=\"math\"><i>V</i><sub>G</sub></span> 並在源極串接電阻 <span class=\"math\"><i>R</i><sub>S</sub></span> 之 MOSFET，試證明：<span class=\"math-block\"><i>S</i><sub>V<sub>t</sub></sub><sup>I<sub>D</sub></sup> = −<span class=\"frac\"><span>2<i>V</i><sub>t</sub></span><span><i>V</i><sub>OV</sub> + 2<i>I</i><sub>D</sub><i>R</i><sub>S</sub></span></span></span>對與 (a) 相同之電晶體參數，試求將 <span class=\"math\"><i>I</i><sub>D</sub></span> 變異限制在 <span class=\"math\">±5%</span> 以內所需之 (<span class=\"math\"><i>I</i><sub>D</sub><i>R</i><sub>S</sub></span>) 與 <span class=\"math\"><i>V</i><sub>G</sub></span> 值；若 <span class=\"math\"><i>I</i><sub>D</sub> = 100 μA</span>，則需要多大的 <span class=\"math\"><i>R</i><sub>S</sub></span>？",
+    "zhHint": "(a) 直接對 <i>I</i><sub>D</sub> = (1/2)<i>k</i><sub>n</sub>(<i>V</i><sub>GS</sub> − <i>V</i><sub>t</sub>)<sup>2</sup> 求 ∂<i>I</i><sub>D</sub>/∂<i>V</i><sub>t</sub>；(b) 將 <i>V</i><sub>G</sub> = <i>V</i><sub>t</sub> + √(2<i>I</i><sub>D</sub>/<i>k</i><sub>n</sub>) + <i>I</i><sub>D</sub><i>R</i><sub>S</sub> 兩邊對 <i>V</i><sub>t</sub> 微分並利用 <i>V</i><sub>OV</sub> = √(2<i>I</i><sub>D</sub>/<i>k</i><sub>n</sub>) 化簡。",
+    "zhGuide": {
+      "concept": "在低過驅動電壓（<i>V</i><sub>OV</sub> = 0.25 V）下，固定 <i>V</i><sub>GS</sub> 偏壓對 <i>V</i><sub>t</sub> 飄移極為敏感（靈敏度達 −4）；藉由在源極電阻上建立壓降 <i>I</i><sub>D</sub><i>R</i><sub>S</sub>，可有效分母加項 2<i>I</i><sub>D</sub><i>R</i><sub>S</sub> 而壓低靈敏度。",
+      "steps": [
+        {
+          "title": "步驟 1：(a) 固定 <i>V</i><sub>GS</sub> 之靈敏度證明與數值計算",
+          "html": "固定 <span class=\"math\"><i>V</i><sub>GS</sub></span> 時，<span class=\"math\"><i>I</i><sub>D</sub> = <span class=\"frac\"><span>1</span><span>2</span></span><i>k</i><sub>n</sub>(<i>V</i><sub>GS</sub> − <i>V</i><sub>t</sub>)<sup>2</sup></span>，對 <span class=\"math\"><i>V</i><sub>t</sub></span> 微分得 <span class=\"math\"><span class=\"frac\"><span>∂<i>I</i><sub>D</sub></span><span>∂<i>V</i><sub>t</sub></span></span> = −<i>k</i><sub>n</sub>(<i>V</i><sub>GS</sub> − <i>V</i><sub>t</sub>)</span>，故：<span class=\"math-block\"><i>S</i><sub>V<sub>t</sub></sub><sup>I<sub>D</sub></sup> = −<span class=\"frac\"><span><i>k</i><sub>n</sub>(<i>V</i><sub>GS</sub> − <i>V</i><sub>t</sub>)<i>V</i><sub>t</sub></span><span><span class=\"frac\"><span>1</span><span>2</span></span><i>k</i><sub>n</sub>(<i>V</i><sub>GS</sub> − <i>V</i><sub>t</sub>)<sup>2</sup></span></span> = −<span class=\"frac\"><span>2<i>V</i><sub>t</sub></span><span><i>V</i><sub>GS</sub> − <i>V</i><sub>t</sub></span></span> = −<span class=\"frac\"><span>2<i>V</i><sub>t</sub></span><span><i>V</i><sub>OV</sub></span></span></span>代入 <span class=\"math\"><i>V</i><sub>t</sub> = 0.5 V</span>、<span class=\"math\"><i>V</i><sub>OV</sub> = 0.25 V</span> 與 <span class=\"math\">Δ<i>V</i><sub>t</sub> / <i>V</i><sub>t</sub> = ±5%</span>：<span class=\"math-block\"><span class=\"frac\"><span>Δ<i>I</i><sub>D</sub></span><span><i>I</i><sub>D</sub></span></span> = −<span class=\"frac\"><span>2 × 0.5</span><span>0.25</span></span> × (±5%) = ∓20%</span>"
+        },
+        {
+          "title": "步驟 2：(b) 推導含 <i>R</i><sub>S</sub> 時之靈敏度公式",
+          "html": "由 <span class=\"math\"><i>V</i><sub>G</sub> = <i>V</i><sub>GS</sub> + <i>I</i><sub>D</sub><i>R</i><sub>S</sub></span> 與 <span class=\"math\"><i>V</i><sub>GS</sub> = <i>V</i><sub>t</sub> + √(2<i>I</i><sub>D</sub> / <i>k</i><sub>n</sub>)</span> 得：<span class=\"math-block\"><i>V</i><sub>t</sub> + √<span class=\"frac\"><span>2<i>I</i><sub>D</sub></span><span><i>k</i><sub>n</sub></span></span> + <i>I</i><sub>D</sub><i>R</i><sub>S</sub> = <i>V</i><sub>G</sub></span>兩邊對 <span class=\"math\"><i>V</i><sub>t</sub></span> 微分：<span class=\"math-block\">1 + <span class=\"frac\"><span>1</span><span>2√(2<i>I</i><sub>D</sub> / <i>k</i><sub>n</sub>)</span></span><span class=\"frac\"><span>2</span><span><i>k</i><sub>n</sub></span></span><span class=\"frac\"><span>∂<i>I</i><sub>D</sub></span><span>∂<i>V</i><sub>t</sub></span></span> + <i>R</i><sub>S</sub><span class=\"frac\"><span>∂<i>I</i><sub>D</sub></span><span>∂<i>V</i><sub>t</sub></span></span> = 0 ⇒ <span class=\"frac\"><span>∂<i>I</i><sub>D</sub></span><span>∂<i>V</i><sub>t</sub></span></span> = −<span class=\"frac\"><span>1</span><span>1/√(2<i>k</i><sub>n</sub><i>I</i><sub>D</sub>) + <i>R</i><sub>S</sub></span></span></span>乘以 <span class=\"math\"><i>V</i><sub>t</sub> / <i>I</i><sub>D</sub></span> 並代入 <span class=\"math\"><i>V</i><sub>OV</sub> = √(2<i>I</i><sub>D</sub> / <i>k</i><sub>n</sub>)</span>：<span class=\"math-block\"><i>S</i><sub>V<sub>t</sub></sub><sup>I<sub>D</sub></sup> = −<span class=\"frac\"><span><i>V</i><sub>t</sub></span><span>√(<i>I</i><sub>D</sub> / (2<i>k</i><sub>n</sub>)) + <i>I</i><sub>D</sub><i>R</i><sub>S</sub></span></span> = −<span class=\"frac\"><span>2<i>V</i><sub>t</sub></span><span><i>V</i><sub>OV</sub> + 2<i>I</i><sub>D</sub><i>R</i><sub>S</sub></span></span></span>"
+        },
+        {
+          "title": "步驟 3：設計 (<i>I</i><sub>D</sub><i>R</i><sub>S</sub>)、<i>V</i><sub>G</sub> 與 <i>R</i><sub>S</sub>",
+          "html": "欲將 <span class=\"math\"><i>I</i><sub>D</sub></span> 變異限制在 <span class=\"math\">∓5%</span>，需使 <span class=\"math\"><i>S</i><sub>V<sub>t</sub></sub><sup>I<sub>D</sub></sup> = −1</span>：<span class=\"math-block\">−1 = −<span class=\"frac\"><span>2 × 0.5</span><span>0.25 + 2<i>I</i><sub>D</sub><i>R</i><sub>S</sub></span></span> ⇒ <i>I</i><sub>D</sub><i>R</i><sub>S</sub> = 0.375 V</span>若 <span class=\"math\"><i>I</i><sub>D</sub> = 100 μA = 0.1 mA</span>：<span class=\"math-block\"><i>R</i><sub>S</sub> = <span class=\"frac\"><span>0.375</span><span>0.1</span></span> = 3.75 kΩ</span>且所需閘極偏壓為：<span class=\"math-block\"><i>V</i><sub>G</sub> = <i>V</i><sub>GS</sub> + <i>I</i><sub>D</sub><i>R</i><sub>S</sub> = (0.5 + 0.25) + 0.375 = 1.125 V</span>"
+        }
+      ],
+      "pitfalls": [
+        "注意負號意義：<i>V</i><sub>t</sub> 升高（+5%）會使 <i>I</i><sub>D</sub> 下降（−20% 或 −5%），因此官方解答以 ∓ 表示與 Δ<i>V</i><sub>t</sub> 相反的符號關係。",
+        "計算 <i>V</i><sub>G</sub> 時別漏掉 <i>V</i><sub>GS</sub> = <i>V</i><sub>t</sub> + <i>V</i><sub>OV</sub> = 0.75 V 再加上 <i>I</i><sub>D</sub><i>R</i><sub>S</sub> = 0.375 V。"
+      ],
+      "finalAnswer": "(a) ΔI_D/I_D = ∓20%；(b) I_D·R_S = 0.375 V, V_G = 1.125 V, R_S = 3.75 kΩ"
+    }
+  }
+}

@@ -1,0 +1,424 @@
+{
+  "p6.16": {
+    "devices": ["BJT"],
+    "topics": ["BJT 放大器設計", "最大輸出擺幅", "最小電源電壓"],
+    "keywords": "6.16 BJT amplifier design minimum supply voltage VCC VCEsat swing saturation cutoff 最小電源電壓 輸出擺幅 飽和 截止",
+    "zhTranslation": "如圖 6.6 所示的 BJT 放大器，欲設計為能支援峰值振幅為 <span class=\"math\"><i>P</i></span> 伏特、相對不失真的弦波輸出訊號，且不使 BJT 進入飽和區或截止區，同時獲得盡可能大的電壓增益（記為 <span class=\"math\"><i>A<sub>v</sub></i> V/V</span>）。試證明所需的最小電源電壓 <span class=\"math\"><i>V<sub>CC</sub></i></span> 為：<br><span class=\"math-block\"><i>V<sub>CC</sub></i> = <i>V</i><sub><i>CE</i>sat</sub> + <i>P</i> + |<i>A<sub>v</sub></i>|<i>V<sub>T</sub></i></span><br>並針對下列各種情況，求出以最接近 <span class=\"math\">0.5 V</span> 表示的 <span class=\"math\"><i>V<sub>CC</sub></i></span> 值：<br>(a) <span class=\"math\"><i>A<sub>v</sub></i> = −20 V/V, <i>P</i> = 0.2 V</span><br>(b) <span class=\"math\"><i>A<sub>v</sub></i> = −50 V/V, <i>P</i> = 0.5 V</span><br>(c) <span class=\"math\"><i>A<sub>v</sub></i> = −100 V/V, <i>P</i> = 0.5 V</span><br>(d) <span class=\"math\"><i>A<sub>v</sub></i> = −100 V/V, <i>P</i> = 1.0 V</span><br>(e) <span class=\"math\"><i>A<sub>v</sub></i> = −200 V/V, <i>P</i> = 1.0 V</span><br>(f) <span class=\"math\"><i>A<sub>v</sub></i> = −500 V/V, <i>P</i> = 1.0 V</span><br>(g) <span class=\"math\"><i>A<sub>v</sub></i> = −500 V/V, <i>P</i> = 2.0 V</span>",
+    "zhHint": "要獲得最大增益 <span class=\"math\">|<i>A<sub>v</sub></i>| = (<i>V<sub>CC</sub></i> − <i>V<sub>CE</sub></i>)/<i>V<sub>T</sub></i></span>，應將直流偏壓 <span class=\"math\"><i>V<sub>CE</sub></i></span> 盡可能壓低至飽和邊界加上負向擺幅 <span class=\"math\"><i>P</i></span>，並同時檢查正半週不進入截止區的條件。",
+    "zhGuide": {
+      "concept": "在給定輸出擺幅 <span class=\"math\"><i>P</i></span> 與增益 <span class=\"math\">|<i>A<sub>v</sub></i>|</span> 下，將集極偏壓設於不飽和的最低點 <span class=\"math\"><i>V<sub>CE</sub></i> = <i>V</i><sub><i>CE</i>sat</sub> + <i>P</i></span>，即可使所需電源電壓 <span class=\"math\"><i>V<sub>CC</sub></i></span> 最小化。",
+      "steps": [
+        {
+          "title": "步驟 1：推導最小電源電壓 <span class=\"math\"><i>V<sub>CC</sub></i><sub>min</sub></span>",
+          "html": "為避免輸出弦波在負半週（振幅 <span class=\"math\"><i>P</i></span>）進入飽和區，且在固定 <span class=\"math\"><i>V<sub>CC</sub></i></span> 下獲得最大電壓增益，必須將靜態工作點 <span class=\"math\"><i>V<sub>CE</sub></i></span> 選在盡可能低的位置：<span class=\"math-block\"><i>V<sub>CE</sub></i> = <i>V</i><sub><i>CE</i>sat</sub> + <i>P</i></span>將此式代入小訊號電壓增益公式 <span class=\"math\"><i>A<sub>v</sub></i> = −<span class=\"frac\"><span><i>V<sub>CC</sub></i> − <i>V<sub>CE</sub></i></span><span><i>V<sub>T</sub></i></span></span></span>，整理得：<span class=\"math-block\"><i>V<sub>CC</sub></i> = <i>V<sub>CE</sub></i> + |<i>A<sub>v</sub></i>|<i>V<sub>T</sub></i></span>因此所需的最小電源電壓為：<span class=\"math-block\"><i>V<sub>CC</sub></i><sub>min</sub> = <i>V</i><sub><i>CE</i>sat</sub> + <i>P</i> + |<i>A<sub>v</sub></i>|<i>V<sub>T</sub></i></span>同時必須確保電晶體在正半週峰值 <span class=\"math\">+<i>P</i></span> 時不進入截止區，即 <span class=\"math\"><i>V<sub>CC</sub></i> − <i>V<sub>CE</sub></i> ≥ <i>P</i></span>，等價於：<span class=\"math-block\">|<i>A<sub>v</sub></i>|<i>V<sub>T</sub></i> ≥ <i>P</i></span>"
+        },
+        {
+          "title": "步驟 2：代入各小題數值計算並無條件進位至 <span class=\"math\">0.5 V</span> 倍數",
+          "html": "依官方解答取 <span class=\"math\"><i>V</i><sub><i>CE</i>sat</sub> = 0.3 V</span>、<span class=\"math\"><i>V<sub>T</sub></i> = 25 mV = 0.025 V</span>，逐一檢驗 <span class=\"math\">|<i>A<sub>v</sub></i>|<i>V<sub>T</sub></i> ≥ <i>P</i></span> 並計算 <span class=\"math\"><i>V<sub>CC</sub></i><sub>min</sub></span>（為滿足最小電壓需求，<span class=\"math\"><i>V<sub>CC</sub></i></span> 取不小於 <span class=\"math\"><i>V<sub>CC</sub></i><sub>min</sub></span> 的最接近 <span class=\"math\">0.5 V</span> 倍數）：<div class=\"formula-table-wrap\"><table class=\"formula-table\"><thead><tr><th>Case</th><th><i>A<sub>v</sub></i> (V/V)</th><th><i>P</i> (V)</th><th>|<i>A<sub>v</sub></i>|<i>V<sub>T</sub></i> (V)</th><th><i>V<sub>CC</sub></i><sub>min</sub> (V)</th><th><i>V<sub>CC</sub></i> (V)</th></tr></thead><tbody><tr><td>(a)</td><td>−20</td><td>0.2</td><td>0.5</td><td>1.0</td><td>1.0</td></tr><tr><td>(b)</td><td>−50</td><td>0.5</td><td>1.25</td><td>2.05</td><td>2.5</td></tr><tr><td>(c)</td><td>−100</td><td>0.5</td><td>2.5</td><td>3.3</td><td>3.5</td></tr><tr><td>(d)</td><td>−100</td><td>1.0</td><td>2.5</td><td>3.8</td><td>4.0</td></tr><tr><td>(e)</td><td>−200</td><td>1.0</td><td>5.0</td><td>6.3</td><td>6.5</td></tr><tr><td>(f)</td><td>−500</td><td>1.0</td><td>12.5</td><td>13.8</td><td>14.0</td></tr><tr><td>(g)</td><td>−500</td><td>2.0</td><td>12.5</td><td>14.8</td><td>15.0</td></tr></tbody></table></div>"
+        }
+      ],
+      "pitfalls": [
+        "計算出 <span class=\"math\"><i>V<sub>CC</sub></i><sub>min</sub> = 2.05 V</span> 時（如 (b) 小題），若四捨五入成 <span class=\"math\">2.0 V</span> 會低於所需最小值，因此設計上須向上取至 <span class=\"math\">2.5 V</span>。",
+        "別忘了檢查正半週防截止條件 <span class=\"math\">|<i>A<sub>v</sub></i>|<i>V<sub>T</sub></i> ≥ <i>P</i></span>；若此條件不成立，電晶體會在輸出正峰值附近截止。"
+      ],
+      "finalAnswer": "V_CCmin = V_CEsat + P + |A_v|V_T；各小題 V_CC：(a) 1.0 V，(b) 2.5 V，(c) 3.5 V，(d) 4.0 V，(e) 6.5 V，(f) 14.0 V，(g) 15.0 V"
+    }
+  },
+  "p6.17": {
+    "devices": ["BJT"],
+    "topics": ["pnp BJT 放大器", "電壓轉移特性曲線 (VTC)", "工作區轉折點"],
+    "keywords": "6.17 pnp BJT voltage-transfer characteristic VTC cutoff active saturation 電壓轉移特性曲線 截止區 主動區 飽和區",
+    "zhTranslation": "試繪出並標示圖 P6.17 所示 pnp 放大器的電壓轉移特性曲線（VTC）。",
+    "zhHint": "對於射極接地的 pnp BJT，基極輸入 <span class=\"math\"><i>v<sub>I</sub></i></span> 必須比射極（<span class=\"math\">0 V</span>）低約 <span class=\"math\">0.5 V</span> 才會導通；集極電阻接往 <span class=\"math\">−5 V</span>。",
+    "zhGuide": {
+      "concept": "pnp 共射極放大器的 VTC 分為截止區、主動區與飽和區三段：隨著 <span class=\"math\"><i>v<sub>I</sub></i></span> 由 <span class=\"math\">0 V</span> 向負方向降低，<span class=\"math\"><i>v<sub>O</sub></i></span> 會從 <span class=\"math\">−5 V</span> 上升至飽和電壓 <span class=\"math\">−0.3 V</span>，呈現負斜率反相放大。",
+      "steps": [
+        {
+          "title": "步驟 1：截止區（<span class=\"math\"><i>v<sub>I</sub></i> ≥ −0.5 V</span>）",
+          "html": "射極接地（<span class=\"math\"><i>v<sub>E</sub></i> = 0 V</span>），故射基接面順偏電壓為 <span class=\"math\"><i>v<sub>EB</sub></i> = −<i>v<sub>I</sub></i></span>。當 <span class=\"math\"><i>v<sub>I</sub></i> ≥ −0.5 V</span>（即 <span class=\"math\"><i>v<sub>EB</sub></i> ≤ 0.5 V</span>）時，電晶體處於截止區，<span class=\"math\"><i>i<sub>C</sub></i> ≈ 0</span>，因此輸出電壓固定在：<span class=\"math-block\"><i>v<sub>O</sub></i> = −<i>V<sub>CC</sub></i> = −5 V</span>轉折點 A 的座標為 <span class=\"math\">(<i>v<sub>I</sub></i> = −0.5 V, <i>v<sub>O</sub></i> = −5 V)</span>。"
+        },
+        {
+          "title": "步驟 2：主動放大區（A 點至 B 點）",
+          "html": "當 <span class=\"math\"><i>v<sub>I</sub></i> &lt; −0.5 V</span> 時，pnp 電晶體導通並進入主動區，集極電流 <span class=\"math\"><i>i<sub>C</sub></i> = <i>I<sub>S</sub></i> <i>e</i><sup>−<i>v<sub>I</sub></i>/<i>V<sub>T</sub></i></sup></span> 隨 <span class=\"math\"><i>v<sub>I</sub></i></span> 變負而指數上升。輸出電壓由下式決定：<span class=\"math-block\"><i>v<sub>O</sub></i> = −<i>V<sub>CC</sub></i> + <i>i<sub>C</sub></i><i>R<sub>C</sub></i> = −5 + <i>i<sub>C</sub></i><i>R<sub>C</sub></i></span>隨著 <span class=\"math\"><i>v<sub>I</sub></i></span> 往更負移動，<span class=\"math\"><i>v<sub>O</sub></i></span> 陡峭地由 <span class=\"math\">−5 V</span> 上升，斜率為負值（<span class=\"math\">d<i>v<sub>O</sub></i>/d<i>v<sub>I</sub></i> &lt; 0</span>）。"
+        },
+        {
+          "title": "步驟 3：飽和區（B 點左側，<span class=\"math\"><i>v<sub>O</sub></i> ≈ −0.3 V</span>）",
+          "html": "當 <span class=\"math\"><i>v<sub>O</sub></i></span> 上升至 <span class=\"math\">−0.3 V</span>（即 <span class=\"math\"><i>v<sub>EC</sub></i> = <i>V</i><sub><i>EC</i>sat</sub> = 0.3 V</span>）時，對應轉折點 B。若 <span class=\"math\"><i>v<sub>I</sub></i></span> 繼續往更負方向下降，電晶體進入飽和區，<span class=\"math\"><i>v<sub>O</sub></i></span> 維持在約 <span class=\"math\">−0.3 V</span> 並緩慢趨近於 <span class=\"math\">0 V</span>（在題目附圖第二象限與第三象限左側繪出水平段與轉折點標記即可）。"
+        }
+      ],
+      "pitfalls": [
+        "pnp 電晶體須畫在 <span class=\"math\"><i>v<sub>I</sub></i> &lt; 0</span>、<span class=\"math\"><i>v<sub>O</sub></i> &lt; 0</span> 的第三象限，切勿直接套用 npn 的第一象限座標。",
+        "即使 <span class=\"math\"><i>v<sub>I</sub></i></span> 變負使 <span class=\"math\"><i>v<sub>O</sub></i></span> 變正（相對 <span class=\"math\">−5 V</span> 上升），增益 <span class=\"math\">d<i>v<sub>O</sub></i>/d<i>v<sub>I</sub></i></span> 依然是負值，因為 <span class=\"math\"><i>v<sub>I</sub></i></span> 減少時 <span class=\"math\"><i>v<sub>O</sub></i></span> 增加。"
+      ],
+      "finalAnswer": "截止區 (v_I ≥ −0.5 V)：v_O = −5 V（轉折點 A：v_I = −0.5 V, v_O = −5 V）；主動區：v_O 隨 v_I 變負而陡峭上升至點 B（v_O = −0.3 V）；飽和區：v_O ≈ −0.3 V 並漸近趨於 0 V。"
+    }
+  },
+  "p6.18": {
+    "devices": ["BJT"],
+    "topics": ["爾利效應 (Early Effect)", "小訊號電壓增益推導", "輸出電阻影響"],
+    "keywords": "6.18 Early effect small-signal voltage gain VA Av 爾利效應 小訊號電壓增益 推導",
+    "zhTranslation": "在推導式 (6.21) 的小訊號電壓增益 <span class=\"math\"><i>A<sub>v</sub></i></span> 時，我們忽略了爾利效應（Early effect）。試將式 (6.4) 代入：<br><span class=\"math-block\"><i>i<sub>C</sub></i> = <i>I<sub>S</sub></i> <i>e</i><sup><i>v<sub>BE</sub></i>/<i>V<sub>T</sub></i></sup> (1 + <span class=\"frac\"><span><i>v<sub>CE</sub></i></span><span><i>V<sub>A</sub></i></span></span>)</span><br>並在式 (6.11) 中納入因子 <span class=\"math\">(1 + <i>V<sub>CE</sub></i>/<i>V<sub>A</sub></i>)</span>，以推導包含爾利效應的增益表示式。證明增益表示式變為：<br><span class=\"math-block\"><i>A<sub>v</sub></i> = <span class=\"frac\"><span>−<i>I<sub>C</sub></i><i>R<sub>C</sub></i> / <i>V<sub>T</sub></i></span><span>[1 + <span class=\"frac\"><span><i>I<sub>C</sub></i><i>R<sub>C</sub></i></span><span><i>V<sub>A</sub></i> + <i>V<sub>CE</sub></i></span></span>]</span></span> = −<span class=\"frac\"><span>(<i>V<sub>CC</sub></i> − <i>V<sub>CE</sub></i>) / <i>V<sub>T</sub></i></span><span>[1 + <span class=\"frac\"><span><i>V<sub>CC</sub></i> − <i>V<sub>CE</sub></i></span><span><i>V<sub>A</sub></i> + <i>V<sub>CE</sub></i></span></span>]</span></span></span><br>針對 <span class=\"math\"><i>V<sub>CC</sub></i> = 5 V</span> 與 <span class=\"math\"><i>V<sub>CE</sub></i> = 3 V</span> 的情況，分別求出不考慮爾利效應與考慮爾利效應時的電壓增益（設 <span class=\"math\"><i>V<sub>A</sub></i> = 100 V</span>）。",
+    "zhHint": "對 <span class=\"math\"><i>v<sub>CE</sub></i> = <i>V<sub>CC</sub></i> − <i>R<sub>C</sub></i><i>i<sub>C</sub></i></span> 兩邊對 <span class=\"math\"><i>v<sub>BE</sub></i></span> 微分，記得 <span class=\"math\"><i>i<sub>C</sub></i></span> 中含有的 <span class=\"math\"><i>v<sub>CE</sub></i></span> 也是 <span class=\"math\"><i>v<sub>BE</sub></i></span> 的函數，需使用乘積法則（Product Rule）。",
+    "zhGuide": {
+      "concept": "考慮爾利效應後，集極電流 <span class=\"math\"><i>i<sub>C</sub></i></span> 與輸出電壓 <span class=\"math\"><i>v<sub>CE</sub></i></span> 彼此耦合（等價於並聯輸出電阻 <span class=\"math\"><i>r<sub>o</sub></i></span>），對兩者關係式做隱函數微分即可得到略為下降的電壓增益。",
+      "steps": [
+        {
+          "title": "步驟 1：寫出靜態工作點與總量關係式",
+          "html": "考慮爾利效應時，總電流與直流工作點電流分別為：<span class=\"math-block\"><i>i<sub>C</sub></i> = <i>I<sub>S</sub></i> <i>e</i><sup><i>v<sub>BE</sub></i>/<i>V<sub>T</sub></i></sup> (1 + <span class=\"frac\"><span><i>v<sub>CE</sub></i></span><span><i>V<sub>A</sub></i></span></span>) , &nbsp; <i>I<sub>C</sub></i> = <i>I<sub>S</sub></i> <i>e</i><sup><i>V<sub>BE</sub></i>/<i>V<sub>T</sub></i></sup> (1 + <span class=\"frac\"><span><i>V<sub>CE</sub></i></span><span><i>V<sub>A</sub></i></span></span>)</span>負載迴路方程式為：<span class=\"math-block\"><i>v<sub>CE</sub></i> = <i>V<sub>CC</sub></i> − <i>R<sub>C</sub></i><i>i<sub>C</sub></i> , &nbsp; <i>V<sub>CE</sub></i> = <i>V<sub>CC</sub></i> − <i>R<sub>C</sub></i><i>I<sub>C</sub></i></span>"
+        },
+        {
+          "title": "步驟 2：對 <span class=\"math\"><i>v<sub>BE</sub></i></span> 微分並於工作點求值",
+          "html": "由定義 <span class=\"math\"><i>A<sub>v</sub></i> = <span class=\"frac\"><span>d<i>v<sub>CE</sub></i></span><span>d<i>v<sub>BE</sub></i></span></span>|<sub><i>v<sub>BE</sub></i>=<i>V<sub>BE</sub></i>, <i>v<sub>CE</sub></i>=<i>V<sub>CE</sub></i></sub></span>，利用乘積法則展開：<span class=\"math-block\"><i>A<sub>v</sub></i> = −<i>R<sub>C</sub></i><i>I<sub>S</sub></i> (1 + <span class=\"frac\"><span><i>V<sub>CE</sub></i></span><span><i>V<sub>A</sub></i></span></span>) <i>e</i><sup><i>V<sub>BE</sub></i>/<i>V<sub>T</sub></i></sup> (<span class=\"frac\"><span>1</span><span><i>V<sub>T</sub></i></span></span>) − <i>R<sub>C</sub></i><i>I<sub>S</sub></i> <i>e</i><sup><i>V<sub>BE</sub></i>/<i>V<sub>T</sub></i></sup> (<span class=\"frac\"><span>d<i>v<sub>CE</sub></i></span><span>d<i>v<sub>BE</sub></i></span></span>) (<span class=\"frac\"><span>1</span><span><i>V<sub>A</sub></i></span></span>)</span>將 <span class=\"math\"><i>I<sub>C</sub></i></span> 與 <span class=\"math\"><i>I<sub>S</sub></i> <i>e</i><sup><i>V<sub>BE</sub></i>/<i>V<sub>T</sub></i></sup> = <span class=\"frac\"><span><i>I<sub>C</sub></i></span><span>1 + <i>V<sub>CE</sub></i>/<i>V<sub>A</sub></i></span></span></span> 代入上式：<span class=\"math-block\"><i>A<sub>v</sub></i> = −<span class=\"frac\"><span><i>I<sub>C</sub></i><i>R<sub>C</sub></i></span><span><i>V<sub>T</sub></i></span></span> − <span class=\"frac\"><span><i>I<sub>C</sub></i><i>R<sub>C</sub></i></span><span><i>V<sub>A</sub></i> + <i>V<sub>CE</sub></i></span></span> <i>A<sub>v</sub></i></span>將含 <span class=\"math\"><i>A<sub>v</sub></i></span> 的項移至等號左側並整理，即得：<span class=\"math-block\"><i>A<sub>v</sub></i> = <span class=\"frac\"><span>−<i>I<sub>C</sub></i><i>R<sub>C</sub></i> / <i>V<sub>T</sub></i></span><span>1 + <span class=\"frac\"><span><i>I<sub>C</sub></i><i>R<sub>C</sub></i></span><span><i>V<sub>A</sub></i> + <i>V<sub>CE</sub></i></span></span></span></span></span>再代入 <span class=\"math\"><i>I<sub>C</sub></i><i>R<sub>C</sub></i> = <i>V<sub>CC</sub></i> − <i>V<sub>CE</sub></i></span>，得證：<span class=\"math-block\"><i>A<sub>v</sub></i> = −<span class=\"frac\"><span>(<i>V<sub>CC</sub></i> − <i>V<sub>CE</sub></i>) / <i>V<sub>T</sub></i></span><span>[1 + <span class=\"frac\"><span><i>V<sub>CC</sub></i> − <i>V<sub>CE</sub></i></span><span><i>V<sub>A</sub></i> + <i>V<sub>CE</sub></i></span></span>]</span></span></span>"
+        },
+        {
+          "title": "步驟 3：代入數值比較有無爾利效應的增益",
+          "html": "已知 <span class=\"math\"><i>V<sub>CC</sub></i> = 5 V</span>、<span class=\"math\"><i>V<sub>CE</sub></i> = 3 V</span>、<span class=\"math\"><i>V<sub>A</sub></i> = 100 V</span>、<span class=\"math\"><i>V<sub>T</sub></i> = 0.025 V</span>：<br>• 不考慮爾利效應：<span class=\"math-block\"><i>A<sub>v</sub></i> = −<span class=\"frac\"><span>5 − 3</span><span>0.025</span></span> = −80 V/V</span>• 考慮爾利效應：<span class=\"math-block\"><i>A<sub>v</sub></i> = <span class=\"frac\"><span>−80</span><span>1 + <span class=\"frac\"><span>2</span><span>100 + 3</span></span></span></span> = −78.5 V/V</span>"
+        }
+      ],
+      "pitfalls": [
+        "微分時常漏掉 <span class=\"math\">(1 + <i>v<sub>CE</sub></i>/<i>V<sub>A</sub></i>)</span> 對 <span class=\"math\"><i>v<sub>BE</sub></i></span> 的連鎖律微分項 <span class=\"math\">(1/<i>V<sub>A</sub></i>)(d<i>v<sub>CE</sub></i>/d<i>v<sub>BE</sub></i>)</span>。",
+        "代換 <span class=\"math\"><i>I<sub>S</sub></i> <i>e</i><sup><i>V<sub>BE</sub></i>/<i>V<sub>T</sub></i></sup></span> 時，別忘了它等於 <span class=\"math\"><i>I<sub>C</sub></i> / (1 + <i>V<sub>CE</sub></i>/<i>V<sub>A</sub></i>)</span>，這正是分母出現 <span class=\"math\"><i>V<sub>A</sub></i> + <i>V<sub>CE</sub></i></span> 的原因。"
+      ],
+      "finalAnswer": "不考慮爾利效應：A_v = −80 V/V；考慮爾利效應：A_v = −78.5 V/V"
+    }
+  },
+  "p6.19": {
+    "devices": ["BJT"],
+    "topics": ["小訊號線性近似", "指數特性精確計算", "線性度誤差比較"],
+    "keywords": "6.19 BJT exponential characteristic small-signal approximation gain delta vBE delta vO 指數特性 小訊號近似 電壓增益",
+    "zhTranslation": "當圖 6.6 的放大器電路以某一 <span class=\"math\"><i>V<sub>BE</sub></i></span> 偏壓時，測得集極的直流電壓為 <span class=\"math\">+1 V</span>。已知 <span class=\"math\"><i>V<sub>CC</sub></i> = +3 V</span> 且 <span class=\"math\"><i>R<sub>C</sub></i> = 2 kΩ</span>，試求 <span class=\"math\"><i>I<sub>C</sub></i></span> 與小訊號電壓增益。當 <span class=\"math\">Δ<i>v<sub>BE</sub></i> = +5 mV</span> 時，試以兩種方法計算產生的 <span class=\"math\">Δ<i>v<sub>O</sub></i></span>：(1) 使用電晶體的指數特性求 <span class=\"math\">Δ<i>i<sub>C</sub></i></span>；(2) 使用小訊號電壓增益作近似計算。對 <span class=\"math\">Δ<i>v<sub>BE</sub></i> = −5 mV</span> 重複上述計算，並將結果整理成表格。",
+    "zhHint": "先由直流集極電壓算出 <span class=\"math\"><i>I<sub>C</sub></i></span> 與 <span class=\"math\"><i>A<sub>v</sub></i></span>；精確法使用 <span class=\"math\"><i>i<sub>C</sub></i> = <i>I<sub>C</sub></i> <i>e</i><sup>Δ<i>v<sub>BE</sub></i>/<i>V<sub>T</sub></i></sup></span> 與 <span class=\"math\">Δ<i>v<sub>O</sub></i> = −Δ<i>i<sub>C</sub></i><i>R<sub>C</sub></i></span>。",
+    "zhGuide": {
+      "concept": "比較 BJT 大訊號指數特性與小訊號線性近似在 <span class=\"math\">Δ<i>v<sub>BE</sub></i> = ±5 mV</span> 下的誤差：由於指數函數呈上凹特性，正半週線性近似會低估輸出擺幅，負半週則會高估輸出擺幅。",
+      "steps": [
+        {
+          "title": "步驟 1：求直流工作點電流 <span class=\"math\"><i>I<sub>C</sub></i></span> 與小訊號電壓增益 <span class=\"math\"><i>A<sub>v</sub></i></span>",
+          "html": "由集極直流電壓 <span class=\"math\"><i>V<sub>CE</sub></i> = +1 V</span> 可得：<span class=\"math-block\"><i>I<sub>C</sub></i> = <span class=\"frac\"><span><i>V<sub>CC</sub></i> − <i>V<sub>CE</sub></i></span><span><i>R<sub>C</sub></i></span></span> = <span class=\"frac\"><span>3 − 1</span><span>2 kΩ</span></span> = 1 mA</span>小訊號電壓增益為：<span class=\"math-block\"><i>A<sub>v</sub></i> = −<span class=\"frac\"><span><i>V<sub>CC</sub></i> − <i>V<sub>CE</sub></i></span><span><i>V<sub>T</sub></i></span></span> = −<span class=\"frac\"><span>2</span><span>0.025</span></span> = −80 V/V</span>"
+        },
+        {
+          "title": "步驟 2：計算 <span class=\"math\">Δ<i>v<sub>BE</sub></i> = +5 mV</span> 時的兩種 <span class=\"math\">Δ<i>v<sub>O</sub></i></span>",
+          "html": "• 小訊號近似法：<span class=\"math-block\">Δ<i>v<sub>O</sub></i> = <i>A<sub>v</sub></i> × Δ<i>v<sub>BE</sub></i> = −80 × 5 mV = −0.4 V = −400 mV</span>• 指數特性精確法：<span class=\"math-block\"><i>i<sub>C</sub></i> = <i>I<sub>C</sub></i> <i>e</i><sup>Δ<i>v<sub>BE</sub></i>/<i>V<sub>T</sub></i></sup> = 1 × <i>e</i><sup>5/25</sup> = 1.22 mA</span><span class=\"math-block\">Δ<i>i<sub>C</sub></i> = 1.22 − 1 = +0.22 mA , &nbsp; Δ<i>v<sub>O</sub></i> = −Δ<i>i<sub>C</sub></i><i>R<sub>C</sub></i> = −0.22 × 2 = −0.44 V = −440 mV</span>"
+        },
+        {
+          "title": "步驟 3：計算 <span class=\"math\">Δ<i>v<sub>BE</sub></i> = −5 mV</span> 時的兩種 <span class=\"math\">Δ<i>v<sub>O</sub></i></span> 與結果彙整表",
+          "html": "• 小訊號近似法：<span class=\"math-block\">Δ<i>v<sub>O</sub></i> = −80 × (−5 mV) = +0.4 V = +400 mV</span>• 指數特性精確法：<span class=\"math-block\"><i>i<sub>C</sub></i> = 1 × <i>e</i><sup>−5/25</sup> = 0.82 mA</span><span class=\"math-block\">Δ<i>i<sub>C</sub></i> = 0.82 − 1 = −0.18 mA , &nbsp; Δ<i>v<sub>O</sub></i> = −(−0.18) × 2 = +0.36 V = +360 mV</span><div class=\"formula-table-wrap\"><table class=\"formula-table\"><thead><tr><th>Δ<i>v<sub>BE</sub></i></th><th>Δ<i>v<sub>O</sub></i> (exp)</th><th>Δ<i>v<sub>O</sub></i> (linear)</th></tr></thead><tbody><tr><td>+5 mV</td><td>−440 mV</td><td>−400 mV</td></tr><tr><td>−5 mV</td><td>+360 mV</td><td>+400 mV</td></tr></tbody></table></div>小訊號近似對於正的 <span class=\"math\">Δ<i>v<sub>BE</sub></i></span> 會低估 <span class=\"math\">|Δ<i>v<sub>O</sub></i>|</span> 約 <span class=\"math\">10%</span>，對於負的 <span class=\"math\">Δ<i>v<sub>BE</sub></i></span> 則會高估 <span class=\"math\">|Δ<i>v<sub>O</sub></i>|</span> 約 <span class=\"math\">10%</span>。"
+        }
+      ],
+      "pitfalls": [
+        "計算 <span class=\"math\">Δ<i>v<sub>O</sub></i></span> 時勿忘負號：<span class=\"math\">Δ<i>v<sub>O</sub></i> = −Δ<i>i<sub>C</sub></i><i>R<sub>C</sub></i></span>，電流增加時輸出電壓下降。",
+        "題目要求最後整理成表格，作答時應清楚對照指數法與線性法的結果差異。"
+      ],
+      "finalAnswer": "I_C = 1 mA，A_v = −80 V/V；Δv_BE = +5 mV 時 Δv_O(exp) = −440 mV、Δv_O(linear) = −400 mV；Δv_BE = −5 mV 時 Δv_O(exp) = +360 mV、Δv_O(linear) = +400 mV"
+    }
+  },
+  "p6.20": {
+    "devices": ["BJT"],
+    "topics": ["BJT 轉導 gm", "小訊號增益關係"],
+    "keywords": "6.20 BJT transconductance gm small-signal voltage gain IC VT 轉導 小訊號增益",
+    "zhTranslation": "電晶體運作的本質在於 <span class=\"math\"><i>v<sub>BE</sub></i></span> 的變化量 <span class=\"math\">Δ<i>v<sub>BE</sub></i></span> 會產生 <span class=\"math\"><i>i<sub>C</sub></i></span> 的變化量 <span class=\"math\">Δ<i>i<sub>C</sub></i></span>。只要保持 <span class=\"math\">Δ<i>v<sub>BE</sub></i></span> 夠小，<span class=\"math\">Δ<i>i<sub>C</sub></i></span> 便近似線性正比於 <span class=\"math\">Δ<i>v<sub>BE</sub></i></span>，即 <span class=\"math\">Δ<i>i<sub>C</sub></i> = <i>g<sub>m</sub></i>Δ<i>v<sub>BE</sub></i></span>，其中 <span class=\"math\"><i>g<sub>m</sub></i></span> 稱為電晶體的轉導（transconductance）。讓 <span class=\"math\">Δ<i>i<sub>C</sub></i></span> 流經 <span class=\"math\"><i>R<sub>C</sub></i></span>，即可得到輸出電壓訊號 <span class=\"math\">Δ<i>v<sub>O</sub></i></span>。試利用式 (6.20) 的小訊號電壓增益表示式推導 <span class=\"math\"><i>g<sub>m</sub></i></span> 的表示式，並求出偏壓在 <span class=\"math\"><i>I<sub>C</sub></i> = 0.5 mA</span> 時的 <span class=\"math\"><i>g<sub>m</sub></i></span> 值。",
+    "zhHint": "將式 (6.20) 的 <span class=\"math\"><i>A<sub>v</sub></i> = −(<i>I<sub>C</sub></i>/<i>V<sub>T</sub></i>)<i>R<sub>C</sub></i></span> 與定義式 <span class=\"math\"><i>A<sub>v</sub></i> ≡ Δ<i>v<sub>O</sub></i>/Δ<i>v<sub>BE</sub></i> = −<i>g<sub>m</sub></i><i>R<sub>C</sub></i></span> 比較係數即可。",
+    "zhGuide": {
+      "concept": "BJT 的小訊號轉導 <span class=\"math\"><i>g<sub>m</sub></i></span> 正比於靜態集極電流 <span class=\"math\"><i>I<sub>C</sub></i></span>，與熱電壓 <span class=\"math\"><i>V<sub>T</sub></i></span> 成反比。",
+      "steps": [
+        {
+          "title": "步驟 1：推導轉導 <span class=\"math\"><i>g<sub>m</sub></i></span> 表示式",
+          "html": "由課本式 (6.20)，共射極放大器的小訊號電壓增益為：<span class=\"math-block\"><i>A<sub>v</sub></i> = −(<span class=\"frac\"><span><i>I<sub>C</sub></i></span><span><i>V<sub>T</sub></i></span></span>)<i>R<sub>C</sub></i></span>另一方面，依題意將 <span class=\"math\">Δ<i>i<sub>C</sub></i> = <i>g<sub>m</sub></i>Δ<i>v<sub>BE</sub></i></span> 代入 <span class=\"math\">Δ<i>v<sub>O</sub></i> = −Δ<i>i<sub>C</sub></i><i>R<sub>C</sub></i></span>，得：<span class=\"math-block\"><i>A<sub>v</sub></i> ≡ <span class=\"frac\"><span>Δ<i>v<sub>O</sub></i></span><span>Δ<i>v<sub>BE</sub></i></span></span> = <span class=\"frac\"><span>−Δ<i>i<sub>C</sub></i><i>R<sub>C</sub></i></span><span>Δ<i>v<sub>BE</sub></i></span></span> = −<i>g<sub>m</sub></i><i>R<sub>C</sub></i></span>比較兩式即可得出：<span class=\"math-block\"><i>g<sub>m</sub></i> = <span class=\"frac\"><span><i>I<sub>C</sub></i></span><span><i>V<sub>T</sub></i></span></span></span>"
+        },
+        {
+          "title": "步驟 2：計算 <span class=\"math\"><i>I<sub>C</sub></i> = 0.5 mA</span> 時的 <span class=\"math\"><i>g<sub>m</sub></i></span>",
+          "html": "室溫下熱電壓 <span class=\"math\"><i>V<sub>T</sub></i> = 0.025 V</span>，代入得：<span class=\"math-block\"><i>g<sub>m</sub></i> = <span class=\"frac\"><span>0.5 mA</span><span>0.025 V</span></span> = 20 mA/V</span>"
+        }
+      ],
+      "pitfalls": [
+        "單位換算注意：<span class=\"math\">mA / V = mS</span>（毫西門子），計算時電流用 <span class=\"math\">mA</span> 搭配電壓 <span class=\"math\">0.025 V</span>，所得結果直接為 <span class=\"math\">mA/V</span>。"
+      ],
+      "finalAnswer": "g_m = I_C / V_T；當 I_C = 0.5 mA 時，g_m = 20 mA/V"
+    }
+  },
+  "p6.21": {
+    "devices": ["BJT"],
+    "topics": ["BJT 圖解法分析", "負載線 (Load Line)", "直流偏壓設計"],
+    "keywords": "6.21 graphical analysis load line iC vCE beta swing VBB 圖解法 負載線 峰對峰值 偏壓設計",
+    "zhTranslation": "本題旨在說明如何對圖 P6.21 所示電路應用圖解法分析（graphical analysis）。試繪出該 BJT 在 <span class=\"math\"><i>i<sub>B</sub></i> = 10 μA, 20 μA, 30 μA, 40 μA</span> 時的 <span class=\"math\"><i>i<sub>C</sub></i>–<i>v<sub>CE</sub></i></span> 特性曲線，假設曲線為水平線（亦即忽略爾利效應），且令 <span class=\"math\"><i>β</i> = 100</span>。對於 <span class=\"math\"><i>V<sub>CC</sub></i> = 5 V</span> 與 <span class=\"math\"><i>R<sub>C</sub></i> = 1 kΩ</span>，試繪出負載線。當 <span class=\"math\"><i>i<sub>B</sub></i></span> 在 <span class=\"math\">10 μA</span> 至 <span class=\"math\">40 μA</span> 之間變化時，會產生多大的集極電壓峰對峰值擺幅？若該 BJT 偏壓於 <span class=\"math\"><i>V<sub>CE</sub></i> = <span class=\"frac\"><span>1</span><span>2</span></span><i>V<sub>CC</sub></i></span>，試求 <span class=\"math\"><i>I<sub>C</sub></i></span> 與 <span class=\"math\"><i>I<sub>B</sub></i></span> 的值。若在此電流下 <span class=\"math\"><i>V<sub>BE</sub></i> = 0.7 V</span> 且 <span class=\"math\"><i>R<sub>B</sub></i> = 100 kΩ</span>，試求所需的 <span class=\"math\"><i>V<sub>BB</sub></i></span> 值。",
+    "zhHint": "先用 <span class=\"math\"><i>i<sub>C</sub></i> = <i>βi<sub>B</sub></i></span> 畫出水平特性線，再由 <span class=\"math\"><i>i<sub>C</sub></i> = (<i>V<sub>CC</sub></i> − <i>v<sub>CE</sub></i>)/<i>R<sub>C</sub></i></span> 找出負載線兩軸截點 <span class=\"math\">(5 V, 0)</span> 與 <span class=\"math\">(0, 5 mA)</span>。",
+    "zhGuide": {
+      "concept": "忽略爾利效應時，BJT 特性曲線在主動區為水平線 <span class=\"math\"><i>i<sub>C</sub></i> = <i>βi<sub>B</sub></i></span>；將其與集極負載線交會，即可直接讀出各輸入電流對應的輸出電壓與直流工作點。",
+      "steps": [
+        {
+          "title": "步驟 1：繪製 <span class=\"math\"><i>i<sub>C</sub></i>–<i>v<sub>CE</sub></i></span> 特性曲線與負載線",
+          "html": "因忽略爾利效應且 <span class=\"math\"><i>β</i> = 100</span>，各基極電流對應的水平集極電流為：<span class=\"math-block\"><i>i<sub>B</sub></i> = 10, 20, 30, 40 μA ⇒ <i>i<sub>C</sub></i> = <i>βi<sub>B</sub></i> = 1, 2, 3, 4 mA</span>負載線方程式為 <span class=\"math\"><i>i<sub>C</sub></i> = <span class=\"frac\"><span>5 − <i>v<sub>CE</sub></i></span><span>1 kΩ</span></span> = 5 − <i>v<sub>CE</sub></i> (mA)</span>，連接縱軸截點 <span class=\"math\">(<i>v<sub>CE</sub></i> = 0, <i>i<sub>C</sub></i> = 5 mA)</span> 與橫軸截點 <span class=\"math\">(<i>v<sub>CE</sub></i> = 5 V, <i>i<sub>C</sub></i> = 0)</span>。"
+        },
+        {
+          "title": "步驟 2：求 <span class=\"math\"><i>i<sub>B</sub></i> = 10 μA ~ 40 μA</span> 的集極電壓峰對峰值擺幅",
+          "html": "• 當 <span class=\"math\"><i>i<sub>B</sub></i> = 10 μA</span> 時，<span class=\"math\"><i>i<sub>C</sub></i> = 1 mA</span>，在負載線上 <span class=\"math\"><i>v<sub>CE</sub></i> = 5 − 1 = 4 V</span>。<br>• 當 <span class=\"math\"><i>i<sub>B</sub></i> = 40 μA</span> 時，<span class=\"math\"><i>i<sub>C</sub></i> = 4 mA</span>，在負載線上 <span class=\"math\"><i>v<sub>CE</sub></i> = 5 − 4 = 1 V</span>。<br>因此集極電壓峰對峰值擺幅為：<span class=\"math-block\">Peak-to-peak <i>v<sub>C</sub></i> swing = 4 − 1 = 3 V</span>"
+        },
+        {
+          "title": "步驟 3：求 <span class=\"math\"><i>V<sub>CE</sub></i> = <span class=\"frac\"><span>1</span><span>2</span></span><i>V<sub>CC</sub></i></span> 時的工作點與所需 <span class=\"math\"><i>V<sub>BB</sub></i></span>",
+          "html": "當工作點 Q 設於 <span class=\"math\"><i>V<sub>CE</sub></i> = <i>V<sub>CC</sub></i>/2 = 2.5 V</span> 時：<span class=\"math-block\"><i>I<sub>C</sub></i> = <span class=\"frac\"><span>5 − 2.5</span><span>1 kΩ</span></span> = 2.5 mA , &nbsp; <i>I<sub>B</sub></i> = <span class=\"frac\"><span><i>I<sub>C</sub></i></span><span><i>β</i></span></span> = <span class=\"frac\"><span>2.5 mA</span><span>100</span></span> = 25 μA</span>由基極迴路 <span class=\"math\"><i>I<sub>B</sub></i> = <span class=\"frac\"><span><i>V<sub>BB</sub></i> − 0.7</span><span><i>R<sub>B</sub></i></span></span> = 25 μA</span>，可得：<span class=\"math-block\"><i>V<sub>BB</sub></i> = <i>I<sub>B</sub></i><i>R<sub>B</sub></i> + 0.7 = (25 μA)(100 kΩ) + 0.7 = 2.5 + 0.7 = 3.2 V</span>"
+        }
+      ],
+      "pitfalls": [
+        "峰對峰值（peak-to-peak）擺幅是最大值減最小值（<span class=\"math\">4 − 1 = 3 V</span>），而非峰值振幅（<span class=\"math\">1.5 V</span>）。",
+        "計算 <span class=\"math\"><i>I<sub>B</sub></i><i>R<sub>B</sub></i></span> 時注意單位：<span class=\"math\">25 μA × 100 kΩ = 2.5 V</span>。"
+      ],
+      "finalAnswer": "峰對峰值 v_C 擺幅 = 3 V；V_CE = 2.5 V 時 I_C = 2.5 mA、I_B = 25 μA；V_BB = 3.2 V"
+    }
+  },
+  "p6.22": {
+    "devices": ["BJT"],
+    "topics": ["BJT 圖解法與爾利效應", "負載線聯立求解", "非線性失真分析"],
+    "keywords": "6.22 BJT iC vCE Early effect load line Q point signal components 圖解法 爾利效應 負載線 訊號分量",
+    "zhTranslation": "試繪出一個具 <span class=\"math\"><i>β</i> = 100</span> 與 <span class=\"math\"><i>V<sub>A</sub></i> = 100 V</span> 的 npn 電晶體之 <span class=\"math\"><i>i<sub>C</sub></i>–<i>v<sub>CE</sub></i></span> 特性曲線，分別對應 <span class=\"math\"><i>i<sub>B</sub></i> = 20 μA, 50 μA, 80 μA, 100 μA</span>。繪圖時假設在 <span class=\"math\"><i>v<sub>CE</sub></i> = 0</span> 時 <span class=\"math\"><i>i<sub>C</sub></i> = <i>βi<sub>B</sub></i></span>。另繪出 <span class=\"math\"><i>V<sub>CC</sub></i> = 10 V</span> 與 <span class=\"math\"><i>R<sub>C</sub></i> = 1 kΩ</span> 所得的負載線。若進入基極的直流偏壓電流為 <span class=\"math\">50 μA</span>，試寫出對應 <span class=\"math\"><i>i<sub>C</sub></i>–<i>v<sub>CE</sub></i></span> 曲線的方程式，亦寫出負載線方程式，並聯立求解兩式以求得 <span class=\"math\"><i>V<sub>CE</sub></i></span> 與 <span class=\"math\"><i>I<sub>C</sub></i></span>。若輸入訊號在 <span class=\"math\"><i>I<sub>B</sub></i></span> 上疊加了一個峰值振幅為 <span class=\"math\">30 μA</span> 的弦波訊號，試求 <span class=\"math\"><i>i<sub>C</sub></i></span> 與 <span class=\"math\"><i>v<sub>CE</sub></i></span> 對應的訊號分量。",
+    "zhHint": "含爾利效應時特性曲線可寫為 <span class=\"math\"><i>i<sub>C</sub></i> = <i>βi<sub>B</sub></i>(1 + <i>v<sub>CE</sub></i>/<i>V<sub>A</sub></i>)</span>；將工作點與極值（<span class=\"math\"><i>i<sub>B</sub></i> = 80 μA</span> 與 <span class=\"math\">20 μA</span>）分別與負載線 <span class=\"math\"><i>i<sub>C</sub></i> = 10 − <i>v<sub>CE</sub></i></span> 聯立即可。",
+    "zhGuide": {
+      "concept": "考慮有限的爾利電壓 <span class=\"math\"><i>V<sub>A</sub></i></span> 後，主動區特性線不再水平，而是向左延伸匯聚於 <span class=\"math\"><i>v<sub>CE</sub></i> = −<i>V<sub>A</sub></i></span>；透過聯立求解直線交點，可精確求得靜態點 Q 與弦波正負峰值。",
+      "steps": [
+        {
+          "title": "步驟 1：寫出 <span class=\"math\"><i>I<sub>B</sub></i> = 50 μA</span> 特性線與負載線方程式並求 Q 點",
+          "html": "於 <span class=\"math\"><i>v<sub>CE</sub></i> = 0</span> 時，<span class=\"math\"><i>i<sub>C</sub></i> = <i>βi<sub>B</sub></i> = 100 × 50 μA = 5 mA</span>。故對應 <span class=\"math\"><i>i<sub>B</sub></i> = 50 μA</span> 的曲線 <span class=\"math\"><i>L</i><sub>1</sub></span> 方程式為：<span class=\"math-block\"><i>i<sub>C</sub></i> = 5(1 + <span class=\"frac\"><span><i>v<sub>CE</sub></i></span><span>100</span></span>) = 5 + 0.05<i>v<sub>CE</sub></i> &nbsp; (mA)</span>負載線方程式為：<span class=\"math-block\"><i>i<sub>C</sub></i> = <span class=\"frac\"><span><i>V<sub>CC</sub></i> − <i>v<sub>CE</sub></i></span><span><i>R<sub>C</sub></i></span></span> = 10 − <i>v<sub>CE</sub></i> &nbsp; (mA)</span>聯立求解 <span class=\"math\">10 − <i>V<sub>CE</sub></i> = 5 + 0.05<i>V<sub>CE</sub></i></span>，得靜態工作點 Q：<span class=\"math-block\"><i>V<sub>CE</sub></i> = <span class=\"frac\"><span>5</span><span>1.05</span></span> = 4.76 V , &nbsp; <i>I<sub>C</sub></i> = 10 − 4.76 = 5.24 mA</span>"
+        },
+        {
+          "title": "步驟 2：求輸入 <span class=\"math\">±30 μA</span> 弦波疊加後之端點 M 與 N",
+          "html": "基極電流在 <span class=\"math\">50 + 30 = 80 μA</span>（點 M）與 <span class=\"math\">50 − 30 = 20 μA</span>（點 N）之間擺動：<br>• 點 M（<span class=\"math\"><i>i<sub>B</sub></i> = 80 μA</span>）：解 <span class=\"math\"><i>i<sub>C</sub></i> = 8 + 0.08<i>v<sub>CE</sub></i></span> 與 <span class=\"math\"><i>i<sub>C</sub></i> = 10 − <i>v<sub>CE</sub></i></span>，得：<span class=\"math-block\"><i>v<sub>CE</sub></i>|<sub>M</sub> = 1.85 V , &nbsp; <i>i<sub>C</sub></i>|<sub>M</sub> = 8.15 mA</span>• 點 N（<span class=\"math\"><i>i<sub>B</sub></i> = 20 μA</span>）：解 <span class=\"math\"><i>i<sub>C</sub></i> = 2 + 0.02<i>v<sub>CE</sub></i></span> 與 <span class=\"math\"><i>i<sub>C</sub></i> = 10 − <i>v<sub>CE</sub></i></span>，得：<span class=\"math-block\"><i>v<sub>CE</sub></i>|<sub>N</sub> = 7.84 V , &nbsp; <i>i<sub>C</sub></i>|<sub>N</sub> = 2.16 mA</span>"
+        },
+        {
+          "title": "步驟 3：求出 <span class=\"math\"><i>i<sub>c</sub></i></span> 與 <span class=\"math\"><i>v<sub>ce</sub></i></span> 訊號分量",
+          "html": "相對於工作點 Q（<span class=\"math\"><i>I<sub>C</sub></i> = 5.24 mA, <i>V<sub>CE</sub></i> = 4.76 V</span>）：<br>• 集極電流訊號分量 <span class=\"math\"><i>i<sub>c</sub></i></span>：正半週峰值 <span class=\"math\">8.15 − 5.24 = +2.91 mA</span>，負半週峰值 <span class=\"math\">2.16 − 5.24 = −3.08 mA</span>（峰對峰值 <span class=\"math\">5.99 mA</span>）。<br>• 集射電壓訊號分量 <span class=\"math\"><i>v<sub>ce</sub></i></span>：正半週峰值 <span class=\"math\">7.84 − 4.76 = +3.08 V</span>，負半週峰值 <span class=\"math\">1.85 − 4.76 = −2.91 V</span>（峰對峰值 <span class=\"math\">5.99 V</span>）。"
+        }
+      ],
+      "pitfalls": [
+        "因各條 <span class=\"math\"><i>i<sub>C</sub></i>–<i>v<sub>CE</sub></i></span> 特性線斜率隨 <span class=\"math\"><i>i<sub>B</sub></i></span> 增加而變陡（<span class=\"math\"><i>βi<sub>B</sub></i>/<i>V<sub>A</sub></i></span> 變大），所以正負半週擺幅並不完全對稱（<span class=\"math\">2.91</span> vs <span class=\"math\">3.08</span>）。",
+        "注意訊號相位的反相關係：<span class=\"math\"><i>i<sub>B</sub></i></span> 達最大 <span class=\"math\">80 μA</span> 時，<span class=\"math\"><i>i<sub>C</sub></i></span> 達最大但 <span class=\"math\"><i>v<sub>CE</sub></i></span> 達最小。"
+      ],
+      "finalAnswer": "特性線：i_C = 5 + 0.05 v_CE (mA)；負載線：i_C = 10 − v_CE (mA)；Q 點：V_CE = 4.76 V, I_C = 5.24 mA；訊號分量：i_c 介於 +2.91 mA 與 −3.08 mA（峰對峰 5.99 mA），v_ce 介於 +3.08 V 與 −2.91 V（峰對峰 5.99 V）"
+    }
+  },
+  "p6.23": {
+    "devices": ["MOSFET"],
+    "topics": ["MOSFET 小訊號模型", "轉導與電壓增益", "二次諧波失真 (HD2)"],
+    "keywords": "6.23 MOSFET small-signal gm voltage gain vds second-harmonic distortion 轉導 電壓增益 二次諧波失真",
+    "zhTranslation": "對於圖 6.10 中的放大器，設 <span class=\"math\"><i>V<sub>DD</sub></i> = 2 V</span>、<span class=\"math\"><i>R<sub>D</sub></i> = 15 kΩ</span>、<span class=\"math\"><i>V<sub>t</sub></i> = 0.5 V</span>、<span class=\"math\"><i>k'<sub>n</sub></i> = 0.4 mA/V<sup>2</sup></span>、<span class=\"math\"><i>W</i>/<i>L</i> = 12.5</span>、<span class=\"math\"><i>V<sub>GS</sub></i> = 0.7 V</span> 且 <span class=\"math\"><i>λ</i> = 0</span>。<br>(a) 求直流電流 <span class=\"math\"><i>I<sub>D</sub></i></span> 與直流電壓 <span class=\"math\"><i>V<sub>DS</sub></i></span>。<br>(b) 求 <span class=\"math\"><i>g<sub>m</sub></i></span>。<br>(c) 求電壓增益。<br>(d) 若 <span class=\"math\"><i>v<sub>gs</sub></i> = 0.015 sin <i>ωt</i> V</span>，假設小訊號近似成立，試求 <span class=\"math\"><i>v<sub>ds</sub></i></span>，並求 <span class=\"math\"><i>v<sub>DS</sub></i></span> 的最小值與最大值。<br>(e) 利用式 (6.28) 決定 <span class=\"math\"><i>i<sub>D</sub></i></span> 的各個成分。利用三角恆等式 <span class=\"math\">sin<sup>2</sup> <i>ωt</i> = <span class=\"frac\"><span>1</span><span>2</span></span> − <span class=\"frac\"><span>1</span><span>2</span></span> cos 2<i>ωt</i></span>，求二次諧波失真（定義為 <span class=\"math\"><i>i<sub>D</sub></i></span> 中頻率為 <span class=\"math\">2<i>ω</i></span> 的成分振幅與頻率為 <span class=\"math\"><i>ω</i></span> 的成分振幅之比乘以 <span class=\"math\">100</span>）。",
+    "zhHint": "先確認 <span class=\"math\"><i>V<sub>OV</sub></i> = <i>V<sub>GS</sub></i> − <i>V<sub>t</sub></i></span> 與飽和區條件 <span class=\"math\"><i>V<sub>DS</sub></i> ≥ <i>V<sub>OV</sub></i></span>；(e) 小題將 <span class=\"math\"><i>i<sub>D</sub></i> = <i>I<sub>D</sub></i> + <i>k<sub>n</sub></i><i>V<sub>OV</sub></i><i>v<sub>gs</sub></i> + <span class=\"frac\"><span>1</span><span>2</span></span><i>k<sub>n</sub></i><i>v<sub>gs</sub></i><sup>2</sup></span> 展開即可分離直流偏移、基頻與二倍頻項。",
+    "zhGuide": {
+      "concept": "本題完整演練 NMOS 共源極放大器的直流工作點、小訊號參數 <span class=\"math\"><i>g<sub>m</sub></i></span> 與增益計算，並透過保留平方項 <span class=\"math\"><i>v<sub>gs</sub></i><sup>2</sup></span> 量化線性近似下的二次諧波失真。",
+      "steps": [
+        {
+          "title": "步驟 1：(a) 求直流電流 <span class=\"math\"><i>I<sub>D</sub></i></span> 與直流電壓 <span class=\"math\"><i>V<sub>DS</sub></i></span>",
+          "html": "過驅電壓為 <span class=\"math\"><i>V<sub>OV</sub></i> = 0.7 − 0.5 = 0.2 V</span>，代入飽和區公式：<span class=\"math-block\"><i>I<sub>D</sub></i> = <span class=\"frac\"><span>1</span><span>2</span></span> <i>k'<sub>n</sub></i> (<span class=\"frac\"><span><i>W</i></span><span><i>L</i></span></span>) <i>V<sub>OV</sub></i><sup>2</sup> = <span class=\"frac\"><span>1</span><span>2</span></span> × 0.4 × 12.5 × 0.2<sup>2</sup> = 0.1 mA</span><span class=\"math-block\"><i>V<sub>DS</sub></i> = <i>V<sub>DD</sub></i> − <i>I<sub>D</sub></i><i>R<sub>D</sub></i> = 2 − 0.1 × 15 = 0.5 V</span>因 <span class=\"math\"><i>V<sub>DS</sub></i> = 0.5 V &gt; <i>V<sub>OV</sub></i> = 0.2 V</span>，確為飽和區。"
+        },
+        {
+          "title": "步驟 2：(b) 求 <span class=\"math\"><i>g<sub>m</sub></i></span> 與 (c) 求電壓增益",
+          "html": "• (b) 轉導：<span class=\"math-block\"><i>g<sub>m</sub></i> = <span class=\"frac\"><span>2<i>I<sub>D</sub></i></span><span><i>V<sub>OV</sub></i></span></span> = <span class=\"frac\"><span>2 × 0.1</span><span>0.2</span></span> = 1 mA/V</span>• (c) 電壓增益：<span class=\"math-block\"><i>A<sub>vo</sub></i> = −<i>g<sub>m</sub></i><i>R<sub>D</sub></i> = −1 × 15 = −15 V/V</span>"
+        },
+        {
+          "title": "步驟 3：(d) 求 <span class=\"math\"><i>v<sub>ds</sub></i></span> 與 <span class=\"math\"><i>v<sub>DS</sub></i></span> 的極值",
+          "html": "<span class=\"math-block\"><i>v<sub>ds</sub></i> = <i>A<sub>vo</sub></i> × <i>v<sub>gs</sub></i> = −15 × 0.015 sin <i>ωt</i> = −0.225 sin <i>ωt</i> V</span>因此總汲源電壓的最大與最小值為：<span class=\"math-block\"><i>v<sub>DS</sub></i><sub>(max)</sub> = <i>V<sub>DS</sub></i> + 0.225 = 0.5 + 0.225 = 0.725 V</span><span class=\"math-block\"><i>v<sub>DS</sub></i><sub>(min)</sub> = <i>V<sub>DS</sub></i> − 0.225 = 0.5 − 0.225 = 0.275 V</span>（最小值 <span class=\"math\">0.275 V &gt; <i>V<sub>OV</sub></i> = 0.2 V</span>，全週期均保持在飽和區。）"
+        },
+        {
+          "title": "步驟 4：(e) 展開 <span class=\"math\"><i>i<sub>D</sub></i></span> 成分並求二次諧波失真",
+          "html": "令 <span class=\"math\"><i>k<sub>n</sub></i> = <i>k'<sub>n</sub></i>(<i>W</i>/<i>L</i>) = 0.4 × 12.5 = 5 mA/V<sup>2</sup></span>，由式 (6.28) 得：<span class=\"math-block\"><i>i<sub>D</sub></i> = 0.1 + <i>k<sub>n</sub></i><i>V<sub>OV</sub></i><i>v<sub>gs</sub></i> + <span class=\"frac\"><span>1</span><span>2</span></span><i>k<sub>n</sub></i><i>v<sub>gs</sub></i><sup>2</sup> (mA)</span><span class=\"math-block\">= 0.1 + (5)(0.2)(0.015 sin <i>ωt</i>) + 2.5 × 0.015<sup>2</sup> sin<sup>2</sup> <i>ωt</i></span><span class=\"math-block\">= 0.1 + 0.015 sin <i>ωt</i> + 2.5 × 0.015<sup>2</sup> (<span class=\"frac\"><span>1</span><span>2</span></span> − <span class=\"frac\"><span>1</span><span>2</span></span> cos 2<i>ωt</i>)</span>其中直流偏移量為 <span class=\"math\">2.5 × 0.015<sup>2</sup> × 0.5 = 2.8 × 10<sup>−4</sup> mA = 0.28 μA</span>（相較於 <span class=\"math\"><i>I<sub>D</sub></i> = 100 μA</span> 可忽略），基頻成分振幅為 <span class=\"math\">0.015 mA</span>，二次諧波振幅為 <span class=\"math\">2.5 × 0.5 × 0.015<sup>2</sup> mA</span>。故二次諧波失真為：<span class=\"math-block\">HD<sub>2</sub> = <span class=\"frac\"><span>2.5 × <span class=\"frac\"><span>1</span><span>2</span></span> × 0.015<sup>2</sup></span><span>0.015</span></span> × 100 = 1.9%</span>"
+        }
+      ],
+      "pitfalls": [
+        "必須區分製程轉導參數 <span class=\"math\"><i>k'<sub>n</sub></i> = 0.4 mA/V<sup>2</sup></span> 與元件參數 <span class=\"math\"><i>k<sub>n</sub></i> = <i>k'<sub>n</sub></i>(<i>W</i>/<i>L</i>) = 5 mA/V<sup>2</sup></span>。",
+        "檢驗線性放大時，記得確認 <span class=\"math\"><i>v<sub>DS</sub></i><sub>(min)</sub> ≥ <i>V<sub>OV</sub></i></span> 才不會進入三極管區。"
+      ],
+      "finalAnswer": "(a) I_D = 0.1 mA, V_DS = 0.5 V；(b) g_m = 1 mA/V；(c) A_v = −15 V/V；(d) v_ds = −0.225 sin ωt V, v_DS(min) = 0.275 V, v_DS(max) = 0.725 V；(e) 二次諧波失真 = 1.9%（直流偏移 0.28 μA）"
+    }
+  },
+  "p6.24": {
+    "devices": ["MOSFET"],
+    "topics": ["MOSFET 放大器設計", "飽和區邊界偏壓", "W/L 寬長比設計"],
+    "keywords": "6.24 NMOS amplifier design swing edge of saturation VOV ID W/L VGS 放大器設計 飽和邊界 寬長比",
+    "zhTranslation": "圖 6.10 的 NMOS 放大器欲設計為能提供峰值 <span class=\"math\">0.2 V</span> 的輸出訊號。假設 <span class=\"math\"><i>V<sub>DD</sub></i> = 1.8 V</span> 與 <span class=\"math\"><i>R<sub>D</sub></i> = 10 kΩ</span>。若電壓增益須為 <span class=\"math\">−10 V/V</span>，所需的 <span class=\"math\"><i>g<sub>m</sub></i></span> 為多少？試將放大器偏壓於盡可能接近飽和區邊緣的位置，同時滿足所需的訊號擺幅，並指定所需的 <span class=\"math\"><i>V<sub>OV</sub></i></span> 與 <span class=\"math\"><i>I<sub>D</sub></i></span> 值。若 <span class=\"math\"><i>k'<sub>n</sub></i> = 380 μA/V<sup>2</sup></span>，所需的 <span class=\"math\"><i>W</i>/<i>L</i></span> 比值為何？若 <span class=\"math\"><i>V<sub>t</sub></i> = 0.4 V</span>，試求 <span class=\"math\"><i>V<sub>GS</sub></i></span>。",
+    "zhHint": "最接近飽和邊緣且容許 <span class=\"math\">0.2 V</span> 負向擺幅的條件為 <span class=\"math\"><i>V<sub>DS</sub></i> = 0.2 + <i>V<sub>OV</sub></i></span>，再與增益公式 <span class=\"math\">|<i>A<sub>v</sub></i>| = (<i>V<sub>DD</sub></i> − <i>V<sub>DS</sub></i>)/(0.5<i>V<sub>OV</sub></i>)</span> 聯立求解。",
+    "zhGuide": {
+      "concept": "為了在固定 <span class=\"math\"><i>V<sub>DD</sub></i></span> 與 <span class=\"math\"><i>R<sub>D</sub></i></span> 下達到目標增益並確保負向輸出峰值不進入三極管區，須聯立「飽和邊界擺幅條件」與「直流壓降與過驅電壓關係式」。",
+      "steps": [
+        {
+          "title": "步驟 1：求出所需轉導 <span class=\"math\"><i>g<sub>m</sub></i></span>",
+          "html": "由增益公式 <span class=\"math\"><i>A<sub>v</sub></i> = −<i>g<sub>m</sub></i><i>R<sub>D</sub></i></span>：<span class=\"math-block\">−10 = −<i>g<sub>m</sub></i> × 10 kΩ ⇒ <i>g<sub>m</sub></i> = 1 mA/V</span>"
+        },
+        {
+          "title": "步驟 2：聯立求解 <span class=\"math\"><i>V<sub>OV</sub></i></span>、<span class=\"math\"><i>V<sub>DS</sub></i></span> 與 <span class=\"math\"><i>I<sub>D</sub></i></span>",
+          "html": "為滿足 <span class=\"math\">0.2 V</span> 負峰值不致離開飽和區（即 <span class=\"math\"><i>v<sub>DS</sub></i><sub>(min)</sub> = <i>V<sub>OV</sub></i></span>），設定偏壓：<span class=\"math-block\"><i>V<sub>DS</sub></i> = 0.2 + <i>V<sub>OV</sub></i> &nbsp; (1)</span>另一方面，增益大小亦可寫為 <span class=\"math\">|<i>A<sub>v</sub></i>| = <i>g<sub>m</sub></i><i>R<sub>D</sub></i> = <span class=\"frac\"><span>2<i>I<sub>D</sub></i><i>R<sub>D</sub></i></span><span><i>V<sub>OV</sub></i></span></span> = <span class=\"frac\"><span><i>V<sub>DD</sub></i> − <i>V<sub>DS</sub></i></span><span>0.5<i>V<sub>OV</sub></i></span></span></span>，代入 <span class=\"math\">|<i>A<sub>v</sub></i>| = 10</span> 與 <span class=\"math\"><i>V<sub>DD</sub></i> = 1.8 V</span>：<span class=\"math-block\">10 = <span class=\"frac\"><span>1.8 − <i>V<sub>DS</sub></i></span><span>0.5<i>V<sub>OV</sub></i></span></span> ⇒ <i>V<sub>DS</sub></i> = 1.8 − 5<i>V<sub>OV</sub></i> &nbsp; (2)</span>聯立 (1) 與 (2) 式得：<span class=\"math-block\">0.2 + <i>V<sub>OV</sub></i> = 1.8 − 5<i>V<sub>OV</sub></i> ⇒ <i>V<sub>OV</sub></i> = 0.27 V</span>進而求得：<span class=\"math-block\"><i>V<sub>DS</sub></i> = 0.2 + 0.27 = 0.47 V , &nbsp; <i>I<sub>D</sub></i> = <span class=\"frac\"><span>1.8 − 0.47</span><span>10 kΩ</span></span> = 0.133 mA</span>"
+        },
+        {
+          "title": "步驟 3：求所需寬長比 <span class=\"math\"><i>W</i>/<i>L</i></span> 與閘源偏壓 <span class=\"math\"><i>V<sub>GS</sub></i></span>",
+          "html": "由 <span class=\"math\"><i>I<sub>D</sub></i> = <span class=\"frac\"><span>1</span><span>2</span></span><i>k<sub>n</sub></i><i>V<sub>OV</sub></i><sup>2</sup></span> 與 <span class=\"math\"><i>k'<sub>n</sub></i> = 0.38 mA/V<sup>2</sup></span>：<span class=\"math-block\"><i>k<sub>n</sub></i> = <span class=\"frac\"><span>2 × 0.133</span><span>0.27<sup>2</sup></span></span> = 3.65 mA/V<sup>2</sup> ⇒ <span class=\"frac\"><span><i>W</i></span><span><i>L</i></span></span> = <span class=\"frac\"><span>3.65</span><span>0.38</span></span> = 9.6</span>最後由 <span class=\"math\"><i>V<sub>t</sub></i> = 0.4 V</span> 求得：<span class=\"math-block\"><i>V<sub>GS</sub></i> = <i>V<sub>t</sub></i> + <i>V<sub>OV</sub></i> = 0.4 + 0.27 = 0.67 V</span>"
+        }
+      ],
+      "pitfalls": [
+        "計算 <span class=\"math\"><i>W</i>/<i>L</i></span> 時注意將 <span class=\"math\"><i>k'<sub>n</sub></i> = 380 μA/V<sup>2</sup></span> 換算為 <span class=\"math\">0.38 mA/V<sup>2</sup></span>，再與 <span class=\"math\"><i>k<sub>n</sub></i></span>（單位 <span class=\"math\">mA/V<sup>2</sup></span>）相除。",
+        "題末尚有要求 <span class=\"math\"><i>V<sub>GS</sub></i></span>，別漏掉 <span class=\"math\"><i>V<sub>GS</sub></i> = <i>V<sub>t</sub></i> + <i>V<sub>OV</sub></i></span> 這一步。"
+      ],
+      "finalAnswer": "g_m = 1 mA/V，V_OV = 0.27 V，I_D = 0.133 mA，W/L = 9.6，V_GS = 0.67 V"
+    }
+  },
+  "p6.25": {
+    "devices": ["MOSFET"],
+    "topics": ["MOSFET T 型等效模型", "源極退化放大器", "分壓與雙端輸出增益"],
+    "keywords": "6.25 NMOS T equivalent circuit source degeneration vs/vi vd/vi T型等效電路 源極電阻 電壓增益",
+    "zhTranslation": "對於圖 P6.25 中的 NMOS 放大器，假設 <span class=\"math\"><i>λ</i> = 0</span>，試以電晶體的 T 型等效電路取代電晶體，推導電壓增益 <span class=\"math\"><i>v<sub>s</sub></i>/<i>v<sub>i</sub></i></span> 與 <span class=\"math\"><i>v<sub>d</sub></i>/<i>v<sub>i</sub></i></span> 的表示式。",
+    "zhHint": "在 T 型等效電路中，閘極與源極之間接有電阻 <span class=\"math\">1/<i>g<sub>m</sub></i></span>，且電流 <span class=\"math\"><i>g<sub>m</sub></i><i>v<sub>gs</sub></i></span> 直接從汲極流經 <span class=\"math\">1/<i>g<sub>m</sub></i></span> 與 <span class=\"math\"><i>R<sub>S</sub></i></span> 至地。",
+    "zhGuide": {
+      "concept": "帶源極電阻 <span class=\"math\"><i>R<sub>S</sub></i></span> 的 MOSFET 電路最適合使用 T 型等效模型：<span class=\"math\">1/<i>g<sub>m</sub></i></span> 與 <span class=\"math\"><i>R<sub>S</sub></i></span> 形成單純串聯分壓，可直接寫出源極追隨與汲極反相放大的增益。",
+      "steps": [
+        {
+          "title": "步驟 1：建立小訊號 T 型等效電路並寫出訊號電流",
+          "html": "將直流電源 <span class=\"math\">+<i>V<sub>DD</sub></i></span> 與 <span class=\"math\">−<i>V<sub>SS</sub></i></span> 視為交流接地，並以 T 型模型（<span class=\"math\"><i>λ</i> = 0</span> 故 <span class=\"math\"><i>r<sub>o</sub></i> = ∞</span>）取代 NMOS：閘極電流為零，因此受控電流源電流 <span class=\"math\"><i>i<sub>d</sub></i> = <i>g<sub>m</sub></i><i>v<sub>gs</sub></i></span> 全部向下流經串聯的 <span class=\"math\">1/<i>g<sub>m</sub></i></span> 與 <span class=\"math\"><i>R<sub>S</sub></i></span> 至地，故：<span class=\"math-block\"><i>v<sub>i</sub></i> = (<i>g<sub>m</sub></i><i>v<sub>gs</sub></i>) (<span class=\"frac\"><span>1</span><span><i>g<sub>m</sub></i></span></span> + <i>R<sub>S</sub></i>)</span>"
+        },
+        {
+          "title": "步驟 2：推導源極輸出增益 <span class=\"math\"><i>v<sub>s</sub></i>/<i>v<sub>i</sub></i></span>",
+          "html": "源極電壓為電流流經 <span class=\"math\"><i>R<sub>S</sub></i></span> 的壓降 <span class=\"math\"><i>v<sub>s</sub></i> = +<i>g<sub>m</sub></i><i>v<sub>gs</sub></i><i>R<sub>S</sub></i></span>，兩式相除即為串聯分壓：<span class=\"math-block\"><span class=\"frac\"><span><i>v<sub>s</sub></i></span><span><i>v<sub>i</sub></i></span></span> = <span class=\"frac\"><span><i>R<sub>S</sub></i></span><span><span class=\"frac\"><span>1</span><span><i>g<sub>m</sub></i></span></span> + <i>R<sub>S</sub></i></span></span> = <span class=\"frac\"><span>+<i>g<sub>m</sub></i><i>R<sub>S</sub></i></span><span>1 + <i>g<sub>m</sub></i><i>R<sub>S</sub></i></span></span></span>"
+        },
+        {
+          "title": "步驟 3：推導汲極輸出增益 <span class=\"math\"><i>v<sub>d</sub></i>/<i>v<sub>i</sub></i></span>",
+          "html": "汲極電流 <span class=\"math\"><i>g<sub>m</sub></i><i>v<sub>gs</sub></i></span> 自地經 <span class=\"math\"><i>R<sub>D</sub></i></span> 流入汲極，故 <span class=\"math\"><i>v<sub>d</sub></i> = −<i>g<sub>m</sub></i><i>v<sub>gs</sub></i><i>R<sub>D</sub></i></span>，除以 <span class=\"math\"><i>v<sub>i</sub></i></span> 得：<span class=\"math-block\"><span class=\"frac\"><span><i>v<sub>d</sub></i></span><span><i>v<sub>i</sub></i></span></span> = <span class=\"frac\"><span>−<i>R<sub>D</sub></i></span><span><span class=\"frac\"><span>1</span><span><i>g<sub>m</sub></i></span></span> + <i>R<sub>S</sub></i></span></span> = <span class=\"frac\"><span>−<i>g<sub>m</sub></i><i>R<sub>D</sub></i></span><span>1 + <i>g<sub>m</sub></i><i>R<sub>S</sub></i></span></span></span>"
+        }
+      ],
+      "pitfalls": [
+        "注意題目定義兩個輸出端點：<span class=\"math\"><i>v<sub>s</sub></i>/<i>v<sub>i</sub></i></span> 為正值（同相，小於 <span class=\"math\">1</span>），<span class=\"math\"><i>v<sub>d</sub></i>/<i>v<sub>i</sub></i></span> 為負值（反相）。",
+        "使用 T 型模型時，切記閘極端點在受控電流源與電阻 <span class=\"math\">1/<i>g<sub>m</sub></i></span> 的交會處，因電流源等於支路電流，閘極分流為零。"
+      ],
+      "finalAnswer": "v_s/v_i = g_m R_S / (1 + g_m R_S)；v_d/v_i = −g_m R_D / (1 + g_m R_S)"
+    }
+  },
+  "p6.26": {
+    "devices": ["MOSFET"],
+    "topics": ["MOSFET 汲極回授偏壓", "小訊號電阻 r_o", "電流源負載放大器"],
+    "keywords": "6.26 NMOS current source bias drain feedback RG ro RL gain 電壓增益 電流源偏壓 輸出電阻",
+    "zhTranslation": "在圖 P6.26 的電路中，NMOS 電晶體具有 <span class=\"math\">|<i>V<sub>t</sub></i>| = 0.8 V</span> 與 <span class=\"math\"><i>V<sub>A</sub></i> = 20 V</span>，並操作於 <span class=\"math\"><i>V<sub>D</sub></i> = 1 V</span>。試求電壓增益 <span class=\"math\"><i>v<sub>o</sub></i>/<i>v<sub>i</sub></i></span>。當電流源 <span class=\"math\"><i>I</i></span> 增加至 <span class=\"math\">1 mA</span> 時，<span class=\"math\"><i>V<sub>D</sub></i></span> 與電壓增益各變為多少？",
+    "zhHint": "直流時閘極電流為零，因此 <span class=\"math\"><i>V<sub>GS</sub></i> = <i>V<sub>DS</sub></i> = <i>V<sub>D</sub></i></span>；交流時理想電壓源 <span class=\"math\"><i>v<sub>i</sub></i></span> 使 <span class=\"math\"><i>R<sub>G</sub></i></span> 與 <span class=\"math\"><i>R<sub>L</sub></i></span>、<span class=\"math\"><i>r<sub>o</sub></i></span> 並聯於輸出端。",
+    "zhGuide": {
+      "concept": "汲極透過大電阻 <span class=\"math\"><i>R<sub>G</sub></i></span> 接回閘極的偏壓架構可使電晶體穩定工作於 <span class=\"math\"><i>V<sub>DS</sub></i> = <i>V<sub>GS</sub></i></span> 飽和區；交流小訊號下，直流電流源 <span class=\"math\"><i>I</i></span> 視為開路，輸出總負載為 <span class=\"math\"><i>R<sub>G</sub></i> ∥ <i>R<sub>L</sub></i> ∥ <i>r<sub>o</sub></i></span>。",
+      "steps": [
+        {
+          "title": "步驟 1：計算 <span class=\"math\"><i>I</i> = 200 μA</span> 時的小訊號參數與增益",
+          "html": "直流下無閘極電流，電阻 <span class=\"math\"><i>R<sub>G</sub></i></span> 上無壓降，故 <span class=\"math\"><i>V<sub>DS</sub></i> = <i>V<sub>GS</sub></i> = 1 V</span>，且 <span class=\"math\"><i>I<sub>D</sub></i> = <i>I</i> = 0.2 mA</span>。<br>• <span class=\"math\"><i>V<sub>OV</sub></i> = <i>V<sub>GS</sub></i> − <i>V<sub>t</sub></i> = 1 − 0.8 = 0.2 V</span><br>• <span class=\"math\"><i>g<sub>m</sub></i> = <span class=\"frac\"><span>2<i>I<sub>D</sub></i></span><span><i>V<sub>OV</sub></i></span></span> = <span class=\"frac\"><span>2 × 0.2</span><span>0.2</span></span> = 2 mA/V</span><br>• <span class=\"math\"><i>r<sub>o</sub></i> = <span class=\"frac\"><span><i>V<sub>A</sub></i></span><span><i>I<sub>D</sub></i></span></span> = <span class=\"frac\"><span>20</span><span>0.2</span></span> = 100 kΩ</span><br>在交流小訊號下，耦合電容短路且 <span class=\"math\"><i>v<sub>gs</sub></i> = <i>v<sub>i</sub></i></span>，因 <span class=\"math\"><i>R<sub>G</sub></i> = 22 MΩ</span> 極大（<span class=\"math\">1/<i>R<sub>G</sub></i> ≪ <i>g<sub>m</sub></i></span>），電壓增益為：<span class=\"math-block\"><span class=\"frac\"><span><i>v<sub>o</sub></i></span><span><i>v<sub>i</sub></i></span></span> = −<i>g<sub>m</sub></i> (<i>R<sub>G</sub></i> ∥ <i>R<sub>L</sub></i> ∥ <i>r<sub>o</sub></i>) = −2 × (22 MΩ ∥ 15 kΩ ∥ 100 kΩ) = −26.1 V/V</span>"
+        },
+        {
+          "title": "步驟 2：求電流 <span class=\"math\"><i>I</i></span> 增加至 <span class=\"math\">1 mA</span> 時的 <span class=\"math\"><i>V<sub>D</sub></i></span> 與增益",
+          "html": "在飽和區 <span class=\"math\"><i>I<sub>D</sub></i> ∝ <i>V<sub>OV</sub></i><sup>2</sup></span>，當 <span class=\"math\"><i>I<sub>D</sub></i></span> 由 <span class=\"math\">0.2 mA</span> 增為 <span class=\"math\">1 mA</span>（變為 <span class=\"math\">5</span> 倍）時，<span class=\"math\"><i>V<sub>OV</sub></i></span> 增加為原本的 <span class=\"math\">√(1/0.2) = √5</span> 倍：<span class=\"math-block\"><i>V<sub>OV</sub></i> = √5 × 0.2 = 0.45 V</span>因此新的直流汲極電壓為：<span class=\"math-block\"><i>V<sub>D</sub></i> = <i>V<sub>DS</sub></i> = <i>V<sub>GS</sub></i> = <i>V<sub>t</sub></i> + <i>V<sub>OV</sub></i> = 0.8 + 0.45 = 1.25 V</span>新的小訊號參數與增益為：<span class=\"math-block\"><i>g<sub>m</sub></i> = <span class=\"frac\"><span>2 × 1</span><span>0.447</span></span> = 4.47 mA/V , &nbsp; <i>r<sub>o</sub></i> = <span class=\"frac\"><span>20</span><span>1</span></span> = 20 kΩ</span><span class=\"math-block\"><span class=\"frac\"><span><i>v<sub>o</sub></i></span><span><i>v<sub>i</sub></i></span></span> = −4.47 × (22 MΩ ∥ 15 kΩ ∥ 20 kΩ) = −38.3 V/V</span>"
+        }
+      ],
+      "pitfalls": [
+        "當 <span class=\"math\"><i>I<sub>D</sub></i></span> 改變時，因為電晶體尺寸不變，不可假設 <span class=\"math\"><i>V<sub>OV</sub></i></span> 固定，須利用 <span class=\"math\"><i>V<sub>OV</sub></i> ∝ √<i>I<sub>D</sub></i></span> 算出新的 <span class=\"math\"><i>V<sub>D</sub></i></span> 與 <span class=\"math\"><i>g<sub>m</sub></i></span>。",
+        "別忘了 <span class=\"math\"><i>r<sub>o</sub></i> = <i>V<sub>A</sub></i>/<i>I<sub>D</sub></i></span> 也會隨電流變為 5 倍而縮小至 <span class=\"math\">1/5</span>（從 <span class=\"math\">100 kΩ</span> 降至 <span class=\"math\">20 kΩ</span>）。"
+      ],
+      "finalAnswer": "I = 200 μA 時：v_o/v_i = −26.1 V/V；I = 1 mA 時：V_D = 1.25 V，v_o/v_i = −38.3 V/V"
+    }
+  },
+  "p6.27": {
+    "devices": ["MOSFET"],
+    "topics": ["分立式共源極放大器", "直流偏壓驗證", "輸入電阻與整體增益"],
+    "keywords": "6.27 discrete NMOS amplifier Rin vgs/vsig vo/vgs vo/vsig 分立式放大器 小訊號等效電路 整體增益",
+    "zhTranslation": "圖 P6.27 顯示一個分立式放大器電路。輸入訊號 <span class=\"math\"><i>v</i><sub>sig</sub></span> 透過極大電容（標示為 ∞）耦合至閘極；電晶體源極於訊號頻率下透過極大電容（∞）接地；汲極產生的輸出電壓訊號亦透過極大電容（∞）耦合至負載電阻（<span class=\"math\">16 kΩ</span>）。所有電容在訊號頻率下均視為短路，在直流下均視為開路。<br>(a) 若電晶體具 <span class=\"math\"><i>V<sub>t</sub></i> = 1 V</span> 且 <span class=\"math\"><i>k<sub>n</sub></i> = 4 mA/V<sup>2</sup></span>，試驗證該偏壓電路建立出 <span class=\"math\"><i>V<sub>GS</sub></i> = 1.5 V</span>、<span class=\"math\"><i>I<sub>D</sub></i> = 0.5 mA</span> 及 <span class=\"math\"><i>V<sub>D</sub></i> = +7.0 V</span>。亦即先假設這些數值成立，並驗證它們與電路元件值及元件參數一致。<br>(b) 若 <span class=\"math\"><i>V<sub>A</sub></i> = 100 V</span>，試求 <span class=\"math\"><i>g<sub>m</sub></i></span> 與 <span class=\"math\"><i>r<sub>o</sub></i></span>。<br>(c) 假設所有電容在訊號頻率下皆為短路，試繪出完整的放大器小訊號等效電路。<br>(d) 試求 <span class=\"math\"><i>R</i><sub>in</sub></span>、<span class=\"math\"><i>v<sub>gs</sub></i>/<i>v</i><sub>sig</sub></span>、<span class=\"math\"><i>v<sub>o</sub></i>/<i>v<sub>gs</sub></i></span> 及 <span class=\"math\"><i>v<sub>o</sub></i>/<i>v</i><sub>sig</sub></span>。",
+    "zhHint": "直流時將電容開路，分別由閘極分壓、源極壓降、汲極壓降與電流公式核對一致性；交流時將旁路電容短路使源極接地，並把 <span class=\"math\"><i>r<sub>o</sub></i></span>、<span class=\"math\"><i>R<sub>D</sub></i></span> 與負載 <span class=\"math\"><i>R<sub>L</sub></i></span> 並聯。",
+    "zhGuide": {
+      "concept": "分立式共源極放大器透過源極旁路電容在交流時將源極接地，保留高電壓增益同時保有直流負回授穩定性；整體訊號源增益為輸入分壓比與本體增益之乘積。",
+      "steps": [
+        {
+          "title": "步驟 1：(a) 驗證直流偏壓點的一致性",
+          "html": "將所有電容視為開路，由閘極分壓器可得：<span class=\"math-block\"><i>V<sub>G</sub></i> = 15 × <span class=\"frac\"><span>5</span><span>10 + 5</span></span> = 5 V</span>假設 <span class=\"math\"><i>V<sub>GS</sub></i> = 1.5 V</span> 且 <span class=\"math\"><i>I<sub>D</sub></i> = 0.5 mA</span>，由電路迴路計算 <span class=\"math\"><i>V<sub>G</sub></i></span>：<span class=\"math-block\"><i>V<sub>G</sub></i> = <i>V<sub>GS</sub></i> + <i>I<sub>D</sub></i><i>R<sub>S</sub></i> = 1.5 + 0.5 × 7 = 5 V</span>與分壓結果一致。檢查汲極電壓：<span class=\"math-block\"><i>V<sub>D</sub></i> = <i>V<sub>DD</sub></i> − <i>I<sub>D</sub></i><i>R<sub>D</sub></i> = 15 − 0.5 × 16 = +7.0 V</span>因 <span class=\"math\"><i>V<sub>D</sub></i> (+7 V) &gt; <i>V<sub>G</sub></i> (+5 V)</span>，電晶體確實工作於飽和區。最後驗證電流公式：<span class=\"math-block\"><i>V<sub>OV</sub></i> = 1.5 − 1 = 0.5 V ⇒ <i>I<sub>D</sub></i> = <span class=\"frac\"><span>1</span><span>2</span></span><i>k<sub>n</sub></i><i>V<sub>OV</sub></i><sup>2</sup> = <span class=\"frac\"><span>1</span><span>2</span></span> × 4 × 0.5<sup>2</sup> = 0.5 mA</span>所有直流偏壓數值完全自洽。"
+        },
+        {
+          "title": "步驟 2：(b) 求小訊號參數與 (c) 小訊號等效電路描述",
+          "html": "• (b) 計算 <span class=\"math\"><i>g<sub>m</sub></i></span> 與 <span class=\"math\"><i>r<sub>o</sub></i></span>：<span class=\"math-block\"><i>g<sub>m</sub></i> = <span class=\"frac\"><span>2<i>I<sub>D</sub></i></span><span><i>V<sub>OV</sub></i></span></span> = <span class=\"frac\"><span>2 × 0.5</span><span>0.5</span></span> = 2 mA/V , &nbsp; <i>r<sub>o</sub></i> = <span class=\"frac\"><span><i>V<sub>A</sub></i></span><span><i>I<sub>D</sub></i></span></span> = <span class=\"frac\"><span>100</span><span>0.5</span></span> = 200 kΩ</span>• (c) 小訊號等效電路：輸入側由 <span class=\"math\"><i>v</i><sub>sig</sub></span> 串聯 <span class=\"math\"><i>R</i><sub>sig</sub> = 200 kΩ</span> 接往並聯電阻 <span class=\"math\">10 MΩ ∥ 5 MΩ</span> 至地，其端電壓即為 <span class=\"math\"><i>v<sub>gs</sub></i></span>（源極因旁路電容直接接地）；輸出側為受控電流源 <span class=\"math\"><i>g<sub>m</sub></i><i>v<sub>gs</sub></i></span> 向下流往地，並與 <span class=\"math\"><i>r<sub>o</sub></i> = 200 kΩ</span>、<span class=\"math\"><i>R<sub>D</sub></i> = 16 kΩ</span> 及負載電阻 <span class=\"math\"><i>R<sub>L</sub></i> = 16 kΩ</span> 四者並聯形成輸出節點 <span class=\"math\"><i>v<sub>o</sub></i></span>。"
+        },
+        {
+          "title": "步驟 3：(d) 計算 <span class=\"math\"><i>R</i><sub>in</sub></span>、<span class=\"math\"><i>v<sub>gs</sub></i>/<i>v</i><sub>sig</sub></span>、<span class=\"math\"><i>v<sub>o</sub></i>/<i>v<sub>gs</sub></i></span> 與 <span class=\"math\"><i>v<sub>o</sub></i>/<i>v</i><sub>sig</sub></span>",
+          "html": "• 輸入電阻：<span class=\"math-block\"><i>R</i><sub>in</sub> = 10 MΩ ∥ 5 MΩ = 3.33 MΩ</span>• 輸入耦合分壓比：<span class=\"math-block\"><span class=\"frac\"><span><i>v<sub>gs</sub></i></span><span><i>v</i><sub>sig</sub></span></span> = <span class=\"frac\"><span><i>R</i><sub>in</sub></span><span><i>R</i><sub>in</sub> + <i>R</i><sub>sig</sub></span></span> = <span class=\"frac\"><span>3.33</span><span>3.33 + 0.2</span></span> = 0.94 V/V</span>• 放大器本體增益：<span class=\"math-block\"><span class=\"frac\"><span><i>v<sub>o</sub></i></span><span><i>v<sub>gs</sub></i></span></span> = −<i>g<sub>m</sub></i> (<i>r<sub>o</sub></i> ∥ <i>R<sub>D</sub></i> ∥ <i>R<sub>L</sub></i>) = −2 × (200 ∥ 16 ∥ 16) = −2 × 7.69 = −15.38 V/V</span>• 整體電壓增益：<span class=\"math-block\"><span class=\"frac\"><span><i>v<sub>o</sub></i></span><span><i>v</i><sub>sig</sub></span></span> = <span class=\"frac\"><span><i>v<sub>gs</sub></i></span><span><i>v</i><sub>sig</sub></span></span> × <span class=\"frac\"><span><i>v<sub>o</sub></i></span><span><i>v<sub>gs</sub></i></span></span> = 0.94 × (−15.38) = −14.5 V/V</span>"
+        }
+      ],
+      "pitfalls": [
+        "源極電阻 <span class=\"math\">7 kΩ</span> 在交流時已被大旁路電容短路至地，不可列入小訊號等效電路中。",
+        "圖 P6.27 最右側負載電阻 <span class=\"math\"><i>R<sub>L</sub></i> = 16 kΩ</span> 因跨頁排版印在下一頁左上角，計算並聯電阻時別漏了它。"
+      ],
+      "finalAnswer": "(b) g_m = 2 mA/V, r_o = 200 kΩ；(d) R_in = 3.33 MΩ, v_gs/v_sig = 0.94 V/V, v_o/v_gs = −15.38 V/V, v_o/v_sig = −14.5 V/V"
+    }
+  },
+  "p6.28": {
+    "devices": ["BJT"],
+    "topics": ["BJT 指數特性與小訊號近似", "電壓增益比較", "近似誤差計算"],
+    "keywords": "6.28 npn BJT grounded emitter exponential vc/vbe gmRC error 指數關係 小訊號近似 誤差比較",
+    "zhTranslation": "一個射極接地的 npn BJT 操作於 <span class=\"math\"><i>V<sub>BE</sub></i> = 0.700 V</span>，此時集極電流為 <span class=\"math\">0.5 mA</span>。一個 <span class=\"math\">5 kΩ</span> 電阻將集極連接至 <span class=\"math\">+5 V</span> 電源。試求所產生的集極電壓 <span class=\"math\"><i>V<sub>C</sub></i></span>。若此時加於基極的訊號使 <span class=\"math\"><i>v<sub>BE</sub></i></span> 升至 <span class=\"math\">705 mV</span>，試利用指數關係式 <span class=\"math\"><i>i<sub>C</sub></i>–<i>v<sub>BE</sub></i></span> 求所產生的總集極電流 <span class=\"math\"><i>i<sub>C</sub></i></span> 與總集極電壓 <span class=\"math\"><i>v<sub>C</sub></i></span>。在此情況下，<span class=\"math\"><i>v<sub>be</sub></i></span> 與 <span class=\"math\"><i>v<sub>c</sub></i></span> 分別為何？計算電壓增益 <span class=\"math\"><i>v<sub>c</sub></i>/<i>v<sub>be</sub></i></span>，並與使用小訊號近似（即 <span class=\"math\">−<i>g<sub>m</sub></i><i>R<sub>C</sub></i></span>）所得的值比較。",
+    "zhHint": "訊號增量為 <span class=\"math\"><i>v<sub>be</sub></i> = 705 − 700 = 5 mV</span>，利用 <span class=\"math\"><i>i<sub>C</sub></i> = <i>I<sub>C</sub></i> <i>e</i><sup><i>v<sub>be</sub></i>/<i>V<sub>T</sub></i></sup></span> 算出精確的總電流與總電壓後，再相減得 <span class=\"math\"><i>v<sub>c</sub></i> = <i>v<sub>C</sub></i> − <i>V<sub>C</sub></i></span>。",
+    "zhGuide": {
+      "concept": "透過實際數值比較精確大訊號指數解與小訊號線性化公式 <span class=\"math\">−<i>g<sub>m</sub></i><i>R<sub>C</sub></i></span>：當 <span class=\"math\"><i>v<sub>be</sub></i> = 5 mV</span> 時，線性近似在增益大小上會產生約 <span class=\"math\">−9.1%</span> 的誤差。",
+      "steps": [
+        {
+          "title": "步驟 1：求直流集極電壓 <span class=\"math\"><i>V<sub>C</sub></i></span>",
+          "html": "在 <span class=\"math\"><i>V<sub>BE</sub></i> = 0.700 V</span>、<span class=\"math\"><i>I<sub>C</sub></i> = 0.5 mA</span> 時：<span class=\"math-block\"><i>V<sub>C</sub></i> = <i>V<sub>CC</sub></i> − <i>R<sub>C</sub></i><i>I<sub>C</sub></i> = 5 − 5 × 0.5 = 2.5 V</span>"
+        },
+        {
+          "title": "步驟 2：由指數關係式求 <span class=\"math\"><i>i<sub>C</sub></i></span>、<span class=\"math\"><i>v<sub>C</sub></i></span>、<span class=\"math\"><i>v<sub>be</sub></i></span>、<span class=\"math\"><i>v<sub>c</sub></i></span> 與實際增益",
+          "html": "當 <span class=\"math\"><i>v<sub>BE</sub></i> = 705 mV</span> 時，基射極訊號分量為 <span class=\"math\"><i>v<sub>be</sub></i> = 705 − 700 = 5 mV</span>。代入指數關係（<span class=\"math\"><i>V<sub>T</sub></i> = 25 mV</span>）：<span class=\"math-block\"><i>i<sub>C</sub></i> = <i>I<sub>C</sub></i> <i>e</i><sup><i>v<sub>be</sub></i>/<i>V<sub>T</sub></i></sup> = 0.5 × <i>e</i><sup>5/25</sup> = 0.611 mA</span><span class=\"math-block\"><i>v<sub>C</sub></i> = <i>V<sub>CC</sub></i> − <i>R<sub>C</sub></i><i>i<sub>C</sub></i> = 5 − 5 × 0.611 = 1.95 V</span>集極訊號分量與電壓增益分別為：<span class=\"math-block\"><i>v<sub>c</sub></i> = <i>v<sub>C</sub></i> − <i>V<sub>C</sub></i> = 1.95 − 2.5 = −0.55 V</span><span class=\"math-block\"><i>A<sub>v</sub></i> = <span class=\"frac\"><span><i>v<sub>c</sub></i></span><span><i>v<sub>be</sub></i></span></span> = −<span class=\"frac\"><span>0.55 V</span><span>5 mV</span></span> = −110 V/V</span>"
+        },
+        {
+          "title": "步驟 3：以小訊號近似計算增益並比較誤差",
+          "html": "利用小訊號轉導 <span class=\"math\"><i>g<sub>m</sub></i> = <span class=\"frac\"><span><i>I<sub>C</sub></i></span><span><i>V<sub>T</sub></i></span></span> = <span class=\"frac\"><span>0.5 mA</span><span>0.025 V</span></span> = 20 mA/V</span>：<span class=\"math-block\"><i>A<sub>v</sub></i> ≈ −<i>g<sub>m</sub></i><i>R<sub>C</sub></i> = −20 × 5 = −100 V/V</span>比較兩者可知，在 <span class=\"math\"><i>v<sub>be</sub></i> = 5 mV</span> 的訊號準位下，小訊號近似所得增益大小會產生 <span class=\"math\"><span class=\"frac\"><span>100 − 110</span><span>110</span></span> = −9.1%</span> 的誤差。"
+        }
+      ],
+      "pitfalls": [
+        "符號大小寫須分清：<span class=\"math\"><i>V<sub>C</sub></i></span> 與 <span class=\"math\"><i>v<sub>C</sub></i></span> 分別代表直流與總量，<span class=\"math\"><i>v<sub>c</sub></i></span> 則專指純交流訊號變化量。",
+        "計算增益 <span class=\"math\"><i>v<sub>c</sub></i>/<i>v<sub>be</sub></i></span> 時必須將 <span class=\"math\">−0.55 V</span> 除以 <span class=\"math\">0.005 V</span>（不可誤除成 <span class=\"math\">5</span>）。"
+      ],
+      "finalAnswer": "V_C = 2.5 V；i_C = 0.611 mA，v_C = 1.95 V；v_be = 5 mV，v_c = −0.55 V；v_c/v_be = −110 V/V；小訊號近似 A_v = −100 V/V（增益大小誤差 −9.1%）"
+    }
+  },
+  "p6.29": {
+    "devices": ["BJT"],
+    "topics": ["pnp BJT 小訊號參數", "轉導與輸入電阻 (gm, re, rπ)", "共射極放大輸出"],
+    "keywords": "6.29 pnp BJT gm re rpi small-signal output voltage 轉導 射極電阻 基極電阻 小訊號參數",
+    "zhTranslation": "一個 pnp BJT 偏壓操作於 <span class=\"math\"><i>I<sub>C</sub></i> = 1.0 mA</span>。試求對應的 <span class=\"math\"><i>g<sub>m</sub></i></span> 值。若 <span class=\"math\"><i>β</i> = 100</span>，從射極看入的小訊號電阻（<span class=\"math\"><i>r<sub>e</sub></i></span>）為何？從基極看入的小訊號電阻（<span class=\"math\"><i>r<sub>π</sub></i></span>）為何？若集極連接至一個 <span class=\"math\">5 kΩ</span> 負載，且於基極與射極之間施加一個峰值為 <span class=\"math\">5 mV</span> 的訊號，則會產生多大的輸出訊號電壓？",
+    "zhHint": "pnp 與 npn 的小訊號模型參數公式完全相同（皆使用正值電流大小計算 <span class=\"math\"><i>g<sub>m</sub></i> = <i>I<sub>C</sub></i>/<i>V<sub>T</sub></i></span>、<span class=\"math\"><i>r<sub>e</sub></i> = <i>α</i>/<i>g<sub>m</sub></i></span>、<span class=\"math\"><i>r<sub>π</sub></i> = <i>β</i>/<i>g<sub>m</sub></i></span>）。",
+    "zhGuide": {
+      "concept": "在小訊號分析中，pnp 與 npn 電晶體擁有完全相同的小訊號等效電路與參數關係式，只要代入集極直流電流的大小即可求出 <span class=\"math\"><i>g<sub>m</sub></i></span>、<span class=\"math\"><i>r<sub>e</sub></i></span>、<span class=\"math\"><i>r<sub>π</sub></i></span> 與電壓放大倍數。",
+      "steps": [
+        {
+          "title": "步驟 1：計算轉導 <span class=\"math\"><i>g<sub>m</sub></i></span>、射極電阻 <span class=\"math\"><i>r<sub>e</sub></i></span> 與基極電阻 <span class=\"math\"><i>r<sub>π</sub></i></span>",
+          "html": "使用室溫熱電壓 <span class=\"math\"><i>V<sub>T</sub></i> = 0.025 V</span>：<span class=\"math-block\"><i>g<sub>m</sub></i> = <span class=\"frac\"><span><i>I<sub>C</sub></i></span><span><i>V<sub>T</sub></i></span></span> = <span class=\"frac\"><span>1 mA</span><span>0.025 V</span></span> = 40 mA/V</span>由 <span class=\"math\"><i>β</i> = 100</span> 得 <span class=\"math\"><i>α</i> = <span class=\"frac\"><span>100</span><span>101</span></span> ≈ 0.99</span>，故：<span class=\"math-block\"><i>r<sub>e</sub></i> = <span class=\"frac\"><span><i>α</i></span><span><i>g<sub>m</sub></i></span></span> = <span class=\"frac\"><span>0.99</span><span>40 mA/V</span></span> ≈ 25 Ω</span><span class=\"math-block\"><i>r<sub>π</sub></i> = <span class=\"frac\"><span><i>β</i></span><span><i>g<sub>m</sub></i></span></span> = <span class=\"frac\"><span>100</span><span>40 mA/V</span></span> = 2.5 kΩ</span>"
+        },
+        {
+          "title": "步驟 2：計算小訊號增益與輸出訊號電壓峰值",
+          "html": "集極接上 <span class=\"math\"><i>R<sub>C</sub></i> = 5 kΩ</span> 負載時，電壓增益為：<span class=\"math-block\"><i>A<sub>v</sub></i> = −<i>g<sub>m</sub></i><i>R<sub>C</sub></i> = −40 × 5 = −200 V/V</span>當基射極輸入峰值訊號 <span class=\"math\"><i>v̂<sub>be</sub></i> = 5 mV</span> 時，輸出訊號電壓峰值為：<span class=\"math-block\"><i>v̂<sub>o</sub></i> = |<i>A<sub>v</sub></i>| <i>v̂<sub>be</sub></i> = 200 × 5 mV = 1 V</span>（與輸入訊號反相，峰值振幅為 <span class=\"math\">1 V</span>）。"
+        }
+      ],
+      "pitfalls": [
+        "不要因為元件是 pnp 就把 <span class=\"math\"><i>g<sub>m</sub></i></span>、<span class=\"math\"><i>r<sub>e</sub></i></span> 或 <span class=\"math\"><i>r<sub>π</sub></i></span> 算成負值；所有小訊號元件值恆為正。",
+        "<span class=\"math\"><i>r<sub>e</sub></i></span> 與 <span class=\"math\"><i>r<sub>π</sub></i></span> 滿足 <span class=\"math\"><i>r<sub>π</sub></i> = (<i>β</i> + 1)<i>r<sub>e</sub></i></span>，可作為快速驗算依據：<span class=\"math\">101 × 24.75 Ω = 2.5 kΩ</span>。"
+      ],
+      "finalAnswer": "g_m = 40 mA/V，r_e ≈ 25 Ω，r_π = 2.5 kΩ，輸出訊號電壓峰值 = 1 V（A_v = −200 V/V）"
+    }
+  },
+  "p6.30": {
+    "devices": ["BJT"],
+    "topics": ["BJT 參數綜合換算", "直流電流增益 α 與 β", "小訊號參數關係"],
+    "keywords": "6.30 BJT table alpha beta IC IE IB gm re rpi 參數換算表 綜合練習",
+    "zhTranslation": "上表彙整了數個不同類型 BJT 在各種條件下作為放大器運作時的基本特性參數。試補全表中遺漏的空格。<br>已知各行由上至下依序為：<span class=\"math\"><i>α</i>, <i>β</i>, <i>I<sub>C</sub></i> (mA), <i>I<sub>E</sub></i> (mA), <i>I<sub>B</sub></i> (mA), <i>g<sub>m</sub></i> (mA/V), <i>r<sub>e</sub></i> (Ω), <i>r<sub>π</sub></i> (Ω)</span>，已知條件分別為：<br><b>a：</b><span class=\"math\"><i>α</i> = 1.000, <i>I<sub>C</sub></i> = 1.00 mA</span><br><b>b：</b><span class=\"math\"><i>β</i> = 100, <i>I<sub>E</sub></i> = 1.00 mA</span><br><b>c：</b><span class=\"math\"><i>I<sub>C</sub></i> = 1.00 mA, <i>I<sub>B</sub></i> = 0.020 mA</span><br><b>d：</b><span class=\"math\"><i>β</i> = ∞, <i>r<sub>e</sub></i> = 25 Ω</span><br><b>e：</b><span class=\"math\"><i>r<sub>e</sub></i> = 100 Ω, <i>r<sub>π</sub></i> = 10.1 kΩ</span><br><b>f：</b><span class=\"math\"><i>α</i> = 0.900, <i>I<sub>E</sub></i> = 5 mA</span><br><b>g：</b><span class=\"math\"><i>I<sub>B</sub></i> = 1.10 mA, <i>g<sub>m</sub></i> = 700 mA/V</span>",
+    "zhHint": "熟記核心換算式：<span class=\"math\"><i>α</i> = <i>β</i>/(<i>β</i>+1)</span>、<span class=\"math\"><i>I<sub>C</sub></i> = <i>αI<sub>E</sub></i> = <i>βI<sub>B</sub></i></span>、<span class=\"math\"><i>g<sub>m</sub></i> = <i>I<sub>C</sub></i>/<i>V<sub>T</sub></i></span>、<span class=\"math\"><i>r<sub>e</sub></i> = <i>V<sub>T</sub></i>/<i>I<sub>E</sub></i></span>、<span class=\"math\"><i>r<sub>π</sub></i> = <i>β</i>/<i>g<sub>m</sub></i> = (<i>β</i>+1)<i>r<sub>e</sub></i></span>（取 <span class=\"math\"><i>V<sub>T</sub></i> = 25 mV</span>）。",
+    "zhGuide": {
+      "concept": "只要掌握任兩個獨立參數（一組電流增益關係與一組偏壓電流準位），即可利用 BJT 的直流與小訊號恆等式完整推出其餘六個參數。",
+      "steps": [
+        {
+          "title": "步驟 1：電晶體 a、b、c、d 參數計算",
+          "html": "取 <span class=\"math\"><i>V<sub>T</sub></i> = 25 mV = 0.025 V</span>：<br>• <b>a</b>（<span class=\"math\"><i>α</i> = 1.000, <i>I<sub>C</sub></i> = 1.00 mA</span>）：<span class=\"math\"><i>β</i> = ∞</span>，<span class=\"math\"><i>I<sub>E</sub></i> = 1.00 mA</span>，<span class=\"math\"><i>I<sub>B</sub></i> = 0</span>，<span class=\"math\"><i>g<sub>m</sub></i> = 1.00/0.025 = 40 mA/V</span>，<span class=\"math\"><i>r<sub>e</sub></i> = 25/1.00 = 25 Ω</span>，<span class=\"math\"><i>r<sub>π</sub></i> = ∞</span>。<br>• <b>b</b>（<span class=\"math\"><i>β</i> = 100, <i>I<sub>E</sub></i> = 1.00 mA</span>）：<span class=\"math\"><i>α</i> = 100/101 = 0.990</span>，<span class=\"math\"><i>I<sub>C</sub></i> = 0.99 mA</span>，<span class=\"math\"><i>I<sub>B</sub></i> = 1.00/101 ≈ 0.010 mA</span>，<span class=\"math\"><i>g<sub>m</sub></i> = 0.99/0.025 = 39.6 mA/V</span>，<span class=\"math\"><i>r<sub>e</sub></i> = 25/1.00 = 25 Ω</span>，<span class=\"math\"><i>r<sub>π</sub></i> = 100/39.6 = 2.525 kΩ</span>。<br>• <b>c</b>（<span class=\"math\"><i>I<sub>C</sub></i> = 1.00 mA, <i>I<sub>B</sub></i> = 0.020 mA</span>）：<span class=\"math\"><i>β</i> = 1.00/0.020 = 50</span>，<span class=\"math\"><i>α</i> = 50/51 = 0.980</span>，<span class=\"math\"><i>I<sub>E</sub></i> = 1.02 mA</span>，<span class=\"math\"><i>g<sub>m</sub></i> = 40 mA/V</span>，<span class=\"math\"><i>r<sub>e</sub></i> = 25/1.02 = 24.5 Ω</span>，<span class=\"math\"><i>r<sub>π</sub></i> = 50/40 = 1.25 kΩ</span>。<br>• <b>d</b>（<span class=\"math\"><i>β</i> = ∞, <i>r<sub>e</sub></i> = 25 Ω</span>）：<span class=\"math\"><i>α</i> = 1</span>，<span class=\"math\"><i>I<sub>E</sub></i> = 25/25 = 1.00 mA</span>，<span class=\"math\"><i>I<sub>C</sub></i> = 1.00 mA</span>，<span class=\"math\"><i>I<sub>B</sub></i> = 0</span>，<span class=\"math\"><i>g<sub>m</sub></i> = 40 mA/V</span>，<span class=\"math\"><i>r<sub>π</sub></i> = ∞</span>。"
+        },
+        {
+          "title": "步驟 2：電晶體 e、f、g 參數計算",
+          "html": "• <b>e</b>（<span class=\"math\"><i>r<sub>e</sub></i> = 100 Ω, <i>r<sub>π</sub></i> = 10.1 kΩ</span>）：<span class=\"math\"><i>β</i> + 1 = <i>r<sub>π</sub></i>/<i>r<sub>e</sub></i> = 101 ⇒ <i>β</i> = 100</span>，<span class=\"math\"><i>α</i> = 0.990</span>，<span class=\"math\"><i>I<sub>E</sub></i> = 25/100 = 0.25 mA</span>，<span class=\"math\"><i>I<sub>C</sub></i> = 0.99 × 0.25 = 0.248 mA</span>，<span class=\"math\"><i>I<sub>B</sub></i> = 0.25 − 0.248 = 0.002 mA</span>，<span class=\"math\"><i>g<sub>m</sub></i> = 0.248/0.025 = 9.92 mA/V</span>。<br>• <b>f</b>（<span class=\"math\"><i>α</i> = 0.900, <i>I<sub>E</sub></i> = 5 mA</span>）：<span class=\"math\"><i>β</i> = 0.9/(1 − 0.9) = 9</span>，<span class=\"math\"><i>I<sub>C</sub></i> = 0.9 × 5 = 4.5 mA</span>，<span class=\"math\"><i>I<sub>B</sub></i> = 5 − 4.5 = 0.5 mA</span>，<span class=\"math\"><i>g<sub>m</sub></i> = 4.5/0.025 = 180 mA/V</span>，<span class=\"math\"><i>r<sub>e</sub></i> = 25/5 = 5 Ω</span>，<span class=\"math\"><i>r<sub>π</sub></i> = 9/180 = 50 Ω</span>。<br>• <b>g</b>（<span class=\"math\"><i>I<sub>B</sub></i> = 1.10 mA, <i>g<sub>m</sub></i> = 700 mA/V</span>）：<span class=\"math\"><i>I<sub>C</sub></i> = 700 × 0.025 = 17.5 mA</span>，<span class=\"math\"><i>β</i> = 17.5/1.10 = 15.9</span>，<span class=\"math\"><i>I<sub>E</sub></i> = 17.5 + 1.10 = 18.6 mA</span>，<span class=\"math\"><i>α</i> = 17.5/18.6 ≈ 0.940</span>，<span class=\"math\"><i>r<sub>e</sub></i> = 25/18.6 = 1.34 Ω</span>，<span class=\"math\"><i>r<sub>π</sub></i> = 15.9/700 = 22.7 Ω</span>。"
+        },
+        {
+          "title": "步驟 3：完整數值對照表",
+          "html": "<div class=\"formula-table-wrap\"><table class=\"formula-table\"><thead><tr><th>Transistor</th><th>a</th><th>b</th><th>c</th><th>d</th><th>e</th><th>f</th><th>g</th></tr></thead><tbody><tr><td><i>α</i></td><td>1.000</td><td>0.990</td><td>0.980</td><td>1</td><td>0.990</td><td>0.900</td><td>0.940</td></tr><tr><td><i>β</i></td><td>∞</td><td>100</td><td>50</td><td>∞</td><td>100</td><td>9</td><td>15.9</td></tr><tr><td><i>I<sub>C</sub></i> (mA)</td><td>1.00</td><td>0.99</td><td>1.00</td><td>1.00</td><td>0.248</td><td>4.5</td><td>17.5</td></tr><tr><td><i>I<sub>E</sub></i> (mA)</td><td>1.00</td><td>1.00</td><td>1.02</td><td>1.00</td><td>0.25</td><td>5</td><td>18.6</td></tr><tr><td><i>I<sub>B</sub></i> (mA)</td><td>0</td><td>0.010</td><td>0.020</td><td>0</td><td>0.002</td><td>0.5</td><td>1.10</td></tr><tr><td><i>g<sub>m</sub></i> (mA/V)</td><td>40</td><td>39.6</td><td>40</td><td>40</td><td>9.92</td><td>180</td><td>700</td></tr><tr><td><i>r<sub>e</sub></i> (Ω)</td><td>25</td><td>25</td><td>24.5</td><td>25</td><td>100</td><td>5</td><td>1.34</td></tr><tr><td><i>r<sub>π</sub></i> (Ω)</td><td>∞</td><td>2.525 k</td><td>1.25 k</td><td>∞</td><td>10.1 k</td><td>50</td><td>22.7</td></tr></tbody></table></div>"
+        }
+      ],
+      "pitfalls": [
+        "當題目只給 <span class=\"math\"><i>r<sub>e</sub></i></span> 與 <span class=\"math\"><i>r<sub>π</sub></i></span>（如電晶體 e）時，最快的切入點是利用 <span class=\"math\"><i>r<sub>π</sub></i>/<i>r<sub>e</sub></i> = <i>β</i> + 1</span>，不可誤以為等於 <span class=\"math\"><i>β</i></span>。",
+        "求 <span class=\"math\"><i>r<sub>e</sub></i></span> 時用的是射極電流 <span class=\"math\"><i>I<sub>E</sub></i></span>（<span class=\"math\"><i>V<sub>T</sub></i>/<i>I<sub>E</sub></i></span>），而求 <span class=\"math\"><i>g<sub>m</sub></i></span> 時用的是集極電流 <span class=\"math\"><i>I<sub>C</sub></i></span>（<span class=\"math\"><i>I<sub>C</sub></i>/<i>V<sub>T</sub></i></span>）；當 <span class=\"math\"><i>β</i></span> 較小時（如 f、g）兩者差別非常顯著。"
+      ],
+      "finalAnswer": "a: α=1.000, β=∞, I_C=1.00 mA, I_E=1.00 mA, I_B=0, g_m=40 mA/V, r_e=25 Ω, r_π=∞；b: α=0.990, I_C=0.99 mA, I_B=0.010 mA, g_m=39.6 mA/V, r_e=25 Ω, r_π=2.525 kΩ；c: α=0.980, β=50, I_E=1.02 mA, g_m=40 mA/V, r_e=24.5 Ω, r_π=1.25 kΩ；d: α=1, I_C=1.00 mA, I_E=1.00 mA, I_B=0, g_m=40 mA/V, r_π=∞；e: α=0.990, β=100, I_C=0.248 mA, I_E=0.25 mA, I_B=0.002 mA, g_m=9.92 mA/V；f: β=9, I_C=4.5 mA, I_B=0.5 mA, g_m=180 mA/V, r_e=5 Ω, r_π=50 Ω；g: α=0.940, β=15.9, I_C=17.5 mA, I_E=18.6 mA, r_e=1.34 Ω, r_π=22.7 Ω"
+    }
+  }
+}

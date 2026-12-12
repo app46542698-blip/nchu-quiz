@@ -1,0 +1,404 @@
+{
+  "p6.61": {
+    "devices": ["MOSFET"],
+    "topics": ["共源極 CS", "兩級串接放大器", "總電壓增益 G_v"],
+    "keywords": "6.61 MOSFET cascade CS amplifier two-stage R_sig 200k R_D 10k R_L 10k I_D 0.3mA V_OV 0.2V G_v 450 串接 共源極 兩級放大器",
+    "zhTranslation": "將兩個完全相同的共源極（CS）放大器串接（Cascade）。第一級由訊號源 <span class=\"math\"><i>v</i><sub>sig</sub></span> 推動，其訊號源電阻 <span class=\"math\"><i>R</i><sub>sig</sub> = 200 kΩ</span>；第二級的汲極接有負載電阻 <span class=\"math\"><i>R</i><sub>L</sub> = 10 kΩ</span>。每個 MOSFET 均偏壓於 <span class=\"math\"><i>I</i><sub>D</sub> = 0.3 mA</span> 且操作於過驅動電壓 <span class=\"math\"><i>V</i><sub>OV</sub> = 0.2 V</span>，每一級皆使用汲極電阻 <span class=\"math\"><i>R</i><sub>D</sub> = 10 kΩ</span>。<br>(a) 試繪出此兩級放大器的小訊號等效電路。<br>(b) 試計算總電壓增益 <span class=\"math\"><i>G</i><sub>v</sub></span>。",
+    "zhHint": "MOSFET 閘極輸入阻抗為無窮大，故兩級串接不會對訊號源或前級造成負載效應（<i>v</i><sub>gs1</sub> = <i>v</i><sub>sig</sub>），總增益即為兩級電壓增益的乘積。",
+    "zhGuide": {
+      "concept": "多級串接放大器的總電壓增益等於各級有載增益的乘積；由於 MOSFET 閘極開路（<i>R</i><sub>in</sub> = ∞），<i>R</i><sub>sig</sub> 與第一級對第二級皆無分壓衰減，只需注意第二級汲極並聯了 <i>R</i><sub>L</sub>。",
+      "steps": [
+        {
+          "title": "步驟 1：繪製兩級串接小訊號等效電路（第 (a) 題）",
+          "html": "忽略通道長度調變效應（<i>r</i><sub>o</sub> = ∞），每一級以受控電流源 <span class=\"math\"><i>g</i><sub>m</sub><i>v</i><sub>gs</sub></span> 並聯汲極電阻表示：<br>1. 輸入端：<span class=\"math\"><i>v</i><sub>sig</sub></span> 串聯 <span class=\"math\"><i>R</i><sub>sig</sub> = 200 kΩ</span> 接到第一級閘極；因閘極開路（無電流流過 <span class=\"math\"><i>R</i><sub>sig</sub></span>），故 <span class=\"math\"><i>v</i><sub>gs1</sub> = <i>v</i><sub>sig</sub></span>。<br>2. 第一級輸出：<span class=\"math\"><i>g</i><sub>m1</sub><i>v</i><sub>gs1</sub></span> 並聯 <span class=\"math\"><i>R</i><sub>D1</sub> = 10 kΩ</span>，輸出電壓即為第二級閘源極電壓 <span class=\"math\"><i>v</i><sub>gs2</sub></span>。<br>3. 第二級輸出：<span class=\"math\"><i>g</i><sub>m2</sub><i>v</i><sub>gs2</sub></span> 並聯 <span class=\"math\"><i>R</i><sub>D2</sub> = 10 kΩ</span> 與負載 <span class=\"math\"><i>R</i><sub>L</sub> = 10 kΩ</span>，輸出為 <span class=\"math\"><i>v</i><sub>o</sub></span>。"
+        },
+        {
+          "title": "步驟 2：計算兩顆 MOSFET 的轉導 <i>g</i><sub>m</sub>",
+          "html": "由 MOSFET 飽和區轉導公式 <span class=\"math\"><i>g</i><sub>m</sub> = 2<i>I</i><sub>D</sub> / <i>V</i><sub>OV</sub></span>，兩顆電晶體偏壓條件相同：<span class=\"math-block\"><i>g</i><sub>m1</sub> = <i>g</i><sub>m2</sub> = <span class=\"frac\"><span>2<i>I</i><sub>D</sub></span><span><i>V</i><sub>OV</sub></span></span> = <span class=\"frac\"><span>2 × 0.3 mA</span><span>0.2 V</span></span> = <b>3 mA/V</b></span>"
+        },
+        {
+          "title": "步驟 3：計算總電壓增益 <i>G</i><sub>v</sub>（第 (b) 題）",
+          "html": "因 <span class=\"math\"><i>v</i><sub>gs1</sub> = <i>v</i><sub>sig</sub></span>，且 <span class=\"math\"><i>R</i><sub>D1</sub> = <i>R</i><sub>D2</sub> = <i>R</i><sub>L</sub> = 10 kΩ</span>，總電壓增益為兩級增益相乘：<span class=\"math-block\"><i>G</i><sub>v</sub> = <span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>sig</sub></span></span> = <span class=\"frac\"><span><i>v</i><sub>gs2</sub></span><span><i>v</i><sub>gs1</sub></span></span> × <span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>gs2</sub></span></span> = (−<i>g</i><sub>m1</sub><i>R</i><sub>D1</sub>) × [−<i>g</i><sub>m2</sub>(<i>R</i><sub>D2</sub> ∥ <i>R</i><sub>L</sub>)]</span><span class=\"math-block\"><i>G</i><sub>v</sub> = (−3 × 10) × [−3 × (10 ∥ 10)] = (−30) × (−15) = <b>450 V/V</b></span>"
+        }
+      ],
+      "pitfalls": [
+        "<b>別被 <i>R</i><sub>sig</sub> = 200 kΩ 騙了：</b> 在 MOSFET 共源極組態（無 <i>R</i><sub>G</sub> 分壓電阻）下，閘極電流為零，因此即使 <i>R</i><sub>sig</sub> 高達 200 kΩ，也不會造成輸入分壓衰減。",
+        "<b>兩次反相變同相：</b> 每一級 CS 皆為反相放大（帶負號），兩級串接後負負得正，故總增益 <i>G</i><sub>v</sub> = +450 V/V 為正值。"
+      ],
+      "finalAnswer": "(a) 見兩級串接小訊號等效電路（v_gs1 = v_sig）；(b) G_v = 450 V/V"
+    }
+  },
+  "p6.62": {
+    "devices": ["BJT"],
+    "topics": ["共射極 CE", "混合 π 模型", "輸入輸出阻抗與訊號擺幅"],
+    "keywords": "6.62 BJT CE amplifier beta 100 I_C 0.5mA R_C 10k R_in R_o A_vo A_v G_v 5mV v_sig 共射極 輸入電阻 輸出電阻 增益",
+    "zhTranslation": "某共射極（CE）放大器使用一顆 <span class=\"math\"><i>β</i> = 100</span> 的 BJT，偏壓於 <span class=\"math\"><i>I</i><sub>C</sub> = 0.5 mA</span>，集極電阻 <span class=\"math\"><i>R</i><sub>C</sub> = 10 kΩ</span>。試求 <span class=\"math\"><i>R</i><sub>in</sub></span>、<span class=\"math\"><i>R</i><sub>o</sub></span> 與無載電壓增益 <span class=\"math\"><i>A</i><sub>vo</sub></span>。<br>若此放大器接上電阻為 <span class=\"math\">10 kΩ</span> 的訊號源，並在輸出端接上負載電阻 <span class=\"math\"><i>R</i><sub>L</sub> = 10 kΩ</span>，試求有載電壓增益 <span class=\"math\"><i>A</i><sub>v</sub></span> 與總電壓增益 <span class=\"math\"><i>G</i><sub>v</sub></span>。<br>若基極與射極之間的正弦波峰值電壓必須限制在 <span class=\"math\">5 mV</span> 以內，則允許的最大訊號源峰值電壓 <span class=\"math\"><i>v̂</i><sub>sig</sub></span> 為何？此時負載兩端會出現多大的輸出電壓訊號？",
+    "zhHint": "先由 <i>I</i><sub>C</sub> 與 <i>β</i> 算出 BJT 小訊號參數 <i>g</i><sub>m</sub> 和 <i>r</i><sub>π</sub>，再依序求雙埠參數 <i>R</i><sub>in</sub>、<i>R</i><sub>o</sub>、<i>A</i><sub>vo</sub>，最後用輸入與輸出分壓比求 <i>A</i><sub>v</sub>、<i>G</i><sub>v</sub> 與線性最大輸入 <i>v̂</i><sub>sig</sub>。",
+    "zhGuide": {
+      "concept": "基本 CE 放大器（無射極電阻、忽略 <i>r</i><sub>o</sub>）的輸入電阻為 <i>r</i><sub>π</sub>、輸出電阻為 <i>R</i><sub>C</sub>；接入 <i>R</i><sub>sig</sub> 與 <i>R</i><sub>L</sub> 後須分別考慮輸入分壓與輸出分壓。",
+      "steps": [
+        {
+          "title": "步驟 1：求小訊號參數與雙埠特徵參數 <i>R</i><sub>in</sub>、<i>R</i><sub>o</sub>、<i>A</i><sub>vo</sub>",
+          "html": "取室溫熱電壓 <span class=\"math\"><i>V</i><sub>T</sub> = 25 mV = 0.025 V</span>：<span class=\"math-block\"><i>g</i><sub>m</sub> = <span class=\"frac\"><span><i>I</i><sub>C</sub></span><span><i>V</i><sub>T</sub></span></span> = <span class=\"frac\"><span>0.5 mA</span><span>0.025 V</span></span> = <b>20 mA/V</b></span><span class=\"math-block\"><i>r</i><sub>π</sub> = <span class=\"frac\"><span><i>β</i></span><span><i>g</i><sub>m</sub></span></span> = <span class=\"frac\"><span>100</span><span>20 mA/V</span></span> = <b>5 kΩ</b></span>因此 CE 放大器的開路／空載特徵參數為：<span class=\"math-block\"><i>R</i><sub>in</sub> = <i>r</i><sub>π</sub> = <b>5 kΩ</b> &emsp;，&emsp; <i>R</i><sub>o</sub> = <i>R</i><sub>C</sub> = <b>10 kΩ</b></span><span class=\"math-block\"><i>A</i><sub>vo</sub> = −<i>g</i><sub>m</sub><i>R</i><sub>C</sub> = −20 × 10 = <b>−200 V/V</b></span>"
+        },
+        {
+          "title": "步驟 2：求接入 <i>R</i><sub>sig</sub> 與 <i>R</i><sub>L</sub> 後的 <i>A</i><sub>v</sub> 與 <i>G</i><sub>v</sub>",
+          "html": "考慮輸出端 <span class=\"math\"><i>R</i><sub>L</sub> = 10 kΩ</span> 與 <span class=\"math\"><i>R</i><sub>o</sub> = 10 kΩ</span> 分壓，得有載電壓增益 <span class=\"math\"><i>A</i><sub>v</sub></span>：<span class=\"math-block\"><i>A</i><sub>v</sub> = <i>A</i><sub>vo</sub> <span class=\"frac\"><span><i>R</i><sub>L</sub></span><span><i>R</i><sub>L</sub> + <i>R</i><sub>o</sub></span></span> = −200 × <span class=\"frac\"><span>10</span><span>10 + 10</span></span> = <b>−100 V/V</b></span>再考慮輸入端 <span class=\"math\"><i>R</i><sub>in</sub> = 5 kΩ</span> 與 <span class=\"math\"><i>R</i><sub>sig</sub> = 10 kΩ</span> 分壓，得總電壓增益 <span class=\"math\"><i>G</i><sub>v</sub></span>：<span class=\"math-block\"><i>G</i><sub>v</sub> = <span class=\"frac\"><span><i>R</i><sub>in</sub></span><span><i>R</i><sub>in</sub> + <i>R</i><sub>sig</sub></span></span> <i>A</i><sub>v</sub> = <span class=\"frac\"><span>5</span><span>5 + 10</span></span> × (−100) = <b>−33.3 V/V</b></span>"
+        },
+        {
+          "title": "步驟 3：計算允許的 <i>v̂</i><sub>sig</sub> 與負載輸出峰值 <i>v̂</i><sub>o</sub>",
+          "html": "當基射極峰值電壓限制在 <span class=\"math\"><i>v̂</i><sub>π</sub> = 5 mV</span> 時，由輸入分壓關係反推 <span class=\"math\"><i>v̂</i><sub>sig</sub></span>：<span class=\"math-block\"><i>v̂</i><sub>π</sub> = <i>v̂</i><sub>sig</sub> × <span class=\"frac\"><span><i>R</i><sub>in</sub></span><span><i>R</i><sub>in</sub> + <i>R</i><sub>sig</sub></span></span> = <i>v̂</i><sub>sig</sub> × <span class=\"frac\"><span>5</span><span>5 + 10</span></span> &rArr; <i>v̂</i><sub>sig</sub> = <b>15 mV</b></span>對應的負載輸出正弦波峰值振幅為：<span class=\"math-block\"><i>v̂</i><sub>o</sub> = |<i>G</i><sub>v</sub>| <i>v̂</i><sub>sig</sub> = 33.3 × 15 mV = <b>500 mV = 0.5 V</b></span>"
+        }
+      ],
+      "pitfalls": [
+        "<b>區分 <i>A</i><sub>vo</sub>、<i>A</i><sub>v</sub> 與 <i>G</i><sub>v</sub>：</b> <i>A</i><sub>vo</sub> 不含 <i>R</i><sub>sig</sub> 與 <i>R</i><sub>L</sub>；<i>A</i><sub>v</sub> = <i>v</i><sub>o</sub>/<i>v</i><sub>i</sub> 只含輸出負載 <i>R</i><sub>L</sub>；<i>G</i><sub>v</sub> = <i>v</i><sub>o</sub>/<i>v</i><sub>sig</sub> 同時包含輸入分壓與輸出負載。",
+        "<b>輸出振幅與反相：</b> 題目問「輸出電壓訊號大小（峰值）」，解答寫作 <i>v̂</i><sub>o</sub> = 500 mV = 0.5 V（實際波形與 <i>v</i><sub>sig</sub> 反相 180°）。"
+      ],
+      "finalAnswer": "R_in = 5 kΩ, R_o = 10 kΩ, A_vo = −200 V/V; A_v = −100 V/V, G_v = −33.3 V/V; v̂_sig = 15 mV, v̂_o = 0.5 V (500 mV)"
+    }
+  },
+  "p6.63": {
+    "devices": ["MOSFET"],
+    "topics": ["共源極 CS", "源極退化電阻 R_s", "增益設計"],
+    "keywords": "6.63 MOSFET CS amplifier source degeneration R_s 200 ohm -10 V/V -20 V/V -16 V/V g_m R_D 共源極 源極電阻 退化",
+    "zhTranslation": "某個在源極端接有電阻 <span class=\"math\"><i>R</i><sub>s</sub> = 200 Ω</span> 的共源極（CS）放大器，測得其總電壓增益為 <span class=\"math\">−10 V/V</span>。當將 <span class=\"math\"><i>R</i><sub>s</sub></span> 短路且電路仍維持線性操作時，增益變為兩倍（<span class=\"math\">−20 V/V</span>）。<br>試求 MOSFET 的 <span class=\"math\"><i>g</i><sub>m</sub></span> 與汲極電阻 <span class=\"math\"><i>R</i><sub>D</sub></span> 各為何？若要獲得 <span class=\"math\">−16 V/V</span> 的總電壓增益，則需使用多大的 <span class=\"math\"><i>R</i><sub>s</sub></span>？",
+    "zhHint": "加入源極退化電阻 <i>R</i><sub>s</sub> 會使 CS 放大器的增益縮小 (1 + <i>g</i><sub>m</sub><i>R</i><sub>s</sub>) 倍，由增益倍數變化即可直接解出 <i>g</i><sub>m</sub>。",
+    "zhGuide": {
+      "concept": "在 CS 放大器源極串接電阻 <i>R</i><sub>s</sub>（未旁路）時，電壓增益為 <i>G</i><sub>v</sub> = −<i>g</i><sub>m</sub><i>R</i><sub>D</sub> / (1 + <i>g</i><sub>m</sub><i>R</i><sub>s</sub>)，退化因子 (1 + <i>g</i><sub>m</sub><i>R</i><sub>s</sub>) 控制增益衰減比例。",
+      "steps": [
+        {
+          "title": "步驟 1：由增益減半關係求出 <i>g</i><sub>m</sub>",
+          "html": "加入 <span class=\"math\"><i>R</i><sub>s</sub> = 200 Ω = 0.2 kΩ</span> 後增益縮小為原來的一半，故退化因子必為 2：<span class=\"math-block\">1 + <i>g</i><sub>m</sub><i>R</i><sub>s</sub> = 2 &rArr; <i>g</i><sub>m</sub> = <span class=\"frac\"><span>1</span><span><i>R</i><sub>s</sub></span></span> = <span class=\"frac\"><span>1</span><span>0.2 kΩ</span></span> = <b>5 mA/V</b></span>"
+        },
+        {
+          "title": "步驟 2：由無 <i>R</i><sub>s</sub> 時的增益求 <i>R</i><sub>D</sub>",
+          "html": "將 <span class=\"math\"><i>R</i><sub>s</sub></span> 短路後增益加倍，即 <span class=\"math\"><i>G</i><sub>v</sub> = −20 V/V</span>，代入基本 CS 增益公式：<span class=\"math-block\">−<i>g</i><sub>m</sub><i>R</i><sub>D</sub> = −20 &rArr; <i>R</i><sub>D</sub> = <span class=\"frac\"><span>20</span><span>5 mA/V</span></span> = <b>4 kΩ</b></span>"
+        },
+        {
+          "title": "步驟 3：計算目標增益 −16 V/V 所需的 <i>R</i><sub>s</sub>",
+          "html": "令帶有源極電阻的增益等於 <span class=\"math\">−16 V/V</span>（單位取 kΩ 與 mA/V）：<span class=\"math-block\">16 = <span class=\"frac\"><span>20</span><span>1 + <i>g</i><sub>m</sub><i>R</i><sub>s</sub></span></span> = <span class=\"frac\"><span>20</span><span>1 + 5<i>R</i><sub>s</sub></span></span></span><span class=\"math-block\">1 + 5<i>R</i><sub>s</sub> = 1.25 &rArr; 5<i>R</i><sub>s</sub> = 0.25 &rArr; <i>R</i><sub>s</sub> = 0.05 kΩ = <b>50 Ω</b></span>"
+        }
+      ],
+      "pitfalls": [
+        "<b>注意單位一致性：</b> 若 <i>g</i><sub>m</sub> 使用 <code>mA/V</code>，則電阻 <i>R</i><sub>s</sub>、<i>R</i><sub>D</sub> 必須使用 <code>kΩ</code>，最後再換回 <code>Ω</code>（0.05 kΩ = 50 Ω）。"
+      ],
+      "finalAnswer": "g_m = 5 mA/V, R_D = 4 kΩ, R_s = 50 Ω"
+    }
+  },
+  "p6.64": {
+    "devices": ["BJT"],
+    "topics": ["共射極 CE", "射極退化電阻 R_e", "輸入阻抗提升與增益"],
+    "keywords": "6.64 BJT CE amplifier emitter degeneration R_e 200 ohm beta 100 I_C 0.5mA R_C 15k R_L 15k R_in A_vo A_v G_v v_sig 共射極 射極電阻",
+    "zhTranslation": "某共射極（CE）放大器使用 <span class=\"math\"><i>β</i> = 100</span> 的 BJT，偏壓於 <span class=\"math\"><i>I</i><sub>C</sub> = 0.5 mA</span>，集極電阻 <span class=\"math\"><i>R</i><sub>C</sub> = 15 kΩ</span>，並在射極接有一顆電阻 <span class=\"math\"><i>R</i><sub>e</sub> = 200 Ω</span>。試求 <span class=\"math\"><i>R</i><sub>in</sub></span>、<span class=\"math\"><i>A</i><sub>vo</sub></span> 與 <span class=\"math\"><i>R</i><sub>o</sub></span>。<br>若放大器由電阻為 <span class=\"math\">10 kΩ</span> 的訊號源推動，且輸出端接上負載電阻 <span class=\"math\"><i>R</i><sub>L</sub> = 15 kΩ</span>，試求 <span class=\"math\"><i>A</i><sub>v</sub></span> 與 <span class=\"math\"><i>G</i><sub>v</sub></span>。<br>若基極與射極間之正弦波峰值電壓須限制在 <span class=\"math\">5 mV</span> 以內，則允許的最大 <span class=\"math\"><i>v̂</i><sub>sig</sub></span> 為何？此時負載兩端出現的輸出電壓訊號多大？",
+    "zhHint": "射極加入 <i>R</i><sub>e</sub> 後改用 T 模型最直覺：<i>R</i><sub>in</sub> = (<i>β</i> + 1)(<i>r</i><sub>e</sub> + <i>R</i><sub>e</sub>)，<i>A</i><sub>vo</sub> = −<i>αR</i><sub>C</sub> / (<i>r</i><sub>e</sub> + <i>R</i><sub>e</sub>)，且 <i>v̂</i><sub>b</sub> 與 <i>v̂</i><sub>π</sub> 之間按 <i>r</i><sub>e</sub> + <i>R</i><sub>e</sub> 與 <i>r</i><sub>e</sub> 成比例分壓。",
+    "zhGuide": {
+      "concept": "在射極加入電阻 <i>R</i><sub>e</sub> 會將輸入電阻放大至 (<i>β</i> + 1)(<i>r</i><sub>e</sub> + <i>R</i><sub>e</sub>)，同時分擔了訊號電壓（<i>v</i><sub>b</sub> 只有 <i>r</i><sub>e</sub>/(<i>r</i><sub>e</sub> + <i>R</i><sub>e</sub>) 落在 <i>v</i><sub>be</sub> 上），大幅提高線性輸入範圍。",
+      "steps": [
+        {
+          "title": "步驟 1：求 T 模型參數與 <i>R</i><sub>in</sub>、<i>A</i><sub>vo</sub>、<i>R</i><sub>o</sub>",
+          "html": "由 <span class=\"math\"><i>I</i><sub>C</sub> = 0.5 mA</span> 與 <span class=\"math\"><i>V</i><sub>T</sub> = 25 mV</span>：<span class=\"math-block\"><i>g</i><sub>m</sub> = <span class=\"frac\"><span><i>I</i><sub>C</sub></span><span><i>V</i><sub>T</sub></span></span> = <span class=\"frac\"><span>0.5</span><span>0.025</span></span> = 20 mA/V &emsp;，&emsp; <i>r</i><sub>e</sub> &sime; <span class=\"frac\"><span>1</span><span><i>g</i><sub>m</sub></span></span> = 50 Ω</span>依含有射極電阻的 CE 公式計算（<span class=\"math\"><i>α</i> = <i>β</i>/(<i>β</i> + 1) &sime; 0.99</span>）：<span class=\"math-block\"><i>R</i><sub>in</sub> = (<i>β</i> + 1)(<i>r</i><sub>e</sub> + <i>R</i><sub>e</sub>) = 101(50 + 200) = <b>25.25 kΩ</b></span><span class=\"math-block\"><i>A</i><sub>vo</sub> = −<span class=\"frac\"><span><i>αR</i><sub>C</sub></span><span><i>r</i><sub>e</sub> + <i>R</i><sub>e</sub></span></span> = −<span class=\"frac\"><span>0.99 × 15</span><span>0.25</span></span> &sime; <b>−60 V/V</b> &emsp;，&emsp; <i>R</i><sub>o</sub> = <i>R</i><sub>C</sub> = <b>15 kΩ</b></span>"
+        },
+        {
+          "title": "步驟 2：計算有載增益 <i>A</i><sub>v</sub> 與總增益 <i>G</i><sub>v</sub>",
+          "html": "接入 <span class=\"math\"><i>R</i><sub>L</sub> = 15 kΩ</span> 與 <span class=\"math\"><i>R</i><sub>sig</sub> = 10 kΩ</span> 後：<span class=\"math-block\"><i>A</i><sub>v</sub> = <i>A</i><sub>vo</sub> <span class=\"frac\"><span><i>R</i><sub>L</sub></span><span><i>R</i><sub>L</sub> + <i>R</i><sub>o</sub></span></span> = −60 × <span class=\"frac\"><span>15</span><span>15 + 15</span></span> = <b>−30 V/V</b></span><span class=\"math-block\"><i>G</i><sub>v</sub> = <span class=\"frac\"><span><i>R</i><sub>in</sub></span><span><i>R</i><sub>in</sub> + <i>R</i><sub>sig</sub></span></span> × <i>A</i><sub>v</sub> = <span class=\"frac\"><span>25.25</span><span>25.25 + 10</span></span> × (−30) = <b>−21.5 V/V</b></span>"
+        },
+        {
+          "title": "步驟 3：求最大允許輸入 <i>v̂</i><sub>sig</sub> 與輸出振幅 <i>v̂</i><sub>o</sub>",
+          "html": "因射極串聯了 <span class=\"math\"><i>R</i><sub>e</sub></span>，基極電壓 <span class=\"math\"><i>v̂</i><sub>b</sub></span> 只有部分跨在 <i>r</i><sub>e</sub>（即 <i>v</i><sub>π</sub>）上：<span class=\"math-block\"><i>v̂</i><sub>π</sub> = 5 mV &rArr; <i>v̂</i><sub>b</sub> = <i>v̂</i><sub>π</sub> <span class=\"frac\"><span><i>r</i><sub>e</sub> + <i>R</i><sub>e</sub></span><span><i>r</i><sub>e</sub></span></span> = 5 × <span class=\"frac\"><span>50 + 200</span><span>50</span></span> = <b>25 mV</b></span>再透過輸入分壓反推訊號源峰值 <span class=\"math\"><i>v̂</i><sub>sig</sub></span> 與負載輸出峰值 <span class=\"math\"><i>v̂</i><sub>o</sub></span>：<span class=\"math-block\"><i>v̂</i><sub>sig</sub> = <i>v̂</i><sub>b</sub> <span class=\"frac\"><span><i>R</i><sub>sig</sub> + <i>R</i><sub>in</sub></span><span><i>R</i><sub>in</sub></span></span> = 25 × <span class=\"frac\"><span>10 + 25.25</span><span>25.25</span></span> &sime; <b>35 mV</b></span><span class=\"math-block\"><i>v̂</i><sub>o</sub> = <i>v̂</i><sub>sig</sub> × |<i>G</i><sub>v</sub>| = 35 mV × 21.5 &sime; <b>753 mV</b></span>"
+        }
+      ],
+      "pitfalls": [
+        "<b>對比 Problem 6.62 與 6.64：</b> 加上 200 Ω 射極電阻後，<i>R</i><sub>in</sub> 由 5 kΩ 暴增至 25.25 kΩ，允許的 <i>v̂</i><sub>sig</sub> 也從 15 mV 提升到 35 mV，且輸出擺幅反而比無 <i>R</i><sub>e</sub> 時更大（753 mV vs 500 mV）。",
+        "<b>解答近似值說明：</b> 解答手冊在計算 <i>A</i><sub>vo</sub> 時取 0.99 × 15 / 0.25 ≃ 60 V/V（精確值為 −59.4 V/V），並以此續算得到 <i>G</i><sub>v</sub> = −21.5 V/V 與 <i>v̂</i><sub>o</sub> ≃ 753 mV。"
+      ],
+      "finalAnswer": "R_in = 25.25 kΩ, A_vo ≃ −60 V/V, R_o = 15 kΩ; A_v = −30 V/V, G_v = −21.5 V/V; v̂_sig = 35 mV, v̂_o ≃ 753 mV"
+    }
+  },
+  "p6.65": {
+    "devices": ["MOSFET"],
+    "topics": ["共閘極 CG", "輸入電阻 1/g_m", "過驅動電壓 V_OV"],
+    "keywords": "6.65 MOSFET CG amplifier R_sig 100 ohm 12 V/V 10 V/V g_m I_D 0.25mA V_OV 0.2V 共閘極 輸入電阻 過驅動電壓",
+    "zhTranslation": "某共閘極（CG）放大器在以內阻 <span class=\"math\"><i>R</i><sub>sig</sub> = 100 Ω</span> 的訊號源推動時，測得總電壓增益為 <span class=\"math\">12 V/V</span>。若在訊號產生器串聯加入一顆 <span class=\"math\">100 Ω</span> 的電阻，總電壓增益下降至 <span class=\"math\">10 V/V</span>。<br>試求該 MOSFET 的轉導 <span class=\"math\"><i>g</i><sub>m</sub></span> 必須為何？若此 MOSFET 偏壓於 <span class=\"math\"><i>I</i><sub>D</sub> = 0.25 mA</span>，則它必須操作在多大的過驅動電壓 <span class=\"math\"><i>V</i><sub>OV</sub></span>？",
+    "zhHint": "CG 放大器從源極看進去的輸入電阻為 <i>R</i><sub>in</sub> = 1/<i>g</i><sub>m</sub>，因此兩次總增益的比值完全取決於輸入分壓比 <i>R</i><sub>in</sub> / (<i>R</i><sub>in</sub> + <i>R</i><sub>sig</sub>)。",
+    "zhGuide": {
+      "concept": "共閘極（CG）放大器的低輸入電阻 <i>R</i><sub>in</sub> = 1/<i>g</i><sub>m</sub> 會與 <i>R</i><sub>sig</sub> 分壓；當僅改變 <i>R</i><sub>sig</sub> 時，有載增益 <i>A</i><sub>v</sub> 與輸出分壓都不變，故兩次總增益之比即為輸入分壓之比。",
+      "steps": [
+        {
+          "title": "步驟 1：利用輸入分壓比變化求解 <i>g</i><sub>m</sub>",
+          "html": "CG 組態的輸入電阻為 <span class=\"math\"><i>R</i><sub>in</sub> = 1/<i>g</i><sub>m</sub></span>。在 <span class=\"math\">100 Ω</span> 的 <span class=\"math\"><i>R</i><sub>sig</sub></span> 上再串聯 <span class=\"math\">100 Ω</span> 後，總訊號源電阻變為 <span class=\"math\">200 Ω</span>，輸入分壓比由 <span class=\"math\">(1/<i>g</i><sub>m</sub>) / [(1/<i>g</i><sub>m</sub>) + 100]</span> 變為 <span class=\"math\">(1/<i>g</i><sub>m</sub>) / [(1/<i>g</i><sub>m</sub>) + 200]</span>。<br>由於總增益由 <span class=\"math\">12</span> 降至 <span class=\"math\">10</span>，兩者比值滿足：<span class=\"math-block\"><span class=\"frac\"><span>12</span><span>10</span></span> = <span class=\"frac\"><span>(1/<i>g</i><sub>m</sub>) + 200</span><span>(1/<i>g</i><sub>m</sub>) + 100</span></span> &rArr; 1.2<span class=\"big\">(</span><span class=\"frac\"><span>1</span><span><i>g</i><sub>m</sub></span></span> + 100<span class=\"big\">)</span> = <span class=\"frac\"><span>1</span><span><i>g</i><sub>m</sub></span></span> + 200</span><span class=\"math-block\">0.2 × <span class=\"frac\"><span>1</span><span><i>g</i><sub>m</sub></span></span> = 80 &rArr; <i>g</i><sub>m</sub> = <span class=\"frac\"><span>0.2</span><span>80</span></span> A/V = <b>2.5 mA/V</b></span>"
+        },
+        {
+          "title": "步驟 2：計算操作過驅動電壓 <i>V</i><sub>OV</sub>",
+          "html": "已知偏壓電流 <span class=\"math\"><i>I</i><sub>D</sub> = 0.25 mA</span>，利用 <span class=\"math\"><i>g</i><sub>m</sub> = 2<i>I</i><sub>D</sub> / <i>V</i><sub>OV</sub></span>：<span class=\"math-block\">2.5 mA/V = <span class=\"frac\"><span>2<i>I</i><sub>D</sub></span><span><i>V</i><sub>OV</sub></span></span> = <span class=\"frac\"><span>2 × 0.25 mA</span><span><i>V</i><sub>OV</sub></span></span> &rArr; <i>V</i><sub>OV</sub> = <b>0.2 V</b></span>"
+        }
+      ],
+      "pitfalls": [
+        "<b>別把 1/<i>g</i><sub>m</sub> 的單位搞混：</b> 若方程式中的電阻 100 與 200 使用 <code>Ω</code>，解出的 <i>g</i><sub>m</sub> 單位是 <code>A/V</code>（0.0025 A/V = 2.5 mA/V）；若使用 <code>kΩ</code>（0.1 與 0.2），解出即直接為 <code>mA/V</code>。"
+      ],
+      "finalAnswer": "g_m = 2.5 mA/V, V_OV = 0.2 V"
+    }
+  },
+  "p6.66": {
+    "devices": ["BJT"],
+    "topics": ["共基極 CB", "電流源輸入", "電流緩衝器"],
+    "keywords": "6.66 BJT CB common base current source i_sig R_sig r_e alpha v_o R_C 共基極 電流輸入 轉阻放大",
+    "zhTranslation": "在圖 P6.66 所示的電路中，設 <span class=\"math\"><i>R</i><sub>sig</sub> ≫ <i>r</i><sub>e</sub></span> 且 <span class=\"math\"><i>α</i> &sime; 1</span>。試求輸出電壓 <span class=\"math\"><i>v</i><sub>o</sub></span>。",
+    "zhHint": "CB 放大器從射極看進去的輸入電阻極小（等於 <i>r</i><sub>e</sub>），與並聯的 <i>R</i><sub>sig</sub> 進行電流分流時，幾乎所有訊號電流 <i>i</i><sub>sig</sub> 都會流入射極。",
+    "zhGuide": {
+      "concept": "共基極（CB）組態是優良的電流緩衝器（Current Buffer）：極低的輸入電阻 <i>r</i><sub>e</sub> 能幾乎無損地接收來自電流源的訊號電流，並以接近 1 的電流增益傳送至高輸出阻抗的集極端。",
+      "steps": [
+        {
+          "title": "步驟 1：求流入射極的訊號電流 <i>i</i><sub>e</sub>",
+          "html": "如圖 P6.66 所示，訊號電流源 <span class=\"math\"><i>i</i><sub>sig</sub></span> 並聯 <span class=\"math\"><i>R</i><sub>sig</sub></span> 後接至 NPN 電晶體的射極。因射極輸入電阻為 <span class=\"math\"><i>r</i><sub>e</sub></span>，且題設 <span class=\"math\"><i>R</i><sub>sig</sub> ≫ <i>r</i><sub>e</sub></span>，依分流定理可知幾乎全部的 <span class=\"math\"><i>i</i><sub>sig</sub></span> 皆流入電晶體射極：<span class=\"math-block\"><i>i</i><sub>e</sub> = <i>i</i><sub>sig</sub> × <span class=\"frac\"><span><i>R</i><sub>sig</sub></span><span><i>R</i><sub>sig</sub> + <i>r</i><sub>e</sub></span></span> &sime; <b><i>i</i><sub>sig</sub></b></span>"
+        },
+        {
+          "title": "步驟 2：求集極電流與輸出電壓 <i>v</i><sub>o</sub>",
+          "html": "電流經電晶體傳送至集極端（由集極流出經 <span class=\"math\"><i>R</i><sub>C</sub></span> 入地，與圖中 <span class=\"math\"><i>i</i><sub>sig</sub></span> 推入方向一致），因 <span class=\"math\"><i>α</i> &sime; 1</span>：<span class=\"math-block\"><i>i</i><sub>c</sub> = <i>αi</i><sub>e</sub> &sime; <i>i</i><sub>sig</sub></span>故跨於集極電阻 <span class=\"math\"><i>R</i><sub>C</sub></span> 上的輸出電壓（上正下負）為：<span class=\"math-block\"><i>v</i><sub>o</sub> = <i>i</i><sub>c</sub><i>R</i><sub>C</sub> = <b><i>i</i><sub>sig</sub><i>R</i><sub>C</sub></b></span>"
+        }
+      ],
+      "pitfalls": [
+        "<b>正負號別寫反：</b> 電流源 <i>i</i><sub>sig</sub> 向上推入 NPN 的射極，會使總射極電流減少（相當於小訊號電流由集極流出並往下流過 <i>R</i><sub>C</sub>），因此在 <i>R</i><sub>C</sub> 上端產生正的電壓 <i>v</i><sub>o</sub> = +<i>i</i><sub>sig</sub><i>R</i><sub>C</sub>。"
+      ],
+      "finalAnswer": "v_o = i_sig R_C"
+    }
+  },
+  "p6.67": {
+    "devices": ["MOSFET"],
+    "topics": ["源極隨耦器 Source Follower", "T 模型分壓", "線性訊號擺幅設計"],
+    "keywords": "6.67 MOSFET source follower 0.5V peak 2k load v_gs 50mV k_n 5 mA/V^2 I_D max min current v_sig 源極隨耦器 共汲極",
+    "zhTranslation": "設計一個源極隨耦器（Source Follower），要求能將峰值為 <span class=\"math\">0.5 V</span> 的正弦波訊號傳送至 <span class=\"math\">2 kΩ</span> 的負載電阻。若閘源極小訊號電壓 <span class=\"math\"><i>v</i><sub>gs</sub></span> 的峰值振幅必須限制在 <span class=\"math\">50 mV</span> 以內，且 MOSFET 的轉導參數 <span class=\"math\"><i>k</i><sub>n</sub> = 5 mA/V<sup>2</sup></span>，試求：<br>(1) 此 MOSFET 可偏壓的最低直流電流 <span class=\"math\"><i>I</i><sub>D</sub></span> 為何？<br>(2) 在此偏壓電流下，於輸出正弦波的正峰值與負峰值時，MOSFET 各自導通的最大與最小電流為何？<br>(3) 訊號源 <span class=\"math\"><i>v</i><sub>sig</sub></span> 的峰值振幅必須為何？",
+    "zhHint": "利用 MOSFET 的 T 模型，源極隨耦器可視為電阻 1/<i>g</i><sub>m</sub> 與 <i>R</i><sub>L</sub> 串聯分壓；由 <i>v̂</i><sub>gs</sub> 與 <i>v̂</i><sub>o</sub> 的比值即可直接定出 1/<i>g</i><sub>m</sub>。",
+    "zhGuide": {
+      "concept": "源極隨耦器（共汲極 CD 組態）可用 T 模型化簡為由閘極輸入、經電阻 1/<i>g</i><sub>m</sub> 推動負載 <i>R</i><sub>L</sub> 的分壓器，因此限制 <i>v̂</i><sub>gs</sub> 等價於限制 1/<i>g</i><sub>m</sub> 相對於 <i>R</i><sub>L</sub> 的大小，進而決定最小偏壓電流 <i>I</i><sub>D</sub>。",
+      "steps": [
+        {
+          "title": "步驟 1：由 T 模型分壓關係求所需 <i>g</i><sub>m</sub> 與最低偏壓 <i>I</i><sub>D</sub>",
+          "html": "在源極隨耦器的 T 模型中，流經 <span class=\"math\">1/<i>g</i><sub>m</sub></span> 與負載 <span class=\"math\"><i>R</i><sub>L</sub> = 2 kΩ</span> 的小訊號電流相同，故電壓比等於電阻比：<span class=\"math-block\"><span class=\"frac\"><span>1/<i>g</i><sub>m</sub></span><span><i>R</i><sub>L</sub></span></span> = <span class=\"frac\"><span><i>v̂</i><sub>gs</sub></span><span><i>v̂</i><sub>o</sub></span></span> = <span class=\"frac\"><span>50 mV</span><span>0.5 V</span></span> = 0.1 &rArr; <span class=\"frac\"><span>1</span><span><i>g</i><sub>m</sub></span></span> = 0.1 × 2 kΩ = 0.2 kΩ &rArr; <i>g</i><sub>m</sub> = <b>5 mA/V</b></span>由 <span class=\"math\"><i>g</i><sub>m</sub> = √(2<i>k</i><sub>n</sub><i>I</i><sub>D</sub>)</span> 求解最低直流偏壓電流 <span class=\"math\"><i>I</i><sub>D</sub></span>：<span class=\"math-block\">5 = √(2 × 5 × <i>I</i><sub>D</sub>) &rArr; 25 = 10<i>I</i><sub>D</sub> &rArr; <i>I</i><sub>D</sub> = <b>2.5 mA</b></span>"
+        },
+        {
+          "title": "步驟 2：求正負峰值時的最大與最小汲極電流",
+          "html": "在輸出正弦波峰值（<span class=\"math\"><i>v̂</i><sub>o</sub> = 0.5 V</span>）時，流入負載的交流峰值電流為：<span class=\"math-block\"><i>i</i><sub>d</sub> = <span class=\"frac\"><span>0.5 V</span><span>2 kΩ</span></span> = 0.25 mA</span>疊加直流偏壓電流 <span class=\"math\"><i>I</i><sub>D</sub> = 2.5 mA</span>，得導通電流的極值：<span class=\"math-block\"><i>i</i><sub>Dmax</sub> = <i>I</i><sub>D</sub> + 0.25 = <b>2.75 mA</b> &emsp;，&emsp; <i>i</i><sub>Dmin</sub> = <i>I</i><sub>D</sub> − 0.25 = <b>2.25 mA</b></span>"
+        },
+        {
+          "title": "步驟 3：求訊號源峰值振幅 <i>v̂</i><sub>sig</sub>",
+          "html": "由於 MOSFET 閘極開路（沒有電流流過 <span class=\"math\"><i>R</i><sub>sig</sub></span>），訊號源電壓全部加在閘極端，等於 <span class=\"math\"><i>v</i><sub>gs</sub> + <i>v</i><sub>o</sub></span>：<span class=\"math-block\"><i>v̂</i><sub>sig</sub> = <i>v̂</i><sub>gs</sub> + <i>v̂</i><sub>o</sub> = 0.05 V + 0.5 V = <b>0.55 V</b></span>"
+        }
+      ],
+      "pitfalls": [
+        "<b>為何題目要求「最低」偏壓電流 <i>I</i><sub>D</sub>？</b> 因為 <i>v̂</i><sub>gs</sub> ≤ 50 mV 要求 1/<i>g</i><sub>m</sub> ≤ 0.2 kΩ，即 <i>g</i><sub>m</sub> ≥ 5 mA/V，故對應到 <i>I</i><sub>D</sub> ≥ 2.5 mA。"
+      ],
+      "finalAnswer": "I_D = 2.5 mA, i_Dmax = 2.75 mA, i_Dmin = 2.25 mA, v̂_sig = 0.55 V"
+    }
+  },
+  "p6.68": {
+    "devices": ["BJT"],
+    "topics": ["射極隨耦器 Emitter Follower", "T 模型分壓", "R_sig 反射至射極"],
+    "keywords": "6.68 BJT emitter follower CC 0.5V peak 2k load v_be 5mV I_E R_sig 200k beta 100 G_v v_sig 射極隨耦器 共集極",
+    "zhTranslation": "設計一個射極隨耦器（Emitter Follower），要求能將峰值為 <span class=\"math\">0.5 V</span> 的正弦波訊號傳送至 <span class=\"math\">2 kΩ</span> 的負載電阻。若 <span class=\"math\"><i>v</i><sub>be</sub></span> 的峰值振幅必須限制在 <span class=\"math\">5 mV</span> 以內，試求：<br>(1) 此 BJT 可偏壓的最低射極直流電流 <span class=\"math\"><i>I</i><sub>E</sub></span> 為何？<br>(2) 在此偏壓電流下，於輸出正弦波的正峰值與負峰值時，BJT 各自導通的最大與最小電流為何？<br>(3) 若訊號源電阻 <span class=\"math\"><i>R</i><sub>sig</sub> = 200 kΩ</span>，則總電壓增益 <span class=\"math\"><i>G</i><sub>v</sub></span> 為何？並據此求所需的 <span class=\"math\"><i>v</i><sub>sig</sub></span> 峰值振幅。假設 <span class=\"math\"><i>β</i> = 100</span>。",
+    "zhHint": "將 <i>R</i><sub>sig</sub> 反射到射極側變為 <i>R</i><sub>sig</sub>/(<i>β</i> + 1)，即可與 <i>r</i><sub>e</sub> 及 <i>R</i><sub>L</sub> 組成單一串聯分壓迴路；注意 <i>v̂</i><sub>be</sub> 僅是跨在 <i>r</i><sub>e</sub> 上的電壓。",
+    "zhGuide": {
+      "concept": "利用「基極電阻反射法則」，把 <i>R</i><sub>sig</sub> 除以 (<i>β</i> + 1) 搬移到射極端，即可將射極隨耦器化為由 <i>v</i><sub>sig</sub> 推動 [<i>R</i><sub>sig</sub>/(<i>β</i>+1) + <i>r</i><sub>e</sub> + <i>R</i><sub>L</sub>] 的串聯分壓電路。",
+      "steps": [
+        {
+          "title": "步驟 1：由 T 模型分壓求出 <i>r</i><sub>e</sub> 與最低偏壓 <i>I</i><sub>E</sub>",
+          "html": "已知 <span class=\"math\"><i>v̂</i><sub>o</sub> = 0.5 V = 500 mV</span>、<span class=\"math\"><i>R</i><sub>L</sub> = 2 kΩ</span>、<span class=\"math\"><i>v̂</i><sub>be</sub> = 5 mV</span>。在射極側，<i>v</i><sub>be</sub> 跨於 <i>r</i><sub>e</sub> 兩端，而 <i>v</i><sub>o</sub> 跨於 <i>R</i><sub>L</sub> 兩端，流經電流相同：<span class=\"math-block\"><span class=\"frac\"><span><i>r</i><sub>e</sub></span><span><i>R</i><sub>L</sub></span></span> = <span class=\"frac\"><span>5 mV</span><span>500 mV</span></span> &rArr; <i>r</i><sub>e</sub> = <span class=\"frac\"><span><i>R</i><sub>L</sub></span><span>100</span></span> = <b>20 Ω</b></span>由 <span class=\"math\"><i>r</i><sub>e</sub> = <i>V</i><sub>T</sub> / <i>I</i><sub>E</sub></span>（取 <span class=\"math\"><i>V</i><sub>T</sub> = 25 mV</span>）得最低偏壓電流：<span class=\"math-block\"><i>I</i><sub>E</sub> = <span class=\"frac\"><span><i>V</i><sub>T</sub></span><span><i>r</i><sub>e</sub></span></span> = <span class=\"frac\"><span>25 mV</span><span>20 Ω</span></span> = <b>1.25 mA</b></span>"
+        },
+        {
+          "title": "步驟 2：求輸出正負峰值時的最大與最小射極電流",
+          "html": "在輸出正弦波峰值時，負載峰值電流為：<span class=\"math-block\"><i>î</i><sub>e</sub> = <span class=\"frac\"><span><i>v̂</i><sub>o</sub></span><span><i>R</i><sub>L</sub></span></span> = <span class=\"frac\"><span>0.5 V</span><span>2 kΩ</span></span> = 0.25 mA</span>故 BJT 導通的極大與極小射極電流為：<span class=\"math-block\"><i>i</i><sub>Emax</sub> = 1.25 + 0.25 = <b>1.5 mA</b> &emsp;，&emsp; <i>i</i><sub>Emin</sub> = 1.25 − 0.25 = <b>1.0 mA</b></span>"
+        },
+        {
+          "title": "步驟 3：計算總電壓增益 <i>G</i><sub>v</sub> 與所需的 <i>v̂</i><sub>sig</sub>",
+          "html": "將訊號源電阻 <span class=\"math\"><i>R</i><sub>sig</sub> = 200 kΩ</span> 反射至射極側為 <span class=\"math\"><i>R</i><sub>sig</sub> / (<i>β</i> + 1) = 200 / 101 kΩ</span>，則總電壓增益為：<span class=\"math-block\"><i>G</i><sub>v</sub> = <span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>sig</sub></span></span> = <span class=\"frac\"><span><i>R</i><sub>L</sub></span><span><i>R</i><sub>L</sub> + <i>r</i><sub>e</sub> + <span class=\"frac\"><span><i>R</i><sub>sig</sub></span><span><i>β</i> + 1</span></span></span></span> = <span class=\"frac\"><span>2</span><span>2 + 0.02 + <span class=\"frac\"><span>200</span><span>101</span></span></span></span> = <b>0.5 V/V</b></span>因此所需的訊號源峰值振幅為：<span class=\"math-block\"><i>v̂</i><sub>sig</sub> = <span class=\"frac\"><span><i>v̂</i><sub>o</sub></span><span><i>G</i><sub>v</sub></span></span> = <span class=\"frac\"><span>0.5 V</span><span>0.5 V/V</span></span> = <b>1 V</b></span>"
+        }
+      ],
+      "pitfalls": [
+        "<b>對比 Problem 6.67 與 6.68：</b> BJT 的小訊號線性上限是 <i>v̂</i><sub>be</sub> = 5 mV（遠小於 MOSFET 的 50 mV），但 BJT 只要 1.25 mA 就能達成 <i>r</i><sub>e</sub> = 20 Ω，比 MOSFET 所需的 2.5 mA 更省電；不過受限於 <i>R</i><sub>sig</sub> 反射分壓，BJT 版本需要更大的 <i>v̂</i><sub>sig</sub>（1 V vs 0.55 V）。"
+      ],
+      "finalAnswer": "I_E = 1.25 mA, i_Emax = 1.5 mA, i_Emin = 1.0 mA, G_v = 0.5 V/V, v̂_sig = 1 V"
+    }
+  },
+  "p6.69": {
+    "devices": ["BJT"],
+    "topics": ["達靈頓對管 Darlington", "射極隨耦器", "高輸入阻抗與 R_out"],
+    "keywords": "6.69 BJT Darlington follower Fig 6.48(b) Q2 10mA beta 100 R_sig 1M R_L 1k G_vo R_out G_v 達靈頓對 電壓隨耦器",
+    "zhTranslation": "考慮課本圖 6.48(b) 所示的達靈頓隨耦器（Darlington Follower），設電晶體 <span class=\"math\"><i>Q</i><sub>2</sub></span> 偏壓於集極電流 <span class=\"math\">10 mA</span>，且 <span class=\"math\"><i>β</i><sub>1</sub> = <i>β</i><sub>2</sub> = 100</span>。若 <span class=\"math\"><i>R</i><sub>sig</sub> = 1 MΩ</span> 且 <span class=\"math\"><i>R</i><sub>L</sub> = 1 kΩ</span>，試求無載總電壓增益 <span class=\"math\"><i>G</i><sub>vo</sub></span>、輸出電阻 <span class=\"math\"><i>R</i><sub>out</sub></span> 與總電壓增益 <span class=\"math\"><i>G</i><sub>v</sub></span>。",
+    "zhHint": "達靈頓對可視為兩級共集極串接：求 <i>R</i><sub>out</sub> 時由 <i>Q</i><sub>2</sub> 射極往上看，須將前級電阻逐級除以 (<i>β</i> + 1) 反射至輸出端；並注意 <i>I</i><sub>E1</sub> = <i>I</i><sub>E2</sub> / (<i>β</i><sub>2</sub> + 1)。",
+    "zhGuide": {
+      "concept": "達靈頓隨耦器透過雙重電流增益 (<i>β</i><sub>1</sub> + 1)(<i>β</i><sub>2</sub> + 1) 把高達 1 MΩ 的 <i>R</i><sub>sig</sub> 縮減約 10<sup>4</sup> 倍，實現極佳的緩衝隔離與接近 1 的電壓追隨能力。",
+      "steps": [
+        {
+          "title": "步驟 1：求無載總電壓增益 <i>G</i><sub>vo</sub>",
+          "html": "將負載 <span class=\"math\"><i>R</i><sub>L</sub></span> 移開（<span class=\"math\"><i>R</i><sub>L</sub> = ∞</span>）時，<i>Q</i><sub>2</sub> 與 <i>Q</i><sub>1</sub> 射極小訊號電流為零，因此 <span class=\"math\"><i>v</i><sub>o</sub> = <i>v</i><sub>sig</sub></span>：<span class=\"math-block\"><i>G</i><sub>vo</sub> = <b>1 V/V</b></span>"
+        },
+        {
+          "title": "步驟 2：計算兩顆電晶體的直流偏壓與 <i>r</i><sub>e</sub>",
+          "html": "已知 <span class=\"math\"><i>I</i><sub>C2</sub> = 10 mA</span>，取 <span class=\"math\"><i>I</i><sub>E2</sub> &sime; <i>I</i><sub>C2</sub> = 10 mA</span>，且 <i>Q</i><sub>1</sub> 的射極電流即為 <i>Q</i><sub>2</sub> 的基極電流：<span class=\"math-block\"><i>r</i><sub>e2</sub> = <span class=\"frac\"><span><i>V</i><sub>T</sub></span><span><i>I</i><sub>E2</sub></span></span> = <span class=\"frac\"><span>25 mV</span><span>10 mA</span></span> = <b>2.5 Ω</b></span><span class=\"math-block\"><i>I</i><sub>E1</sub> = <span class=\"frac\"><span><i>I</i><sub>E2</sub></span><span><i>β</i><sub>2</sub> + 1</span></span> = <span class=\"frac\"><span>10 mA</span><span>101</span></span> &sime; 0.1 mA &rArr; <i>r</i><sub>e1</sub> = <span class=\"frac\"><span>25 mV</span><span>0.1 mA</span></span> = <b>250 Ω</b></span>"
+        },
+        {
+          "title": "步驟 3：求輸出電阻 <i>R</i><sub>out</sub> 與總電壓增益 <i>G</i><sub>v</sub>",
+          "html": "由 <i>Q</i><sub>2</sub> 射極往回看，把 <span class=\"math\"><i>R</i><sub>sig</sub></span> 經過兩次反射、<i>r</i><sub>e1</sub> 經過一次反射：<span class=\"math-block\"><i>R</i><sub>out</sub> = <i>r</i><sub>e2</sub> + <span class=\"frac\"><span><i>r</i><sub>e1</sub> + <i>R</i><sub>sig</sub> / (<i>β</i><sub>1</sub> + 1)</span><span><i>β</i><sub>2</sub> + 1</span></span> = 2.5 + <span class=\"frac\"><span>250 + 10<sup>6</sup> / 101</span><span>101</span></span> &sime; <b>105 Ω</b></span>最後代入等效電路輸出分壓公式求 <span class=\"math\"><i>G</i><sub>v</sub></span>：<span class=\"math-block\"><i>G</i><sub>v</sub> = <i>G</i><sub>vo</sub> <span class=\"frac\"><span><i>R</i><sub>L</sub></span><span><i>R</i><sub>L</sub> + <i>R</i><sub>out</sub></span></span> = 1 × <span class=\"frac\"><span>1000</span><span>1000 + 105</span></span> = <b>0.9 V/V</b></span>"
+        }
+      ],
+      "pitfalls": [
+        "<b>解答手冊四捨五入提醒：</b> 若完全不將 101 近似為 100 直接計算，<i>r</i><sub>e1</sub> = 252.5 Ω，<i>R</i><sub>out</sub> = 2.5 + (252.5 + 9901)/101 ≈ 103.0 Ω，<i>G</i><sub>v</sub> = 1000/(1000+103) ≈ 0.907 V/V；解答手冊於最後步驟以 100 估算得到 <i>R</i><sub>out</sub> = 105 Ω 與 <i>G</i><sub>v</sub> = 0.9 V/V。",
+        "<b>別忽略 <i>r</i><sub>e1</sub>：</b> 因為 <i>Q</i><sub>1</sub> 的偏壓電流只有 <i>Q</i><sub>2</sub> 的約 1/101，所以 <i>r</i><sub>e1</sub> = 250 Ω 遠大於 <i>r</i><sub>e2</sub> = 2.5 Ω！"
+      ],
+      "finalAnswer": "G_vo = 1 V/V, R_out = 105 Ω, G_v = 0.9 V/V"
+    }
+  },
+  "p6.70": {
+    "devices": ["BJT"],
+    "topics": ["一般化 BJT 放大組態", "CE 與 CB 轉換", "小訊號 T 模型"],
+    "keywords": "6.70 BJT general amplifier Fig P6.70 R_B R_E R_C v_c/v_sig v_e/v_sig node X node Y CE CB 一般化放大器",
+    "zhTranslation": "對於圖 P6.70 所示的一般化放大器電路，忽略爾利效應（Early effect）：<br>(a) 試求 <span class=\"math\"><i>v</i><sub>c</sub> / <i>v</i><sub>sig</sub></span> 與 <span class=\"math\"><i>v</i><sub>e</sub> / <i>v</i><sub>sig</sub></span> 的表示式。<br>(b) 若將 <span class=\"math\"><i>v</i><sub>sig</sub></span> 從節點 X 斷開並將節點 X 接地，同時將節點 Y 從地端斷開改接至 <span class=\"math\"><i>v</i><sub>sig</sub></span>，試求新的 <span class=\"math\"><i>v</i><sub>c</sub> / <i>v</i><sub>sig</sub></span> 表示式。",
+    "zhHint": "用 T 模型將從基極與射極之間的電流關係 <i>i</i><sub>e</sub> = (<i>β</i> + 1)<i>i</i><sub>b</sub> 與 <i>i</i><sub>c</sub> = <i>αi</i><sub>e</sub> = <i>βi</i><sub>b</sub> 代入 KVL 迴路方程式即可快速求解。",
+    "zhGuide": {
+      "concept": "同一組 BJT 偏壓與電阻架構，當訊號由基極輸入（節點 X）時為帶退化電阻的 CE 放大器；改由射極輸入（節點 Y）且基極交流接地時，則轉為共基極（CB）放大器。",
+      "steps": [
+        {
+          "title": "步驟 1：推導第 (a) 題的 <i>v</i><sub>c</sub>/<i>v</i><sub>sig</sub> 與 <i>v</i><sub>e</sub>/<i>v</i><sub>sig</sub>",
+          "html": "由圖 P6.70 的基極—射極輸入迴路寫出 KVL：<span class=\"math\"><i>v</i><sub>sig</sub> = <i>i</i><sub>b</sub><i>R</i><sub>B</sub> + <i>i</i><sub>e</sub>(<i>r</i><sub>e</sub> + <i>R</i><sub>E</sub>)</span>，且集極輸出電壓為 <span class=\"math\"><i>v</i><sub>c</sub> = −<i>i</i><sub>c</sub><i>R</i><sub>C</sub></span>。利用 <span class=\"math\"><i>i</i><sub>c</sub>/<i>i</i><sub>b</sub> = <i>β</i></span> 與 <span class=\"math\"><i>i</i><sub>e</sub>/<i>i</i><sub>b</sub> = <i>β</i> + 1</span> 化簡：<span class=\"math-block\"><span class=\"frac\"><span><i>v</i><sub>c</sub></span><span><i>v</i><sub>sig</sub></span></span> = <span class=\"frac\"><span>−<i>i</i><sub>c</sub><i>R</i><sub>C</sub></span><span><i>i</i><sub>b</sub><i>R</i><sub>B</sub> + <i>i</i><sub>e</sub>(<i>r</i><sub>e</sub> + <i>R</i><sub>E</sub>)</span></span> = −<span class=\"frac\"><span><i>i</i><sub>c</sub></span><span><i>i</i><sub>b</sub></span></span> <span class=\"frac\"><span><i>R</i><sub>C</sub></span><span><i>R</i><sub>B</sub> + (<span class=\"frac\"><span><i>i</i><sub>e</sub></span><span><i>i</i><sub>b</sub></span></span>)(<i>r</i><sub>e</sub> + <i>R</i><sub>E</sub>)</span></span> = <b>−<i>β</i> <span class=\"frac\"><span><i>R</i><sub>C</sub></span><span><i>R</i><sub>B</sub> + (<i>β</i> + 1)(<i>r</i><sub>e</sub> + <i>R</i><sub>E</sub>)</span></span></b></span>射極輸出電壓為 <span class=\"math\"><i>v</i><sub>e</sub> = <i>i</i><sub>e</sub><i>R</i><sub>E</sub></span>，將分母同除以 <span class=\"math\"><i>i</i><sub>e</sub></span> 得：<span class=\"math-block\"><span class=\"frac\"><span><i>v</i><sub>e</sub></span><span><i>v</i><sub>sig</sub></span></span> = <span class=\"frac\"><span><i>i</i><sub>e</sub><i>R</i><sub>E</sub></span><span><i>i</i><sub>b</sub><i>R</i><sub>B</sub> + <i>i</i><sub>e</sub>(<i>r</i><sub>e</sub> + <i>R</i><sub>E</sub>)</span></span> = <b><span class=\"frac\"><span><i>R</i><sub>E</sub></span><span><span class=\"frac\"><span><i>R</i><sub>B</sub></span><span><i>β</i> + 1</span></span> + <i>r</i><sub>e</sub> + <i>R</i><sub>E</sub></span></span></b></span>"
+        },
+        {
+          "title": "步驟 2：推導第 (b) 題改由節點 Y 輸入的 <i>v</i><sub>c</sub>/<i>v</i><sub>sig</sub>",
+          "html": "節點 X 接地、訊號源改接至節點 Y 時（依官方解答手冊等效圖將基極視為接地），電流 <span class=\"math\"><i>i</i><sub>e</sub></span> 向下流出射極並流經 <span class=\"math\"><i>R</i><sub>E</sub></span> 至 <span class=\"math\"><i>v</i><sub>sig</sub></span>，故：<span class=\"math-block\"><i>i</i><sub>e</sub> = −<span class=\"frac\"><span><i>v</i><sub>sig</sub></span><span><i>r</i><sub>e</sub> + <i>R</i><sub>E</sub></span></span> &emsp;，&emsp; <i>v</i><sub>c</sub> = −<i>i</i><sub>c</sub><i>R</i><sub>C</sub> = −<i>αi</i><sub>e</sub><i>R</i><sub>C</sub></span>兩式相除即得共基極（同相）增益：<span class=\"math-block\"><span class=\"frac\"><span><i>v</i><sub>c</sub></span><span><i>v</i><sub>sig</sub></span></span> = <span class=\"frac\"><span>−<i>i</i><sub>c</sub><i>R</i><sub>C</sub></span><span><i>i</i><sub>e</sub>(<i>r</i><sub>e</sub> + <i>R</i><sub>E</sub>)</span></span> = <b><i>α</i> <span class=\"frac\"><span><i>R</i><sub>C</sub></span><span><i>r</i><sub>e</sub> + <i>R</i><sub>E</sub></span></span></b></span>"
+        }
+      ],
+      "pitfalls": [
+        "<b>第 (b) 題官方解答對 <i>R</i><sub>B</sub> 的簡化提醒：</b> 嚴格依圖 P6.70 將節點 X 接地時，基極與地之間仍隔著 <i>R</i><sub>B</sub>，此時 <i>R</i><sub>B</sub> 會以 <i>R</i><sub>B</sub>/(<i>β</i> + 1) 反射至射極迴路，精確表示式為 <i>αR</i><sub>C</sub> / [<i>R</i><sub>B</sub>/(<i>β</i> + 1) + <i>r</i><sub>e</sub> + <i>R</i><sub>E</sub>]；官方解答手冊附圖直接把基極接地（等同忽略 <i>R</i><sub>B</sub> 或設 <i>R</i><sub>B</sub> = 0）而得到 <i>αR</i><sub>C</sub> / (<i>r</i><sub>e</sub> + <i>R</i><sub>E</sub>)，考試時可依題意或同時註明以保萬全。"
+      ],
+      "finalAnswer": "(a) v_c/v_sig = −β R_C / [R_B + (β+1)(r_e+R_E)], v_e/v_sig = R_E / [R_B/(β+1) + r_e + R_E]; (b) v_c/v_sig = α R_C / (r_e + R_E)"
+    }
+  },
+  "p6.71": {
+    "devices": ["MOSFET", "BJT"],
+    "topics": ["單向雙埠模型", "總電壓增益 G_v", "電流增益 A_i"],
+    "keywords": "6.71 two-port amplifier R_in 100k A_vo 100 R_o 100 R_sig 20k R_L 2k G_v 79.4 current gain 4762 雙埠模型 電壓增益 電流增益",
+    "zhTranslation": "某個具有輸入電阻 <span class=\"math\"><i>R</i><sub>in</sub> = 100 kΩ</span>、開路電壓增益 <span class=\"math\"><i>A</i><sub>vo</sub> = 100 V/V</span> 與輸出電阻 <span class=\"math\"><i>R</i><sub>o</sub> = 100 Ω</span> 的放大器，連接於 <span class=\"math\">20 kΩ</span> 訊號源與 <span class=\"math\">2 kΩ</span> 負載之間。<br>試求總電壓增益 <span class=\"math\"><i>G</i><sub>v</sub></span>；並求電流增益（定義為負載電流與從訊號源汲取之電流的比值）。",
+    "zhHint": "套用單向電壓放大器雙埠等效模型計算 <i>G</i><sub>v</sub>，再用 <i>i</i><sub>o</sub> = <i>v</i><sub>o</sub>/<i>R</i><sub>L</sub> 與 <i>i</i><sub>i</sub> = <i>v</i><sub>sig</sub>/(<i>R</i><sub>sig</sub> + <i>R</i><sub>in</sub>) 直接將電流增益表為 <i>G</i><sub>v</sub> 的函數。",
+    "zhGuide": {
+      "concept": "已知雙埠特徵參數 (<i>R</i><sub>in</sub>, <i>A</i><sub>vo</sub>, <i>R</i><sub>o</sub>) 時，總電壓增益等於「輸入分壓比 × 開路增益 × 輸出分壓比」，而電流增益 <i>i</i><sub>o</sub>/<i>i</i><sub>i</sub> 可直接由 <i>G</i><sub>v</sub> 乘上阻抗比求得。",
+      "steps": [
+        {
+          "title": "步驟 1：計算總電壓增益 <i>G</i><sub>v</sub>",
+          "html": "將 <span class=\"math\"><i>R</i><sub>in</sub> = 100 kΩ</span>、<span class=\"math\"><i>R</i><sub>sig</sub> = 20 kΩ</span>、<span class=\"math\"><i>A</i><sub>vo</sub> = 100 V/V</span>、<span class=\"math\"><i>R</i><sub>L</sub> = 2 kΩ</span>、<span class=\"math\"><i>R</i><sub>o</sub> = 100 Ω = 0.1 kΩ</span> 代入公式：<span class=\"math-block\"><i>G</i><sub>v</sub> = <span class=\"frac\"><span><i>R</i><sub>in</sub></span><span><i>R</i><sub>in</sub> + <i>R</i><sub>sig</sub></span></span> <i>A</i><sub>vo</sub> <span class=\"frac\"><span><i>R</i><sub>L</sub></span><span><i>R</i><sub>L</sub> + <i>R</i><sub>o</sub></span></span> = <span class=\"frac\"><span>100</span><span>100 + 20</span></span> × 100 × <span class=\"frac\"><span>2</span><span>2 + 0.1</span></span> = <b>79.4 V/V</b></span>"
+        },
+        {
+          "title": "步驟 2：計算電流增益 <i>i</i><sub>o</sub> / <i>i</i><sub>i</sub>",
+          "html": "負載電流為 <span class=\"math\"><i>i</i><sub>o</sub> = <i>v</i><sub>o</sub> / <i>R</i><sub>L</sub></span>，由訊號源抽出的輸入電流為 <span class=\"math\"><i>i</i><sub>i</sub> = <i>v</i><sub>sig</sub> / (<i>R</i><sub>sig</sub> + <i>R</i><sub>in</sub>)</span>，兩者相除：<span class=\"math-block\"><span class=\"frac\"><span><i>i</i><sub>o</sub></span><span><i>i</i><sub>i</sub></span></span> = <span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>sig</sub></span></span> × <span class=\"frac\"><span><i>R</i><sub>sig</sub> + <i>R</i><sub>in</sub></span><span><i>R</i><sub>L</sub></span></span> = <i>G</i><sub>v</sub> <span class=\"frac\"><span><i>R</i><sub>sig</sub> + <i>R</i><sub>in</sub></span><span><i>R</i><sub>L</sub></span></span></span>代入數值（精確 <span class=\"math\"><i>G</i><sub>v</sub> = 1000/12.6 &sime; 79.365</span>）：<span class=\"math-block\"><span class=\"frac\"><span><i>i</i><sub>o</sub></span><span><i>i</i><sub>i</sub></span></span> = 79.365 × <span class=\"frac\"><span>20 + 100</span><span>2</span></span> = <b>4762 A/A</b></span>"
+        }
+      ],
+      "pitfalls": [
+        "<b>解答附圖誤植提醒：</b> 官方解答附圖中把 <i>R</i><sub>in</sub> 誤標為 200 kΩ、<i>R</i><sub>o</sub> 誤標為 200 Ω，但解答文字與算式完全依照題目正確數據（100 kΩ 與 100 Ω）計算，切勿被附圖數字混淆。",
+        "<b>保留有效位數避免誤差：</b> 若直接用四捨五入後的 79.4 乘以 60 會得 4764，略異於用未進位分數計算的 4762 A/A。"
+      ],
+      "finalAnswer": "G_v = 79.4 V/V, i_o/i_i = 4762 A/A"
+    }
+  },
+  "p6.72": {
+    "devices": ["MOSFET", "BJT"],
+    "topics": ["放大器等效模型", "戴維寧輸出表現", "G_vo 與 R_out 證明"],
+    "keywords": "6.72 alternative equivalent circuit Fig P6.72 G_vo R_out R_i A_vo G_v 替代等效電路 開路總增益 輸出電阻 證明",
+    "zhTranslation": "圖 P6.72 顯示了一種以訊號源（<span class=\"math\"><i>v</i><sub>sig</sub></span>、<span class=\"math\"><i>R</i><sub>sig</sub></span>）推動並接有負載 <span class=\"math\"><i>R</i><sub>L</sub></span> 之放大器的替代等效電路。其中 <span class=\"math\"><i>G</i><sub>vo</sub> = (<i>v</i><sub>o</sub> / <i>v</i><sub>sig</sub>)|<sub><i>R</i><sub>L</sub> = ∞</sub></span> 為開路總電壓增益，而 <span class=\"math\"><i>R</i><sub>out</sub></span> 為令 <span class=\"math\"><i>v</i><sub>sig</sub> = 0</span> 時從輸出端看入的輸出電阻（此與 <span class=\"math\"><i>R</i><sub>o</sub></span> 不同）。<br>(1) 試證明 <span class=\"math\"><i>G</i><sub>vo</sub> = [<i>R</i><sub>i</sub> / (<i>R</i><sub>i</sub> + <i>R</i><sub>sig</sub>)] <i>A</i><sub>vo</sub></span>，其中 <span class=\"math\"><i>R</i><sub>i</sub> = <i>R</i><sub>in</sub>|<sub><i>R</i><sub>L</sub> = ∞</sub></span>。<br>(2) 並證明總電壓增益為 <span class=\"math\"><i>G</i><sub>v</sub> = <i>G</i><sub>vo</sub> [<i>R</i><sub>L</sub> / (<i>R</i><sub>L</sub> + <i>R</i><sub>out</sub>)]</span>。",
+    "zhHint": "將標準 (<i>R</i><sub>in</sub>, <i>A</i><sub>vo</sub>, <i>R</i><sub>o</sub>) 模型令 <i>R</i><sub>L</sub> = ∞ 即可得到 <i>G</i><sub>vo</sub>；再由圖 P6.72 輸出側的戴維寧等效回路作分壓即可得 <i>G</i><sub>v</sub>。",
+    "zhGuide": {
+      "concept": "圖 P6.72 是從「系統端對端戴維寧觀點」來建模：<i>G</i><sub>vo</sub><i>v</i><sub>sig</sub> 是把 <i>R</i><sub>sig</sub> 的影響已納入後的輸出開路戴維寧電壓，而 <i>R</i><sub>out</sub> 則為從輸出端看入（含訊號源端電阻效應）的等效內阻。",
+      "steps": [
+        {
+          "title": "步驟 1：證明 <i>G</i><sub>vo</sub> 與 <i>A</i><sub>vo</sub> 的關係",
+          "html": "考慮標準雙埠電壓放大器等效電路（輸入電阻 <i>R</i><sub>in</sub>、受控電壓源 <i>A</i><sub>vo</sub><i>v</i><sub>i</sub>、輸出電阻 <i>R</i><sub>o</sub>）。令輸出開路（<span class=\"math\"><i>R</i><sub>L</sub> = ∞</span>）時，無電流流經 <i>R</i><sub>o</sub>，故 <span class=\"math\"><i>v</i><sub>o</sub> = <i>A</i><sub>vo</sub><i>v</i><sub>i</sub></span>，且輸入端分壓為 <span class=\"math\"><i>v</i><sub>i</sub> = [<i>R</i><sub>in</sub> / (<i>R</i><sub>in</sub> + <i>R</i><sub>sig</sub>)] <i>v</i><sub>sig</sub></span>。<br>定義 <span class=\"math\"><i>R</i><sub>L</sub> = ∞</span> 時的輸入電阻為 <span class=\"math\"><i>R</i><sub>i</sub> = <i>R</i><sub>in</sub>|<sub><i>R</i><sub>L</sub> = ∞</sub></span>，即得：<span class=\"math-block\"><i>G</i><sub>vo</sub> = <span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>sig</sub></span></span>|<sub><i>R</i><sub>L</sub> = ∞</sub> = <span class=\"frac\"><span><i>R</i><sub>in</sub></span><span><i>R</i><sub>in</sub> + <i>R</i><sub>sig</sub></span></span>|<sub><i>R</i><sub>L</sub> = ∞</sub> <i>A</i><sub>vo</sub> = <b><span class=\"frac\"><span><i>R</i><sub>i</sub></span><span><i>R</i><sub>i</sub> + <i>R</i><sub>sig</sub></span></span> <i>A</i><sub>vo</sub></b> &emsp;（得證）</span>"
+        },
+        {
+          "title": "步驟 2：證明總電壓增益 <i>G</i><sub>v</sub> 表示式",
+          "html": "直接觀察圖 P6.72 的輸出側等效電路：電源為受控電壓源 <span class=\"math\"><i>G</i><sub>vo</sub><i>v</i><sub>sig</sub></span>，串聯輸出電阻 <span class=\"math\"><i>R</i><sub>out</sub></span> 後再跨接負載電阻 <span class=\"math\"><i>R</i><sub>L</sub></span>。由單純電阻分壓即得：<span class=\"math-block\"><i>v</i><sub>o</sub> = (<i>G</i><sub>vo</sub><i>v</i><sub>sig</sub>) <span class=\"frac\"><span><i>R</i><sub>L</sub></span><span><i>R</i><sub>L</sub> + <i>R</i><sub>out</sub></span></span> &rArr; <i>G</i><sub>v</sub> = <span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>sig</sub></span></span> = <b><i>G</i><sub>vo</sub> <span class=\"frac\"><span><i>R</i><sub>L</sub></span><span><i>R</i><sub>L</sub> + <i>R</i><sub>out</sub></span></span></b> &emsp;（得證）</span>"
+        }
+      ],
+      "pitfalls": [
+        "<b>為何 <i>R</i><sub>out</sub> 不同於 <i>R</i><sub>o</sub>？</b> 在非單向放大器（如 CB、CC/Follower 或含內部回授網路）中，令 <i>v</i><sub>sig</sub> = 0 時 <i>v</i><sub>i</sub> 不一定為零（會受 <i>R</i><sub>sig</sub> 影響），因此包含 <i>R</i><sub>sig</sub> 效應的 <i>R</i><sub>out</sub> 才是真正做輸出分壓時該用的電阻！"
+      ],
+      "finalAnswer": "G_vo = [R_i / (R_i + R_sig)] A_vo 且 G_v = G_vo [R_L / (R_L + R_out)]（得證）"
+    }
+  },
+  "p6.73": {
+    "devices": ["MOSFET", "BJT"],
+    "topics": ["非單向放大器", "內部回授 R_f", "密勒效應與參數靈敏度"],
+    "keywords": "6.73 non-unilateral amplifier feedback resistance R_f Fig P6.73 R_in A_vo R_o G_v Miller effect 非單向 內部回授 密勒效應",
+    "zhTranslation": "大多數實際放大器皆存在內部回授，使其成為非單向（Non-unilateral），此時 <span class=\"math\"><i>R</i><sub>in</sub></span> 會相依於負載 <span class=\"math\"><i>R</i><sub>L</sub></span>。圖 P6.73 以回授電阻 <span class=\"math\"><i>R</i><sub>f</sub></span> 模擬此內部回授機制。<br>(1) 試證明：<br><span class=\"math\"><i>R</i><sub>in</sub> = <i>R</i><sub>1</sub> ∥ [ (<i>R</i><sub>f</sub> + (<i>R</i><sub>2</sub> ∥ <i>R</i><sub>L</sub>)) / (1 + <i>g</i><sub>m</sub>(<i>R</i><sub>2</sub> ∥ <i>R</i><sub>L</sub>)) ]</span><br><span class=\"math\"><i>A</i><sub>vo</sub> = −<i>g</i><sub>m</sub><i>R</i><sub>2</sub> [ 1 − 1/(<i>g</i><sub>m</sub><i>R</i><sub>f</sub>) ] / [ 1 + (<i>R</i><sub>2</sub>/<i>R</i><sub>f</sub>) ]</span><br><span class=\"math\"><i>R</i><sub>o</sub> = <i>R</i><sub>2</sub> ∥ <i>R</i><sub>f</sub></span><br>(2) 若 <span class=\"math\"><i>R</i><sub>1</sub> = 100 kΩ</span>、<span class=\"math\"><i>R</i><sub>f</sub> = 1 MΩ</span>、<span class=\"math\"><i>g</i><sub>m</sub> = 100 mA/V</span>、<span class=\"math\"><i>R</i><sub>2</sub> = 100 Ω</span> 且 <span class=\"math\"><i>R</i><sub>L</sub> = 1 kΩ</span>，試計算 <span class=\"math\"><i>R</i><sub>in</sub></span>、<span class=\"math\"><i>A</i><sub>vo</sub></span> 與 <span class=\"math\"><i>R</i><sub>o</sub></span>。<br>(3) 相較於無回授（<span class=\"math\"><i>R</i><sub>f</sub> = ∞</span>）的情況，哪一個放大器特徵參數受 <span class=\"math\"><i>R</i><sub>f</sub></span> 的影響最大？<br>(4) 若 <span class=\"math\"><i>R</i><sub>sig</sub> = 100 kΩ</span>，試求有 <span class=\"math\"><i>R</i><sub>f</sub></span> 與無 <span class=\"math\"><i>R</i><sub>f</sub></span> 兩種情況下的總電壓增益 <span class=\"math\"><i>G</i><sub>v</sub></span>。",
+    "zhHint": "求 <i>R</i><sub>in</sub> 時先拆出並聯的 <i>R</i><sub>1</sub>，對跨接於輸出 <i>R</i><sub>2</sub>∥<i>R</i><sub>L</sub> 與輸入間的 <i>R</i><sub>f</sub> 支路寫 <i>v</i><sub>i</sub> 與 <i>i</i><sub>f</sub> 的關係；求 <i>A</i><sub>vo</sub> 則令 <i>R</i><sub>L</sub> = ∞ 寫 KCL/KVL；求 <i>R</i><sub>o</sub> 令 <i>v</i><sub>i</sub> = 0（注意這會使 <i>g</i><sub>m</sub><i>v</i><sub>i</sub> 關斷）。",
+    "zhGuide": {
+      "concept": "跨接於反相放大級輸入與輸出之間的電阻 <i>R</i><sub>f</sub> 會產生密勒效應（Miller Effect）：雖然對開路增益 <i>A</i><sub>vo</sub> 與輸出電阻 <i>R</i><sub>o</sub> 幾乎毫無影響，卻會讓等效輸入電阻縮減約 (1 + |<i>A</i><sub>v</sub>|) 倍，大幅拉低整體電壓增益 <i>G</i><sub>v</sub>。",
+      "steps": [
+        {
+          "title": "步驟 1：推導 <i>R</i><sub>in</sub>、<i>A</i><sub>vo</sub> 與 <i>R</i><sub>o</sub> 解析式",
+          "html": "<b>(i) 推導 <i>R</i><sub>in</sub>：</b> 在輸入接測試電源 <span class=\"math\"><i>v</i><sub>i</sub></span>，輸出端負載為 <span class=\"math\"><i>R</i><sub>2</sub> ∥ <i>R</i><sub>L</sub></span>。令流入 <span class=\"math\"><i>R</i><sub>f</sub></span> 的電流為 <span class=\"math\"><i>i</i><sub>f</sub></span>，則流經 <span class=\"math\"><i>R</i><sub>2</sub> ∥ <i>R</i><sub>L</sub></span> 的電流為 <span class=\"math\"><i>i</i><sub>f</sub> − <i>g</i><sub>m</sub><i>v</i><sub>i</sub></span>：<span class=\"math-block\"><i>v</i><sub>i</sub> = <i>i</i><sub>f</sub><i>R</i><sub>f</sub> + (<i>i</i><sub>f</sub> − <i>g</i><sub>m</sub><i>v</i><sub>i</sub>)(<i>R</i><sub>2</sub> ∥ <i>R</i><sub>L</sub>) &rArr; <i>v</i><sub>i</sub>[1 + <i>g</i><sub>m</sub>(<i>R</i><sub>2</sub> ∥ <i>R</i><sub>L</sub>)] = <i>i</i><sub>f</sub>[<i>R</i><sub>f</sub> + (<i>R</i><sub>2</sub> ∥ <i>R</i><sub>L</sub>)]</span><span class=\"math-block\"><i>R</i><sub>in</sub>' = <span class=\"frac\"><span><i>v</i><sub>i</sub></span><span><i>i</i><sub>f</sub></span></span> = <span class=\"frac\"><span><i>R</i><sub>f</sub> + (<i>R</i><sub>2</sub> ∥ <i>R</i><sub>L</sub>)</span><span>1 + <i>g</i><sub>m</sub>(<i>R</i><sub>2</sub> ∥ <i>R</i><sub>L</sub>)</span></span> &rArr; <i>R</i><sub>in</sub> = <i>R</i><sub>1</sub> ∥ <span class=\"big\">[</span><span class=\"frac\"><span><i>R</i><sub>f</sub> + (<i>R</i><sub>2</sub> ∥ <i>R</i><sub>L</sub>)</span><span>1 + <i>g</i><sub>m</sub>(<i>R</i><sub>2</sub> ∥ <i>R</i><sub>L</sub>)</span></span><span class=\"big\">]</span></span><b>(ii) 推導 <i>A</i><sub>vo</sub>：</b> 令 <span class=\"math\"><i>R</i><sub>L</sub> = ∞</span>，由輸出端 KCL 得 <span class=\"math\"><i>i</i><sub>f</sub> = <i>g</i><sub>m</sub><i>v</i><sub>i</sub> + <i>v</i><sub>o</sub> / <i>R</i><sub>2</sub></span>，代入 <span class=\"math\"><i>v</i><sub>i</sub> = <i>i</i><sub>f</sub><i>R</i><sub>f</sub> + <i>v</i><sub>o</sub></span>：<span class=\"math-block\"><i>v</i><sub>i</sub>(1 − <i>g</i><sub>m</sub><i>R</i><sub>f</sub>) = <i>v</i><sub>o</sub><span class=\"big\">(</span>1 + <span class=\"frac\"><span><i>R</i><sub>f</sub></span><span><i>R</i><sub>2</sub></span></span><span class=\"big\">)</span> &rArr; <i>A</i><sub>vo</sub> = <span class=\"frac\"><span>1 − <i>g</i><sub>m</sub><i>R</i><sub>f</sub></span><span>1 + <i>R</i><sub>f</sub>/<i>R</i><sub>2</sub></span></span> = −<i>g</i><sub>m</sub><i>R</i><sub>2</sub> <span class=\"frac\"><span>1 − 1/(<i>g</i><sub>m</sub><i>R</i><sub>f</sub>)</span><span>1 + (<i>R</i><sub>2</sub>/<i>R</i><sub>f</sub>)</span></span></span><b>(iii) 推導 <i>R</i><sub>o</sub>：</b> 求 <i>R</i><sub>o</sub> 時將 <span class=\"math\"><i>v</i><sub>i</sub></span> 短路（<span class=\"math\"><i>v</i><sub>i</sub> = 0</span>），受控源 <span class=\"math\"><i>g</i><sub>m</sub><i>v</i><sub>i</sub> = 0</span>（開路），故由輸出端看入僅見 <i>R</i><sub>2</sub> 與 <i>R</i><sub>f</sub> 並聯：<span class=\"math\"><i>R</i><sub>o</sub> = <i>R</i><sub>2</sub> ∥ <i>R</i><sub>f</sub></span>。"
+        },
+        {
+          "title": "步驟 2：代入數值並比較有無 <i>R</i><sub>f</sub> 的差異",
+          "html": "代入 <span class=\"math\"><i>R</i><sub>1</sub> = 100 kΩ</span>、<span class=\"math\"><i>R</i><sub>f</sub> = 1000 kΩ</span>、<span class=\"math\"><i>g</i><sub>m</sub> = 100 mA/V</span>、<span class=\"math\"><i>R</i><sub>2</sub> = 0.1 kΩ</span>、<span class=\"math\"><i>R</i><sub>L</sub> = 1 kΩ</span>：<span class=\"math-block\"><i>R</i><sub>in</sub> = 100 ∥ <span class=\"frac\"><span>1000 + (0.1 ∥ 1)</span><span>1 + 100(0.1 ∥ 1)</span></span> = 100 ∥ 99.1 = <b>49.8 kΩ</b> &emsp;（無 <i>R</i><sub>f</sub> 時為 100 kΩ）</span><span class=\"math-block\"><i>A</i><sub>vo</sub> = −100 × 0.1 × <span class=\"frac\"><span>1 − 1/(100 × 1000)</span><span>1 + 0.1/1000</span></span> &sime; <b>−10 V/V</b> &emsp;（無 <i>R</i><sub>f</sub> 時為 −10 V/V）</span><span class=\"math-block\"><i>R</i><sub>o</sub> = 0.1 ∥ 1000 &sime; 0.1 kΩ = <b>100 Ω</b> &emsp;（無 <i>R</i><sub>f</sub> 時為 100 Ω）</span>顯然唯一受到 <i>R</i><sub>f</sub> 顯著影響的參數是 <b><i>R</i><sub>in</sub></b>（縮減為原本的一半！）。"
+        },
+        {
+          "title": "步驟 3：計算 <i>R</i><sub>sig</sub> = 100 kΩ 時的總電壓增益 <i>G</i><sub>v</sub>",
+          "html": "利用 <span class=\"math\"><i>G</i><sub>v</sub> = [<i>R</i><sub>in</sub>/(<i>R</i><sub>in</sub> + <i>R</i><sub>sig</sub>)] <i>A</i><sub>vo</sub> [<i>R</i><sub>L</sub>/(<i>R</i><sub>L</sub> + <i>R</i><sub>o</sub>)]</span>：<br>有 <span class=\"math\"><i>R</i><sub>f</sub></span> 時：<span class=\"math-block\"><i>G</i><sub>v</sub> = <span class=\"frac\"><span>49.8</span><span>49.8 + 100</span></span> × (−10) × <span class=\"frac\"><span>1</span><span>1 + 0.1</span></span> = <b>−3 V/V</b></span>無 <span class=\"math\"><i>R</i><sub>f</sub></span> 時：<span class=\"math-block\"><i>G</i><sub>v</sub> = <span class=\"frac\"><span>100</span><span>100 + 100</span></span> × (−10) × <span class=\"frac\"><span>1</span><span>1 + 0.1</span></span> = <b>−4.5 V/V</b></span>"
+        }
+      ],
+      "pitfalls": [
+        "<b>別把 <i>R</i><sub>o</sub> 和 <i>R</i><sub>out</sub> 搞混：</b> 求 <i>R</i><sub>o</sub> 時是將 <i>v</i><sub>i</sub> 短路（不是 <i>v</i><sub>sig</sub> 短路！），所以 <i>g</i><sub>m</sub><i>v</i><sub>i</sub> 必定歸零，<i>R</i><sub>o</sub> 就只是簡單的 <i>R</i><sub>2</sub> ∥ <i>R</i><sub>f</sub>。",
+        "<b>單位換算小心：</b> <i>R</i><sub>f</sub> = 1 MΩ = 1000 kΩ，<i>R</i><sub>2</sub> = 100 Ω = 0.1 kΩ，全部統一用 kΩ 與 mA/V 才不會在 <i>g</i><sub>m</sub><i>R</i><sub>f</sub> = 100 × 1000 = 10<sup>5</sup> 上算錯。"
+      ],
+      "finalAnswer": "R_in = 49.8 kΩ, A_vo ≃ −10 V/V, R_o ≃ 100 Ω；受 R_f 影響最大者為 R_in（減半）；有 R_f 時 G_v = −3 V/V，無 R_f 時 G_v = −4.5 V/V"
+    }
+  },
+  "p6.74": {
+    "devices": ["MOSFET"],
+    "topics": ["共源極 CS", "有載總電壓增益 G_v", "無輸入衰減特性"],
+    "keywords": "6.74 MOSFET CS amplifier 1M source 10k load g_m 2 mA/V R_D 10k G_v -10 V/V 共源極 總電壓增益",
+    "zhTranslation": "一個共源極（CS）放大器由內阻為 <span class=\"math\">1 MΩ</span> 的訊號源推動，並接上 <span class=\"math\">10 kΩ</span> 的負載電阻。已知該 MOSFET 的轉導 <span class=\"math\"><i>g</i><sub>m</sub> = 2 mA/V</span>，且使用汲極電阻 <span class=\"math\"><i>R</i><sub>D</sub> = 10 kΩ</span>，試計算其總電壓增益 <span class=\"math\"><i>G</i><sub>v</sub></span>。",
+    "zhHint": "先檢查 MOSFET 閘極輸入端有無偏壓分壓電阻 <i>R</i><sub>G</sub>；若無，則 <i>R</i><sub>in</sub> = ∞，1 MΩ 的訊號源內阻完全不會造成壓降。",
+    "zhGuide": {
+      "concept": "基本共源極放大器因具有無窮大的閘極輸入電阻（<i>R</i><sub>in</sub> = ∞），面對高達 1 MΩ 的高內阻訊號源仍能維持 100% 的輸入耦合（<i>v</i><sub>gs</sub> = <i>v</i><sub>sig</sub>），因此總增益直接等於有載增益 −<i>g</i><sub>m</sub>(<i>R</i><sub>D</sub> ∥ <i>R</i><sub>L</sub>)。",
+      "steps": [
+        {
+          "title": "步驟 1：確認輸入耦合比例",
+          "html": "題目條件為 <span class=\"math\"><i>R</i><sub>sig</sub> = 1 MΩ</span>、<span class=\"math\"><i>R</i><sub>L</sub> = 10 kΩ</span>、<span class=\"math\"><i>g</i><sub>m</sub> = 2 mA/V</span>、<span class=\"math\"><i>R</i><sub>D</sub> = 10 kΩ</span>。因 MOSFET 閘極輸入電阻無窮大（<span class=\"math\"><i>R</i><sub>in</sub> = ∞</span>），訊號源內阻 <span class=\"math\"><i>R</i><sub>sig</sub> = 1 MΩ</span> 上沒有電流流過，故 <span class=\"math\"><i>v</i><sub>gs</sub> = <i>v</i><sub>sig</sub></span>。"
+        },
+        {
+          "title": "步驟 2：計算總電壓增益 <i>G</i><sub>v</sub>",
+          "html": "輸出端等效負載為 <span class=\"math\"><i>R</i><sub>D</sub> ∥ <i>R</i><sub>L</sub></span>，直接代入 CS 增益公式：<span class=\"math-block\"><i>G</i><sub>v</sub> = −<i>g</i><sub>m</sub>(<i>R</i><sub>D</sub> ∥ <i>R</i><sub>L</sub>) = −2 mA/V × (10 kΩ ∥ 10 kΩ) = −2 × 5 = <b>−10 V/V</b></span>"
+        }
+      ],
+      "pitfalls": [
+        "<b>別誤將 <i>R</i><sub>sig</sub> 納入分壓：</b> 只有當題目另外接了閘極偏壓電阻 <i>R</i><sub>G</sub>（使 <i>R</i><sub>in</sub> = <i>R</i><sub>G</sub> 有限值）時，1 MΩ 才會造成嚴重衰減；單純的基本 CS 組態 <i>R</i><sub>in</sub> = ∞，<i>R</i><sub>sig</sub> 不影響 <i>G</i><sub>v</sub>。"
+      ],
+      "finalAnswer": "G_v = −10 V/V"
+    }
+  },
+  "p6.75": {
+    "devices": ["MOSFET"],
+    "topics": ["共源極 CS 設計", "偏壓電流 I_D", "增益與輸出擺幅取捨"],
+    "keywords": "6.75 MOSFET CS amplifier design V_OV 0.25V R_L 15k R_D 2R_L G_v -10 V/V g_m I_D 125uA -7.5 V/V 共源極 設計 輸出擺幅",
+    "zhTranslation": "設計一個共源極（CS）放大器，使用操作於過驅動電壓 <span class=\"math\"><i>V</i><sub>OV</sub> = 0.25 V</span> 的 MOSFET，並推動負載電阻 <span class=\"math\"><i>R</i><sub>L</sub> = 15 kΩ</span>。設計者選取 <span class=\"math\"><i>R</i><sub>D</sub> = 2<i>R</i><sub>L</sub></span>。<br>(1) 若要求實現總電壓增益 <span class=\"math\"><i>G</i><sub>v</sub> = −10 V/V</span>，則需要多大的 <span class=\"math\"><i>g</i><sub>m</sub></span>？並請指定直流偏壓電流 <span class=\"math\"><i>I</i><sub>D</sub></span>。<br>(2) 若為了增加輸出訊號擺幅而將 <span class=\"math\"><i>R</i><sub>D</sub></span> 減小為 <span class=\"math\"><i>R</i><sub>D</sub> = <i>R</i><sub>L</sub></span>，則 <span class=\"math\"><i>G</i><sub>v</sub></span> 會變為多少？",
+    "zhHint": "由 <i>G</i><sub>v</sub> = −<i>g</i><sub>m</sub>(<i>R</i><sub>D</sub> ∥ <i>R</i><sub>L</sub>) 反推所需的 <i>g</i><sub>m</sub>，再透過 <i>g</i><sub>m</sub> = 2<i>I</i><sub>D</sub>/<i>V</i><sub>OV</sub> 定出 <i>I</i><sub>D</sub>；最後在 <i>g</i><sub>m</sub> 不變下更換 <i>R</i><sub>D</sub> 即可求新增益。",
+    "zhGuide": {
+      "concept": "在固定 <i>V</i><sub>OV</sub> 與 <i>R</i><sub>L</sub> 下設計 CS 放大器時，選較大的 <i>R</i><sub>D</sub>（如 2<i>R</i><sub>L</sub>）雖能以較低 <i>g</i><sub>m</sub> 與 <i>I</i><sub>D</sub> 達成增益需求，但直流壓降 <i>I</i><sub>D</sub><i>R</i><sub>D</sub> 較大、會壓縮輸出擺幅；減小 <i>R</i><sub>D</sub> 則可換取較大的線性擺幅，代價是增益下降。",
+      "steps": [
+        {
+          "title": "步驟 1：由目標增益 <i>G</i><sub>v</sub> 求出所需轉導 <i>g</i><sub>m</sub>",
+          "html": "已知 <span class=\"math\"><i>R</i><sub>L</sub> = 15 kΩ</span>，選取 <span class=\"math\"><i>R</i><sub>D</sub> = 2<i>R</i><sub>L</sub> = 30 kΩ</span>。代入 CS 總增益公式：<span class=\"math-block\"><i>G</i><sub>v</sub> = −<i>g</i><sub>m</sub>(<i>R</i><sub>D</sub> ∥ <i>R</i><sub>L</sub>) &rArr; −10 = −<i>g</i><sub>m</sub>(30 ∥ 15) = −10<i>g</i><sub>m</sub> &rArr; <i>g</i><sub>m</sub> = <b>1 mA/V</b></span>"
+        },
+        {
+          "title": "步驟 2：指定所需的直流偏壓電流 <i>I</i><sub>D</sub>",
+          "html": "已知 <span class=\"math\"><i>V</i><sub>OV</sub> = 0.25 V</span>，利用 <span class=\"math\"><i>g</i><sub>m</sub> = 2<i>I</i><sub>D</sub> / <i>V</i><sub>OV</sub></span> 求解 <span class=\"math\"><i>I</i><sub>D</sub></span>：<span class=\"math-block\">1 = <span class=\"frac\"><span>2 × <i>I</i><sub>D</sub></span><span>0.25</span></span> &rArr; <i>I</i><sub>D</sub> = <b>0.125 mA = 125 μA</b></span>"
+        },
+        {
+          "title": "步驟 3：求 <i>R</i><sub>D</sub> 減為 <i>R</i><sub>L</sub> 後的新總增益 <i>G</i><sub>v</sub>",
+          "html": "維持同一顆電晶體與偏壓電流（<span class=\"math\"><i>g</i><sub>m</sub> = 1 mA/V</span> 不變），將 <span class=\"math\"><i>R</i><sub>D</sub></span> 降至 <span class=\"math\">15 kΩ</span>：<span class=\"math-block\"><i>G</i><sub>v</sub> = −<i>g</i><sub>m</sub>(<i>R</i><sub>D</sub> ∥ <i>R</i><sub>L</sub>) = −1 × (15 ∥ 15) = <b>−7.5 V/V</b></span>"
+        }
+      ],
+      "pitfalls": [
+        "<b>設計直覺整理：</b> 把 <i>R</i><sub>D</sub> 從 2<i>R</i><sub>L</sub> 降成 <i>R</i><sub>L</sub> 時，有效負載從 (2/3)<i>R</i><sub>L</sub> 變成 (1/2)<i>R</i><sub>L</sub>，因此增益大小直接縮為原本的 (1/2)/(2/3) = 3/4 倍（10 → 7.5 V/V），但汲極直流壓降 <i>I</i><sub>D</sub><i>R</i><sub>D</sub> 減半，有效增加了飽和區擺幅餘裕。"
+      ],
+      "finalAnswer": "g_m = 1 mA/V, I_D = 0.125 mA (125 μA); R_D = R_L 時 G_v = −7.5 V/V"
+    }
+  }
+}

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1E6B52">
+  <title>電子學 Ch.6 期末複習｜Transistor Amplifiers</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E6B52'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif' font-weight='800' font-size='24' fill='%23ffffff'%3ECh6%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./electronics-ch6.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- ==================== TOP BAR ==================== -->
+    <header class="top-bar">
+      <div class="top-bar-left">
+        <a class="btn btn-outline btn-sm" href="../" style="text-decoration:none;" title="返回總入口首頁">← 首頁</a>
+        <button id="btn-drawer-open" class="btn btn-outline btn-sm mobile-only" type="button" aria-label="開啟題號導覽">
+          ☰ 題號導覽
+        </button>
+        <div class="brand">
+          <div class="brand-badge">Ch.6</div>
+          <div class="brand-text">
+            <div class="brand-title-row">
+              <h1 class="brand-title">電子學 Ch.6 期末複習</h1>
+              <span class="proto-badge">137 習題＋12 例題</span>
+            </div>
+            <p class="brand-sub">Sedra/Smith 8th Ed.｜Transistor Amplifiers</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="top-bar-right">
+        <div class="tab-switcher" role="tablist" aria-label="題庫類型切換">
+          <button id="tab-problems" class="tab-pill active" data-kind="problem" type="button" role="tab" aria-selected="true">
+            章末習題 <span class="tab-count">137</span>
+          </button>
+          <button id="tab-examples" class="tab-pill" data-kind="example" type="button" role="tab" aria-selected="false">
+            課本例題 <span class="tab-count">12</span>
+          </button>
+        </div>
+
+        <label class="switch-control" title="開啟後，切換題目時解答會預設展開">
+          <input id="toggle-auto-expand" type="checkbox">
+          <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+          <span class="switch-label">預設展開解答</span>
+        </label>
+
+        <button id="btn-open-formulas" class="btn btn-primary-soft btn-sm" type="button">
+          📐 公式速查表
+        </button>
+      </div>
+    </header>
+
+    <!-- ==================== MAIN 2-PANE LAYOUT ==================== -->
+    <div class="workspace-shell">
+      <!-- Mobile backdrop for drawer -->
+      <div id="drawer-backdrop" class="drawer-backdrop hidden" aria-hidden="true"></div>
+
+      <!-- Left Sidebar Navigator -->
+      <aside id="sidebar-nav" class="sidebar" aria-label="題號與篩選導覽">
+        <div class="sidebar-mobile-head mobile-only">
+          <span class="sidebar-mobile-title">題號導覽與篩選</span>
+          <button id="btn-drawer-close" class="btn btn-ghost btn-sm" type="button" aria-label="關閉導覽">✕ 關閉</button>
+        </div>
+
+        <!-- Mastery Progress -->
+        <section class="sidebar-card mastery-summary" aria-label="熟練度統計">
+          <div class="mastery-top">
+            <span class="mastery-title" id="sidebar-progress-title">習題複習進度</span>
+            <span class="mastery-pct" id="sidebar-mastered-pct">0%</span>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill" id="sidebar-progress-fill" style="width: 0%"></div>
+          </div>
+          <div class="mastery-counts">
+            <span class="m-count m-mastered"><i class="dot dot-mastered"></i>已精熟 <b id="cnt-mastered">0</b></span>
+            <span class="m-count m-review"><i class="dot dot-review"></i>待加強 <b id="cnt-review">0</b></span>
+            <span class="m-count m-unseen"><i class="dot dot-unseen"></i>未看 <b id="cnt-unseen">137</b></span>
+          </div>
+        </section>
+
+        <!-- Search & Filters -->
+        <section class="sidebar-card filter-panel" aria-label="搜尋與篩選">
+          <div class="search-wrap">
+            <input id="search-input" class="search-input" type="search" placeholder="搜尋題號 (如 6.6) 或關鍵字..." autocomplete="off">
+          </div>
+
+          <div id="section-filter-group" class="filter-group">
+            <span class="filter-label">小節</span>
+            <div id="section-pills" class="filter-pills">
+              <button class="f-pill active" data-section="all" type="button">全部</button>
+              <button class="f-pill" data-section="6.1" type="button">6.1</button>
+              <button class="f-pill" data-section="6.2" type="button">6.2</button>
+              <button class="f-pill" data-section="6.3" type="button">6.3</button>
+              <button class="f-pill" data-section="6.4" type="button">6.4</button>
+              <button class="f-pill" data-section="6.5" type="button">6.5</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">熟練度</span>
+            <div id="status-pills" class="filter-pills">
+              <button class="f-pill active" data-status="all" type="button">全部</button>
+              <button class="f-pill" data-status="unseen" type="button">未看</button>
+              <button class="f-pill" data-status="review" type="button">待加強</button>
+              <button class="f-pill" data-status="mastered" type="button">已精熟</button>
+            </div>
+          </div>
+
+          <div id="tag-filter-group" class="filter-group">
+            <span class="filter-label">課本標記</span>
+            <div id="tag-pills" class="filter-pills">
+              <button class="f-pill" data-tag="essential" type="button">綠字必考</button>
+              <button class="f-pill" data-tag="design" type="button">設計題 D</button>
+              <button class="f-pill" data-tag="hard" type="button">難題 *</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Number Grid -->
+        <section class="sidebar-card number-grid-wrap" aria-label="題號列表">
+          <div class="grid-head">
+            <span id="grid-match-summary">顯示 137 題</span>
+            <button id="btn-reset-filters" class="link-btn" type="button">重置篩選</button>
+          </div>
+          <div id="number-grid" class="number-grid"></div>
+        </section>
+      </aside>
+
+      <!-- Main Single-Problem Focus Workspace -->
+      <main id="main-workspace" class="focus-main" aria-label="單題專注複習區">
+        <div id="focus-content" class="focus-container">
+          <!-- Populated dynamically by electronics-ch6.js -->
+        </div>
+
+        <!-- Bottom Focus Nav -->
+        <nav class="focus-nav-bar" aria-label="題目切換導覽">
+          <button id="btn-prev-item" class="btn btn-outline" type="button">
+            ← 上一題
+          </button>
+          <div class="focus-nav-center">
+            <span id="nav-position-label" class="nav-pos-main">Problem 6.1</span>
+            <span class="nav-shortcuts">快捷鍵：<code>←</code><code>→</code> 切題 · <code>Space</code> 展開/收合解答 · <code>1</code><code>2</code><code>3</code> 熟練度</span>
+          </div>
+          <button id="btn-next-item" class="btn btn-outline" type="button">
+            下一題 →
+          </button>
+        </nav>
+      </main>
+    </div>
+  </div>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div id="lightbox-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+    <div class="modal-backdrop" data-close-modal="lightbox"></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-toolbar">
+        <span id="lightbox-caption" class="lightbox-caption">圖片檢視</span>
+        <div class="lightbox-controls">
+          <button id="lb-zoom-out" class="btn btn-dark btn-sm" type="button" title="縮小">−</button>
+          <span id="lb-zoom-label" class="lb-zoom-pct">適應</span>
+          <button id="lb-zoom-in" class="btn btn-dark btn-sm" type="button" title="放大">+</button>
+          <button id="lb-zoom-fit" class="btn btn-dark btn-sm" type="button">適應螢幕</button>
+          <button id="lb-close" class="btn btn-dark btn-sm" type="button" aria-label="關閉放大鏡">✕ 關閉</button>
+        </div>
+      </div>
+      <div id="lightbox-stage" class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FORMULA CHEAT SHEET MODAL ==================== -->
+  <div id="formula-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="formula-modal-title">
+    <div class="modal-backdrop" data-close-modal="formula"></div>
+    <div class="formula-dialog">
+      <header class="formula-head">
+        <div>
+          <h2 id="formula-modal-title" class="formula-title">Ch.6 核心公式速查表</h2>
+          <p class="formula-sub">MOSFET / BJT 小訊號模型、Table 6.4 &amp; Table 6.5 組態對照、偏壓擺幅</p>
+        </div>
+        <button id="btn-close-formulas" class="btn btn-ghost btn-sm" type="button" aria-label="關閉公式表">✕ 關閉</button>
+      </header>
+      <div id="formula-tabs" class="formula-tabs" role="tablist"></div>
+      <div id="formula-body" class="formula-body"></div>
+    </div>
+  </div>
+
+  <script src="./electronics-ch6-data.js"></script>
+  <script src="./electronics-ch6.js"></script>
+</body>
+</html>
