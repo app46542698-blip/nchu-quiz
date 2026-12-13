@@ -3,6 +3,7 @@
 
   const STORAGE_KEY = "nchu_multi_quiz_v2";
   const LEGACY_STORAGE_KEY = "nchu_nutrition_quiz_v1";
+  const THEME_STORAGE_KEY = "nchu_study_theme";
   const RAW_SUBJECTS = window.QUIZ_SUBJECTS || { order: [], subjects: {} };
   const SUBJECT_ORDER = Array.isArray(RAW_SUBJECTS.order) ? RAW_SUBJECTS.order : [];
   const SUBJECTS = RAW_SUBJECTS.subjects || {};
@@ -1544,7 +1545,40 @@
     });
   }
 
+  // ==================== THEME ====================
+  function applyTheme(theme, { persist = true } = {}) {
+    const isDark = theme === "dark";
+    if (isDark) {
+      document.documentElement.dataset.theme = "dark";
+    } else {
+      delete document.documentElement.dataset.theme;
+    }
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) metaTheme.setAttribute("content", isDark ? "#0c0c0d" : "#1E6B52");
+    const label = isDark ? "切換淺色模式" : "切換深色模式";
+    document.querySelectorAll("[data-theme-toggle]").forEach((btn) => {
+      btn.textContent = isDark ? "☀️" : "🌙";
+      btn.setAttribute("aria-pressed", String(isDark));
+      btn.title = label;
+      btn.setAttribute("aria-label", label);
+    });
+    if (persist) {
+      try {
+        localStorage.setItem(THEME_STORAGE_KEY, isDark ? "dark" : "light");
+      } catch {
+        // Ignore storage quota errors
+      }
+    }
+  }
+
   // ==================== INIT ====================
+  applyTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light", { persist: false });
+  document.querySelectorAll("[data-theme-toggle]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      applyTheme(next);
+    });
+  });
   initPoolWeekOptions();
   initStudyWeekOptions();
   bindEvents();

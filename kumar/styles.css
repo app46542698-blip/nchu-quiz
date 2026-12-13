@@ -7,6 +7,8 @@
   --text-muted: #56665e;
   --primary: #1e6b52;
   --primary-hover: #175440;
+  --primary-solid: #1e6b52;
+  --primary-solid-hover: #175440;
   --primary-soft: #e6f2ed;
   --accent: #0f766e;
   --success: #15803d;
@@ -103,7 +105,7 @@ select {
 
 .brand-badge {
   flex-shrink: 0;
-  background: var(--primary);
+  background: var(--primary-solid);
   color: #fff;
   font-weight: 800;
   font-size: 0.78rem;
@@ -167,12 +169,24 @@ select {
 }
 
 .btn-primary {
-  background: var(--primary);
+  background: var(--primary-solid);
   color: #fff;
 }
 
 .btn-primary:hover:not(:disabled) {
-  background: var(--primary-hover);
+  background: var(--primary-solid-hover);
+}
+
+.btn-icon {
+  width: 38px;
+  padding: 0;
+  font-size: 1rem;
+}
+
+.btn-icon-xs {
+  width: 32px;
+  padding: 0;
+  font-size: 0.9rem;
 }
 
 .btn-primary-soft {
@@ -706,9 +720,9 @@ button.stat-box:hover {
 }
 
 .option-btn.selected .option-letter {
-  background: var(--primary);
+  background: var(--primary-solid);
   color: #fff;
-  border-color: var(--primary);
+  border-color: var(--primary-solid);
 }
 
 .option-btn.correct {
@@ -1027,7 +1041,7 @@ button.stat-box:hover {
 }
 
 .pool-tab.active {
-  background: var(--primary);
+  background: var(--primary-solid);
   color: #fff;
 }
 
@@ -1443,4 +1457,166 @@ button.stat-box:hover {
   .q-text-en {
     font-size: 1.04rem;
   }
+}
+
+/* ==================== DARK MODE THEME ==================== */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0c0c0d;
+  --surface: #161618;
+  --surface-soft: #202023;
+  --border: #2e2e32;
+  --text: #ededee;
+  --text-muted: #9a9aa0;
+  --primary: #7cb3ff;
+  --primary-hover: #60a5fa;
+  --primary-solid: #2f6feb;
+  --primary-solid-hover: #388bfd;
+  --primary-soft: rgba(124, 179, 255, 0.13);
+  --accent: #93c5fd;
+  --success: #93c5fd;
+  --success-soft: rgba(147, 197, 253, 0.12);
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.14);
+  --amber: #fbbf24;
+  --amber-soft: rgba(251, 191, 36, 0.14);
+  --shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
+}
+
+html[data-theme="dark"] .top-bar,
+html[data-theme="dark"] .quiz-header,
+html[data-theme="dark"] .quiz-footer {
+  background: rgba(18, 18, 20, 0.94);
+}
+
+html[data-theme="dark"] .brand-badge {
+  background: #242428;
+  border: 1px solid #3a3a40;
+  color: #f4f4f5;
+}
+
+html[data-theme="dark"] .btn-primary-soft {
+  border-color: rgba(124, 179, 255, 0.3);
+}
+
+html[data-theme="dark"] .btn-primary-soft:hover:not(:disabled) {
+  background: rgba(124, 179, 255, 0.2);
+}
+
+html[data-theme="dark"] .btn-outline:hover:not(:disabled) {
+  border-color: #46464d;
+}
+
+html[data-theme="dark"] .btn-danger-outline {
+  border-color: rgba(248, 113, 113, 0.35);
+}
+
+html[data-theme="dark"] .btn-accent {
+  background: #b45309;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .btn-accent:hover:not(:disabled) {
+  background: #d97706;
+}
+
+html[data-theme="dark"] .subject-tab:hover,
+html[data-theme="dark"] .option-btn:hover:not(:disabled) {
+  border-color: rgba(124, 179, 255, 0.45);
+  background: #1c1c1f;
+}
+
+html[data-theme="dark"] .resume-card {
+  border-color: rgba(251, 191, 36, 0.35);
+  background: rgba(251, 191, 36, 0.08);
+}
+
+html[data-theme="dark"] .progress-fill {
+  background: linear-gradient(90deg, var(--primary-solid), var(--primary));
+}
+
+html[data-theme="dark"] .draw-preview {
+  border-color: #3a3a40;
+}
+
+html[data-theme="dark"] .q-text-zh,
+html[data-theme="dark"] .review-q-zh {
+  color: #cbd5e1;
+}
+
+html[data-theme="dark"] .option-btn.correct .option-letter {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .option-btn.wrong .option-letter {
+  background: #dc2626;
+  border-color: #dc2626;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .guess-toggle-btn {
+  border-color: #3f3f46;
+  background: #1c1c1f;
+  color: var(--text-muted);
+}
+
+html[data-theme="dark"] .guess-toggle-btn:hover:not(:disabled) {
+  border-color: rgba(251, 191, 36, 0.55);
+  color: #fde68a;
+  background: rgba(251, 191, 36, 0.12);
+}
+
+html[data-theme="dark"] .guess-toggle-btn.active {
+  background: rgba(251, 191, 36, 0.16);
+  border-color: #f59e0b;
+  color: #fde68a;
+}
+
+html[data-theme="dark"] .feedback-banner.is-correct {
+  border-color: rgba(147, 197, 253, 0.32);
+  color: #bfdbfe;
+}
+
+html[data-theme="dark"] .feedback-banner.is-wrong {
+  border-color: rgba(248, 113, 113, 0.36);
+  color: #fecaca;
+}
+
+html[data-theme="dark"] .feedback-banner.is-guessed {
+  border-color: rgba(251, 191, 36, 0.36);
+  color: #fde68a;
+}
+
+html[data-theme="dark"] .review-opt.is-ans,
+html[data-theme="dark"] .study-opt.is-answer {
+  border-color: rgba(147, 197, 253, 0.34);
+}
+
+html[data-theme="dark"] .review-opt.is-user-wrong {
+  border-color: rgba(248, 113, 113, 0.36);
+}
+
+html[data-theme="dark"] .study-answer-box {
+  border-color: rgba(147, 197, 253, 0.34);
+  color: #bfdbfe;
+}
+
+html[data-theme="dark"] .tab-count {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+html[data-theme="dark"] .modal-backdrop {
+  background: rgba(0, 0, 0, 0.72);
+}
+
+html[data-theme="dark"] .toast {
+  background: #27272a;
+  color: #f4f4f5;
+  border: 1px solid #3f3f46;
+}
+
+html[data-theme="dark"] .fab-top {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
 }
