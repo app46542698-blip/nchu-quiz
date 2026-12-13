@@ -307,56 +307,57 @@ input {
   color: var(--primary);
 }
 
-/* Switch toggle */
-.switch-control {
+/* Split Auto-Expand Controls */
+.auto-expand-group {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  cursor: pointer;
-  user-select: none;
-  font-size: 0.84rem;
-  font-weight: 600;
-  color: var(--text-muted);
-}
-
-.switch-control input {
-  position: absolute;
-  opacity: 0;
-  width: 0;
-  height: 0;
-}
-
-.switch-track {
-  width: 38px;
-  height: 22px;
+  gap: 4px;
+  padding: 3px 4px 3px 9px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
   border-radius: 999px;
-  background: #cfd8d3;
-  position: relative;
-  transition: background 0.18s ease;
 }
 
-.switch-thumb {
-  position: absolute;
-  top: 3px;
-  left: 3px;
-  width: 16px;
-  height: 16px;
-  border-radius: 50%;
-  background: #ffffff;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
-  transition: transform 0.18s ease;
+.auto-expand-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-right: 2px;
+  white-space: nowrap;
 }
 
-.switch-control input:checked + .switch-track {
-  background: var(--primary);
+.auto-chip {
+  border: 1px solid transparent;
+  background: transparent;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
 }
 
-.switch-control input:checked + .switch-track .switch-thumb {
-  transform: translateX(16px);
-}
-
-.switch-control input:checked ~ .switch-label {
+.auto-chip:hover {
   color: var(--primary);
+}
+
+.auto-chip.active {
+  background: var(--surface);
+  color: var(--primary);
+  border-color: #c5dfd4;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+/* Split Resizer (Desktop) */
+.split-resizer {
+  display: none;
+}
+
+body.is-split-resizing {
+  cursor: col-resize !important;
+  user-select: none !important;
 }
 
 /* ==================== WORKSPACE & OVERLAY DRAWER LAYOUT ==================== */
@@ -810,9 +811,8 @@ input {
   flex-direction: column;
 }
 
-.figure-img-btn {
+.figure-viewport {
   position: relative;
-  border: 0;
   padding: 10px;
   background: #ffffff;
   cursor: zoom-in;
@@ -821,40 +821,97 @@ input {
   justify-content: center;
   width: 100%;
   flex: 1;
+  overflow: hidden;
 }
 
-.figure-img-btn img {
+.figure-viewport img {
   max-width: 100%;
   height: auto;
   max-height: 360px;
   object-fit: contain;
   display: block;
+  user-select: none;
+  -webkit-user-drag: none;
 }
 
-.zoom-chip {
-  position: absolute;
-  right: 10px;
-  bottom: 10px;
-  background: rgba(24, 35, 30, 0.72);
-  color: #ffffff;
-  font-size: 0.72rem;
-  font-weight: 600;
-  padding: 3px 8px;
-  border-radius: 999px;
-  opacity: 0.85;
-  transition: opacity 0.15s ease;
+.figure-frame.is-zoomed .figure-viewport {
+  overflow: auto;
+  max-height: min(62vh, 500px);
+  cursor: grab;
+  align-items: flex-start;
+  justify-content: flex-start;
+  touch-action: none;
 }
 
-.figure-img-btn:hover .zoom-chip {
-  opacity: 1;
+.figure-frame.is-zoomed .figure-viewport.is-panning {
+  cursor: grabbing;
+}
+
+.figure-frame.is-zoomed .figure-viewport img {
+  max-width: none;
+  max-height: none;
+  flex-shrink: 0;
 }
 
 .figure-caption {
-  padding: 7px 12px;
+  padding: 6px 10px;
   font-size: 0.78rem;
   color: var(--text-muted);
   background: var(--surface-soft);
   border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.figure-caption-text {
+  min-width: 0;
+  flex: 1 1 160px;
+}
+
+.figure-zoom-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.fig-z-btn {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 6px;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 6px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fig-z-btn:hover:not(:disabled) {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.fig-z-btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.fig-z-pct {
+  min-width: 38px;
+  text-align: center;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
 }
 
 .en-problem-box {
@@ -976,13 +1033,14 @@ input {
 .solution-btn-group {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   flex-wrap: wrap;
 }
 
 .btn-reveal-sol {
-  padding: 11px 18px;
-  font-size: 0.96rem;
+  padding: 6px 11px;
+  font-size: 0.82rem;
+  border-radius: 8px;
 }
 
 .final-ans-pill {
@@ -1447,7 +1505,57 @@ code {
   }
 
   .study-split.layout-side.has-solution-open {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    grid-template-columns: minmax(280px, var(--split-left, 46%)) 18px minmax(300px, 1fr);
+    gap: 0;
+  }
+
+  .study-split.layout-side.has-solution-open .split-resizer {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    align-self: stretch;
+    cursor: col-resize;
+    touch-action: none;
+    position: relative;
+    z-index: 5;
+  }
+
+  .study-split.layout-side.has-solution-open .split-resizer::before {
+    content: "";
+    position: absolute;
+    top: 8px;
+    bottom: 8px;
+    left: 50%;
+    width: 2px;
+    transform: translateX(-50%);
+    border-radius: 999px;
+    background: transparent;
+    transition: background 0.15s ease;
+  }
+
+  .study-split.layout-side.has-solution-open .split-resizer:hover::before,
+  .study-split.layout-side.has-solution-open .split-resizer:focus-visible::before,
+  body.is-split-resizing .study-split.layout-side.has-solution-open .split-resizer::before {
+    background: rgba(30, 107, 82, 0.35);
+  }
+
+  .split-resizer-grip {
+    position: sticky;
+    top: 50vh;
+    transform: translateY(-50%);
+    width: 6px;
+    height: 48px;
+    border-radius: 999px;
+    background: #c3d0c8;
+    box-shadow: inset 0 0 0 1px rgba(24, 35, 30, 0.08);
+    transition: background 0.15s ease, width 0.15s ease;
+  }
+
+  .split-resizer:hover .split-resizer-grip,
+  .split-resizer:focus-visible .split-resizer-grip,
+  body.is-split-resizing .split-resizer-grip {
+    background: var(--primary);
+    width: 7px;
   }
 
   .study-split.layout-side.has-solution-open .problem-card {
@@ -1466,7 +1574,7 @@ code {
     grid-template-columns: 1fr;
   }
 
-  .study-split.layout-side .solution-card #sol-img-block .figure-img-btn img {
+  .study-split.layout-side .solution-card #sol-img-block .figure-frame:not(.is-zoomed) .figure-viewport img {
     max-height: none;
   }
 
@@ -1477,8 +1585,8 @@ code {
   }
 
   .study-split.layout-side .solution-card .btn-reveal-sol {
-    padding: 9px 13px;
-    font-size: 0.9rem;
+    padding: 5px 10px;
+    font-size: 0.81rem;
   }
 }
 

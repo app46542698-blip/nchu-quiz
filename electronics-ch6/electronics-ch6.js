@@ -28,21 +28,32 @@
     status: "all",
     tags: new Set(),
   };
-  let solImgExpandedForCurrent = Boolean(persisted.autoExpandSolution);
-  let solGuideExpandedForCurrent = Boolean(persisted.autoExpandSolution);
+  let solImgExpandedForCurrent = Boolean(persisted.autoExpandSolImg);
+  let solGuideExpandedForCurrent = Boolean(persisted.autoExpandSolGuide);
   let hintExpandedForCurrent = false;
   let rawScanExpandedForCurrent = false;
   let zhExpandedForCurrent = Boolean(persisted.globalShowZh);
   let activeFormulaTabId = DATA.formulaSheet.tabs[0].id;
   let lbZoomScale = 1; // 1 means fit-to-screen
+  let suppressNextViewportClick = false;
+  let activeSplitDrag = null;
+  let activeFigurePan = null;
+
+  function clampSplitRatio(val) {
+    const n = Number(val);
+    if (!Number.isFinite(n)) return 46;
+    return Math.min(72, Math.max(28, Math.round(n * 10) / 10));
+  }
 
   function defaultState() {
     return {
       statuses: {}, // { [id]: "unseen" | "review" | "mastered" }
-      autoExpandSolution: false,
+      autoExpandSolImg: false,
+      autoExpandSolGuide: false,
       globalShowZh: false,
       sidebarCollapsed: false,
       solutionLayout: "side",
+      splitRatio: 46,
       lastItemId: DEFAULT_ID,
     };
   }
@@ -61,10 +72,13 @@
             }
           }
         }
-        st.autoExpandSolution = Boolean(parsed.autoExpandSolution);
+        const legacyAuto = Boolean(parsed.autoExpandSolution);
+        st.autoExpandSolImg = typeof parsed.autoExpandSolImg === "boolean" ? parsed.autoExpandSolImg : legacyAuto;
+        st.autoExpandSolGuide = typeof parsed.autoExpandSolGuide === "boolean" ? parsed.autoExpandSolGuide : legacyAuto;
         st.globalShowZh = Boolean(parsed.globalShowZh);
         st.sidebarCollapsed = Boolean(parsed.sidebarCollapsed);
         st.solutionLayout = parsed.solutionLayout === "stack" ? "stack" : "side";
+        st.splitRatio = clampSplitRatio(parsed.splitRatio);
         if (typeof parsed.lastItemId === "string" && ITEM_MAP.has(parsed.lastItemId)) {
           st.lastItemId = parsed.lastItemId;
         }
@@ -102,7 +116,8 @@
   const elTabProblems = document.getElementById("tab-problems");
   const elTabExamples = document.getElementById("tab-examples");
   const elBtnGlobalZh = document.getElementById("btn-global-zh");
-  const elToggleAutoExpand = document.getElementById("toggle-auto-expand");
+  const elBtnAutoSolImg = document.getElementById("btn-auto-sol-img");
+  const elBtnAutoSolGuide = document.getElementById("btn-auto-sol-guide");
   const elBtnOpenFormulas = document.getElementById("btn-open-formulas");
 
   const elWorkspaceShell = document.querySelector(".workspace-shell");
@@ -344,12 +359,19 @@
       imgs
         .map(
           (img) => `
-          <figure class="figure-frame">
-            <button class="figure-img-btn" data-zoom-src="${escapeHtml(img.src)}" data-zoom-caption="${escapeHtml(img.caption)}" type="button">
-              <img src="${escapeHtml(img.src)}" alt="${escapeHtml(img.caption)}">
-              <span class="zoom-chip">🔍 點擊放大</span>
-            </button>
-            <figcaption class="figure-caption">${escapeHtml(img.caption)}</figcaption>
+          <figure class="figure-frame" data-zoom="1">
+            <div class="figure-viewport" title="點擊放大／縮小，放大後可拖曳移動">
+              <img src="${escapeHtml(img.src)}" alt="${escapeHtml(img.caption)}" draggable="false">
+            </div>
+            <figcaption class="figure-caption">
+              <span class="figure-caption-text">${escapeHtml(img.caption)}</span>
+              <div class="figure-zoom-controls">
+                <button class="fig-z-btn" data-fig-zoom="out" type="button" title="縮小" aria-label="縮小圖片" disabled>−</button>
+                <span class="fig-z-pct">100%</span>
+                <button class="fig-z-btn" data-fig-zoom="in" type="button" title="放大" aria-label="放大圖片">+</button>
+                <button class="fig-z-btn fig-z-reset hidden" data-fig-zoom="reset" type="button" title="重設為 100%">重設</button>
+              </div>
+            </figcaption>
           </figure>
         `
         )
@@ -357,20 +379,7 @@
 
     const probImgHtml = renderImgGrid(mainImgs);
     const rawScanImgHtml = renderImgGrid(rawScanImgs);
-
-    const solImgHtml = (item.solutionImages || [])
-      .map(
-        (img) => `
-          <figure class="figure-frame">
-            <button class="figure-img-btn" data-zoom-src="${escapeHtml(img.src)}" data-zoom-caption="${escapeHtml(img.caption)}" type="button">
-              <img src="${escapeHtml(img.src)}" alt="${escapeHtml(img.caption)}">
-              <span class="zoom-chip">🔍 點擊放大</span>
-            </button>
-            <figcaption class="figure-caption">${escapeHtml(img.caption)}</figcaption>
-          </figure>
-        `
-      )
-      .join("");
+    const solImgHtml = renderImgGrid(item.solutionImages || []);
 
     const stepsHtml = (item.zhGuide && item.zhGuide.steps ? item.zhGuide.steps : [])
       .map(
@@ -426,18 +435,19 @@
 
     const anySolOpen = solImgExpandedForCurrent || solGuideExpandedForCurrent;
     const isSideLayout = persisted.solutionLayout !== "stack";
+    const splitRatio = clampSplitRatio(persisted.splitRatio);
 
     const bodyHtml = `
       ${headerHtml}
 
-      <div class="study-split ${isSideLayout ? "layout-side" : "layout-stack"} ${anySolOpen ? "has-solution-open" : ""}">
+      <div class="study-split ${isSideLayout ? "layout-side" : "layout-stack"} ${anySolOpen ? "has-solution-open" : ""}" style="--split-left: ${splitRatio}%;">
         <!-- Problem Statement Card -->
         <section class="card problem-card" aria-label="題目區">
           <div class="card-section-head">
             <h3 class="card-section-title">${probCardTitle}</h3>
             <div style="display:flex;align-items:center;gap:8px;">
               ${!hasEnText ? zhToggleBtnHtml : ""}
-              ${mainImgs.length > 0 ? `<span style="font-size:0.78rem;color:var(--text-muted);">點擊圖片可放大檢視</span>` : ""}
+              ${mainImgs.length > 0 ? `<span style="font-size:0.78rem;color:var(--text-muted);">圖片可於框內縮放拖曳</span>` : ""}
             </div>
           </div>
 
@@ -482,6 +492,21 @@
               : ""
           }
         </section>
+
+        <div
+          id="split-resizer"
+          class="split-resizer desktop-only"
+          role="separator"
+          aria-orientation="vertical"
+          aria-label="拖曳調整題目與解答寬度比例"
+          aria-valuemin="28"
+          aria-valuemax="72"
+          aria-valuenow="${Math.round(splitRatio)}"
+          tabindex="0"
+          title="拖曳調整題目與解答占比（雙擊還原預設）"
+        >
+          <span class="split-resizer-grip" aria-hidden="true"></span>
+        </div>
 
         <!-- Solution Card -->
         <section class="card solution-card ${anySolOpen ? "is-expanded" : "is-collapsed"}" aria-label="解答區">
@@ -553,7 +578,16 @@
     elTabProblems.setAttribute("aria-selected", String(activeKind === "problem"));
     elTabExamples.classList.toggle("active", activeKind === "example");
     elTabExamples.setAttribute("aria-selected", String(activeKind === "example"));
-    elToggleAutoExpand.checked = Boolean(persisted.autoExpandSolution);
+    if (elBtnAutoSolImg) {
+      const imgOn = Boolean(persisted.autoExpandSolImg);
+      elBtnAutoSolImg.classList.toggle("active", imgOn);
+      elBtnAutoSolImg.setAttribute("aria-pressed", String(imgOn));
+    }
+    if (elBtnAutoSolGuide) {
+      const guideOn = Boolean(persisted.autoExpandSolGuide);
+      elBtnAutoSolGuide.classList.toggle("active", guideOn);
+      elBtnAutoSolGuide.setAttribute("aria-pressed", String(guideOn));
+    }
     if (elBtnGlobalZh) {
       const zhOn = Boolean(persisted.globalShowZh);
       elBtnGlobalZh.textContent = zhOn ? "中譯：開" : "中譯：關";
@@ -584,8 +618,8 @@
     const item = ITEM_MAP.get(id);
     activeKind = item.kind;
     activeId = id;
-    solImgExpandedForCurrent = Boolean(persisted.autoExpandSolution);
-    solGuideExpandedForCurrent = Boolean(persisted.autoExpandSolution);
+    solImgExpandedForCurrent = Boolean(persisted.autoExpandSolImg);
+    solGuideExpandedForCurrent = Boolean(persisted.autoExpandSolGuide);
     hintExpandedForCurrent = false;
     rawScanExpandedForCurrent = false;
     zhExpandedForCurrent = Boolean(persisted.globalShowZh);
@@ -730,8 +764,8 @@
     if (!ITEM_MAP.get(activeId) || ITEM_MAP.get(activeId).kind !== "problem") {
       activeId = ITEM_MAP.has("p6.6") ? "p6.6" : (list[0] && list[0].id) || "p6.1";
     }
-    solImgExpandedForCurrent = Boolean(persisted.autoExpandSolution);
-    solGuideExpandedForCurrent = Boolean(persisted.autoExpandSolution);
+    solImgExpandedForCurrent = Boolean(persisted.autoExpandSolImg);
+    solGuideExpandedForCurrent = Boolean(persisted.autoExpandSolGuide);
     hintExpandedForCurrent = false;
     rawScanExpandedForCurrent = false;
     zhExpandedForCurrent = Boolean(persisted.globalShowZh);
@@ -743,8 +777,8 @@
     activeKind = "example";
     const list = getFilteredItems();
     activeId = (list[0] && list[0].id) || "ex6.1";
-    solImgExpandedForCurrent = Boolean(persisted.autoExpandSolution);
-    solGuideExpandedForCurrent = Boolean(persisted.autoExpandSolution);
+    solImgExpandedForCurrent = Boolean(persisted.autoExpandSolImg);
+    solGuideExpandedForCurrent = Boolean(persisted.autoExpandSolGuide);
     hintExpandedForCurrent = false;
     rawScanExpandedForCurrent = false;
     zhExpandedForCurrent = Boolean(persisted.globalShowZh);
@@ -760,13 +794,23 @@
     });
   }
 
-  elToggleAutoExpand.addEventListener("change", () => {
-    persisted.autoExpandSolution = elToggleAutoExpand.checked;
-    solImgExpandedForCurrent = persisted.autoExpandSolution;
-    solGuideExpandedForCurrent = persisted.autoExpandSolution;
-    saveState();
-    renderAll();
-  });
+  if (elBtnAutoSolImg) {
+    elBtnAutoSolImg.addEventListener("click", () => {
+      persisted.autoExpandSolImg = !persisted.autoExpandSolImg;
+      solImgExpandedForCurrent = persisted.autoExpandSolImg;
+      saveState();
+      renderAll();
+    });
+  }
+
+  if (elBtnAutoSolGuide) {
+    elBtnAutoSolGuide.addEventListener("click", () => {
+      persisted.autoExpandSolGuide = !persisted.autoExpandSolGuide;
+      solGuideExpandedForCurrent = persisted.autoExpandSolGuide;
+      saveState();
+      renderAll();
+    });
+  }
 
   elBtnDrawerOpen.addEventListener("click", () => {
     setDrawerOpen(!elSidebar.classList.contains("open"));
@@ -827,7 +871,200 @@
     renderAll();
   });
 
+  function setFigureZoom(frame, nextScale, focusPoint) {
+    if (!frame) return;
+    const viewport = frame.querySelector(".figure-viewport");
+    const img = viewport && viewport.querySelector("img");
+    if (!viewport || !img) return;
+
+    const clamped = Math.min(3, Math.max(1, Math.round(nextScale * 100) / 100));
+    const prevScale = Number(frame.dataset.zoom || "1");
+    let ratioX = 0.5;
+    let ratioY = 0.5;
+    let relX = viewport.clientWidth / 2;
+    let relY = viewport.clientHeight / 2;
+
+    if (prevScale > 1 && viewport.scrollWidth > 0 && viewport.scrollHeight > 0) {
+      const vpRect = viewport.getBoundingClientRect();
+      relX = focusPoint ? Math.min(Math.max(focusPoint.clientX - vpRect.left, 0), viewport.clientWidth) : viewport.clientWidth / 2;
+      relY = focusPoint ? Math.min(Math.max(focusPoint.clientY - vpRect.top, 0), viewport.clientHeight) : viewport.clientHeight / 2;
+      ratioX = (viewport.scrollLeft + relX) / viewport.scrollWidth;
+      ratioY = (viewport.scrollTop + relY) / viewport.scrollHeight;
+    } else if (focusPoint) {
+      const vpRect = viewport.getBoundingClientRect();
+      if (vpRect.width > 0 && vpRect.height > 0) {
+        ratioX = Math.min(Math.max((focusPoint.clientX - vpRect.left) / vpRect.width, 0), 1);
+        ratioY = Math.min(Math.max((focusPoint.clientY - vpRect.top) / vpRect.height, 0), 1);
+      }
+    }
+
+    frame.dataset.zoom = String(clamped);
+    const zoomed = clamped > 1.001;
+    frame.classList.toggle("is-zoomed", zoomed);
+    img.style.width = zoomed ? `${Math.round(clamped * 100)}%` : "";
+
+    if (zoomed) {
+      const targetLeft = Math.max(0, ratioX * viewport.scrollWidth - relX);
+      const targetTop = Math.max(0, ratioY * viewport.scrollHeight - relY);
+      viewport.scrollLeft = targetLeft;
+      viewport.scrollTop = targetTop;
+    } else {
+      viewport.scrollLeft = 0;
+      viewport.scrollTop = 0;
+    }
+
+    const pctEl = frame.querySelector(".fig-z-pct");
+    const outBtn = frame.querySelector('[data-fig-zoom="out"]');
+    const inBtn = frame.querySelector('[data-fig-zoom="in"]');
+    const resetBtn = frame.querySelector('[data-fig-zoom="reset"]');
+    if (pctEl) pctEl.textContent = `${Math.round(clamped * 100)}%`;
+    if (outBtn) outBtn.disabled = clamped <= 1.001;
+    if (inBtn) inBtn.disabled = clamped >= 2.999;
+    if (resetBtn) resetBtn.classList.toggle("hidden", !zoomed);
+  }
+
+  elFocusContent.addEventListener("pointerdown", (e) => {
+    const resizer = e.target.closest("#split-resizer");
+    if (resizer) {
+      const splitEl = resizer.closest(".study-split");
+      if (!splitEl) return;
+      e.preventDefault();
+      activeSplitDrag = {
+        pointerId: e.pointerId,
+        resizer,
+        splitEl,
+      };
+      document.body.classList.add("is-split-resizing");
+      if (resizer.setPointerCapture) {
+        try {
+          resizer.setPointerCapture(e.pointerId);
+        } catch {
+          // Ignore capture errors
+        }
+      }
+      return;
+    }
+
+    if (e.target.closest("[data-fig-zoom]")) return;
+    const viewport = e.target.closest(".figure-viewport");
+    if (viewport) {
+      const frame = viewport.closest(".figure-frame");
+      if (frame && frame.classList.contains("is-zoomed")) {
+        e.preventDefault();
+        activeFigurePan = {
+          pointerId: e.pointerId,
+          viewport,
+          startX: e.clientX,
+          startY: e.clientY,
+          scrollLeft: viewport.scrollLeft,
+          scrollTop: viewport.scrollTop,
+          moved: false,
+        };
+        viewport.classList.add("is-panning");
+        if (viewport.setPointerCapture) {
+          try {
+            viewport.setPointerCapture(e.pointerId);
+          } catch {
+            // Ignore capture errors
+          }
+        }
+      }
+    }
+  });
+
+  window.addEventListener("pointermove", (e) => {
+    if (activeSplitDrag && e.pointerId === activeSplitDrag.pointerId) {
+      const rect = activeSplitDrag.splitEl.getBoundingClientRect();
+      if (rect.width > 0) {
+        const resizerHalf = 9;
+        const pct = clampSplitRatio(((e.clientX - rect.left - resizerHalf) / rect.width) * 100);
+        persisted.splitRatio = pct;
+        activeSplitDrag.splitEl.style.setProperty("--split-left", `${pct}%`);
+        activeSplitDrag.resizer.setAttribute("aria-valuenow", String(Math.round(pct)));
+      }
+      return;
+    }
+
+    if (activeFigurePan && e.pointerId === activeFigurePan.pointerId) {
+      const dx = e.clientX - activeFigurePan.startX;
+      const dy = e.clientY - activeFigurePan.startY;
+      if (!activeFigurePan.moved && Math.hypot(dx, dy) > 4) {
+        activeFigurePan.moved = true;
+      }
+      if (activeFigurePan.moved) {
+        activeFigurePan.viewport.scrollLeft = activeFigurePan.scrollLeft - dx;
+        activeFigurePan.viewport.scrollTop = activeFigurePan.scrollTop - dy;
+      }
+    }
+  });
+
+  function finishPointerInteractions(e) {
+    if (activeSplitDrag && (!e || e.pointerId === activeSplitDrag.pointerId)) {
+      document.body.classList.remove("is-split-resizing");
+      activeSplitDrag = null;
+      saveState();
+    }
+    if (activeFigurePan && (!e || e.pointerId === activeFigurePan.pointerId)) {
+      if (activeFigurePan.moved) {
+        suppressNextViewportClick = true;
+      }
+      activeFigurePan.viewport.classList.remove("is-panning");
+      activeFigurePan = null;
+    }
+  }
+
+  window.addEventListener("pointerup", finishPointerInteractions);
+  window.addEventListener("pointercancel", finishPointerInteractions);
+
+  elFocusContent.addEventListener("dblclick", (e) => {
+    const resizer = e.target.closest("#split-resizer");
+    if (!resizer) return;
+    const splitEl = resizer.closest(".study-split");
+    persisted.splitRatio = 46;
+    if (splitEl) splitEl.style.setProperty("--split-left", "46%");
+    resizer.setAttribute("aria-valuenow", "46");
+    saveState();
+  });
+
+  elFocusContent.addEventListener("keydown", (e) => {
+    const resizer = e.target.closest("#split-resizer");
+    if (!resizer) return;
+    if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+    e.preventDefault();
+    e.stopPropagation();
+    const delta = e.key === "ArrowLeft" ? -3 : 3;
+    const next = clampSplitRatio(persisted.splitRatio + delta);
+    persisted.splitRatio = next;
+    const splitEl = resizer.closest(".study-split");
+    if (splitEl) splitEl.style.setProperty("--split-left", `${next}%`);
+    resizer.setAttribute("aria-valuenow", String(Math.round(next)));
+    saveState();
+  });
+
   elFocusContent.addEventListener("click", (e) => {
+    const figZoomBtn = e.target.closest("[data-fig-zoom]");
+    if (figZoomBtn) {
+      const frame = figZoomBtn.closest(".figure-frame");
+      const current = Number((frame && frame.dataset.zoom) || "1");
+      const action = figZoomBtn.dataset.figZoom;
+      if (action === "in") setFigureZoom(frame, current + 0.4);
+      else if (action === "out") setFigureZoom(frame, current - 0.4);
+      else setFigureZoom(frame, 1);
+      return;
+    }
+
+    const viewport = e.target.closest(".figure-viewport");
+    if (viewport) {
+      if (suppressNextViewportClick) {
+        suppressNextViewportClick = false;
+        return;
+      }
+      const frame = viewport.closest(".figure-frame");
+      const current = Number((frame && frame.dataset.zoom) || "1");
+      setFigureZoom(frame, current > 1.05 ? 1 : 1.8, { clientX: e.clientX, clientY: e.clientY });
+      return;
+    }
+
     const pickBtn = e.target.closest(".m-pick-btn");
     if (pickBtn) {
       setStatus(activeId, pickBtn.dataset.status);
