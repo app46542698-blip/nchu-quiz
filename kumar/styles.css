@@ -1468,14 +1468,14 @@ html[data-theme="dark"] {
   --border: #2e2e32;
   --text: #ededee;
   --text-muted: #9a9aa0;
-  --primary: #7cb3ff;
-  --primary-hover: #60a5fa;
-  --primary-solid: #2f6feb;
-  --primary-solid-hover: #388bfd;
-  --primary-soft: rgba(124, 179, 255, 0.13);
-  --accent: #93c5fd;
-  --success: #93c5fd;
-  --success-soft: rgba(147, 197, 253, 0.12);
+  --primary: #34c38f;
+  --primary-hover: #28ad7d;
+  --primary-solid: #1e6b52;
+  --primary-solid-hover: #258062;
+  --primary-soft: rgba(52, 195, 143, 0.14);
+  --accent: #2dd4bf;
+  --success: #4ade80;
+  --success-soft: rgba(74, 222, 128, 0.13);
   --danger: #f87171;
   --danger-soft: rgba(248, 113, 113, 0.14);
   --amber: #fbbf24;
@@ -1490,17 +1490,17 @@ html[data-theme="dark"] .quiz-footer {
 }
 
 html[data-theme="dark"] .brand-badge {
-  background: #242428;
-  border: 1px solid #3a3a40;
-  color: #f4f4f5;
+  background: var(--primary-solid);
+  border: none;
+  color: #ffffff;
 }
 
 html[data-theme="dark"] .btn-primary-soft {
-  border-color: rgba(124, 179, 255, 0.3);
+  border-color: rgba(52, 195, 143, 0.34);
 }
 
 html[data-theme="dark"] .btn-primary-soft:hover:not(:disabled) {
-  background: rgba(124, 179, 255, 0.2);
+  background: rgba(52, 195, 143, 0.22);
 }
 
 html[data-theme="dark"] .btn-outline:hover:not(:disabled) {
@@ -1522,7 +1522,7 @@ html[data-theme="dark"] .btn-accent:hover:not(:disabled) {
 
 html[data-theme="dark"] .subject-tab:hover,
 html[data-theme="dark"] .option-btn:hover:not(:disabled) {
-  border-color: rgba(124, 179, 255, 0.45);
+  border-color: rgba(52, 195, 143, 0.45);
   background: #1c1c1f;
 }
 
@@ -1532,7 +1532,7 @@ html[data-theme="dark"] .resume-card {
 }
 
 html[data-theme="dark"] .progress-fill {
-  background: linear-gradient(90deg, var(--primary-solid), var(--primary));
+  background: linear-gradient(90deg, #1e6b52, #34c38f);
 }
 
 html[data-theme="dark"] .draw-preview {
@@ -1545,8 +1545,8 @@ html[data-theme="dark"] .review-q-zh {
 }
 
 html[data-theme="dark"] .option-btn.correct .option-letter {
-  background: #2563eb;
-  border-color: #2563eb;
+  background: #15803d;
+  border-color: #15803d;
   color: #ffffff;
 }
 
@@ -1575,8 +1575,8 @@ html[data-theme="dark"] .guess-toggle-btn.active {
 }
 
 html[data-theme="dark"] .feedback-banner.is-correct {
-  border-color: rgba(147, 197, 253, 0.32);
-  color: #bfdbfe;
+  border-color: rgba(74, 222, 128, 0.34);
+  color: #bbf7d0;
 }
 
 html[data-theme="dark"] .feedback-banner.is-wrong {
@@ -1591,7 +1591,7 @@ html[data-theme="dark"] .feedback-banner.is-guessed {
 
 html[data-theme="dark"] .review-opt.is-ans,
 html[data-theme="dark"] .study-opt.is-answer {
-  border-color: rgba(147, 197, 253, 0.34);
+  border-color: rgba(74, 222, 128, 0.34);
 }
 
 html[data-theme="dark"] .review-opt.is-user-wrong {
@@ -1599,8 +1599,8 @@ html[data-theme="dark"] .review-opt.is-user-wrong {
 }
 
 html[data-theme="dark"] .study-answer-box {
-  border-color: rgba(147, 197, 253, 0.34);
-  color: #bfdbfe;
+  border-color: rgba(74, 222, 128, 0.34);
+  color: #bbf7d0;
 }
 
 html[data-theme="dark"] .tab-count {
