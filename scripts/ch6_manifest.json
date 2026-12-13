@@ -70,16 +70,8 @@
           "caption": "課本原題 Problem 6.3"
         },
         {
-          "src": "./assets/electronics-ch6/fig_p6_6.webp",
-          "caption": "原題電路圖 Figure P6.6"
-        },
-        {
           "src": "./assets/electronics-ch6/ref_fig_6_4.webp",
           "caption": "參考課本原圖 Figure 6.4"
-        },
-        {
-          "src": "./assets/electronics-ch6/ref_fig_6_6.webp",
-          "caption": "參考課本原圖 Figure 6.6"
         }
       ],
       "ocrExcerpt": "6.3 Design the MOS amplifier of Fig. 6.4(a) to obtain maximum gain while allowing for an output voltage swing of V, l )-----1 Figure P6.6 Problems 457 +3 V 10 kfl 10 kfl at least ±0.2 V. Let V00 = 2 V, and use an overdrive voltage *6.7 Consider the amplifier circuit of Fig. 6.6 when operated of approximately 0.2 V. with a supply voltage Vee = +3V. (a) Specify V0s at the bias point. (b) What is the gain achieved? What is the signal amplitude v8 , that results in the 0.2-V signal ampl itude at the output? (c) If the de bias current in the drain is to be I 00 µ.A, what value of R0 is needed? (d) lf (, = 400 µ.A/V2 , what W/L ratio is required for the MOSFET? (a) (b) (c) (d) What is the theoretical maximum voltage gain that this ampl ifier can provide? What value of VCE must this ampl ifier be biased at to provide a voltage gain of -60 V /V? If the de col lector current / e at the bias point",
@@ -260,10 +252,6 @@
         {
           "src": "./assets/electronics-ch6/p6_9_prob.webp",
           "caption": "課本原題 Problem 6.9"
-        },
-        {
-          "src": "./assets/electronics-ch6/fig_p6_9.webp",
-          "caption": "原題電路圖 Figure P6.9"
         },
         {
           "src": "./assets/electronics-ch6/ref_fig_6_4.webp",
@@ -638,10 +626,6 @@
         {
           "src": "./assets/electronics-ch6/p6_22_prob.webp",
           "caption": "課本原題 Problem 6.22"
-        },
-        {
-          "src": "./assets/electronics-ch6/fig_p6_22.webp",
-          "caption": "原題電路圖 Figure P6.22"
         }
       ],
       "ocrExcerpt": "6.22 Sketch the ie-VeE characteristics of an npn transistor having ,8 = l 00 and VA = 100 V. Sketch characteristic curves for i8 = 20 µA, 50 µA, 80 µA, and I 00 µA. For the purpose of this sketch, assume that ie = ,8 i8 at veE = 0. Also, sketch the load line obtained for Vee = IO V and Re = I kn. If the de bias current into the base is 50 µA, write the equation for the corresponding ie- VeE curve. Also, write the equation for the load line, and solve the two equations to obtain Ve£ and le . If the input signal causes a sinusoidal signal of 30-µA peak amplitude to be superimposed on 18 , find the corresponding signal components of ie and Ve£ · Section 6.2: Small-Signal Operation and Models",
@@ -940,10 +924,6 @@
           "caption": "原題電路圖 Figure P6.32"
         },
         {
-          "src": "./assets/electronics-ch6/fig_p6_34.webp",
-          "caption": "原題電路圖 Figure P6.34"
-        },
-        {
           "src": "./assets/electronics-ch6/ref_fig_6_27.webp",
           "caption": "參考課本原圖 Figure 6.27"
         }
@@ -980,10 +960,6 @@
         {
           "src": "./assets/electronics-ch6/fig_p6_33.webp",
           "caption": "原題電路圖 Figure P6.33"
-        },
-        {
-          "src": "./assets/electronics-ch6/fig_p6_35.webp",
-          "caption": "原題電路圖 Figure P6.35"
         },
         {
           "src": "./assets/electronics-ch6/ref_fig_6_25.webp",
@@ -1024,16 +1000,12 @@
           "caption": "原題電路圖 Figure P6.34"
         },
         {
-          "src": "./assets/electronics-ch6/fig_p6_32.webp",
-          "caption": "原題電路圖 Figure P6.32"
-        },
-        {
-          "src": "./assets/electronics-ch6/fig_p6_33.webp",
-          "caption": "原題電路圖 Figure P6.33"
-        },
-        {
           "src": "./assets/electronics-ch6/ref_fig_6_27.webp",
           "caption": "參考課本原圖 Figure 6.27"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_25.webp",
+          "caption": "參考課本原圖 Figure 6.25"
         }
       ],
       "ocrExcerpt": "6.34 Figure P6.34 shows a transistor with the collector connected to the base. The bias arrangement is not shown. Since a zero v8e implies operation in the active mode, the BJT can be replaced by one of the smal l-signal models of Figs. 6.25 and 6.27. Use the model of Fig. 6.27(b) and show that the resulting two-terminal device, known as a diode-connected transistor, has a smal l-signal resistance r equal to r,. � ii: + Figure P6.32 Figure P6.34 6.33 Figure P6.33 shows the circuit of an amplifier fed with",
@@ -1072,14 +1044,6 @@
         {
           "src": "./assets/electronics-ch6/fig_p6_35.webp",
           "caption": "原題電路圖 Figure P6.35"
-        },
-        {
-          "src": "./assets/electronics-ch6/fig_p6_33.webp",
-          "caption": "原題電路圖 Figure P6.33"
-        },
-        {
-          "src": "./assets/electronics-ch6/ref_fig_6_25.webp",
-          "caption": "參考課本原圖 Figure 6.25"
         }
       ],
       "ocrExcerpt": "6.35 For the circuit shown in Fig. P6.35, draw a complete a signal source v,,g with a source resistance R,,g · The bias small-signal equivalent circuit using an appropriate T model + R,,g + V,;g Rm -=- -=- Figure P6.33 circuitry is not shown. Replace the BJT with its hybrid-n￾equivalent circuit of Fig. 6.25(a). Find the input resistance R,0 = v,lib , the voltage transmission from source to amplifier input, v.f v,, g, and the voltage gain from base to collector, vjv, . Use these to show that the overall voltage gain vjv,,8 is given by /JRe ---- r, +R,,g for the BJT (use a =0.99). You should show the values of all components, including the model parameters. What is the input resistance R,0 ? Calculate the overall voltage gain ( v.fv,,8) . Figure P6.35 +S Y 12 k!l Re problems with green numbers are considered essential; *= difficult problem; ** = more difficu lt; *** = very cha llenging ml ",
@@ -1102,10 +1066,6 @@
         {
           "src": "./assets/electronics-ch6/p6_36_prob.webp",
           "caption": "課本原題 Problem 6.36"
-        },
-        {
-          "src": "./assets/electronics-ch6/ref_fig_6_3.webp",
-          "caption": "參考課本原圖 Figure 6.3"
         }
       ],
       "ocrExcerpt": "6.36 Design an amplifier using the configuration of Fig. 6.3 I (a). The power supplies available are ±5 V. The input signal source has a resistance of 50 n, and it is required that the amplifier input resistance match this value. (Note that R;n = r, II R£ ::'. r,.) The amplifier is to have the greatest possible voltage gain and the largest possible output signal but retain small-signal linear oper￾ation (i.e., the signal component across the base-emitter junction should be limited to no more than 10 mV). Find appropriate values for R£ and Re . What is the value of voltage gain realized from signal source to out￾put?",
@@ -1386,8 +1346,8 @@
           "caption": "課本原題 Problem 6.47（續 2）"
         },
         {
-          "src": "./assets/electronics-ch6/ref_fig_6_2.webp",
-          "caption": "參考課本原圖 Figure 6.2"
+          "src": "./assets/electronics-ch6/ref_fig_6_21.webp",
+          "caption": "參考課本原圖 Figure 6.21"
         }
       ],
       "ocrExcerpt": "6.47 We wish to design the amplifier circuit of Fig. 6.2 1 under the constraint that Vee is fixed. Let the input signal vb, = vb, sin wt, where vb, is the maximum value for acceptable linearity. For the design that results in the largest signal at the collector, without the BJT leaving the active region, show that and find an expression for the voltage gain obtained. For Vee = 3 V and Vb,= 5 mV, find the de voltage at the collector, n :c l> -a m � °' -0 :::10 0 \"' r￾s: VI V, :E w ...I CQ 0 0::: 0. U) a: w ... 1:1. < :::c u 464 Chapter 6 Transistor Amplifiers the amplitude of the output voltage signal, and the voltage gain.",
@@ -1650,10 +1610,6 @@
         {
           "src": "./assets/electronics-ch6/p6_56_prob.webp",
           "caption": "課本原題 Problem 6.56"
-        },
-        {
-          "src": "./assets/electronics-ch6/ref_fig_6_3.webp",
-          "caption": "參考課本原圖 Figure 6.3"
         }
       ],
       "ocrExcerpt": "6.56 Redesign the circuit of Fig. 6.3 1 (a) by raising the resistor values by a factor of n to increase the resistance seen by the input v; to 75 n. What value of voltage gain results? Grounded-base circuits of this kind are used in systems such as cable TV, in which, for highest-qual ity signaling, load resistances need to be \"matched\" to the equivalent resistances of the interconnecting cables. *",
@@ -1726,10 +1682,6 @@
         {
           "src": "./assets/electronics-ch6/p6_58_prob_3.webp",
           "caption": "課本原題 Problem 6.58（續 3）"
-        },
-        {
-          "src": "./assets/electronics-ch6/fig_p6_57.webp",
-          "caption": "原題電路圖 Figure P6.57"
         }
       ],
       "ocrExcerpt": "6.58 Specify the parameters R;n, Avo • and R0 of an amplifier that is to be connected between a 100-kn source and a 2-kn load and is required to meet the fol lowing specifications: problems with green numbers are considered essential; * = difficult problem; ** = more difficult; *** = very chal lenging El3 = simulation; D = design problem +5v V; 1 00 k.!1 Figure P6.57 00 00 �Vo l (a) No more than 5% of the signal strength is lost in the connection to the amplifier input; (b) If the load resistance changes from the nominal value of 2 kn to a low value of I kn, the change in output voltage is limited to 5% of nominal value; and (c) The nominal overall voltage gain is 10 YN.",
@@ -2182,14 +2134,6 @@
         {
           "src": "./assets/electronics-ch6/p6_74_prob_2.webp",
           "caption": "課本原題 Problem 6.74（續 2）"
-        },
-        {
-          "src": "./assets/electronics-ch6/fig_p6_72.webp",
-          "caption": "原題電路圖 Figure P6.72"
-        },
-        {
-          "src": "./assets/electronics-ch6/fig_p6_73.webp",
-          "caption": "原題電路圖 Figure P6.73"
         }
       ],
       "ocrExcerpt": "6.74 Calculate the overall voltage gain of a CS amplifier fed with a I-Mn source and connected to a JO-kn load. The MOSFET has g,. = 2 mA/V, and a drain resistance RD = 10 kn is utilized. problems with green numbers are considered essential; * = difficult problem; ** = more difficult; *** = very challenging EID = simulation; D = design problem R,ig Rout + v,ig V; Rin - - - Figure P6.72 R,ig i; - Rr + v,;g V; R1 gm vi Figure P6.73 D",
@@ -2680,10 +2624,6 @@
         {
           "src": "./assets/electronics-ch6/ref_fig_6_50.webp",
           "caption": "參考課本原圖 Figure 6.50"
-        },
-        {
-          "src": "./assets/electronics-ch6/ref_fig_6_52.webp",
-          "caption": "參考課本原圖 Figure 6.52"
         }
       ],
       "ocrExcerpt": "6.93 An NMOS transistor is connected in the bias circuit of Fig. 6.50(c), with V0 = 5 V and Rs = 3 kn. The transistor has V, = 1 V and k,, = 2 mNV2 • What bias current results? Problems 469 For each case, specify the values of V0, V0, Vs, R1 , R2, Rs, and R0 . D 6.95 Figure P6.95 shows a variation of the feedback-bias circuit of Fig. 6.52. Using a 5-V supply with an NMOS transistor for which V, = 0.8 V, k. = 8 mNV2 , and Jc= 0, provide a design that biases the transistor at /0 = 1 mA, with V0s large enough to allow saturation operation for a 2-V negative signal swing at the drain. Use 22 Mn as the largest resistor in the feedback-bias network. What values of R0, R01 , and R02 have you chosen? Specify all resistors to two significant digits. If a transistor for which k0 is 50% higher is used, what is the Rc2 resulting percentage increase in /0 ? Em D",
@@ -2718,10 +2658,6 @@
         {
           "src": "./assets/electronics-ch6/fig_p6_94.webp",
           "caption": "原題電路圖 Figure P6.94"
-        },
-        {
-          "src": "./assets/electronics-ch6/ref_fig_6_54.webp",
-          "caption": "參考課本原圖 Figure 6.54"
         }
       ],
       "ocrExcerpt": "6.94 Design the circuit in Fig. P6.94 so that the transistor operates in saturation with V0 biased I V from the edge of the triode region, with /0 = I mA and V0 = 3 V, for each of the following two devices (use a 10-µ,A current in the voltage divider): (a) Jv, J =IV and k� W/L = 0.5 mA/V2 (b) J v, J = 2 V and k;, WIL = 1.25 mNV2 +l OV VG ( ,_ ______ _, Figure P6.94 Figure P6.9S D 6.96 Consider the single-supply bias network shown in Fig. 6.54(a). Provide a design using a 9-V supply in which the supply voltage is equally split between Re, Ve£, and RE with a col lector current of 0.6 mA. The transistor fl is spec￾ified to have a minimum value of 90. Use a voltage-divider current of JEii 0, or slightly higher. Since a reasonable design should operate for the best transistors for which fl is very high, do your initial design with fl= oo. Then choose suitable 5% resistors (see Appendix J), ma",
@@ -2748,10 +2684,6 @@
         {
           "src": "./assets/electronics-ch6/p6_95_prob.webp",
           "caption": "課本原題 Problem 6.95"
-        },
-        {
-          "src": "./assets/electronics-ch6/fig_p6_94.webp",
-          "caption": "原題電路圖 Figure P6.94"
         },
         {
           "src": "./assets/electronics-ch6/ref_fig_6_52.webp",
@@ -3342,10 +3274,6 @@
         {
           "src": "./assets/electronics-ch6/fig_p6_114.webp",
           "caption": "原題電路圖 Figure P6.114"
-        },
-        {
-          "src": "./assets/electronics-ch6/ref_fig_6_57.webp",
-          "caption": "參考課本原圖 Figure 6.57"
         }
       ],
       "ocrExcerpt": "6.1 14 A circuit that can provide a very large voltage gai n for a high-resistance load is shown in Fig. P6. I 14. Find the values of / and RB to bias the BJT at le = I mA and Ve = 1.5 V. Let /J = JOO. I Figure P6.1 14 Figure P6. 1 1 S Section 6.5: Discrete-Circuit Ampl ifiers Em 6.1 16 The NMOS transistor in the CS amplifier shown in Fig. 6.57(a) has V1 = 0.75 V and VA = 50 V. Also, V00 = 5 V, RGI = 750 kn, RG2 = 500 kn, RD = IO kn, Rs = 4 kn, R,;g = I 00 kn, and RL = 10 kn. (a) Neglecting the Early effect, verify that the MOSFET is operating in saturation with 10 = 0.25 mA and V0v = 0.25 V. What must the MOSFET's k,, be? What is the de voltage at the drain? (b) Find R;n and CV. (c) If v,;g is a sinusoid with a peak amplitude v,;g, find the maximum allowable value of v,;8 for which the tran￾sistor remains in saturation. What is the corresponding amplitude of the output voltage? problems",
@@ -3372,10 +3300,6 @@
         {
           "src": "./assets/electronics-ch6/fig_p6_115.webp",
           "caption": "原題電路圖 Figure P6.115"
-        },
-        {
-          "src": "./assets/electronics-ch6/ref_fig_6_56.webp",
-          "caption": "參考課本原圖 Figure 6.56"
         }
       ],
       "ocrExcerpt": "6.1 15 For the circuit in Fig. P6. l l 5, assuming al l tran￾sistors to be identical with /J infinite, derive an expression for the output current 10, and show that by selecting R1 = R2 and keeping the currents in all junctions equal, the current 10 will be which is independent of VB£ · What must the relationship of RE to R1 and R2 be? For Vee = 10 V and VB£ = 0.7 V, design the circuit to obtain an output current of 0.5 mA. What is the lowest voltage that can be applied to the collector of Q3? Vee allowing ± 1 V of signal swing at the col lector. If temperature R 1 increases from the nominal value of 25 ° C to l 25 ° C, estimate the percentage change in col lector bias current. In addition to the -2 mV/° C change in VB£• assume that the transistor fJ changes over this temperature range from 50 to 150. Em D 6.1 13 Using a 3-V power supply, design a version of the circuit of Fig. 6.56 to p",
