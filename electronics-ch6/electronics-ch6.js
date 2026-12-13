@@ -5,14 +5,16 @@
   if (!DATA) return;
 
   const STORAGE_KEY = "nchu_electronics_ch6_v1";
+  const THEME_STORAGE_KEY = "nchu_study_theme";
 
   const ALL_BY_KIND = {
     problem: DATA.problems || [],
     example: DATA.examples || [],
+    midterm1: DATA.midterm1 || [],
   };
 
   const ITEM_MAP = new Map();
-  [...ALL_BY_KIND.problem, ...ALL_BY_KIND.example].forEach((item) => {
+  [...ALL_BY_KIND.problem, ...ALL_BY_KIND.example, ...ALL_BY_KIND.midterm1].forEach((item) => {
     ITEM_MAP.set(item.id, item);
   });
 
@@ -20,7 +22,29 @@
 
   // ==================== STATE ====================
   let persisted = loadState();
+  const urlParams = new URLSearchParams(window.location.search);
+  const urlId = urlParams.get("id");
+  const urlTab = urlParams.get("tab");
+  const urlSub = urlParams.get("sub");
   let activeId = ITEM_MAP.has(persisted.lastItemId) ? persisted.lastItemId : DEFAULT_ID;
+  if (urlId && ITEM_MAP.has(urlId)) {
+    activeId = urlId;
+  } else if (urlTab === "midterm1" && ALL_BY_KIND.midterm1.length > 0) {
+    activeId = ALL_BY_KIND.midterm1[0].id;
+  } else if (urlTab === "example" && ALL_BY_KIND.example.length > 0) {
+    activeId = ALL_BY_KIND.example[0].id;
+  } else if (urlTab === "problem" && ALL_BY_KIND.problem.length > 0) {
+    activeId = ALL_BY_KIND.problem[0].id;
+  }
+  const activeSubpartByItem = new Map();
+  {
+    const initItem = ITEM_MAP.get(activeId);
+    if (urlSub && initItem && Array.isArray(initItem.subparts) && initItem.subparts.length > 0) {
+      if (urlSub === "all" || initItem.subparts.some((s) => s.key === urlSub)) {
+        activeSubpartByItem.set(activeId, urlSub);
+      }
+    }
+  }
   let activeKind = (ITEM_MAP.get(activeId) && ITEM_MAP.get(activeId).kind) || "problem";
   let filters = {
     search: "",
@@ -102,6 +126,45 @@
     return persisted.statuses[id] || "unseen";
   }
 
+  function getActiveSubpartKey(item) {
+    if (!item || !Array.isArray(item.subparts) || item.subparts.length === 0) return null;
+    const saved = activeSubpartByItem.get(item.id);
+    if (saved === "all") return "all";
+    if (saved && item.subparts.some((s) => s.key === saved)) return saved;
+    return item.subparts[0].key;
+  }
+
+  function getActiveSubpart(item) {
+    const key = getActiveSubpartKey(item);
+    if (!key || key === "all") return null;
+    return item.subparts.find((s) => s.key === key) || item.subparts[0];
+  }
+
+  function applyTheme(theme, { persist = true } = {}) {
+    const isDark = theme === "dark";
+    if (isDark) {
+      document.documentElement.dataset.theme = "dark";
+    } else {
+      delete document.documentElement.dataset.theme;
+    }
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) metaTheme.setAttribute("content", isDark ? "#0c0c0d" : "#1E6B52");
+    if (elBtnToggleTheme) {
+      elBtnToggleTheme.textContent = isDark ? "☀️" : "🌙";
+      elBtnToggleTheme.setAttribute("aria-pressed", String(isDark));
+      const lbl = isDark ? "切換淺色模式" : "切換深色模式";
+      elBtnToggleTheme.title = lbl;
+      elBtnToggleTheme.setAttribute("aria-label", lbl);
+    }
+    if (persist) {
+      try {
+        localStorage.setItem(THEME_STORAGE_KEY, isDark ? "dark" : "light");
+      } catch {
+        // Ignore storage quota errors
+      }
+    }
+  }
+
   function setStatus(id, status) {
     if (status === "unseen") {
       delete persisted.statuses[id];
@@ -115,10 +178,12 @@
   // ==================== DOM REFS ====================
   const elTabProblems = document.getElementById("tab-problems");
   const elTabExamples = document.getElementById("tab-examples");
+  const elTabMidterm1 = document.getElementById("tab-midterm1");
   const elBtnGlobalZh = document.getElementById("btn-global-zh");
   const elBtnAutoSolImg = document.getElementById("btn-auto-sol-img");
   const elBtnAutoSolGuide = document.getElementById("btn-auto-sol-guide");
   const elBtnOpenFormulas = document.getElementById("btn-open-formulas");
+  const elBtnToggleTheme = document.getElementById("btn-toggle-theme");
 
   const elWorkspaceShell = document.querySelector(".workspace-shell");
   const elSidebar = document.getElementById("sidebar-nav");
@@ -202,8 +267,8 @@
 
   function formatMathNotation(str) {
     return escapeHtml(str)
-      .replace(/([A-Za-z]\u0302?)_([A-Za-z0-9\u03c0,]+)('?)/g, '<span class="math"><i>$1</i><sub>$2</sub>$3</span>')
-      .replace(/\^([0-9]+)/g, "<sup>$1</sup>");
+      .replace(/([A-Za-z\u0370-\u03ff]\u0302?)_([A-Za-z0-9\u03c0,]+)('?)/g, '<span class="math"><i>$1</i><sub>$2</sub>$3</span>')
+      .replace(/\^(-?[0-9]+)/g, "<sup>$1</sup>");
   }
 
   // ==================== RENDERING ====================
@@ -219,7 +284,13 @@
       else unseen++;
     }
     const pct = list.length ? Math.round((mastered / list.length) * 100) : 0;
-    elProgressTitle.textContent = activeKind === "problem" ? "習題複習進度（137 題）" : "課本例題進度（12 題）";
+    if (activeKind === "problem") {
+      elProgressTitle.textContent = "習題複習進度（137 題）";
+    } else if (activeKind === "example") {
+      elProgressTitle.textContent = "課本例題進度（12 題）";
+    } else {
+      elProgressTitle.textContent = `期中一複習進度（${list.length} 題）`;
+    }
     elMasteredPct.textContent = `${pct}%`;
     elProgressFill.style.width = `${pct}%`;
     elCntMastered.textContent = mastered;
@@ -240,13 +311,27 @@
       return;
     }
 
-    if (!isProb) {
+    if (activeKind === "example") {
       const html = `
         <div>
           <h3 class="section-group-title">Chapter 6 Worked Examples (6.1–6.12)</h3>
           <div class="num-cells examples-cells">
             ${filtered
               .map((item) => renderNumberBtn(item, `Ex ${item.number}`))
+              .join("")}
+          </div>
+        </div>`;
+      elNumberGrid.innerHTML = html;
+      return;
+    }
+
+    if (activeKind === "midterm1") {
+      const html = `
+        <div>
+          <h3 class="section-group-title">115-1 電子學 (I) 期中一（共 ${filtered.length} 題・100%）</h3>
+          <div class="num-cells examples-cells">
+            ${filtered
+              .map((item) => renderNumberBtn(item, `Q${item.number}`))
               .join("")}
           </div>
         </div>`;
@@ -304,14 +389,19 @@
     }
 
     const secObj = DATA.sections.find((s) => s.id === item.section);
-    const secLabel = secObj ? `Section ${secObj.code} · ${secObj.title}（${secObj.zhTitle}）` : "";
+    const secLabel = item.subtitle
+      ? item.subtitle
+      : (secObj ? `Section ${secObj.code} · ${secObj.title}（${secObj.zhTitle}）` : "");
     const st = getStatus(item.id);
-    const titleText = item.kind === "example" ? `Example ${item.number}` : `Problem ${item.number}`;
+    const titleText = item.kind === "midterm1"
+      ? (item.displayTitle || `期中一 第 ${item.number} 題`)
+      : (item.kind === "example" ? `Example ${item.number}` : `Problem ${item.number}`);
 
     const badges = [];
-    if (item.essential) badges.push(`<span class="pill pill-green">綠字必考題</span>`);
+    if (item.kind === "midterm1" && item.points) badges.push(`<span class="pill pill-teal">配分 ${item.points}%</span>`);
+    else if (item.essential) badges.push(`<span class="pill pill-green">綠字必考題</span>`);
     if (item.design) badges.push(`<span class="pill pill-amber">設計題 D</span>`);
-    if (item.difficulty > 0) badges.push(`<span class="pill pill-amber">難度 ${"*".repeat(item.difficulty)}</span>`);
+    if (item.kind !== "midterm1" && item.difficulty > 0) badges.push(`<span class="pill pill-amber">難度 ${"*".repeat(item.difficulty)}</span>`);
     (item.devices || []).forEach((d) => badges.push(`<span class="pill pill-neutral">${escapeHtml(d)}</span>`));
     (item.topics || []).forEach((t) => badges.push(`<span class="pill pill-neutral">${escapeHtml(t)}</span>`));
 
@@ -352,8 +442,20 @@
 
     // Full content for ready item
     const hasEnText = Boolean(item.enProblem);
-    const mainImgs = hasEnText ? (item.diagramImages || []) : (item.problemImages || []);
+    const hasSubparts = Array.isArray(item.subparts) && item.subparts.length > 0;
+    const activeSubKey = getActiveSubpartKey(item);
+    const activeSub = getActiveSubpart(item);
+    const subIdx = activeSub ? item.subparts.findIndex((s) => s.key === activeSub.key) : -1;
+
+    const mainImgs = activeSub && Array.isArray(activeSub.diagramImages)
+      ? activeSub.diagramImages
+      : (hasEnText ? (item.diagramImages || []) : (item.problemImages || []));
     const rawScanImgs = hasEnText ? (item.rawProblemImages || []) : [];
+    const activeSolImgs = activeSub && Array.isArray(activeSub.solutionImages)
+      ? activeSub.solutionImages
+      : (item.solutionImages || []);
+    const activeHint = (activeSub && activeSub.zhHint) || item.zhHint || "";
+    const activeGuide = (activeSub && activeSub.zhGuide) || item.zhGuide;
 
     const renderImgGrid = (imgs) =>
       imgs
@@ -379,9 +481,9 @@
 
     const probImgHtml = renderImgGrid(mainImgs);
     const rawScanImgHtml = renderImgGrid(rawScanImgs);
-    const solImgHtml = renderImgGrid(item.solutionImages || []);
+    const solImgHtml = renderImgGrid(activeSolImgs);
 
-    const stepsHtml = (item.zhGuide && item.zhGuide.steps ? item.zhGuide.steps : [])
+    const stepsHtml = (activeGuide && activeGuide.steps ? activeGuide.steps : [])
       .map(
         (step) => `
           <div class="step-card">
@@ -392,20 +494,16 @@
       )
       .join("");
 
-    const pitfallsHtml = (item.zhGuide && item.zhGuide.pitfalls && item.zhGuide.pitfalls.length > 0)
+    const pitfallsHtml = (activeGuide && activeGuide.pitfalls && activeGuide.pitfalls.length > 0)
       ? `
         <div class="pitfalls-box">
           <div class="pitfalls-title">⚡ 考點與易錯提醒</div>
           <ul class="pitfalls-list">
-            ${item.zhGuide.pitfalls.map((p) => `<li>${p}</li>`).join("")}
+            ${activeGuide.pitfalls.map((p) => `<li>${p}</li>`).join("")}
           </ul>
         </div>
       `
       : "";
-
-    const probCardTitle = hasEnText
-      ? (mainImgs.length > 0 ? "📘 原書題目與電路圖" : "📘 原書題目")
-      : "📘 原書題目與電路圖";
 
     const zhToggleBtnHtml = item.zhTranslation
       ? `<button id="btn-toggle-zh" class="btn btn-ghost btn-xs q-zh-btn" type="button" aria-expanded="${zhExpandedForCurrent}">
@@ -433,9 +531,49 @@
       `
       : "";
 
+    const subpartPickerHtml = hasSubparts
+      ? `
+        <div class="subpart-picker" role="region" aria-label="選擇小題">
+          <div class="subpart-picker-head">
+            <span class="subpart-picker-title">
+              選擇小題（共 ${item.subparts.length} 小題）${
+                activeSub
+                  ? `· 目前：<b>${escapeHtml(activeSub.label)} ${escapeHtml(activeSub.shortTitle || "")}</b>`
+                  : `· 目前：<b>全部總覽</b>`
+              }
+            </span>
+            <div class="subpart-step-btns">
+              <button class="btn btn-ghost btn-xs" data-subpart-step="-1" type="button" ${subIdx === 0 ? "disabled" : ""} title="上一小題">‹ 上一小題</button>
+              <button class="btn btn-ghost btn-xs" data-subpart-step="1" type="button" ${subIdx >= item.subparts.length - 1 ? "disabled" : ""} title="下一小題">下一小題 ›</button>
+            </div>
+          </div>
+          <div class="subpart-pills" role="tablist" aria-label="小題切換">
+            ${item.subparts
+              .map(
+                (s) => `
+                <button class="subpart-pill ${activeSubKey === s.key ? "active" : ""}" data-subpart="${escapeHtml(s.key)}" type="button" role="tab" aria-selected="${activeSubKey === s.key}">${escapeHtml(s.label)}</button>
+              `
+              )
+              .join("")}
+            <button class="subpart-pill subpart-pill-all ${activeSubKey === "all" ? "active" : ""}" data-subpart="all" type="button" role="tab" aria-selected="${activeSubKey === "all"}">全部總覽</button>
+          </div>
+        </div>
+      `
+      : "";
+
     const anySolOpen = solImgExpandedForCurrent || solGuideExpandedForCurrent;
     const isSideLayout = persisted.solutionLayout !== "stack";
     const splitRatio = clampSplitRatio(persisted.splitRatio);
+
+    const solImgBtnOpenText = item.kind === "midterm1" ? "▲ 收合解答圖表" : "▲ 收合官方解答原圖";
+    const solImgBtnClosedText = item.kind === "midterm1" ? "▼ 展開解答圖表" : "▼ 展開官方解答原圖";
+    const solImgBlockHeading = item.kind === "midterm1" ? "1. 解答波形與電路圖解" : "1. 官方解答手冊原圖（確保公式與數值零誤差）";
+    const solDefaultHint = item.kind === "midterm1"
+      ? "預設遮蔽解答，可分別展開解答圖表或繁中導讀"
+      : "預設遮蔽解答，可分別展開官方原圖或繁中導讀";
+    const solSubTagHtml = hasSubparts
+      ? ` <span class="sol-sub-tag">${activeSub ? escapeHtml(activeSub.label) : "全部"}</span>`
+      : "";
 
     const bodyHtml = `
       ${headerHtml}
@@ -443,26 +581,22 @@
       <div class="study-split ${isSideLayout ? "layout-side" : "layout-stack"} ${anySolOpen ? "has-solution-open" : ""}" style="--split-left: ${splitRatio}%;">
         <!-- Problem Statement Card -->
         <section class="card problem-card" aria-label="題目區">
-          <div class="card-section-head">
-            <h3 class="card-section-title">${probCardTitle}</h3>
-            <div style="display:flex;align-items:center;gap:8px;">
-              ${!hasEnText ? zhToggleBtnHtml : ""}
-              ${mainImgs.length > 0 ? `<span style="font-size:0.78rem;color:var(--text-muted);">圖片可於框內縮放拖曳</span>` : ""}
-            </div>
-          </div>
+          ${!hasEnText && zhToggleBtnHtml ? `<div class="card-section-head"><span></span>${zhToggleBtnHtml}</div>` : ""}
 
           ${enProblemHtml}
 
-          ${mainImgs.length > 0 ? `<div class="image-grid">${probImgHtml}</div>` : ""}
-
           ${!hasEnText ? zhBoxHtml : ""}
 
+          ${subpartPickerHtml}
+
+          ${mainImgs.length > 0 ? `<div class="image-grid">${probImgHtml}</div>` : ""}
+
           ${
-            item.zhHint || rawScanImgs.length > 0
+            activeHint || rawScanImgs.length > 0
               ? `
               <div class="hint-toggle-row">
                 ${
-                  item.zhHint
+                  activeHint
                     ? `<button id="btn-toggle-hint" class="btn btn-outline btn-sm" type="button" aria-expanded="${hintExpandedForCurrent}">
                         ${hintExpandedForCurrent ? "隱藏解題提示" : "💡 查看解題提示（不破梗答案）"}
                       </button>`
@@ -477,8 +611,8 @@
                 }
               </div>
               ${
-                item.zhHint
-                  ? `<div id="hint-box" class="hint-box ${hintExpandedForCurrent ? "" : "hidden"}">${item.zhHint}</div>`
+                activeHint
+                  ? `<div id="hint-box" class="hint-box ${hintExpandedForCurrent ? "" : "hidden"}">${activeHint}</div>`
                   : ""
               }
               ${
@@ -511,7 +645,7 @@
         <!-- Solution Card -->
         <section class="card solution-card ${anySolOpen ? "is-expanded" : "is-collapsed"}" aria-label="解答區">
           <div class="solution-card-head">
-            <h3 class="card-section-title">✅ 解答與導讀</h3>
+            <h3 class="card-section-title">✅ 解答與導讀${solSubTagHtml}</h3>
             <button id="btn-toggle-sol-layout" class="btn btn-ghost btn-xs desktop-only" type="button" title="切換解答並排或上下排列">
               ${isSideLayout ? "⬍ 改上下排" : "◫ 移至右側"}
             </button>
@@ -519,22 +653,22 @@
           <div class="solution-bar">
             <div class="solution-btn-group">
               <button id="btn-toggle-sol-img" class="btn ${solImgExpandedForCurrent ? "btn-outline" : "btn-primary"} btn-reveal-sol" type="button" aria-expanded="${solImgExpandedForCurrent}">
-                ${solImgExpandedForCurrent ? "▲ 收合官方解答原圖" : "▼ 展開官方解答原圖"}
+                ${solImgExpandedForCurrent ? solImgBtnOpenText : solImgBtnClosedText}
               </button>
               <button id="btn-toggle-sol-guide" class="btn ${solGuideExpandedForCurrent ? "btn-outline" : "btn-primary-soft"} btn-reveal-sol" type="button" aria-expanded="${solGuideExpandedForCurrent}">
                 ${solGuideExpandedForCurrent ? "▲ 收合繁中解題導讀" : "▼ 展開繁中解題導讀"}
               </button>
             </div>
             ${
-              anySolOpen && item.zhGuide && item.zhGuide.finalAnswer
-                ? `<span class="final-ans-pill">最終答案：${formatMathNotation(item.zhGuide.finalAnswer)}</span>`
-                : `<span style="font-size:0.82rem;color:var(--text-muted);">預設遮蔽解答，可分別展開官方原圖或繁中導讀</span>`
+              anySolOpen && activeGuide && activeGuide.finalAnswer
+                ? `<span class="final-ans-pill">最終答案：${formatMathNotation(activeGuide.finalAnswer)}</span>`
+                : `<span style="font-size:0.82rem;color:var(--text-muted);">${solDefaultHint}</span>`
             }
           </div>
 
           <div id="solution-body" class="solution-body ${anySolOpen ? "" : "hidden"}">
             <div id="sol-img-block" class="${solImgExpandedForCurrent ? "" : "hidden"}">
-              <h4 class="subblock-title">1. 官方解答手冊原圖（確保公式與數值零誤差）</h4>
+              <h4 class="subblock-title">${solImgBlockHeading}</h4>
               <div class="image-grid">
                 ${solImgHtml}
               </div>
@@ -543,8 +677,8 @@
             <div id="sol-guide-block" class="${solGuideExpandedForCurrent ? "" : "hidden"}">
               <h4 class="subblock-title">2. 繁體中文解題重點導讀</h4>
               ${
-                item.zhGuide && item.zhGuide.concept
-                  ? `<div class="guide-concept"><b>核心觀念：</b>${item.zhGuide.concept}</div>`
+                activeGuide && activeGuide.concept
+                  ? `<div class="guide-concept"><b>核心觀念：</b>${activeGuide.concept}</div>`
                   : ""
               }
               <div class="guide-steps">${stepsHtml}</div>
@@ -561,7 +695,9 @@
 
   function updateNavBar(filtered, item) {
     const idx = filtered.findIndex((x) => x.id === item.id);
-    const label = item.kind === "example" ? `Example ${item.number}` : `Problem ${item.number}`;
+    const label = item.kind === "midterm1"
+      ? `期中一 第 ${item.number} 題`
+      : (item.kind === "example" ? `Example ${item.number}` : `Problem ${item.number}`);
     if (idx === -1) {
       elNavPosLabel.textContent = `${label}（不在目前篩選中）`;
       elBtnPrev.disabled = true;
@@ -578,6 +714,10 @@
     elTabProblems.setAttribute("aria-selected", String(activeKind === "problem"));
     elTabExamples.classList.toggle("active", activeKind === "example");
     elTabExamples.setAttribute("aria-selected", String(activeKind === "example"));
+    if (elTabMidterm1) {
+      elTabMidterm1.classList.toggle("active", activeKind === "midterm1");
+      elTabMidterm1.setAttribute("aria-selected", String(activeKind === "midterm1"));
+    }
     if (elBtnAutoSolImg) {
       const imgOn = Boolean(persisted.autoExpandSolImg);
       elBtnAutoSolImg.classList.toggle("active", imgOn);
@@ -785,6 +925,21 @@
     renderAll();
   });
 
+  if (elTabMidterm1) {
+    elTabMidterm1.addEventListener("click", () => {
+      if (activeKind === "midterm1") return;
+      activeKind = "midterm1";
+      const list = getFilteredItems();
+      activeId = (list[0] && list[0].id) || "m1.1";
+      solImgExpandedForCurrent = Boolean(persisted.autoExpandSolImg);
+      solGuideExpandedForCurrent = Boolean(persisted.autoExpandSolGuide);
+      hintExpandedForCurrent = false;
+      rawScanExpandedForCurrent = false;
+      zhExpandedForCurrent = Boolean(persisted.globalShowZh);
+      renderAll();
+    });
+  }
+
   if (elBtnGlobalZh) {
     elBtnGlobalZh.addEventListener("click", () => {
       persisted.globalShowZh = !persisted.globalShowZh;
@@ -809,6 +964,13 @@
       solGuideExpandedForCurrent = persisted.autoExpandSolGuide;
       saveState();
       renderAll();
+    });
+  }
+
+  if (elBtnToggleTheme) {
+    elBtnToggleTheme.addEventListener("click", () => {
+      const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      applyTheme(next);
     });
   }
 
@@ -1071,6 +1233,28 @@
       return;
     }
 
+    const subBtn = e.target.closest("[data-subpart]");
+    if (subBtn) {
+      activeSubpartByItem.set(activeId, subBtn.dataset.subpart);
+      renderFocusCard(getFilteredItems());
+      return;
+    }
+
+    const subStepBtn = e.target.closest("[data-subpart-step]");
+    if (subStepBtn) {
+      const item = ITEM_MAP.get(activeId);
+      if (item && Array.isArray(item.subparts) && item.subparts.length > 0) {
+        const delta = Number(subStepBtn.dataset.subpartStep) || 0;
+        const curKey = getActiveSubpartKey(item);
+        const curIdx = item.subparts.findIndex((s) => s.key === curKey);
+        let nextIdx = curIdx === -1 ? (delta > 0 ? 0 : item.subparts.length - 1) : curIdx + delta;
+        nextIdx = Math.max(0, Math.min(item.subparts.length - 1, nextIdx));
+        activeSubpartByItem.set(activeId, item.subparts[nextIdx].key);
+        renderFocusCard(getFilteredItems());
+      }
+      return;
+    }
+
     const zhBtn = e.target.closest("#btn-toggle-zh");
     if (zhBtn) {
       zhExpandedForCurrent = !zhExpandedForCurrent;
@@ -1229,6 +1413,7 @@
     }
   });
 
-  // Initial render (default to p6.6 so prototype showcases the complete sample immediately)
+  // Sync theme button state with <head> initializer & render initial UI
+  applyTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light", { persist: false });
   renderAll();
 })();

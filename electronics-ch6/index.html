@@ -6,7 +6,21 @@
   <meta name="theme-color" content="#1E6B52">
   <title>電子學 Ch.6 期末複習｜Transistor Amplifiers</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E6B52'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif' font-weight='800' font-size='24' fill='%23ffffff'%3ECh6%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="./electronics-ch6.css?v=20261213d">
+  <script>
+    (() => {
+      try {
+        const p = new URLSearchParams(window.location.search).get("theme");
+        const saved = localStorage.getItem("nchu_study_theme");
+        const theme = (p === "dark" || p === "light") ? p : saved;
+        if (theme === "dark") {
+          document.documentElement.dataset.theme = "dark";
+          const m = document.querySelector('meta[name="theme-color"]');
+          if (m) m.setAttribute("content", "#0c0c0d");
+        }
+      } catch {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./electronics-ch6.css?v=20261213j">
 </head>
 <body>
   <div class="app-shell">
@@ -22,7 +36,7 @@
           <div class="brand-text">
             <div class="brand-title-row">
               <h1 class="brand-title">電子學 Ch.6 期末複習</h1>
-              <span class="proto-badge">137 習題＋12 例題</span>
+              <span class="proto-badge">137 習題＋12 例題＋期中一 7 題</span>
             </div>
             <p class="brand-sub">Sedra/Smith 8th Ed.｜Transistor Amplifiers</p>
           </div>
@@ -36,6 +50,9 @@
           </button>
           <button id="tab-examples" class="tab-pill" data-kind="example" type="button" role="tab" aria-selected="false">
             課本例題 <span class="tab-count">12</span>
+          </button>
+          <button id="tab-midterm1" class="tab-pill" data-kind="midterm1" type="button" role="tab" aria-selected="false">
+            期中一 <span class="tab-count">7</span>
           </button>
         </div>
 
@@ -52,6 +69,8 @@
         <button id="btn-open-formulas" class="btn btn-primary-soft btn-sm" type="button">
           📐 公式速查表
         </button>
+
+        <button id="btn-toggle-theme" class="btn btn-outline btn-sm btn-icon" type="button" aria-label="切換深色模式" title="切換深色模式" aria-pressed="false">🌙</button>
       </div>
     </header>
 
@@ -191,7 +210,7 @@
     </div>
   </div>
 
-  <script src="./electronics-ch6-data.js?v=20261213d"></script>
-  <script src="./electronics-ch6.js?v=20261213d"></script>
+  <script src="./electronics-ch6-data.js?v=20261213j"></script>
+  <script src="./electronics-ch6.js?v=20261213j"></script>
 </body>
 </html>

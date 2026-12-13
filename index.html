@@ -6,6 +6,20 @@
   <meta name="theme-color" content="#1E6B52">
   <title>大二期末急救｜NCHU 考前複習總入口</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E6B52'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif' font-weight='800' font-size='22' fill='%23ffffff'%3ENCHU%3C/text%3E%3C/svg%3E">
+  <script>
+    (() => {
+      try {
+        const p = new URLSearchParams(window.location.search).get("theme");
+        const saved = localStorage.getItem("nchu_study_theme");
+        const theme = (p === "dark" || p === "light") ? p : saved;
+        if (theme === "dark") {
+          document.documentElement.dataset.theme = "dark";
+          const m = document.querySelector('meta[name="theme-color"]');
+          if (m) m.setAttribute("content", "#0c0c0d");
+        }
+      } catch {}
+    })();
+  </script>
   <style>
     :root {
       --bg: #f5f7f4;
@@ -16,11 +30,31 @@
       --text-muted: #56665e;
       --primary: #1e6b52;
       --primary-hover: #175440;
+      --primary-solid: #1e6b52;
+      --primary-solid-hover: #175440;
       --primary-soft: #e6f2ed;
       --amber: #b45309;
       --amber-soft: #fef6e7;
       --radius: 16px;
       --shadow: 0 4px 16px rgba(24, 35, 30, 0.06);
+    }
+
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #0c0c0d;
+      --surface: #161618;
+      --surface-soft: #202023;
+      --border: #2e2e32;
+      --text: #ededee;
+      --text-muted: #9a9aa0;
+      --primary: #7cb3ff;
+      --primary-hover: #60a5fa;
+      --primary-solid: #2f6feb;
+      --primary-solid-hover: #388bfd;
+      --primary-soft: rgba(124, 179, 255, 0.13);
+      --amber: #fbbf24;
+      --amber-soft: rgba(251, 191, 36, 0.14);
+      --shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -37,7 +71,7 @@
 
     .page-wrap {
       min-height: 100vh;
-      max-width: 940px;
+      max-width: 1080px;
       margin: 0 auto;
       padding: 28px 18px 48px;
       display: flex;
@@ -61,13 +95,39 @@
       width: 56px;
       height: 56px;
       border-radius: 14px;
-      background: var(--primary);
+      background: var(--primary-solid);
       color: #ffffff;
       font-weight: 800;
       font-size: 1.05rem;
       display: grid;
       place-items: center;
       flex-shrink: 0;
+    }
+
+    html[data-theme="dark"] .hero-badge {
+      background: #242428;
+      border: 1px solid #3a3a40;
+      color: #f4f4f5;
+    }
+
+    .theme-btn {
+      margin-left: auto;
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
+      font-size: 1.05rem;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .theme-btn:hover {
+      border-color: var(--primary);
     }
 
     .hero-title {
@@ -85,7 +145,7 @@
 
     .cards-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
       gap: 18px;
     }
 
@@ -107,6 +167,10 @@
       transform: translateY(-2px);
       border-color: var(--primary);
       box-shadow: 0 8px 24px rgba(30, 107, 82, 0.12);
+    }
+
+    html[data-theme="dark"] .portal-card:hover {
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
     }
 
     .card-top {
@@ -187,7 +251,7 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: var(--primary);
+      background: var(--primary-solid);
       color: #ffffff;
       font-size: 0.88rem;
       font-weight: 700;
@@ -196,7 +260,7 @@
     }
 
     .portal-card:hover .enter-cta {
-      background: var(--primary-hover);
+      background: var(--primary-solid-hover);
     }
 
     .foot-note {
@@ -233,6 +297,7 @@
         <h1 class="hero-title">大二期末急救｜考前複習總入口</h1>
         <p class="hero-sub">選擇要複習的科目，進度皆自動儲存在你的裝置瀏覽器中。</p>
       </div>
+      <button id="btn-portal-theme" class="theme-btn" type="button" aria-label="切換深色模式" title="切換深色模式" aria-pressed="false">🌙</button>
     </header>
 
     <section class="cards-grid" aria-label="科目複習入口">
@@ -266,8 +331,8 @@
           <p class="card-desc">Sedra/Smith 8th Ed.｜Transistor Amplifiers（137 習題＋12 例題）</p>
         </div>
         <ul class="feature-list">
-          <li>無損去畫記原書題目與電路圖，引用內文圖自動附上</li>
-          <li>預設遮蔽解答，展開對照官方解答手冊原圖＋繁中分步驟導讀</li>
+          <li>可選取英文原題與無損圖表，支援框內縮放拖曳與中譯切換</li>
+          <li>預設遮蔽解答，可左右並排對照官方解答原圖＋繁中分步驟導讀</li>
           <li>依 6.1–6.5 小節、綠字必考、設計題 D 篩選，內建 Ch.6 公式速查表</li>
         </ul>
         <div class="card-footer">
@@ -282,6 +347,34 @@
 
   <script>
     (() => {
+      const THEME_KEY = "nchu_study_theme";
+      const btnTheme = document.getElementById("btn-portal-theme");
+      const metaTheme = document.querySelector('meta[name="theme-color"]');
+
+      function syncThemeBtn() {
+        const isDark = document.documentElement.dataset.theme === "dark";
+        if (btnTheme) {
+          btnTheme.textContent = isDark ? "☀️" : "🌙";
+          btnTheme.setAttribute("aria-pressed", String(isDark));
+          btnTheme.title = isDark ? "切換淺色模式" : "切換深色模式";
+          btnTheme.setAttribute("aria-label", btnTheme.title);
+        }
+        if (metaTheme) metaTheme.setAttribute("content", isDark ? "#0c0c0d" : "#1E6B52");
+      }
+
+      syncThemeBtn();
+      if (btnTheme) {
+        btnTheme.addEventListener("click", () => {
+          const nextDark = document.documentElement.dataset.theme !== "dark";
+          if (nextDark) document.documentElement.dataset.theme = "dark";
+          else delete document.documentElement.dataset.theme;
+          try {
+            localStorage.setItem(THEME_KEY, nextDark ? "dark" : "light");
+          } catch {}
+          syncThemeBtn();
+        });
+      }
+
       try {
         const kRaw = localStorage.getItem("nchu_multi_quiz_v2");
         if (kRaw) {
@@ -302,12 +395,13 @@
         if (eRaw) {
           const e = JSON.parse(eRaw);
           if (e && e.statuses && typeof e.statuses === "object") {
-            const vals = Object.values(e.statuses);
-            const mastered = vals.filter((v) => v === "mastered").length;
-            const review = vals.filter((v) => v === "review").length;
-            if (mastered > 0 || review > 0) {
+            const entries = Object.entries(e.statuses);
+            const ch6Vals = entries.filter(([k]) => !k.startsWith("m1.")).map(([, v]) => v);
+            const ch6Mastered = ch6Vals.filter((v) => v === "mastered").length;
+            const ch6Review = ch6Vals.filter((v) => v === "review").length;
+            if (ch6Mastered > 0 || ch6Review > 0) {
               document.getElementById("elec-progress").textContent =
-                `進度：已精熟 ${mastered} · 待加強 ${review}`;
+                `進度：已精熟 ${ch6Mastered} · 待加強 ${ch6Review}`;
             }
           }
         }

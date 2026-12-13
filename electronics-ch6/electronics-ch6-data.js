@@ -1,4 +1,4 @@
-/* Sedra/Smith Microelectronic Circuits 8th Ed. — Chapter 6 Study Data (137 Problems + 12 Examples) */
+/* Sedra/Smith Microelectronic Circuits 8th Ed. — Chapter 6 & Midterm 1 Study Data */
 window.ELECTRONICS_CH6_DATA = {
   "meta": {
     "title": "電子學 Ch.6 期末複習｜Transistor Amplifiers",
@@ -11095,6 +11095,1246 @@ window.ELECTRONICS_CH6_DATA = {
       "subtitle": "BJT Voltage-Divider Bias Design"
     }
   ],
+  "midterm1": [
+    {
+      "id": "m1.1",
+      "kind": "midterm1",
+      "number": "1",
+      "section": "midterm1",
+      "displayTitle": "期中一 第 1 題（24%）",
+      "subtitle": "115-1 國立中興大學 電子學 (I) 第一次段考｜許恒銘老師",
+      "points": 24,
+      "ready": true,
+      "essential": true,
+      "design": false,
+      "difficulty": 1,
+      "devices": [
+        "PN Diode",
+        "定壓降模型 VD = 0.7 V"
+      ],
+      "topics": [
+        "截波電路 (Clipper)",
+        "波形偏移",
+        "串/並聯二極體"
+      ],
+      "keywords": "midterm1 期中一 截波 clipper diode waveform 2V 0.7V 許恒銘",
+      "enProblem": "<p><b>(24%) Plot the output voltage <i>v</i><sub>out</sub>(<i>t</i>) waveforms</b> for the diode circuits in Figures 1(a)–(l) based on the given input voltage waveform <i>v</i><sub>I</sub>(<i>t</i>). Use the constant voltage drop model <span class=\"math\"><i>V</i><sub>D</sub> = 0.7 V</span> for all diodes.</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q1_fig.webp",
+          "caption": "Fig. 1(a)–(l) 二極體截波／位準偏移電路圖"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q1_raw.webp",
+          "caption": "原考卷第 1 題完整題目掃描圖"
+        }
+      ],
+      "problemImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q1_raw.webp",
+          "caption": "原考卷第 1 題完整題目掃描圖"
+        },
+        {
+          "src": "./assets/electronics-ch6/m1_q1_fig.webp",
+          "caption": "Fig. 1(a)–(l) 二極體截波／位準偏移電路圖"
+        }
+      ],
+      "solutionImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q1_sol_1.webp",
+          "caption": "第 1 題解答波形圖：Fig. 1(a)–(f)"
+        },
+        {
+          "src": "./assets/electronics-ch6/m1_q1_sol_2.webp",
+          "caption": "第 1 題解答波形圖：Fig. 1(g)–(l)"
+        }
+      ],
+      "zhTranslation": "針對圖 1(a)–(l) 中的 12 個二極體電路，依據給定的正弦輸入電壓波形 <span class=\"math\"><i>v</i><sub>I</sub>(<i>t</i>)</span>（峰值 <span class=\"math\">±5 V</span>），<b>繪製輸出電壓 <span class=\"math\"><i>v</i><sub>out</sub>(<i>t</i>)</span> 的完整波形</b>。所有二極體皆採用定壓降模型 <span class=\"math\"><i>V</i><sub>D</sub> = 0.7 V</span>。",
+      "zhHint": "先把 12 小題分成三組各 4 題：<br>1. <b>(a)–(d)</b> 為並聯截波（電阻在前、二極體＋電池並聯在輸出）：二極體導通時把輸出釘死在「電池節點電位 ± 0.7 V」，截止時 <span class=\"math\"><i>v</i><sub>out</sub> = <i>v</i><sub>I</sub></span>。<br>2. <b>(e)–(h)</b> 為串聯二極體配負載電阻＋偏壓電池：二極體截止時輸出直接等於電池電位（±2 V），導通時輸出等於 <span class=\"math\"><i>v</i><sub>I</sub> ± 0.7 V</span>。<br>3. <b>(i)–(l)</b> 為 2 V 電池＋二極體串接 1 kΩ 接地電阻（務必看清楚電池長線＋與短線−在左還是右！）：截止時輸出為 <span class=\"math\">0 V</span>，導通時輸出為 <span class=\"math\"><i>v</i><sub>I</sub> ± 2 ± 0.7 V</span>。",
+      "zhGuide": {
+        "concept": "定壓降模型判斷二極體導通只有一個黃金法則：<b>算出「二極體 CUT-OFF 時」的兩端電位 <span class=\"math\"><i>V</i><sub>A</sub> − <i>V</i><sub>K</sub></span></b>，只要大於等於 <span class=\"math\">0.7 V</span> 就會導通並強制滿足 <span class=\"math\"><i>V</i><sub>A</sub> − <i>V</i><sub>K</sub> = 0.7 V</span>。特別小心電池長線是正極（＋）、短粗線是負極（−）！",
+        "steps": [
+          {
+            "title": "第一組 (a)–(d)：並聯偏壓截波電路（Shunt Clippers）",
+            "html": "<p>在 (a)–(d) 中，二極體與 2 V 電池串聯在輸出端與地之間，當二極體截止時無電流流過 <span class=\"math\"><i>R</i></span>，因此 <span class=\"math\"><i>v</i><sub>out</sub> = <i>v</i><sub>I</sub></span>。</p><ul><li><b>(a)</b> 二極體朝下、電池上正下負（<span class=\"math\"><i>V</i><sub>K</sub> = +2 V</span>）：當 <span class=\"math\"><i>v</i><sub>I</sub> ≥ 2 + 0.7 = +2.7 V</span> 時導通，輸出上限截波於 <span class=\"math\">+2.7 V</span>（波形範圍 <span class=\"math\">−5 V ~ +2.7 V</span>）。</li><li><b>(b)</b> 二極體朝下、電池上負下正（<span class=\"math\"><i>V</i><sub>K</sub> = −2 V</span>）：當 <span class=\"math\"><i>v</i><sub>I</sub> ≥ −2 + 0.7 = −1.3 V</span> 時導通，輸出上限截波於 <span class=\"math\">−1.3 V</span>（波形範圍 <span class=\"math\">−5 V ~ −1.3 V</span>）。</li><li><b>(c)</b> 二極體朝上、電池上正下負（<span class=\"math\"><i>V</i><sub>A</sub> = +2 V</span>）：當 <span class=\"math\"><i>v</i><sub>I</sub> ≤ 2 − 0.7 = +1.3 V</span> 時導通，輸出下限截波於 <span class=\"math\">+1.3 V</span>（波形範圍 <span class=\"math\">+1.3 V ~ +5 V</span>）。</li><li><b>(d)</b> 二極體朝上、電池上負下正（<span class=\"math\"><i>V</i><sub>A</sub> = −2 V</span>）：當 <span class=\"math\"><i>v</i><sub>I</sub> ≤ −2 − 0.7 = −2.7 V</span> 時導通，輸出下限截波於 <span class=\"math\">−2.7 V</span>（波形範圍 <span class=\"math\">−2.7 V ~ +5 V</span>）。</li></ul>"
+          },
+          {
+            "title": "第二組 (e)–(h)：串聯二極體＋右支路偏壓電路",
+            "html": "<p>在 (e)–(h) 中，二極體截止時右支路 <span class=\"math\"><i>R</i></span> 無電流，因此輸出直接維持電池電壓（<span class=\"math\">+2 V</span> 或 <span class=\"math\">−2 V</span>）。</p><ul><li><b>(e)</b> 二極體朝左、右電池上正下負（＋2 V）：當 <span class=\"math\">2 − <i>v</i><sub>I</sub> ≥ 0.7</span> 即 <span class=\"math\"><i>v</i><sub>I</sub> ≤ +1.3 V</span> 時導通，<span class=\"math\"><i>v</i><sub>out</sub> = <i>v</i><sub>I</sub> + 0.7 V</span>（範圍 <span class=\"math\">−4.3 V ~ +2 V</span>）。</li><li><b>(f)</b> 二極體朝左、右電池上負下正（−2 V）：當 <span class=\"math\">−2 − <i>v</i><sub>I</sub> ≥ 0.7</span> 即 <span class=\"math\"><i>v</i><sub>I</sub> ≤ −2.7 V</span> 時導通，<span class=\"math\"><i>v</i><sub>out</sub> = <i>v</i><sub>I</sub> + 0.7 V</span>（範圍 <span class=\"math\">−4.3 V ~ −2 V</span>）。</li><li><b>(g)</b> 二極體朝右、右電池上正下負（＋2 V）：當 <span class=\"math\"><i>v</i><sub>I</sub> − 2 ≥ 0.7</span> 即 <span class=\"math\"><i>v</i><sub>I</sub> ≥ +2.7 V</span> 時導通，<span class=\"math\"><i>v</i><sub>out</sub> = <i>v</i><sub>I</sub> − 0.7 V</span>（範圍 <span class=\"math\">+2 V ~ +4.3 V</span>）。</li><li><b>(h)</b> 二極體朝右、右電池上負下正（−2 V）：當 <span class=\"math\"><i>v</i><sub>I</sub> − (−2) ≥ 0.7</span> 即 <span class=\"math\"><i>v</i><sub>I</sub> ≥ −1.3 V</span> 時導通，<span class=\"math\"><i>v</i><sub>out</sub> = <i>v</i><sub>I</sub> − 0.7 V</span>（範圍 <span class=\"math\">−2 V ~ +4.3 V</span>）。</li></ul>"
+          },
+          {
+            "title": "第三組 (i)–(l)：上方水平電池＋二極體串接 1 kΩ 接地負載",
+            "html": "<p>二極體截止時，1 kΩ 電阻無電流，故 <span class=\"math\"><i>v</i><sub>out</sub> = 0 V</span>。放大檢視水平電池極性（長線為＋、短線為−）：</p><ul><li><b>(i)</b> 電池左正右負（二極體左側節點為 <span class=\"math\"><i>v</i><sub>I</sub> − 2 V</span>）、二極體朝左：當 <span class=\"math\">0 − (<i>v</i><sub>I</sub> − 2) ≥ 0.7</span> 即 <span class=\"math\"><i>v</i><sub>I</sub> ≤ +1.3 V</span> 時導通，<span class=\"math\"><i>v</i><sub>out</sub> = <i>v</i><sub>I</sub> − 1.3 V</span>（範圍 <span class=\"math\">−6.3 V ~ 0 V</span>）。</li><li><b>(j)</b> 電池左負右正（左側節點為 <span class=\"math\"><i>v</i><sub>I</sub> + 2 V</span>）、二極體朝左：當 <span class=\"math\">0 − (<i>v</i><sub>I</sub> + 2) ≥ 0.7</span> 即 <span class=\"math\"><i>v</i><sub>I</sub> ≤ −2.7 V</span> 時導通，<span class=\"math\"><i>v</i><sub>out</sub> = <i>v</i><sub>I</sub> + 2.7 V</span>（範圍 <span class=\"math\">−2.3 V ~ 0 V</span>）。</li><li><b>(k)</b> 電池左正右負（左側節點為 <span class=\"math\"><i>v</i><sub>I</sub> − 2 V</span>）、二極體朝右：當 <span class=\"math\">(<i>v</i><sub>I</sub> − 2) ≥ 0.7</span> 即 <span class=\"math\"><i>v</i><sub>I</sub> ≥ +2.7 V</span> 時導通，<span class=\"math\"><i>v</i><sub>out</sub> = <i>v</i><sub>I</sub> − 2.7 V</span>（範圍 <span class=\"math\">0 V ~ +2.3 V</span>）。</li><li><b>(l)</b> 電池左負右正（左側節點為 <span class=\"math\"><i>v</i><sub>I</sub> + 2 V</span>）、二極體朝右：當 <span class=\"math\">(<i>v</i><sub>I</sub> + 2) ≥ 0.7</span> 即 <span class=\"math\"><i>v</i><sub>I</sub> ≥ −1.3 V</span> 時導通，<span class=\"math\"><i>v</i><sub>out</sub> = <i>v</i><sub>I</sub> + 1.3 V</span>（範圍 <span class=\"math\">0 V ~ +6.3 V</span>）。</li></ul>"
+          }
+        ],
+        "pitfalls": [
+          "看清楚 (i)–(l) 水平電池的長短板方向！(i)(k) 是「左長正、右短負」（串聯後相當於減 2 V），(j)(l) 則是「左短負、右長正」（相當於加 2 V）。",
+          "(b) 和 (f) 整個輸出波形都位在負電壓區（分別最高只到 −1.3 V 與 −2 V），不要直覺畫成會跨過 0 V。"
+        ],
+        "finalAnswer": "(a)[-5, 2.7]V；(b)[-5, -1.3]V；(c)[1.3, 5]V；(d)[-2.7, 5]V；(e)[-4.3, 2]V；(f)[-4.3, -2]V；(g)[2, 4.3]V；(h)[-2, 4.3]V；(i)[-6.3, 0]V；(j)[-2.3, 0]V；(k)[0, 2.3]V；(l)[0, 6.3]V"
+      },
+      "subparts": [
+        {
+          "key": "a",
+          "label": "(a)",
+          "shortTitle": "並聯正截波",
+          "diagramImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_a.webp",
+              "caption": "Fig. 1(a) 並聯正截波 電路圖"
+            }
+          ],
+          "solutionImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_sol_a.webp",
+              "caption": "Fig. 1(a) 解答圖表"
+            }
+          ],
+          "zhHint": "二極體朝下並聯於輸出端，串聯上正下負 +2 V 電池。先算出截止時陰極電位 <span class=\"math\"><i>V</i><sub>K</sub></span> = +2 V，再比對 <span class=\"math\"><i>v</i><sub>I</sub> ≥ <i>V</i><sub>K</sub> + 0.7 V</span>。",
+          "zhGuide": {
+            "concept": "並聯正偏壓截波（Shunt Positive Clipper）：二極體位於輸出並聯支路且陰極接 +2 V 電池，僅在正半週超過門檻時導通將輸出上緣截平，其餘區間電阻 <span class=\"math\"><i>R</i></span> 無電流故輸出跟隨輸入。",
+            "steps": [
+              {
+                "title": "步驟 1：求導通門檻（先假設二極體截止）",
+                "html": "<p>二極體截止時，電阻 <span class=\"math\"><i>R</i></span> 電流為 0，故陽極 <span class=\"math\"><i>V</i><sub>A</sub> = <i>v</i><sub>I</sub></span>，陰極接上正下負電池故 <span class=\"math\"><i>V</i><sub>K</sub> = +2 V</span>。導通條件：</p><div class=\"math-block\"><i>V</i><sub>A</sub> − <i>V</i><sub>K</sub> ≥ 0.7 V ⇒ <i>v</i><sub>I</sub> − 2 ≥ 0.7 ⇒ <b><i>v</i><sub>I</sub> ≥ +2.7 V</b></div>"
+              },
+              {
+                "title": "步驟 2：分段輸出波形與極值範圍",
+                "html": "<ul><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> ≥ +2.7 V</span></b>（ON）：二極體導通，輸出被鉗位於 <span class=\"math\"><i>v</i><sub>out</sub> = +2 + 0.7 = +2.7 V</span>。</li><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> &lt; +2.7 V</span></b>（OFF）：<span class=\"math\"><i>R</i></span> 無壓降，輸出直接跟隨輸入 <span class=\"math\"><i>v</i><sub>out</sub> = <i>v</i><sub>I</sub></span>（負半週最低到 −5 V）。</li></ul>"
+              }
+            ],
+            "pitfalls": [
+              "截波準位是「電池電位 + <span class=\"math\"><i>V</i><sub>D</sub></span> = +2.7 V」，不是 +2.0 V，也不要誤把電池看成減壓。"
+            ],
+            "finalAnswer": "v_out = min(v_I, +2.7 V)｜範圍 [−5 V, +2.7 V]"
+          }
+        },
+        {
+          "key": "b",
+          "label": "(b)",
+          "shortTitle": "並聯正偏壓截波",
+          "diagramImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_b.webp",
+              "caption": "Fig. 1(b) 並聯正偏壓截波 電路圖"
+            }
+          ],
+          "solutionImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_sol_b.webp",
+              "caption": "Fig. 1(b) 解答圖表"
+            }
+          ],
+          "zhHint": "二極體朝下並聯，但下方電池改為「上負下正 (−2 V)」！截止時陰極電位為 <span class=\"math\"><i>V</i><sub>K</sub> = −2 V</span>。",
+          "zhGuide": {
+            "concept": "負偏壓並聯上限截波：二極體朝下但陰極接 −2 V 負偏壓，只要輸入高於 −1.3 V（包含整個正半週與部分負半週）就會導通並將輸出鎖死在 −1.3 V。",
+            "steps": [
+              {
+                "title": "步驟 1：求導通門檻（注意電池上負下正 −2 V）",
+                "html": "<p>二極體截止時，陽極 <span class=\"math\"><i>V</i><sub>A</sub> = <i>v</i><sub>I</sub></span>，陰極接上負下正電池故 <span class=\"math\"><i>V</i><sub>K</sub> = −2 V</span>：</p><div class=\"math-block\"><i>v</i><sub>I</sub> − (−2) ≥ 0.7 V ⇒ <b><i>v</i><sub>I</sub> ≥ −1.3 V</b></div>"
+              },
+              {
+                "title": "步驟 2：分段輸出波形與極值範圍",
+                "html": "<ul><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> ≥ −1.3 V</span></b>（ON）：輸出鉗位於 <span class=\"math\"><i>v</i><sub>out</sub> = −2 + 0.7 = −1.3 V</span>（整個正半週都被切平在負電位）。</li><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> &lt; −1.3 V</span></b>（OFF）：<span class=\"math\"><i>v</i><sub>out</sub> = <i>v</i><sub>I</sub></span>（最低至 −5 V）。</li></ul>"
+              }
+            ],
+            "pitfalls": [
+              "本小題整個輸出波形完全在 0 V 以下（最高只到 −1.3 V），畫圖時注意切平線在橫軸下方！"
+            ],
+            "finalAnswer": "v_out = min(v_I, −1.3 V)｜範圍 [−5 V, −1.3 V]"
+          }
+        },
+        {
+          "key": "c",
+          "label": "(c)",
+          "shortTitle": "並聯負截波",
+          "diagramImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_c.webp",
+              "caption": "Fig. 1(c) 並聯負截波 電路圖"
+            }
+          ],
+          "solutionImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_sol_c.webp",
+              "caption": "Fig. 1(c) 解答圖表"
+            }
+          ],
+          "zhHint": "二極體改為「朝上」並聯，下方電池上正下負 (+2 V)。此時陽極 <span class=\"math\"><i>V</i><sub>A</sub> = +2 V</span>、陰極 <span class=\"math\"><i>V</i><sub>K</sub> = <i>v</i><sub>I</sub></span>。",
+          "zhGuide": {
+            "concept": "並聯負偏壓截波（Shunt Negative Clipper）：二極體朝上使陽極固定於 +2 V，輸入低於 +1.3 V 時二極體導通撐住輸出不掉下去。",
+            "steps": [
+              {
+                "title": "步驟 1：求導通門檻（二極體朝上）",
+                "html": "<p>截止時陽極接電池正端 <span class=\"math\"><i>V</i><sub>A</sub> = +2 V</span>，陰極接輸出端 <span class=\"math\"><i>V</i><sub>K</sub> = <i>v</i><sub>I</sub></span>：</p><div class=\"math-block\">2 − <i>v</i><sub>I</sub> ≥ 0.7 V ⇒ <b><i>v</i><sub>I</sub> ≤ +1.3 V</b></div>"
+              },
+              {
+                "title": "步驟 2：分段輸出波形與極值範圍",
+                "html": "<ul><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> ≤ +1.3 V</span></b>（ON）：輸出下限鉗位於 <span class=\"math\"><i>v</i><sub>out</sub> = 2 − 0.7 = +1.3 V</span>。</li><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> &gt; +1.3 V</span></b>（OFF）：<span class=\"math\"><i>v</i><sub>out</sub> = <i>v</i><sub>I</sub></span>（最高至 +5 V）。</li></ul>"
+              }
+            ],
+            "pitfalls": [
+              "本題整個輸出波形皆大於等於 +1.3 V（全在正電位區），下緣被截平在 +1.3 V。"
+            ],
+            "finalAnswer": "v_out = max(v_I, +1.3 V)｜範圍 [+1.3 V, +5 V]"
+          }
+        },
+        {
+          "key": "d",
+          "label": "(d)",
+          "shortTitle": "並聯負偏壓截波",
+          "diagramImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_d.webp",
+              "caption": "Fig. 1(d) 並聯負偏壓截波 電路圖"
+            }
+          ],
+          "solutionImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_sol_d.webp",
+              "caption": "Fig. 1(d) 解答圖表"
+            }
+          ],
+          "zhHint": "二極體朝上、下方電池上負下正 (−2 V)。截止時 <span class=\"math\"><i>V</i><sub>A</sub> = −2 V</span>，故要等 <span class=\"math\"><i>v</i><sub>I</sub></span> 降到 −2.7 V 以下才導通。",
+          "zhGuide": {
+            "concept": "負偏壓並聯下限截波：電池將陽極拉到 −2 V，只有負半週極端低於 −2.7 V 時才會導通鉗位，其餘時間皆跟隨輸入。",
+            "steps": [
+              {
+                "title": "步驟 1：求導通門檻",
+                "html": "<p>截止時 <span class=\"math\"><i>V</i><sub>A</sub> = −2 V</span>、<span class=\"math\"><i>V</i><sub>K</sub> = <i>v</i><sub>I</sub></span>：</p><div class=\"math-block\">−2 − <i>v</i><sub>I</sub> ≥ 0.7 V ⇒ <b><i>v</i><sub>I</sub> ≤ −2.7 V</b></div>"
+              },
+              {
+                "title": "步驟 2：分段輸出波形與極值範圍",
+                "html": "<ul><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> ≤ −2.7 V</span></b>（ON）：輸出下限鉗位於 <span class=\"math\"><i>v</i><sub>out</sub> = −2 − 0.7 = −2.7 V</span>。</li><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> &gt; −2.7 V</span></b>（OFF）：<span class=\"math\"><i>v</i><sub>out</sub> = <i>v</i><sub>I</sub></span>（最高至 +5 V）。</li></ul>"
+              }
+            ],
+            "pitfalls": [
+              "與 (c) 對比：電池反接後截波線從 +1.3 V 下移 4 V 至 −2.7 V。"
+            ],
+            "finalAnswer": "v_out = max(v_I, −2.7 V)｜範圍 [−2.7 V, +5 V]"
+          }
+        },
+        {
+          "key": "e",
+          "label": "(e)",
+          "shortTitle": "串聯負波通過",
+          "diagramImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_e.webp",
+              "caption": "Fig. 1(e) 串聯負波通過 電路圖"
+            }
+          ],
+          "solutionImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_sol_e.webp",
+              "caption": "Fig. 1(e) 解答圖表"
+            }
+          ],
+          "zhHint": "二極體串在上方導線「朝左」，右支路 <span class=\"math\"><i>R</i></span> 底下接上正下負 +2 V 電池。截止時右支路無電流，<span class=\"math\"><i>V</i><sub>out</sub></span> 直接等於 +2 V！",
+          "zhGuide": {
+            "concept": "串聯二極體＋右偏壓支路：當二極體截止時，負載電阻 <span class=\"math\"><i>R</i></span> 沒有電流通過，因此 <span class=\"math\"><i>V</i><sub>out</sub></span> 並非 0 V，而是直接等於右支路電池電壓 +2 V。",
+            "steps": [
+              {
+                "title": "步驟 1：求導通門檻（截止時 <span class=\"math\"><i>V</i><sub>out</sub></span> = +2 V）",
+                "html": "<p>二極體朝左，截止時陰極在左 <span class=\"math\"><i>V</i><sub>K</sub> = <i>v</i><sub>I</sub></span>、陽極在右 <span class=\"math\"><i>V</i><sub>A</sub> = +2 V</span>：</p><div class=\"math-block\">2 − <i>v</i><sub>I</sub> ≥ 0.7 V ⇒ <b><i>v</i><sub>I</sub> ≤ +1.3 V</b></div>"
+              },
+              {
+                "title": "步驟 2：分段輸出波形與極值範圍",
+                "html": "<ul><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> ≤ +1.3 V</span></b>（ON）：二極體導通且右往左壓降 0.7 V，故 <span class=\"math\"><i>v</i><sub>out</sub> = <i>v</i><sub>I</sub> + 0.7 V</span>（在 <span class=\"math\"><i>v</i><sub>I</sub> = −5 V</span> 時達最低 −4.3 V）。</li><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> &gt; +1.3 V</span></b>（OFF）：右支路電流為 0，<span class=\"math\"><i>v</i><sub>out</sub> = +2 V</span>。</li></ul>"
+              }
+            ],
+            "pitfalls": [
+              "小心連接點：在 <span class=\"math\"><i>v</i><sub>I</sub> = +1.3 V</span> 處，導通段 <span class=\"math\"><i>v</i><sub>I</sub> + 0.7 = +2.0 V</span> 與截止段 +2.0 V 連續接在一起（無跳躍）。"
+            ],
+            "finalAnswer": "v_I ≤ 1.3 V: v_I + 0.7 V；否: +2 V｜範圍 [−4.3 V, +2 V]"
+          }
+        },
+        {
+          "key": "f",
+          "label": "(f)",
+          "shortTitle": "串聯負波通+負偏",
+          "diagramImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_f.webp",
+              "caption": "Fig. 1(f) 串聯負波通+負偏 電路圖"
+            }
+          ],
+          "solutionImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_sol_f.webp",
+              "caption": "Fig. 1(f) 解答圖表"
+            }
+          ],
+          "zhHint": "與 (e) 同為上方二極體朝左，但右支路電池上負下正 (−2 V)。截止時輸出為 −2 V，導通須 <span class=\"math\"><i>v</i><sub>I</sub> ≤ −2.7 V</span>。",
+          "zhGuide": {
+            "concept": "串聯二極體配 −2 V 右支路：二極體必須等左端電壓低於右端 −2 V 再多 0.7 V（即 <span class=\"math\"><i>v</i><sub>I</sub> ≤ −2.7 V</span>）才能導通，因此正半週全被維持在 −2 V。",
+            "steps": [
+              {
+                "title": "步驟 1：求導通門檻（截止時 <span class=\"math\"><i>V</i><sub>out</sub></span> = −2 V）",
+                "html": "<p>二極體截止時 <span class=\"math\"><i>V</i><sub>A</sub> = −2 V</span>、<span class=\"math\"><i>V</i><sub>K</sub> = <i>v</i><sub>I</sub></span>：</p><div class=\"math-block\">−2 − <i>v</i><sub>I</sub> ≥ 0.7 V ⇒ <b><i>v</i><sub>I</sub> ≤ −2.7 V</b></div>"
+              },
+              {
+                "title": "步驟 2：分段輸出波形與極值範圍",
+                "html": "<ul><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> ≤ −2.7 V</span></b>（ON）：<span class=\"math\"><i>v</i><sub>out</sub> = <i>v</i><sub>I</sub> + 0.7 V</span>（最低至 −5 + 0.7 = −4.3 V）。</li><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> &gt; −2.7 V</span></b>（OFF）：<span class=\"math\"><i>v</i><sub>out</sub> = −2 V</span>（定值水平線）。</li></ul>"
+              }
+            ],
+            "pitfalls": [
+              "整個輸出波形永遠在 [−4.3 V, −2 V] 之間，不會觸及 0 V。"
+            ],
+            "finalAnswer": "v_I ≤ −2.7 V: v_I + 0.7 V；否: −2 V｜範圍 [−4.3 V, −2 V]"
+          }
+        },
+        {
+          "key": "g",
+          "label": "(g)",
+          "shortTitle": "串聯正波通+正偏",
+          "diagramImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_g.webp",
+              "caption": "Fig. 1(g) 串聯正波通+正偏 電路圖"
+            }
+          ],
+          "solutionImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_sol_g.webp",
+              "caption": "Fig. 1(g) 解答圖表"
+            }
+          ],
+          "zhHint": "上方二極體改為「朝右」，右支路為 +2 V 電池。僅當 <span class=\"math\"><i>v</i><sub>I</sub> ≥ 2 + 0.7 = +2.7 V</span> 時才導通輸出 <span class=\"math\"><i>v</i><sub>I</sub> − 0.7 V</span>，其餘時間輸出固定為 +2 V。",
+          "zhGuide": {
+            "concept": "串聯正半週偏移輸出：二極體朝右使輸入正電壓高於右支路基準 +2 V 超過 0.7 V 才導通，截止期間輸出維持 +2 V。",
+            "steps": [
+              {
+                "title": "步驟 1：求導通門檻（截止時 <span class=\"math\"><i>V</i><sub>out</sub></span> = +2 V）",
+                "html": "<p>二極體朝右，截止時 <span class=\"math\"><i>V</i><sub>A</sub> = <i>v</i><sub>I</sub></span>、<span class=\"math\"><i>V</i><sub>K</sub> = +2 V</span>：</p><div class=\"math-block\"><i>v</i><sub>I</sub> − 2 ≥ 0.7 V ⇒ <b><i>v</i><sub>I</sub> ≥ +2.7 V</b></div>"
+              },
+              {
+                "title": "步驟 2：分段輸出波形與極值範圍",
+                "html": "<ul><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> ≥ +2.7 V</span></b>（ON）：<span class=\"math\"><i>v</i><sub>out</sub> = <i>v</i><sub>I</sub> − 0.7 V</span>（峰值 +5 − 0.7 = +4.3 V）。</li><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> &lt; +2.7 V</span></b>（OFF）：<span class=\"math\"><i>v</i><sub>out</sub> = +2 V</span>。</li></ul>"
+              }
+            ],
+            "pitfalls": [
+              "在 <span class=\"math\"><i>v</i><sub>I</sub> = +2.7 V</span> 轉折點處，<span class=\"math\"><i>v</i><sub>I</sub> − 0.7 = +2.0 V</span> 與截止平線 +2.0 V 連續銜接。"
+            ],
+            "finalAnswer": "v_I ≥ 2.7 V: v_I − 0.7 V；否: +2 V｜範圍 [+2 V, +4.3 V]"
+          }
+        },
+        {
+          "key": "h",
+          "label": "(h)",
+          "shortTitle": "串聯正波通+負偏",
+          "diagramImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_h.webp",
+              "caption": "Fig. 1(h) 串聯正波通+負偏 電路圖"
+            }
+          ],
+          "solutionImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_sol_h.webp",
+              "caption": "Fig. 1(h) 解答圖表"
+            }
+          ],
+          "zhHint": "上方二極體朝右，右支路為上負下正 (−2 V)。當 <span class=\"math\"><i>v</i><sub>I</sub> ≥ −2 + 0.7 = −1.3 V</span> 時導通輸出 <span class=\"math\"><i>v</i><sub>I</sub> − 0.7 V</span>，截止時維持 −2 V。",
+          "zhGuide": {
+            "concept": "負偏壓基底之串聯正波通過電路：因為陰極側接在 −2 V，輸入只需高於 −1.3 V 即導通並往下平移 0.7 V。",
+            "steps": [
+              {
+                "title": "步驟 1：求導通門檻（截止時 <span class=\"math\"><i>V</i><sub>out</sub></span> = −2 V）",
+                "html": "<p>截止時 <span class=\"math\"><i>V</i><sub>A</sub> = <i>v</i><sub>I</sub></span>、<span class=\"math\"><i>V</i><sub>K</sub> = −2 V</span>：</p><div class=\"math-block\"><i>v</i><sub>I</sub> − (−2) ≥ 0.7 V ⇒ <b><i>v</i><sub>I</sub> ≥ −1.3 V</b></div>"
+              },
+              {
+                "title": "步驟 2：分段輸出波形與極值範圍",
+                "html": "<ul><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> ≥ −1.3 V</span></b>（ON）：<span class=\"math\"><i>v</i><sub>out</sub> = <i>v</i><sub>I</sub> − 0.7 V</span>（峰值 +4.3 V）。</li><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> &lt; −1.3 V</span></b>（OFF）：<span class=\"math\"><i>v</i><sub>out</sub> = −2 V</span>。</li></ul>"
+              }
+            ],
+            "pitfalls": [
+              "小心與 (b) 混淆：(b) 在 <span class=\"math\"><i>v</i><sub>I</sub> ≥ −1.3 V</span> 時是「截平」於 −1.3 V；本題 (h) 則是「通過並下移 0.7 V」到 +4.3 V。"
+            ],
+            "finalAnswer": "v_I ≥ −1.3 V: v_I − 0.7 V；否: −2 V｜範圍 [−2 V, +4.3 V]"
+          }
+        },
+        {
+          "key": "i",
+          "label": "(i)",
+          "shortTitle": "串電池-左極-2V",
+          "diagramImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_i.webp",
+              "caption": "Fig. 1(i) 串電池-左極-2V 電路圖"
+            }
+          ],
+          "solutionImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_sol_i.webp",
+              "caption": "Fig. 1(i) 解答圖表"
+            }
+          ],
+          "zhHint": "看清楚上方 2 V 水平電池的長短板！(i) 是「左長正、右短負」，故電池右端節點電位是 <span class=\"math\"><i>v</i><sub>I</sub> − 2 V</span>；且 1 kΩ 接地，截止時 <span class=\"math\"><i>v</i><sub>out</sub> = 0 V</span>。",
+          "zhGuide": {
+            "concept": "上方水平電池減壓 + 左向二極體半波整流：電池左長＋右短−相當於將 <span class=\"math\"><i>v</i><sub>I</sub></span> 往下平移 2 V；二極體朝左僅在負電位夠深（<span class=\"math\"><i>v</i><sub>I</sub> ≤ +1.3 V</span>）時導通。",
+            "steps": [
+              {
+                "title": "步驟 1：先判讀水平電池極性與截止條件",
+                "html": "<p>放大檢視水平 2 V 電池：左側為長線（＋）、右側為短粗線（−），因此電池與二極體之間節點電位為 <span class=\"math\"><i>v</i><sub>I</sub> − 2 V</span>。</p><p>二極體朝左且截止時，1 kΩ 電阻無電流故 <span class=\"math\"><i>V</i><sub>A</sub> = <i>v</i><sub>out</sub> = 0 V</span>、<span class=\"math\"><i>V</i><sub>K</sub> = <i>v</i><sub>I</sub> − 2 V</span>：</p><div class=\"math-block\">0 − (<i>v</i><sub>I</sub> − 2) ≥ 0.7 V ⇒ <b><i>v</i><sub>I</sub> ≤ +1.3 V</b></div>"
+              },
+              {
+                "title": "步驟 2：求導通區輸出與極值範圍",
+                "html": "<ul><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> ≤ +1.3 V</span></b>（ON）：二極體正端(右)比負端(左)高 0.7 V，故 <span class=\"math\"><i>v</i><sub>out</sub> = (<i>v</i><sub>I</sub> − 2) + 0.7 = <i>v</i><sub>I</sub> − 1.3 V</span>（最低可達 −5 − 1.3 = −6.3 V）。</li><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> &gt; +1.3 V</span></b>（OFF）：1 kΩ 無電流，故 <span class=\"math\"><i>v</i><sub>out</sub> = 0 V</span>。</li></ul>"
+              }
+            ],
+            "pitfalls": [
+              "最常見失誤是把水平電池極性看反！(i)(k) 皆為「左長正、右短負」，所以過了電池電位是 <span class=\"math\"><i>v</i><sub>I</sub> − 2 V</span>。"
+            ],
+            "finalAnswer": "v_I ≤ 1.3 V: v_I − 1.3 V；否: 0 V｜範圍 [−6.3 V, 0 V]"
+          }
+        },
+        {
+          "key": "j",
+          "label": "(j)",
+          "shortTitle": "串電池-右極+2V",
+          "diagramImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_j.webp",
+              "caption": "Fig. 1(j) 串電池-右極+2V 電路圖"
+            }
+          ],
+          "solutionImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_sol_j.webp",
+              "caption": "Fig. 1(j) 解答圖表"
+            }
+          ],
+          "zhHint": "(j) 的水平 2 V 電池極性為「左短負、右長正」，故電池右端節點電位為 <span class=\"math\"><i>v</i><sub>I</sub> + 2 V</span>！二極體朝左、1 kΩ 接地。",
+          "zhGuide": {
+            "concept": "上方水平電池加壓 + 左向二極體：電池使右側節點升高為 <span class=\"math\"><i>v</i><sub>I</sub> + 2 V</span>；二極體朝左須輸入更負（<span class=\"math\"><i>v</i><sub>I</sub> ≤ −2.7 V</span>）才能讓 0 V 拉過 (<span class=\"math\"><i>v</i><sub>I</sub> + 2</span> + 0.7 V)。",
+            "steps": [
+              {
+                "title": "步驟 1：判讀水平電池極性與導通門檻",
+                "html": "<p>水平 2 V 電池左側為短粗線（−）、右側為長線（＋），故二極體左側節點電位為 <span class=\"math\"><i>v</i><sub>I</sub> + 2 V</span>。</p><p>二極體朝左且截止時 <span class=\"math\"><i>V</i><sub>A</sub> = 0 V</span>、<span class=\"math\"><i>V</i><sub>K</sub> = <i>v</i><sub>I</sub> + 2 V</span>：</p><div class=\"math-block\">0 − (<i>v</i><sub>I</sub> + 2) ≥ 0.7 V ⇒ <b><i>v</i><sub>I</sub> ≤ −2.7 V</b></div>"
+              },
+              {
+                "title": "步驟 2：求導通區輸出與極值範圍",
+                "html": "<ul><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> ≤ −2.7 V</span></b>（ON）：<span class=\"math\"><i>v</i><sub>out</sub> = (<i>v</i><sub>I</sub> + 2) + 0.7 = <i>v</i><sub>I</sub> + 2.7 V</span>（在 <span class=\"math\"><i>v</i><sub>I</sub> = −5 V</span> 時最低為 −2.3 V）。</li><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> &gt; −2.7 V</span></b>（OFF）：<span class=\"math\"><i>v</i><sub>out</sub> = 0 V</span>。</li></ul>"
+              }
+            ],
+            "pitfalls": [
+              "注意雖然輸出只包含負半週尖端，但導通區間往上平移了 +2.7 V（由 −5 V 變成 −2.3 V）。"
+            ],
+            "finalAnswer": "v_I ≤ −2.7 V: v_I + 2.7 V；否: 0 V｜範圍 [−2.3 V, 0 V]"
+          }
+        },
+        {
+          "key": "k",
+          "label": "(k)",
+          "shortTitle": "串電池-左極-2V",
+          "diagramImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_k.webp",
+              "caption": "Fig. 1(k) 串電池-左極-2V 電路圖"
+            }
+          ],
+          "solutionImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_sol_k.webp",
+              "caption": "Fig. 1(k) 解答圖表"
+            }
+          ],
+          "zhHint": "(k) 水平 2 V 電池為「左長正、右短負」（相當於減 2 V），而二極體改為「朝右」接往 1 kΩ 負載。",
+          "zhGuide": {
+            "concept": "上方電池減壓 + 右向半波整流：先經 −2 V 電池又扣掉 0.7 V 二極體壓降，總共扣 2.7 V，故只剩正半週頂端 +2.7 V ~ +5 V 能穿過變成 0 ~ +2.3 V。",
+            "steps": [
+              {
+                "title": "步驟 1：判讀水平電池極性與導通門檻",
+                "html": "<p>電池左長（＋）右短（−），故二極體陽極為 <span class=\"math\"><i>V</i><sub>A</sub> = <i>v</i><sub>I</sub> − 2 V</span>；截止時陰極經 1 kΩ 接地 <span class=\"math\"><i>V</i><sub>K</sub> = 0 V</span>：</p><div class=\"math-block\">(<i>v</i><sub>I</sub> − 2) − 0 ≥ 0.7 V ⇒ <b><i>v</i><sub>I</sub> ≥ +2.7 V</b></div>"
+              },
+              {
+                "title": "步驟 2：求導通區輸出與極值範圍",
+                "html": "<ul><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> ≥ +2.7 V</span></b>（ON）：<span class=\"math\"><i>v</i><sub>out</sub> = (<i>v</i><sub>I</sub> − 2) − 0.7 = <i>v</i><sub>I</sub> − 2.7 V</span>（峰值 5 − 2.7 = +2.3 V）。</li><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> &lt; +2.7 V</span></b>（OFF）：<span class=\"math\"><i>v</i><sub>out</sub> = 0 V</span>。</li></ul>"
+              }
+            ],
+            "pitfalls": [
+              "(k) 與 (j) 對稱互補：一個取正半週超出 2.7 V 的尖端 [0, 2.3 V]，一個取負半週超出 −2.7 V 的尖端 [−2.3, 0 V]。"
+            ],
+            "finalAnswer": "v_I ≥ 2.7 V: v_I − 2.7 V；否: 0 V｜範圍 [0 V, +2.3 V]"
+          }
+        },
+        {
+          "key": "l",
+          "label": "(l)",
+          "shortTitle": "串電池-右極+2V",
+          "diagramImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_l.webp",
+              "caption": "Fig. 1(l) 串電池-右極+2V 電路圖"
+            }
+          ],
+          "solutionImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q1_sol_l.webp",
+              "caption": "Fig. 1(l) 解答圖表"
+            }
+          ],
+          "zhHint": "(l) 水平 2 V 電池為「左短負、右長正」（相當於加 2 V），二極體「朝右」接 1 kΩ。連負半週部分區間都會導通！",
+          "zhGuide": {
+            "concept": "上方電池加壓 + 右向二極體：電池先幫輸入墊高 +2 V，扣掉二極體 0.7 V 後淨增益為 +1.3 V，因此從 <span class=\"math\"><i>v</i><sub>I</sub> = −1.3 V</span> 起便導通並輸出正電壓。",
+            "steps": [
+              {
+                "title": "步驟 1：判讀水平電池極性與導通門檻",
+                "html": "<p>電池左短（−）右長（＋），故二極體陽極為 <span class=\"math\"><i>V</i><sub>A</sub> = <i>v</i><sub>I</sub> + 2 V</span>；截止時 <span class=\"math\"><i>V</i><sub>K</sub> = 0 V</span>：</p><div class=\"math-block\">(<i>v</i><sub>I</sub> + 2) − 0 ≥ 0.7 V ⇒ <b><i>v</i><sub>I</sub> ≥ −1.3 V</b></div>"
+              },
+              {
+                "title": "步驟 2：求導通區輸出與極值範圍",
+                "html": "<ul><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> ≥ −1.3 V</span></b>（ON）：<span class=\"math\"><i>v</i><sub>out</sub> = (<i>v</i><sub>I</sub> + 2) − 0.7 = <i>v</i><sub>I</sub> + 1.3 V</span>（峰值 5 + 1.3 = +6.3 V）。</li><li>當 <b><span class=\"math\"><i>v</i><sub>I</sub> &lt; −1.3 V</span></b>（OFF）：<span class=\"math\"><i>v</i><sub>out</sub> = 0 V</span>。</li></ul>"
+              }
+            ],
+            "pitfalls": [
+              "與 (i) 對稱互補：(i) 最負達 −6.3 V，(l) 最正達 +6.3 V；兩者皆因為電池輔助與 <span class=\"math\"><i>V</i><sub>D</sub></span> 疊加使導通時間超過半個週期！"
+            ],
+            "finalAnswer": "v_I ≥ −1.3 V: v_I + 1.3 V；否: 0 V｜範圍 [0 V, +6.3 V]"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m1.2",
+      "kind": "midterm1",
+      "number": "2",
+      "section": "midterm1",
+      "displayTitle": "期中一 第 2 題（12%）",
+      "subtitle": "115-1 國立中興大學 電子學 (I) 第一次段考｜許恒銘老師",
+      "points": 12,
+      "ready": true,
+      "essential": true,
+      "design": false,
+      "difficulty": 1,
+      "devices": [
+        "PN Junction"
+      ],
+      "topics": [
+        "Einstein 關係式",
+        "內建電位 V0",
+        "空乏區寬度與電荷",
+        "空乏電容 Cj",
+        "擴散電容 Cd"
+      ],
+      "keywords": "midterm1 期中一 pn junction einstein V0 depletion diffusion capacitance Cj Cd",
+      "enProblem": "<p>(12%) Figure 2 depicts a <i>pn</i> junction under open-circuit conditions. The <span class=\"math\"><i>N</i><sub>A</sub></span> and <span class=\"math\"><i>N</i><sub>D</sub></span> are the doping concentrations of the <i>p</i> side and <i>n</i> side of the junction, respectively. Hence, the drift and diffusion currents achieve equilibrium status (i.e., <span class=\"math\"><i>I</i><sub>D</sub> = <i>I</i><sub>S</sub></span>). The hole and free electrons have diffusion constant <span class=\"math\"><i>D</i><sub>p</sub></span> and <span class=\"math\"><i>D</i><sub>n</sub></span> and mobility <span class=\"math\"><i>μ</i><sub>p</sub></span> and <span class=\"math\"><i>μ</i><sub>n</sub></span>, respectively.</p><div class=\"en-subparts\"><div><b>(a)</b> Please derive the Einstein relationship of thermal voltage <span class=\"math\"><i>V</i><sub>T</sub></span> (3%) and the junction built-in voltage <span class=\"math\"><i>V</i><sub>o</sub></span> (2%).</div><div><b>(b)</b> The widths of depletion region in the <i>p</i> side and <i>n</i> side are denoted by <span class=\"math\"><i>x</i><sub>p</sub></span> and <span class=\"math\"><i>x</i><sub>n</sub></span>, respectively. Hence, the total width of the depletion layer <span class=\"math\"><i>W</i> = <i>x</i><sub>p</sub> + <i>x</i><sub>n</sub></span>. Please find the relationship of <span class=\"math\"><i>x</i><sub>p</sub></span> and <span class=\"math\"><i>x</i><sub>n</sub></span> in terms of <span class=\"math\"><i>W</i></span>, <span class=\"math\"><i>N</i><sub>A</sub></span> and <span class=\"math\"><i>N</i><sub>D</sub></span> (2%).</div><div><b>(c)</b> The cross-sectional area of the junction is denoted by <span class=\"math\"><i>A</i></span>. Find the total charge stored on either side of the depletion region in terms of <span class=\"math\"><i>W</i></span> (2%).</div><div><b>(d)</b> If a reverse voltage <span class=\"math\"><i>V</i><sub>R</sub></span> is applied in the <i>pn</i> junction, please find the incremental depletion capacitor <span class=\"math\"><i>C</i><sub>j</sub></span>. (3%)</div><div><b>(e)</b> If a forward bias current <span class=\"math\"><i>I</i><sub>F</sub></span> is applied in the <i>pn</i> junction, please find the incremental diffusion capacitor <span class=\"math\"><i>C</i><sub>d</sub></span>. (3%)</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q2_fig.webp",
+          "caption": "Fig. 2 開路平衡狀態下之 pn 接面示意圖"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q2_raw.webp",
+          "caption": "原考卷第 2 題完整題目掃描圖"
+        }
+      ],
+      "problemImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q2_raw.webp",
+          "caption": "原考卷第 2 題完整題目掃描圖"
+        },
+        {
+          "src": "./assets/electronics-ch6/m1_q2_fig.webp",
+          "caption": "Fig. 2 開路平衡狀態下之 pn 接面示意圖"
+        }
+      ],
+      "solutionImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q2_sol.webp",
+          "caption": "第 2 題圖解：開路 pn 接面空間電荷、電場與電位分佈"
+        }
+      ],
+      "zhTranslation": "圖 2 為開路平衡狀態下的 <i>pn</i> 接面，其中 <span class=\"math\"><i>N</i><sub>A</sub></span> 與 <span class=\"math\"><i>N</i><sub>D</sub></span> 分別為 p 型與 n 型摻雜濃度，漂移電流與擴散電流達成平衡，電洞與自由電子之擴散常數及遷移率分別為 <span class=\"math\"><i>D</i><sub>p</sub>, <i>D</i><sub>n</sub></span> 與 <span class=\"math\"><i>μ</i><sub>p</sub>, <i>μ</i><sub>n</sub></span>：<br>(a) 試推導愛因斯坦關係式中的熱電壓 <span class=\"math\"><i>V</i><sub>T</sub></span>（3%）與接面內建電位 <span class=\"math\"><i>V</i><sub>o</sub></span>（2%）。<br>(b) 設 p 區與 n 區之空乏區寬度分別為 <span class=\"math\"><i>x</i><sub>p</sub></span> 與 <span class=\"math\"><i>x</i><sub>n</sub></span>，總寬度 <span class=\"math\"><i>W</i> = <i>x</i><sub>p</sub> + <i>x</i><sub>n</sub></span>，試以 <span class=\"math\"><i>W</i>, <i>N</i><sub>A</sub>, <i>N</i><sub>D</sub></span> 表示 <span class=\"math\"><i>x</i><sub>p</sub></span> 與 <span class=\"math\"><i>x</i><sub>n</sub></span>（2%）。<br>(c) 接面截面積為 <span class=\"math\"><i>A</i></span>，試以 <span class=\"math\"><i>W</i></span> 表示空乏區任一側所儲存的總電荷量（2%）。<br>(d) 若外加逆向偏壓 <span class=\"math\"><i>V</i><sub>R</sub></span>，求小訊號空乏區電容 <span class=\"math\"><i>C</i><sub>j</sub></span>（3%）。<br>(e) 若外加順向偏壓電流 <span class=\"math\"><i>I</i><sub>F</sub></span>，求小訊號擴散電容 <span class=\"math\"><i>C</i><sub>d</sub></span>（3%）。",
+      "zhHint": "(a) 在熱平衡下總電流密度 <span class=\"math\"><i>J</i><sub>n</sub> = 0</span> 且 <span class=\"math\"><i>J</i><sub>p</sub> = 0</span>（漂移 + 擴散 = 0），利用電場 <span class=\"math\"><i>E</i> = −d<i>V</i>/d<i>x</i></span> 分離變數積分，並與波茲曼分佈比較係數。<br>(b)(c) 利用整體電中性條件 <span class=\"math\"><i>N</i><sub>A</sub><i>x</i><sub>p</sub> = <i>N</i><sub>D</sub><i>x</i><sub>n</sub></span> 搭配 <span class=\"math\"><i>W</i> = <i>x</i><sub>p</sub> + <i>x</i><sub>n</sub></span>。<br>(d)(e) 分別對 <span class=\"math\">|<i>Q</i><sub>J</sub>|</span> 對 <span class=\"math\"><i>V</i><sub>R</sub></span> 微分、以及少數載子儲存電荷 <span class=\"math\"><i>Q</i><sub>ex</sub> = <i>τ</i><sub>T</sub><i>I</i><sub>F</sub></span> 對 <span class=\"math\"><i>V</i><sub>F</sub></span> 微分即可。",
+      "zhGuide": {
+        "concept": "本題涵蓋半導體 pn 接面五大必考物理推導：從開路熱平衡（<span class=\"math\"><i>J</i><sub>p</sub> = <i>J</i><sub>n</sub> = 0</span>）推導愛因斯坦關係與內建電位 <span class=\"math\"><i>V</i><sub>o</sub></span>，接著用電中性求出陡接面電荷與兩個小訊號電容（逆偏看接面幾何寬度 <span class=\"math\"><i>C</i><sub>j</sub></span>，順偏看少數載子渡越累積電荷 <span class=\"math\"><i>C</i><sub>d</sub></span>）。",
+        "steps": [
+          {
+            "title": "(a) 推導 Einstein 關係式（<i>V</i><sub>T</sub>）與內建電位 <i>V</i><sub>o</sub>",
+            "html": "<p>熱平衡時，電子與電洞的漂移電流密度必與擴散電流密度大小相等、方向相反（以電場 <span class=\"math\"><i>E</i> = −d<i>V</i>/d<i>x</i></span> 表示）：</p><div class=\"math-block\"><i>J</i><sub>n</sub> = <i>qμ</i><sub>n</sub><i>nE</i> + <i>qD</i><sub>n</sub><span class=\"frac\"><span>d<i>n</i></span><span>d<i>x</i></span></span> = 0 ⇒ <span class=\"frac\"><span>1</span><span><i>n</i></span></span><span class=\"frac\"><span>d<i>n</i></span><span>d<i>x</i></span></span> = <span class=\"frac\"><span><i>μ</i><sub>n</sub></span><span><i>D</i><sub>n</sub></span></span><span class=\"frac\"><span>d<i>V</i></span><span>d<i>x</i></span></span></div><p>由 Boltzmann 分佈 <span class=\"math\"><i>n</i> ∝ exp(<i>qV</i> / <i>k</i><sub>B</sub><i>T</i>)</span>，比較兩邊係數即得 <b>Einstein 關係式</b>：</p><div class=\"math-block\"><span class=\"frac\"><span><i>D</i><sub>n</sub></span><span><i>μ</i><sub>n</sub></span></span> = <span class=\"frac\"><span><i>D</i><sub>p</sub></span><span><i>μ</i><sub>p</sub></span></span> = <span class=\"frac\"><span><i>k</i><sub>B</sub><i>T</i></span><span><i>q</i></span></span> ≡ <i>V</i><sub>T</sub> （室溫 300 K 約 25.8 mV 或 25 mV）</div><p>接著從 p 區邊界（<span class=\"math\"><i>n</i><sub>p0</sub> ≈ <i>n</i><sub>i</sub><sup>2</sup>/<i>N</i><sub>A</sub></span>）積分到 n 區邊界（<span class=\"math\"><i>n</i><sub>n0</sub> ≈ <i>N</i><sub>D</sub></span>），可得<b>內建電位 <span class=\"math\"><i>V</i><sub>o</sub></span></b>：</p><div class=\"math-block\"><i>V</i><sub>o</sub> = <i>V</i><sub>n</sub> − <i>V</i><sub>p</sub> = <i>V</i><sub>T</sub> ln<span class=\"frac\"><span><i>N</i><sub>D</sub></span><span><i>n</i><sub>i</sub><sup>2</sup>/<i>N</i><sub>A</sub></span></span> = <i>V</i><sub>T</sub> ln<span class=\"frac\"><span><i>N</i><sub>A</sub><i>N</i><sub>D</sub></span><span><i>n</i><sub>i</sub><sup>2</sup></span></span></div>"
+          },
+          {
+            "title": "(b) 以總寬度 <i>W</i>、<i>N</i><sub>A</sub>、<i>N</i><sub>D</sub> 表示空乏區兩側寬度 <i>x</i><sub>p</sub> 與 <i>x</i><sub>n</sub>",
+            "html": "<p>空乏區總淨電荷必須為零（電中性條件），兩側暴露之受體負離子與施體正離子電荷量相等：</p><div class=\"math-block\"><i>qA N</i><sub>A</sub><i>x</i><sub>p</sub> = <i>qA N</i><sub>D</sub><i>x</i><sub>n</sub> ⇒ <i>N</i><sub>A</sub><i>x</i><sub>p</sub> = <i>N</i><sub>D</sub><i>x</i><sub>n</sub></div><p>聯立 <span class=\"math\"><i>W</i> = <i>x</i><sub>p</sub> + <i>x</i><sub>n</sub></span>，利用反比分配可得：</p><div class=\"math-block\"><i>x</i><sub>p</sub> = <i>W</i> <span class=\"frac\"><span><i>N</i><sub>D</sub></span><span><i>N</i><sub>A</sub> + <i>N</i><sub>D</sub></span></span> ，　<i>x</i><sub>n</sub> = <i>W</i> <span class=\"frac\"><span><i>N</i><sub>A</sub></span><span><i>N</i><sub>A</sub> + <i>N</i><sub>D</sub></span></span></div>"
+          },
+          {
+            "title": "(c) 空乏區任一側儲存之總電荷量（以 <i>W</i> 表示）",
+            "html": "<p>將 (b) 所得之 <span class=\"math\"><i>x</i><sub>p</sub></span> 代入 p 側（負電荷 <span class=\"math\"><i>Q</i><sub>p</sub> = −<i>qAN</i><sub>A</sub><i>x</i><sub>p</sub></span>）或代入 n 側（正電荷 <span class=\"math\"><i>Q</i><sub>n</sub> = +<i>qAN</i><sub>D</sub><i>x</i><sub>n</sub></span>）：</p><div class=\"math-block\">|<i>Q</i><sub>J</sub>| = <i>qA N</i><sub>A</sub><i>x</i><sub>p</sub> = <i>qA N</i><sub>D</sub><i>x</i><sub>n</sub> = <i>qA W</i> <span class=\"frac\"><span><i>N</i><sub>A</sub><i>N</i><sub>D</sub></span><span><i>N</i><sub>A</sub> + <i>N</i><sub>D</sub></span></span></div>"
+          },
+          {
+            "title": "(d) 逆向偏壓 <i>V</i><sub>R</sub> 下之小訊號空乏電容 <i>C</i><sub>j</sub>",
+            "html": "<p>在逆偏 <span class=\"math\"><i>V</i><sub>R</sub></span> 下，陡接面總空乏區寬度為 <span class=\"math\"><i>W</i>(<i>V</i><sub>R</sub>) = √{(2<i>ε</i><sub>s</sub>/<i>q</i>)[(<i>N</i><sub>A</sub> + <i>N</i><sub>D</sub>)/(<i>N</i><sub>A</sub><i>N</i><sub>D</sub>)](<i>V</i><sub>o</sub> + <i>V</i><sub>R</sub>)}</span>。對儲存電荷取微分：</p><div class=\"math-block\"><i>C</i><sub>j</sub> = <span class=\"frac\"><span>d|<i>Q</i><sub>J</sub>|</span><span>d<i>V</i><sub>R</sub></span></span> = <span class=\"frac\"><span><i>ε</i><sub>s</sub><i>A</i></span><span><i>W</i>(<i>V</i><sub>R</sub>)</span></span> = <i>A</i> √{ <span class=\"frac\"><span><i>qε</i><sub>s</sub><i>N</i><sub>A</sub><i>N</i><sub>D</sub></span><span>2(<i>N</i><sub>A</sub> + <i>N</i><sub>D</sub>)(<i>V</i><sub>o</sub> + <i>V</i><sub>R</sub>)</span></span> } = <span class=\"frac\"><span><i>C</i><sub>j0</sub></span><span>√(1 + <i>V</i><sub>R</sub>/<i>V</i><sub>o</sub>)</span></span></div>"
+          },
+          {
+            "title": "(e) 順向偏壓電流 <i>I</i><sub>F</sub> 下之小訊號擴散電容 <i>C</i><sub>d</sub>",
+            "html": "<p>順向導通時，跨越接面的過剩少數載子總累積電荷與電流成正比 <span class=\"math\"><i>Q</i><sub>ex</sub> = <i>τ</i><sub>T</sub><i>I</i><sub>F</sub></span>（其中 <span class=\"math\"><i>τ</i><sub>T</sub></span> 為平均渡越時間 mean transit time）。對順偏電壓 <span class=\"math\"><i>V</i><sub>F</sub></span> 微分並代入 <span class=\"math\"><i>I</i><sub>F</sub> ≈ <i>I</i><sub>S</sub> exp(<i>V</i><sub>F</sub> / <i>nV</i><sub>T</sub>)</span>：</p><div class=\"math-block\"><i>C</i><sub>d</sub> = <span class=\"frac\"><span>d<i>Q</i><sub>ex</sub></span><span>d<i>V</i><sub>F</sub></span></span> = <i>τ</i><sub>T</sub> <span class=\"frac\"><span>d<i>I</i><sub>F</sub></span><span>d<i>V</i><sub>F</sub></span></span> ≈ <span class=\"frac\"><span><i>τ</i><sub>T</sub><i>I</i><sub>F</sub></span><span><i>nV</i><sub>T</sub></span></span>　（若採理想二極體 <span class=\"math\"><i>n</i> = 1</span>，則為 <span class=\"math\"><i>C</i><sub>d</sub> = <i>τ</i><sub>T</sub><i>I</i><sub>F</sub> / <i>V</i><sub>T</sub></span>）</div>"
+          }
+        ],
+        "pitfalls": [
+          "第 (b) 題要小心分子是「對面的濃度」：<span class=\"math\"><i>x</i><sub>p</sub></span> 的分子是 <span class=\"math\"><i>N</i><sub>D</sub></span>（較輕摻雜的那一側伸入較深！）。",
+          "第 (e) 題考卷與 Sedra/Smith 課本多數寫作 <span class=\"math\"><i>C</i><sub>d</sub> = (<i>τ</i><sub>T</sub>/<i>V</i><sub>T</sub>)<i>I</i><sub>F</sub></span>（或含非理想因子 <span class=\"math\"><i>n</i></span> 的 <span class=\"math\"><i>τ</i><sub>T</sub><i>I</i><sub>F</sub>/(<i>nV</i><sub>T</sub>)</span>），兩者都寫上去最保險。"
+        ],
+        "finalAnswer": "(a) VT = D/μ = k_BT/q, V_o = V_T ln(N_A·N_D/n_i^2)；(b) x_p = W·N_D/(N_A+N_D), x_n = W·N_A/(N_A+N_D)；(c) |Q_J| = qAW·N_A·N_D/(N_A+N_D)；(d) C_j = ε_sA/W(V_R)；(e) C_d = τ_T·I_F/(nV_T)（n=1 時為 τ_T·I_F/V_T）"
+      }
+    },
+    {
+      "id": "m1.3",
+      "kind": "midterm1",
+      "number": "3",
+      "section": "midterm1",
+      "displayTitle": "期中一 第 3 題（12%）",
+      "subtitle": "115-1 國立中興大學 電子學 (I) 第一次段考｜許恒銘老師",
+      "points": 12,
+      "ready": true,
+      "essential": true,
+      "design": false,
+      "difficulty": 1,
+      "devices": [
+        "Zener Diode"
+      ],
+      "topics": [
+        "Zener 並聯穩壓器",
+        "臨界負載電阻",
+        "Zener 內阻 Rz"
+      ],
+      "keywords": "midterm1 期中一 Zener shunt regulator 30V 5V 1k critical RL Rz 10",
+      "enProblem": "<p>(12%) A shunt regulator utilizes a Zener diode with a breakdown voltage of <span class=\"math\"><i>V</i><sub>Z</sub> = 5 V</span> is depicted in Fig. 3.</p><div class=\"en-subparts\"><div><b>(a)</b> Find the source current <span class=\"math\"><i>I</i><sub>S</sub></span>, Zener diode current <span class=\"math\"><i>I</i><sub>Z</sub></span>, and load current <span class=\"math\"><i>I</i><sub>L</sub></span>.</div><div><b>(b)</b> Determine the critical load resistance <span class=\"math\"><i>R</i><sub>L</sub></span> required to maintain normal Zener diode operation.</div><div><b>(c)</b> If <span class=\"math\"><i>R</i><sub>z</sub> = 10 Ω</span>, please find the output voltage <span class=\"math\"><i>V</i><sub>out</sub></span>.</div></div>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q3_fig.webp",
+          "caption": "Fig. 3 Zener 並聯穩壓器電路圖（30 V, 1 kΩ, RL = 1 kΩ）"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q3_raw.webp",
+          "caption": "原考卷第 3 題完整題目掃描圖"
+        }
+      ],
+      "problemImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q3_raw.webp",
+          "caption": "原考卷第 3 題完整題目掃描圖"
+        },
+        {
+          "src": "./assets/electronics-ch6/m1_q3_fig.webp",
+          "caption": "Fig. 3 Zener 並聯穩壓器電路圖（30 V, 1 kΩ, RL = 1 kΩ）"
+        }
+      ],
+      "solutionImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q3_sol.webp",
+          "caption": "第 3 題解析總覽（含理想穩壓、臨界電阻與含 Rz 精確解）"
+        }
+      ],
+      "zhTranslation": "一個採用崩潰電壓 <span class=\"math\"><i>V</i><sub>Z</sub> = 5 V</span> 之稽納二極體（Zener diode）所構成的並聯穩壓器如圖 3 所示（電源 30 V、串聯電阻 1 kΩ、負載電阻 <span class=\"math\"><i>R</i><sub>L</sub> = 1 kΩ</span>）：<br>(a) 求電源電流 <span class=\"math\"><i>I</i><sub>S</sub></span>、稽納二極體電流 <span class=\"math\"><i>I</i><sub>Z</sub></span> 與負載電流 <span class=\"math\"><i>I</i><sub>L</sub></span>。<br>(b) 決定能維持稽納二極體正常穩壓操作所需的臨界負載電阻 <span class=\"math\"><i>R</i><sub>L</sub></span>。<br>(c) 若稽納二極體內阻 <span class=\"math\"><i>R</i><sub>z</sub> = 10 Ω</span>，求輸出電壓 <span class=\"math\"><i>V</i><sub>out</sub></span>。",
+      "zhHint": "(a) 先假設理想 Zener 進入崩潰穩壓使 <span class=\"math\"><i>V</i><sub>out</sub> = 5 V</span>，再算出各支路電流並確認 <span class=\"math\"><i>I</i><sub>Z</sub> > 0</span>。<br>(b) 臨界點即「Zener 電流剛好快降到 0（<span class=\"math\"><i>I</i><sub>Z</sub> → 0</span>）」，此時全部電源電流都流往 <span class=\"math\"><i>R</i><sub>L</sub></span>（或直接用分壓等於 5 V 求解）。<br>(c) 把 Zener 換成 <span class=\"math\"><i>V</i><sub>Z0</sub> = 5 V</span> 串聯 <span class=\"math\"><i>R</i><sub>z</sub> = 10 Ω</span>，在輸出節點列 KCL 聯立求解最準確！",
+      "zhGuide": {
+        "concept": "並聯穩壓器的工作判準是 <b>Zener 逆向電流 <span class=\"math\"><i>I</i><sub>Z</sub> > 0</span></b>：戴維寧開路分壓必須高於 <span class=\"math\"><i>V</i><sub>Z</sub></span> 才能維持穩壓；加入內阻 <span class=\"math\"><i>R</i><sub>z</sub></span> 後則形成 <span class=\"math\"><i>V</i><sub>out</sub> = <i>V</i><sub>Z0</sub> + <i>I</i><sub>Z</sub><i>R</i><sub>z</sub></span> 的戴維寧等效壓降。",
+        "steps": [
+          {
+            "title": "(a) 理想穩壓假設（<i>R</i><sub>z</sub> = 0）下求 <i>I</i><sub>S</sub>, <i>I</i><sub>Z</sub>, <i>I</i><sub>L</sub>",
+            "html": "<p>先檢驗開路電壓 <span class=\"math\">30 × 1 kΩ/(1 kΩ + 1 kΩ) = 15 V > 5 V</span>，故 Zener 確實崩潰並穩壓於 <span class=\"math\"><i>V</i><sub>out</sub> = 5 V</span>：</p><div class=\"math-block\"><i>I</i><sub>S</sub> = <span class=\"frac\"><span>30 − 5</span><span>1 kΩ</span></span> = 25.00 mA，　<i>I</i><sub>L</sub> = <span class=\"frac\"><span>5</span><span>1 kΩ</span></span> = 5.000 mA</div><div class=\"math-block\"><i>I</i><sub>Z</sub> = <i>I</i><sub>S</sub> − <i>I</i><sub>L</sub> = 25.00 − 5.000 = 20.00 mA (&gt; 0，穩壓成立)</div>"
+          },
+          {
+            "title": "(b) 求維持正常穩壓的臨界負載電阻 <i>R</i><sub>L,crit</sub>",
+            "html": "<p>當 <span class=\"math\"><i>R</i><sub>L</sub></span> 小到某個極限時，<span class=\"math\"><i>I</i><sub>Z</sub> → 0</span>，全部電流 <span class=\"math\"><i>I</i><sub>S</sub> = 25 mA</span> 皆流入負載（或由分壓公式 <span class=\"math\">30 × <i>R</i><sub>L,crit</sub> / (1 kΩ + <i>R</i><sub>L,crit</sub>) = 5 V</span>）：</p><div class=\"math-block\"><i>R</i><sub>L,crit</sub> = <span class=\"frac\"><span>5 V</span><span>25 mA</span></span> = 200.0 Ω　⇒　須滿足 <b><i>R</i><sub>L</sub> ≥ 200 Ω</b></div>"
+          },
+          {
+            "title": "(c) 考慮 Zener 內阻 <i>R</i><sub>z</sub> = 10 Ω 時的輸出電壓 <i>V</i><sub>out</sub>",
+            "html": "<p>依題意令 <span class=\"math\"><i>V</i><sub>Z0</sub> = 5 V</span>（線性化模型 <span class=\"math\"><i>V</i><sub>out</sub> = 5 + 10·<i>I</i><sub>Z</sub></span>），在輸出節點列 KCL（電流單位為 A，電阻單位為 Ω）：</p><div class=\"math-block\"><i>I</i><sub>Z</sub> = <i>I</i><sub>S</sub> − <i>I</i><sub>L</sub> = <span class=\"frac\"><span>30 − <i>V</i><sub>out</sub></span><span>1000</span></span> − <span class=\"frac\"><span><i>V</i><sub>out</sub></span><span>1000</span></span> = <span class=\"frac\"><span>30 − 2<i>V</i><sub>out</sub></span><span>1000</span></span></div><p>代回 <span class=\"math\"><i>V</i><sub>out</sub> = 5 + 10·<i>I</i><sub>Z</sub></span>：</p><div class=\"math-block\"><i>V</i><sub>out</sub> = 5 + 10 × <span class=\"frac\"><span>30 − 2<i>V</i><sub>out</sub></span><span>1000</span></span> = 5.30 − 0.02<i>V</i><sub>out</sub> ⇒ 1.02<i>V</i><sub>out</sub> = 5.30 ⇒ <b><i>V</i><sub>out</sub> = 5.196 V</b></div><p>驗算此時 <span class=\"math\"><i>I</i><sub>Z</sub> = (30 − 2 × 5.196)/1000 = 19.61 mA &gt; 0</span>。（註：若僅直接用理想電流 20 mA 近似則為 <span class=\"math\">5 + 20 mA × 10 Ω = 5.20 V</span>。）</p>"
+          }
+        ],
+        "pitfalls": [
+          "(b) 題要特別寫出方向：負載電阻「不得小於」200 Ω（即 <span class=\"math\"><i>R</i><sub>L</sub> ≥ 200 Ω</span>），負載越重（電阻越小）Zener 越容易離開崩潰區。",
+          "(c) 題用節點 KCL 聯立解出精確值 5.196 V（四捨五入到小數第二位剛好也是 5.20 V），把聯立式寫清楚最能拿到滿分。"
+        ],
+        "finalAnswer": "(a) I_S = 25 mA, I_L = 5 mA, I_Z = 20 mA；(b) R_L >= 200 Ω；(c) V_out = 5.196 V（≈ 5.20 V）"
+      }
+    },
+    {
+      "id": "m1.4",
+      "kind": "midterm1",
+      "number": "4",
+      "section": "midterm1",
+      "displayTitle": "期中一 第 4 題（16%）",
+      "subtitle": "115-1 國立中興大學 電子學 (I) 第一次段考｜許恒銘老師",
+      "points": 16,
+      "ready": true,
+      "essential": true,
+      "design": false,
+      "difficulty": 2,
+      "devices": [
+        "PN Diode",
+        "定壓降模型 VD = 0.8 V"
+      ],
+      "topics": [
+        "I-V 轉移曲線",
+        "轉折點 Corner Point",
+        "分段線性斜率"
+      ],
+      "keywords": "midterm1 期中一 Vout Iin corner point slope 0.8V Fig 4",
+      "enProblem": "<p>(16%) Figure 4(a)–(h) illustrates the circuit schematics. The diodes <span class=\"math\"><i>D</i><sub>1</sub></span> and <span class=\"math\"><i>D</i><sub>2</sub></span> are modeled using a constant forward voltage drop. Assume that the turn-on voltage of all diodes is <span class=\"math\"><b><i>V</i><sub>D</sub> = 0.8 V</b></span>. The graph shows the supply current <span class=\"math\"><i>I</i><sub>in</sub></span>. Please plot the output voltage <span class=\"math\"><i>V</i><sub>out</sub></span> (x-axis) as a function of the supply current <span class=\"math\"><i>I</i><sub>in</sub></span> (y-axis). In your answer, clearly identify and highlight: the corner point(s) of the plot and the slope(s) of the curve in each operating region.</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q4_fig.webp",
+          "caption": "Fig. 4(a)–(h) 電流源驅動二極體與電阻網路電路圖"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q4_raw.webp",
+          "caption": "原考卷第 4 題完整題目掃描圖"
+        }
+      ],
+      "problemImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q4_raw.webp",
+          "caption": "原考卷第 4 題完整題目掃描圖"
+        },
+        {
+          "src": "./assets/electronics-ch6/m1_q4_fig.webp",
+          "caption": "Fig. 4(a)–(h) 電流源驅動二極體與電阻網路電路圖"
+        }
+      ],
+      "solutionImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q4_sol_1.webp",
+          "caption": "第 4 題解答曲線：Fig. 4(a)–(d)（橫軸 Vout、縱軸 Iin）"
+        },
+        {
+          "src": "./assets/electronics-ch6/m1_q4_sol_2.webp",
+          "caption": "第 4 題解答曲線：Fig. 4(e)–(h)（橫軸 Vout、縱軸 Iin）"
+        }
+      ],
+      "zhTranslation": "圖 4(a)–(h) 顯示八個由輸入電流源 <span class=\"math\"><i>I</i><sub>in</sub></span> 驅動之二極體電路，所有二極體皆採用定壓降模型且導通壓降為 <span class=\"math\"><i>V</i><sub>D</sub> = 0.8 V</span>。請畫出以 <b><span class=\"math\"><i>V</i><sub>out</sub></span> 為橫軸（x-axis）、<span class=\"math\"><i>I</i><sub>in</sub></span> 為縱軸（y-axis）</b> 的關係圖，並在圖中明確標示出所有<b>轉折點（corner points）</b>與各操作區間的<b>斜率（slopes）</b>。",
+      "zhHint": "先看準座標軸定義：<b>x 軸是 <span class=\"math\"><i>V</i><sub>out</sub></span>、y 軸是 <span class=\"math\"><i>I</i><sub>in</sub></span></b>，所以斜率是 <span class=\"math\">d<i>I</i><sub>in</sub>/d<i>V</i><sub>out</sub></span>（當只有 <span class=\"math\"><i>R</i><sub>1</sub></span> 導通時斜率是 <span class=\"math\">1/<i>R</i><sub>1</sub></span>；某支路被二極體鉗位成定電壓時則是鉛垂線 ∞！）。<br>特別小心 <b>(f)(g)(h)</b> 的 <span class=\"math\"><i>V</i><sub>out</sub></span> 是量在 <span class=\"math\"><i>R</i><sub>1</sub></span> 兩端，而不是電流源兩端！",
+      "zhGuide": {
+        "concept": "掃描輸出電壓 <span class=\"math\"><i>V</i><sub>out</sub></span> 由負到正去推算所需輸入電流 <span class=\"math\"><i>I</i><sub>in</sub>(<i>V</i><sub>out</sub>)</span> 最不容易漏掉高阻抗（<span class=\"math\"><i>I</i><sub>in</sub> = 0</span>）區間與鉛垂鉗位區間。",
+        "steps": [
+          {
+            "title": "第 1 組 (a)–(c)：雙並聯或半橋鉗位組合",
+            "html": "<ul><li><b>(a)</b> <span class=\"math\"><i>R</i><sub>1</sub></span> 並聯同向串接的 <span class=\"math\"><i>D</i><sub>1</sub>, <i>D</i><sub>2</sub></span>（皆朝下）：當 <span class=\"math\"><i>V</i><sub>out</sub> &lt; 1.6 V</span>，二極體皆截止，斜率 <span class=\"math\">1/<i>R</i><sub>1</sub></span>；到達轉折點 <b>(1.6 V, 1.6 V/<i>R</i><sub>1</sub>)</b> 後兩二極體同時導通鉗位於 <span class=\"math\">1.6 V</span>（鉛垂向上）。</li><li><b>(b)</b> (<span class=\"math\"><i>R</i><sub>1</sub></span> 串向下 <span class=\"math\"><i>D</i><sub>1</sub></span>) 並聯向下 <span class=\"math\"><i>D</i><sub>2</sub></span>：<span class=\"math\"><i>V</i><sub>out</sub> &lt; 0.8 V</span> 時兩支路皆不導通（<span class=\"math\"><i>I</i><sub>in</sub> = 0</span>，斜率 0）；到 <b>(0.8 V, 0)</b> 後 <span class=\"math\"><i>D</i><sub>2</sub></span> 立即鉗位在 <span class=\"math\">0.8 V</span> 鉛垂向上（此時 <span class=\"math\"><i>R</i><sub>1</sub></span> 上壓降為 0，不吃電流）。</li><li><b>(c)</b> (<span class=\"math\"><i>R</i><sub>1</sub></span> 串向上 <span class=\"math\"><i>D</i><sub>1</sub></span>) 並聯向下 <span class=\"math\"><i>D</i><sub>2</sub></span>：<span class=\"math\"><i>V</i><sub>out</sub> &lt; −0.8 V</span> 時 <span class=\"math\"><i>D</i><sub>1</sub></span> 導通，斜率 <span class=\"math\">1/<i>R</i><sub>1</sub></span>；區間 <span class=\"math\">−0.8 V ≤ <i>V</i><sub>out</sub> ≤ +0.8 V</span> 皆截止（<span class=\"math\"><i>I</i><sub>in</sub> = 0</span>，斜率 0）；於 <span class=\"math\"><i>V</i><sub>out</sub> = +0.8 V</span> 由 <span class=\"math\"><i>D</i><sub>2</sub></span> 鉛垂向上。雙轉折點：<b>(−0.8 V, 0)</b>、<b>(+0.8 V, 0)</b>。</li></ul>"
+          },
+          {
+            "title": "第 2 組 (d)–(e)：D2 改為朝上（負電壓鉗位）",
+            "html": "<ul><li><b>(d)</b> (<span class=\"math\"><i>R</i><sub>1</sub></span> 串向上 <span class=\"math\"><i>D</i><sub>1</sub></span>) 並聯向上 <span class=\"math\"><i>D</i><sub>2</sub></span>：對 <span class=\"math\"><i>I</i><sub>in</sub> &lt; 0</span> 由 <span class=\"math\"><i>D</i><sub>2</sub></span> 直接鉗位於 <span class=\"math\"><i>V</i><sub>out</sub> = −0.8 V</span>（鉛垂向下，此時 <span class=\"math\"><i>R</i><sub>1</sub></span> 零壓降無電流）；<span class=\"math\"><i>V</i><sub>out</sub> &gt; −0.8 V</span> 時 <span class=\"math\"><i>I</i><sub>in</sub> = 0</span>（斜率 0）。轉折點：<b>(−0.8 V, 0)</b>（註：<span class=\"math\"><i>I</i><sub>in</sub> &gt; 0</span> 無有限電壓解）。</li><li><b>(e)</b> (<span class=\"math\"><i>R</i><sub>1</sub></span> 串向下 <span class=\"math\"><i>D</i><sub>1</sub></span>) 並聯向上 <span class=\"math\"><i>D</i><sub>2</sub></span>：<span class=\"math\"><i>I</i><sub>in</sub> ≤ 0</span> 時 <span class=\"math\"><i>D</i><sub>2</sub></span> 鉗位於 <span class=\"math\"><i>V</i><sub>out</sub> = −0.8 V</span> 鉛垂向下；<span class=\"math\">−0.8 V ≤ <i>V</i><sub>out</sub> ≤ +0.8 V</span> 時皆截止（斜率 0）；<span class=\"math\"><i>V</i><sub>out</sub> &gt; +0.8 V</span> 時 <span class=\"math\"><i>D</i><sub>1</sub></span> 導通，斜率 <span class=\"math\">1/<i>R</i><sub>1</sub></span>。雙轉折點：<b>(−0.8 V, 0)</b>、<b>(+0.8 V, 0)</b>。</li></ul>"
+          },
+          {
+            "title": "第 3 組 (f)–(h)：<i>V</i><sub>out</sub> 位於 <i>R</i><sub>1</sub> 兩端（<i>D</i><sub>1</sub> 位於電流源與輸出之間）",
+            "html": "<p>因為負載就是獨立接地電阻 <span class=\"math\"><i>R</i><sub>1</sub></span>，只要 <span class=\"math\"><i>D</i><sub>1</sub></span> 截止沒有電流進入 <span class=\"math\"><i>R</i><sub>1</sub></span>，輸出就必為 <b><span class=\"math\"><i>V</i><sub>out</sub> = 0 V</span></b>（因此這組的轉折點都會落在原點 <b>(0, 0)</b>！）：</p><ul><li><b>(f)</b> <span class=\"math\"><i>D</i><sub>2</sub></span> 朝下並聯 <span class=\"math\"><i>I</i><sub>in</sub></span>、<span class=\"math\"><i>D</i><sub>1</sub></span> 朝上：<span class=\"math\"><i>I</i><sub>in</sub> &gt; 0</span> 時全部走 <span class=\"math\"><i>D</i><sub>2</sub></span>，<span class=\"math\"><i>D</i><sub>1</sub></span> 逆偏截止 ⇒ <span class=\"math\"><i>V</i><sub>out</sub> = 0 V</span>（鉛垂向上）；<span class=\"math\"><i>I</i><sub>in</sub> &lt; 0</span> 時電流由地往上經 <span class=\"math\"><i>R</i><sub>1</sub></span> 與 <span class=\"math\"><i>D</i><sub>1</sub></span>，故 <span class=\"math\"><i>I</i><sub>in</sub> = <i>V</i><sub>out</sub> / <i>R</i><sub>1</sub></span>（<span class=\"math\"><i>V</i><sub>out</sub> &lt; 0</span>，斜率 <span class=\"math\">1/<i>R</i><sub>1</sub></span>）。轉折點：<b>(0, 0)</b>。</li><li><b>(g)</b> <span class=\"math\"><i>D</i><sub>2</sub></span> 朝上、<span class=\"math\"><i>D</i><sub>1</sub></span> 朝上：<span class=\"math\"><i>I</i><sub>in</sub> ≤ 0</span> 時全部經 <span class=\"math\"><i>D</i><sub>2</sub></span> 回流，<span class=\"math\"><i>R</i><sub>1</sub></span> 無電流 ⇒ 只有半條鉛垂線 <span class=\"math\"><i>V</i><sub>out</sub> = 0 V</span>（<span class=\"math\"><i>I</i><sub>in</sub> ≤ 0</span>），端點停在 <b>(0, 0)</b>（<span class=\"math\"><i>I</i><sub>in</sub> &gt; 0</span> 無有限解）。</li><li><b>(h)</b> <span class=\"math\"><i>D</i><sub>2</sub></span> 朝上、<span class=\"math\"><i>D</i><sub>1</sub></span> 朝下：<span class=\"math\"><i>I</i><sub>in</sub> ≤ 0</span> 時經 <span class=\"math\"><i>D</i><sub>2</sub></span> 回流 ⇒ <span class=\"math\"><i>V</i><sub>out</sub> = 0 V</span>（鉛垂向下）；<span class=\"math\"><i>I</i><sub>in</sub> &gt; 0</span> 時經 <span class=\"math\"><i>D</i><sub>1</sub></span> 灌入 <span class=\"math\"><i>R</i><sub>1</sub></span> ⇒ <span class=\"math\"><i>I</i><sub>in</sub> = <i>V</i><sub>out</sub> / <i>R</i><sub>1</sub></span>（<span class=\"math\"><i>V</i><sub>out</sub> &gt; 0</span>，斜率 <span class=\"math\">1/<i>R</i><sub>1</sub></span>）。轉折點：<b>(0, 0)</b>。</li></ul>"
+          }
+        ],
+        "pitfalls": [
+          "看清楚座標軸題意：<span class=\"math\"><i>V</i><sub>out</sub></span> 在橫軸（x-axis）、<span class=\"math\"><i>I</i><sub>in</sub></span> 在縱軸（y-axis），所以斜率一律寫 <span class=\"math\">1/<i>R</i><sub>1</sub></span>、0 或 ∞（鉛垂線），千萬不要畫反成 <span class=\"math\"><i>R</i><sub>1</sub></span>！",
+          "在 (b)(d) 中，因為 <span class=\"math\"><i>D</i><sub>2</sub></span> 直接與理想電流源並聯且把 <span class=\"math\"><i>R</i><sub>1</sub></span> 支路在同壓降點（±0.8 V）短截，所以 <span class=\"math\"><i>R</i><sub>1</sub></span> 上端電位被鉗住後自身壓降始終是 0 V、不會分走任何電流。",
+          "在 (f)(g)(h) 中，轉折點不在 ±0.8 V 而在 <b>(0, 0)</b>，因為 <span class=\"math\"><i>V</i><sub>out</sub></span> 並不是電流源端電壓，而是 <span class=\"math\"><i>R</i><sub>1</sub></span> 上的電壓！"
+        ],
+        "finalAnswer": "(a) 角點 (1.6V, 1.6V/R_1), 斜率 1/R_1 & 垂直；(b) 角點 (0.8V, 0), 斜率 0 & 垂直；(c) 角點 (±0.8V, 0), 1/R_1, 0, 垂直；(d) 角點 (-0.8V, 0), 垂直 & 0；(e) 角點 (±0.8V, 0), 垂直, 0, 1/R_1；(f) 角點 (0, 0), 1/R_1 & 垂直；(g) 端點 (0, 0), 僅 I_in<=0 垂直；(h) 角點 (0, 0), 垂直 & 1/R_1"
+      },
+      "subparts": [
+        {
+          "key": "a",
+          "label": "(a)",
+          "shortTitle": "R1 // (D1+D2 同向向下)",
+          "diagramImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q4_a.webp",
+              "caption": "Fig. 4(a) R1 // (D1+D2 同向向下) 電路圖"
+            }
+          ],
+          "solutionImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q4_sol_a.webp",
+              "caption": "Fig. 4(a) 解答圖表"
+            }
+          ],
+          "zhHint": "雙二極體同向朝下串接，至少需要 2×0.8 V = 1.6 V 才會一起導通；在此之前全部輸入電流只流過並聯電阻 <span class=\"math\"><i>R</i><sub>1</sub></span>。",
+          "zhGuide": {
+            "concept": "並聯電阻搭兩顆同向串聯二極體：當 <span class=\"math\"><i>V</i><sub>out</sub> &lt; 1.6 V</span> 時兩二極體皆截止，斜率 <span class=\"math\">d<i>I</i><sub>in</sub>/d<i>V</i><sub>out</sub> = 1/<i>R</i><sub>1</sub></span>；一旦 <span class=\"math\"><i>V</i><sub>out</sub></span> 達到 1.6 V，二極體同時導通把輸出死死釘在 1.6 V。",
+            "steps": [
+              {
+                "title": "步驟 1：兩顆二極體截止區（<span class=\"math\"><i>V</i><sub>out</sub> &lt; 1.6 V</span>）",
+                "html": "<p>由於 <span class=\"math\"><i>D</i><sub>1</sub>, <i>D</i><sub>2</sub></span> 同向朝下串聯，總導通門檻為 <span class=\"math\">2<i>V</i><sub>D</sub> = 1.6 V</span>。當 <span class=\"math\"><i>V</i><sub>out</sub> &lt; 1.6 V</span> 時，電流全走 <span class=\"math\"><i>R</i><sub>1</sub></span>：</p><div class=\"math-block\"><i>I</i><sub>in</sub> = <span class=\"frac\"><span><i>V</i><sub>out</sub></span><span><i>R</i><sub>1</sub></span></span> ⇒ 斜率 <span class=\"frac\"><span>d<i>I</i><sub>in</sub></span><span>d<i>V</i><sub>out</sub></span></span> = <span class=\"frac\"><span>1</span><span><i>R</i><sub>1</sub></span></span></div>"
+              },
+              {
+                "title": "步驟 2：雙二極體導通鉗位區（<span class=\"math\"><i>V</i><sub>out</sub> = 1.6 V</span>）",
+                "html": "<p>當輸入電流到達 <span class=\"math\"><i>I</i><sub>in</sub> = 1.6 V / <i>R</i><sub>1</sub></span> 後，超過的電流全數經由 <span class=\"math\"><i>D</i><sub>1</sub>, <i>D</i><sub>2</sub></span> 下地，輸出電壓固定於 <span class=\"math\"><i>V</i><sub>out</sub> = 1.6 V</span>（斜率為 ∞ 的鉛垂線）。</p>"
+              }
+            ],
+            "pitfalls": [
+              "記住橫軸是 <span class=\"math\"><i>V</i><sub>out</sub></span>、縱軸是 <span class=\"math\"><i>I</i><sub>in</sub></span>，因此電阻區斜率寫 <span class=\"math\">1/<i>R</i><sub>1</sub></span>，轉折點寫成 <span class=\"math\">(<i>V</i><sub>out</sub>, <i>I</i><sub>in</sub>) = (1.6 V, 1.6 V/<i>R</i><sub>1</sub>)</span>。"
+            ],
+            "finalAnswer": "轉折點 (1.6 V, 1.6 V/R_1)｜V_out < 1.6 V 斜率 1/R_1；導通後鉛垂線"
+          }
+        },
+        {
+          "key": "b",
+          "label": "(b)",
+          "shortTitle": "(R1+D1下) // D2下",
+          "diagramImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q4_b.webp",
+              "caption": "Fig. 4(b) (R1+D1下) // D2下 電路圖"
+            }
+          ],
+          "solutionImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q4_sol_b.webp",
+              "caption": "Fig. 4(b) 解答圖表"
+            }
+          ],
+          "zhHint": "看清楚兩條並聯支路：左邊支路是 <span class=\"math\"><i>R</i><sub>1</sub></span> 串向下 <span class=\"math\"><i>D</i><sub>1</sub></span>，右邊支路直接是向下 <span class=\"math\"><i>D</i><sub>2</sub></span>！因為 <span class=\"math\"><i>D</i><sub>2</sub></span> 沒有串電阻且只要 0.8 V，<span class=\"math\"><i>R</i><sub>1</sub></span> 支路永遠搶不到超過 0.8 V 的電壓。",
+          "zhGuide": {
+            "concept": "並聯鉗位短截效應：獨立二極體 <span class=\"math\"><i>D</i><sub>2</sub></span> 直接並接輸出，只要 0.8 V 就先導通鉗住節點；當 <span class=\"math\"><i>V</i><sub>out</sub> = 0.8 V</span> 時 <span class=\"math\"><i>D</i><sub>1</sub></span> 也只能剛剛好分到 0.8 V（<span class=\"math\"><i>R</i><sub>1</sub></span> 兩端壓降為 0），沒有任何電流流進 <span class=\"math\"><i>R</i><sub>1</sub></span>！",
+            "steps": [
+              {
+                "title": "步驟 1：<span class=\"math\"><i>V</i><sub>out</sub> &lt; 0.8 V</span> 皆截止區",
+                "html": "<p>兩顆二極體皆朝下，因此只要 <span class=\"math\"><i>V</i><sub>out</sub> &lt; 0.8 V</span>，無論 <span class=\"math\"><i>D</i><sub>1</sub></span> 或 <span class=\"math\"><i>D</i><sub>2</sub></span> 都無法導通：</p><div class=\"math-block\"><i>I</i><sub>in</sub> = 0 ⇒ 沿橫軸水平線（斜率 = 0）</div>"
+              },
+              {
+                "title": "步驟 2：<span class=\"math\"><i>D</i><sub>2</sub></span> 導通鉗位（<span class=\"math\"><i>V</i><sub>out</sub> = 0.8 V, <i>I</i><sub>in</sub> ≥ 0</span>）",
+                "html": "<p>在轉折點 <b>(0.8 V, 0)</b> 時，<span class=\"math\"><i>D</i><sub>2</sub></span> 立即導通吸收所有正電流 <span class=\"math\"><i>I</i><sub>in</sub> &gt; 0</span>，把節點釘死在 <span class=\"math\"><i>V</i><sub>out</sub> = 0.8 V</span>（鉛垂線向上）。由於 <span class=\"math\"><i>V</i><sub>out</sub> = 0.8 V</span> 只夠抵銷 <span class=\"math\"><i>D</i><sub>1</sub></span> 的 0.8 V，故 <span class=\"math\"><i>R</i><sub>1</sub></span> 上壓降為 0 V，無電流分流。</p>"
+              }
+            ],
+            "pitfalls": [
+              "不要被 <span class=\"math\"><i>R</i><sub>1</sub></span> 騙了：因為定壓降模型下兩顆朝下二極體導通門檻都是 0.8 V，<span class=\"math\"><i>D</i><sub>2</sub></span> 直接把上方壓死在 0.8 V，使 <span class=\"math\"><i>R</i><sub>1</sub></span> 永遠不會流過電流。"
+            ],
+            "finalAnswer": "轉折點 (0.8 V, 0)｜V_out < 0.8 V 斜率 0 (I_in = 0)；I_in ≥ 0 鉛垂線 V_out = 0.8 V"
+          }
+        },
+        {
+          "key": "c",
+          "label": "(c)",
+          "shortTitle": "(R1+D1上) // D2下",
+          "diagramImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q4_c.webp",
+              "caption": "Fig. 4(c) (R1+D1上) // D2下 電路圖"
+            }
+          ],
+          "solutionImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q4_sol_c.webp",
+              "caption": "Fig. 4(c) 解答圖表"
+            }
+          ],
+          "zhHint": "正方向看 <span class=\"math\"><i>D</i><sub>2</sub></span>（朝下，+0.8 V 鉗位），負方向看 <span class=\"math\"><i>D</i><sub>1</sub></span>（朝上，−0.8 V 後帶動 <span class=\"math\"><i>R</i><sub>1</sub></span> 斜率 <span class=\"math\">1/<i>R</i><sub>1</sub></span>），中間 −0.8 V 到 +0.8 V 是死區！",
+          "zhGuide": {
+            "concept": "三段式分段線性轉移曲線：正電流走並聯二極體 <span class=\"math\"><i>D</i><sub>2</sub></span>（+0.8 V 鉛垂）；負電流超過 −0.8 V 後走 <span class=\"math\"><i>R</i><sub>1</sub></span>+<span class=\"math\"><i>D</i><sub>1</sub></span> 支路（斜率 <span class=\"math\">1/<i>R</i><sub>1</sub></span>）；中間無電流導通（<span class=\"math\"><i>I</i><sub>in</sub> = 0</span>）。",
+            "steps": [
+              {
+                "title": "步驟 1：負電壓區 <span class=\"math\"><i>V</i><sub>out</sub> &lt; −0.8 V</span>（<span class=\"math\"><i>D</i><sub>1</sub></span> 導通）",
+                "html": "<p>只有 <span class=\"math\"><i>D</i><sub>1</sub></span>（朝上）逆電流導通，電流由地往上經 <span class=\"math\"><i>D</i><sub>1</sub></span> 與 <span class=\"math\"><i>R</i><sub>1</sub></span>：</p><div class=\"math-block\"><i>V</i><sub>out</sub> = −0.8 V + <i>I</i><sub>in</sub><i>R</i><sub>1</sub> ⇒ <i>I</i><sub>in</sub> = <span class=\"frac\"><span><i>V</i><sub>out</sub> + 0.8 V</span><span><i>R</i><sub>1</sub></span></span> （斜率 = <span class=\"frac\"><span>1</span><span><i>R</i><sub>1</sub></span></span>）</div>"
+              },
+              {
+                "title": "步驟 2：死區（−0.8 V ≤ <i>V</i><sub>out</sub> ≤ +0.8 V）與正電壓鉗位區",
+                "html": "<ul><li>在 <b>[−0.8 V, +0.8 V]</b> 之間，兩顆二極體皆逆偏／未達門檻，故 <span class=\"math\"><i>I</i><sub>in</sub> = 0</span>（斜率 = 0）。</li><li>當 <b><span class=\"math\"><i>I</i><sub>in</sub> &gt; 0</span></b> 時，<span class=\"math\"><i>D</i><sub>2</sub></span>（朝下）立刻導通鉗位於 <span class=\"math\"><i>V</i><sub>out</sub> = +0.8 V</span>（鉛垂向上）。</li></ul>"
+              }
+            ],
+            "pitfalls": [
+              "兩個轉折點都在橫軸上：(−0.8 V, 0) 與 (+0.8 V, 0)，切勿把左段斜率延伸過原點。"
+            ],
+            "finalAnswer": "雙轉折點 (−0.8 V, 0)、(+0.8 V, 0)｜斜率依序為 1/R_1、0、垂直 ∞"
+          }
+        },
+        {
+          "key": "d",
+          "label": "(d)",
+          "shortTitle": "(R1+D1上) // D2上",
+          "diagramImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q4_d.webp",
+              "caption": "Fig. 4(d) (R1+D1上) // D2上 電路圖"
+            }
+          ],
+          "solutionImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q4_sol_d.webp",
+              "caption": "Fig. 4(d) 解答圖表"
+            }
+          ],
+          "zhHint": "與 (b) 完全鏡像相反！兩顆二極體皆「朝上」，因此 <span class=\"math\"><i>I</i><sub>in</sub> ≤ 0</span> 由 <span class=\"math\"><i>D</i><sub>2</sub></span> 直接鉗位在 −0.8 V（<span class=\"math\"><i>R</i><sub>1</sub></span> 無壓降），<span class=\"math\"><i>V</i><sub>out</sub> &gt; −0.8 V</span> 則為零電流開路區。",
+          "zhGuide": {
+            "concept": "負向並聯鉗位電路：<span class=\"math\"><i>D</i><sub>2</sub></span> 與電流源並聯且朝上，負電流時直接將輸出鉗位於 −0.8 V；<span class=\"math\"><i>R</i><sub>1</sub></span> 因與朝上的 <span class=\"math\"><i>D</i><sub>1</sub></span> 串聯，頂點被鎖在 −0.8 V 故永遠沒有電流。",
+            "steps": [
+              {
+                "title": "步驟 1：<span class=\"math\"><i>I</i><sub>in</sub> ≤ 0</span>（<span class=\"math\"><i>D</i><sub>2</sub></span> 朝上鉗位）",
+                "html": "<p>任何負電流（往下抽取）全數從地經 <span class=\"math\"><i>D</i><sub>2</sub></span> 流出，使節點電位釘死在 <span class=\"math\"><i>V</i><sub>out</sub> = −0.8 V</span>（向下鉛垂線）。此時 <span class=\"math\"><i>R</i><sub>1</sub></span> 支路沒有任何壓降空間。</p>"
+              },
+              {
+                "title": "步驟 2：<span class=\"math\"><i>V</i><sub>out</sub> &gt; −0.8 V</span>（全數截止區）",
+                "html": "<p>當電壓大於 −0.8 V 時，<span class=\"math\"><i>D</i><sub>1</sub>, <i>D</i><sub>2</sub></span> 皆截止，因此 <span class=\"math\"><i>I</i><sub>in</sub> = 0</span>（水平線斜率 0，轉折點 <b>(−0.8 V, 0)</b>；注意此理想模型下無法承受 <span class=\"math\"><i>I</i><sub>in</sub> &gt; 0</span>）。</p>"
+              }
+            ],
+            "pitfalls": [
+              "記得寫出轉折點 (−0.8 V, 0)，並標註向下鉛垂線是 <span class=\"math\"><i>V</i><sub>out</sub> = −0.8 V</span>、水平段是 <span class=\"math\"><i>I</i><sub>in</sub> = 0</span>。"
+            ],
+            "finalAnswer": "轉折點 (−0.8 V, 0)｜I_in ≤ 0 鉛垂線 V_out = −0.8 V；V_out > −0.8 V 斜率 0 (I_in = 0)"
+          }
+        },
+        {
+          "key": "e",
+          "label": "(e)",
+          "shortTitle": "(R1+D1下) // D2上",
+          "diagramImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q4_e.webp",
+              "caption": "Fig. 4(e) (R1+D1下) // D2上 電路圖"
+            }
+          ],
+          "solutionImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q4_sol_e.webp",
+              "caption": "Fig. 4(e) 解答圖表"
+            }
+          ],
+          "zhHint": "與 (c) 對稱鏡像！負電流走 <span class=\"math\"><i>D</i><sub>2</sub></span>（−0.8 V 鉛垂向下），中間 [−0.8 V, +0.8 V] 是 <span class=\"math\"><i>I</i><sub>in</sub> = 0</span> 水平死區，超過 +0.8 V 後走 <span class=\"math\"><i>R</i><sub>1</sub></span>+<span class=\"math\"><i>D</i><sub>1</sub></span> 斜率 <span class=\"math\">1/<i>R</i><sub>1</sub></span>。",
+          "zhGuide": {
+            "concept": "負向鉗位＋正向電阻斜坡：在 (−0.8 V, 0) 到 (+0.8 V, 0) 之間沒有電流能流過，正電位端須突破 +0.8 V 後由 <span class=\"math\"><i>R</i><sub>1</sub></span> 承接電流斜率 <span class=\"math\">1/<i>R</i><sub>1</sub></span>。",
+            "steps": [
+              {
+                "title": "步驟 1：負電流鉗位與死區",
+                "html": "<ul><li><b><span class=\"math\"><i>I</i><sub>in</sub> ≤ 0</span></b>：<span class=\"math\"><i>D</i><sub>2</sub></span>（朝上）導通，鉛垂向下鉗位於 <span class=\"math\"><i>V</i><sub>out</sub> = −0.8 V</span>。</li><li><b><span class=\"math\">−0.8 V ≤ <i>V</i><sub>out</sub> ≤ +0.8 V</span></b>：兩支路皆不導通，<span class=\"math\"><i>I</i><sub>in</sub> = 0</span>（斜率 = 0）。</li></ul>"
+              },
+              {
+                "title": "步驟 2：<span class=\"math\"><i>V</i><sub>out</sub> &gt; +0.8 V</span> 正斜坡區（<span class=\"math\"><i>D</i><sub>1</sub></span> 朝下導通）",
+                "html": "<p><span class=\"math\"><i>D</i><sub>1</sub></span> 導通後，輸入電流經 <span class=\"math\"><i>R</i><sub>1</sub></span> 與 <span class=\"math\"><i>D</i><sub>1</sub></span> 下地，故：</p><div class=\"math-block\"><i>I</i><sub>in</sub> = <span class=\"frac\"><span><i>V</i><sub>out</sub> − 0.8 V</span><span><i>R</i><sub>1</sub></span></span> （從轉折點 <b>(+0.8 V, 0)</b> 延伸，斜率 = <span class=\"frac\"><span>1</span><span><i>R</i><sub>1</sub></span></span>）</div>"
+              }
+            ],
+            "pitfalls": [
+              "對照組 (c) 與 (e) 剛好是雙轉折點斜線朝左下 vs 朝右上，畫圖時特別檢查 <span class=\"math\"><i>D</i><sub>1</sub></span> 與 <span class=\"math\"><i>D</i><sub>2</sub></span> 誰負責水平/斜線與鉛垂。"
+            ],
+            "finalAnswer": "雙轉折點 (−0.8 V, 0)、(+0.8 V, 0)｜斜率依序為 垂直 ∞、0、1/R_1"
+          }
+        },
+        {
+          "key": "f",
+          "label": "(f)",
+          "shortTitle": "D2下並源 + D1上串R1",
+          "diagramImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q4_f.webp",
+              "caption": "Fig. 4(f) D2下並源 + D1上串R1 電路圖"
+            }
+          ],
+          "solutionImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q4_sol_f.webp",
+              "caption": "Fig. 4(f) 解答圖表"
+            }
+          ],
+          "zhHint": "超級陷阱題！看清楚圖中的 <span class=\"math\"><i>V</i><sub>out</sub></span> 並不是接在電流源上方，而是接在獨立接地電阻 <span class=\"math\"><i>R</i><sub>1</sub></span> 兩端！只要沒有電流流進 <span class=\"math\"><i>R</i><sub>1</sub></span>，<span class=\"math\"><i>V</i><sub>out</sub></span> 就直接等於 0 V！",
+          "zhGuide": {
+            "concept": "輸出移至串聯電阻支路（Corner Point 在原點 (0, 0)！）：<span class=\"math\"><i>D</i><sub>2</sub></span>（朝下）只保護 <span class=\"math\"><i>I</i><sub>in</sub> &gt; 0</span> 的電流源不開路並讓 <span class=\"math\"><i>D</i><sub>1</sub></span> 截止，此時 <span class=\"math\"><i>R</i><sub>1</sub></span> 無電流故 <span class=\"math\"><i>V</i><sub>out</sub> = 0 V</span>；<span class=\"math\"><i>I</i><sub>in</sub> &lt; 0</span> 才經 <span class=\"math\"><i>R</i><sub>1</sub></span> 與 <span class=\"math\"><i>D</i><sub>1</sub></span> 抽流。",
+            "steps": [
+              {
+                "title": "步驟 1：確認轉折點在原點 (0, 0) 而非 ±0.8 V",
+                "html": "<p>本題 <span class=\"math\"><i>V</i><sub>out</sub> = <i>I</i><sub>R1</sub>·<i>R</i><sub>1</sub></span>（量在 <span class=\"math\"><i>R</i><sub>1</sub></span> 兩端）。當 <b><span class=\"math\"><i>I</i><sub>in</sub> &gt; 0</span></b> 時，全部電流往右下方朝下的 <span class=\"math\"><i>D</i><sub>2</sub></span> 流走，左側節點被拉成 0.8 V，使得朝上的 <span class=\"math\"><i>D</i><sub>1</sub></span> 逆偏截止 ⇒ 沒有電流經過 <span class=\"math\"><i>R</i><sub>1</sub></span>，故 <span class=\"math\"><i>V</i><sub>out</sub> = 0 V</span>（正縱軸鉛垂線）。</p>"
+              },
+              {
+                "title": "步驟 2：負電流區 <span class=\"math\"><i>I</i><sub>in</sub> &lt; 0</span>（<span class=\"math\"><i>D</i><sub>1</sub></span> 朝上導通）",
+                "html": "<p>當 <b><span class=\"math\"><i>I</i><sub>in</sub> &lt; 0</span></b>（電源往下抽電流），<span class=\"math\"><i>D</i><sub>2</sub></span> 截止，電流只能從地往上經過 <span class=\"math\"><i>R</i><sub>1</sub></span> 與朝上的 <span class=\"math\"><i>D</i><sub>1</sub></span> 流入電流源（此時電流源端電位為 <span class=\"math\"><i>V</i><sub>out</sub> − 0.8 V &lt; −0.8 V</span>）。由歐姆定律：</p><div class=\"math-block\"><i>I</i><sub>in</sub> = <span class=\"frac\"><span><i>V</i><sub>out</sub></span><span><i>R</i><sub>1</sub></span></span> （<i>V</i><sub>out</sub> &lt; 0，經過原點 <b>(0, 0)</b>，斜率 = <span class=\"frac\"><span>1</span><span><i>R</i><sub>1</sub></span></span>）</div>"
+              }
+            ],
+            "pitfalls": [
+              "絕對不要把轉折點畫在 (−0.8 V, 0) 或 (+0.8 V, 0)！<span class=\"math\"><i>D</i><sub>1</sub></span> 的 0.8 V 壓降只會讓「電流源端」比 <span class=\"math\"><i>V</i><sub>out</sub></span> 低 0.8 V，不會改變 <span class=\"math\"><i>V</i><sub>out</sub> = <i>I</i><sub>in</sub>·<i>R</i><sub>1</sub></span> 的斜線通過原點 (0, 0)。"
+            ],
+            "finalAnswer": "轉折點 (0, 0)｜V_out < 0 斜率 1/R_1；I_in > 0 鉛垂線 V_out = 0"
+          }
+        },
+        {
+          "key": "g",
+          "label": "(g)",
+          "shortTitle": "D2上並源 + D1上串R1",
+          "diagramImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q4_g.webp",
+              "caption": "Fig. 4(g) D2上並源 + D1上串R1 電路圖"
+            }
+          ],
+          "solutionImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q4_sol_g.webp",
+              "caption": "Fig. 4(g) 解答圖表"
+            }
+          ],
+          "zhHint": "兩顆二極體同時朝上！但 <span class=\"math\"><i>V</i><sub>out</sub></span> 在 <span class=\"math\"><i>D</i><sub>1</sub></span> 下方的 <span class=\"math\"><i>R</i><sub>1</sub></span> 兩端：當 <span class=\"math\"><i>I</i><sub>in</sub> ≤ 0</span> 電流直接走 <span class=\"math\"><i>D</i><sub>2</sub></span>；當 <span class=\"math\"><i>I</i><sub>in</sub> &gt; 0</span> 兩條路都逆偏／被 <span class=\"math\"><i>D</i><sub>2</sub></span> 關死，<span class=\"math\"><i>R</i><sub>1</sub></span> 根本不可能流到電流。",
+          "zhGuide": {
+            "concept": "純單向半鉛垂線特性：<span class=\"math\"><i>I</i><sub>in</sub> ≤ 0</span> 時由與電流源並聯且朝上的 <span class=\"math\"><i>D</i><sub>2</sub></span> 全部吸收，左側端點電壓為 −0.8 V，使得同為朝上的 <span class=\"math\"><i>D</i><sub>1</sub></span> 跨壓不足（<span class=\"math\"><i>R</i><sub>1</sub></span> 無電流），因此 <span class=\"math\"><i>V</i><sub>out</sub></span> 恆為 0 V。",
+            "steps": [
+              {
+                "title": "步驟 1：分析 <span class=\"math\"><i>I</i><sub>in</sub> ≤ 0</span>（<span class=\"math\"><i>D</i><sub>2</sub></span> 導通）",
+                "html": "<p>電流由地經朝上的 <span class=\"math\"><i>D</i><sub>2</sub></span> 流入負向電流源，電流源上端電壓被釘在 −0.8 V。若 <span class=\"math\"><i>D</i><sub>1</sub></span>（朝上）也導通，需有電流從地往上經 <span class=\"math\"><i>R</i><sub>1</sub></span> 使 <span class=\"math\"><i>V</i><sub>out</sub> &lt; 0</span>，但這會讓 <span class=\"math\"><i>V</i><sub>out</sub> − (−0.8 V) &lt; 0.8 V</span> 矛盾！因此 <span class=\"math\"><i>D</i><sub>1</sub></span> 永遠截止，<span class=\"math\"><i>R</i><sub>1</sub></span> 零電流 ⇒ <b><span class=\"math\"><i>V</i><sub>out</sub> = 0 V</span>（僅 <span class=\"math\"><i>I</i><sub>in</sub> ≤ 0</span> 的負半鉛垂線）</b>。</p>"
+              },
+              {
+                "title": "步驟 2：檢查 <span class=\"math\"><i>I</i><sub>in</sub> &gt; 0</span> 的極限",
+                "html": "<p>若 <span class=\"math\"><i>I</i><sub>in</sub> &gt; 0</span>，則 <span class=\"math\"><i>D</i><sub>2</sub></span> 與 <span class=\"math\"><i>D</i><sub>1</sub></span> 同時逆偏開路，沒有任何迴路可通（理想定電流源無有限電壓解），故曲線停在端點 <b>(0, 0)</b>。</p>"
+              }
+            ],
+            "pitfalls": [
+              "畫圖時只畫下半條縱軸（從原點 (0, 0) 往下延伸），並標註端點 (0, 0) 與「<span class=\"math\"><i>I</i><sub>in</sub> &gt; 0</span> 無有限解」。"
+            ],
+            "finalAnswer": "端點 (0, 0)｜僅存在 I_in ≤ 0 之鉛垂線 V_out = 0（無有限 I_in > 0 解）"
+          }
+        },
+        {
+          "key": "h",
+          "label": "(h)",
+          "shortTitle": "D2上並源 + D1下串R1",
+          "diagramImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q4_h.webp",
+              "caption": "Fig. 4(h) D2上並源 + D1下串R1 電路圖"
+            }
+          ],
+          "solutionImages": [
+            {
+              "src": "./assets/electronics-ch6/m1_q4_sol_h.webp",
+              "caption": "Fig. 4(h) 解答圖表"
+            }
+          ],
+          "zhHint": "<span class=\"math\"><i>D</i><sub>2</sub></span> 朝上並接電源、<span class=\"math\"><i>D</i><sub>1</sub></span> 朝下串接 <span class=\"math\"><i>R</i><sub>1</sub></span>（且 <span class=\"math\"><i>V</i><sub>out</sub></span> 量在 <span class=\"math\"><i>R</i><sub>1</sub></span> 兩端）！<span class=\"math\"><i>I</i><sub>in</sub> ≤ 0</span> 時走 <span class=\"math\"><i>D</i><sub>2</sub></span> 使 <span class=\"math\"><i>V</i><sub>out</sub> = 0 V</span>；<span class=\"math\"><i>I</i><sub>in</sub> &gt; 0</span> 時電流經 <span class=\"math\"><i>D</i><sub>1</sub></span> 灌入 <span class=\"math\"><i>R</i><sub>1</sub></span> 得斜率 <span class=\"math\">1/<i>R</i><sub>1</sub></span>，轉折點同樣在原點 (0, 0)！",
+          "zhGuide": {
+            "concept": "(f) 的完全對稱版：負電流交給朝上的 <span class=\"math\"><i>D</i><sub>2</sub></span> 使 <span class=\"math\"><i>R</i><sub>1</sub></span> 維持 0 V（負縱軸鉛垂）；正電流被迫經朝下的 <span class=\"math\"><i>D</i><sub>1</sub></span> 流過 <span class=\"math\"><i>R</i><sub>1</sub></span> 產生正電壓 <span class=\"math\"><i>V</i><sub>out</sub> = <i>I</i><sub>in</sub>·<i>R</i><sub>1</sub></span>（斜率 <span class=\"math\">1/<i>R</i><sub>1</sub></span>，過原點 (0, 0)）。",
+            "steps": [
+              {
+                "title": "步驟 1：<span class=\"math\"><i>I</i><sub>in</sub> ≤ 0</span>（<span class=\"math\"><i>D</i><sub>2</sub></span> 朝上導通）",
+                "html": "<p>負電流全部走 <span class=\"math\"><i>D</i><sub>2</sub></span>，左端為 −0.8 V，右方 <span class=\"math\"><i>D</i><sub>1</sub></span> 朝下自然逆偏截止，故 <span class=\"math\"><i>R</i><sub>1</sub></span> 電流為 0 ⇒ <b><span class=\"math\"><i>V</i><sub>out</sub> = 0 V</span></b>（沿負縱軸鉛垂向下）。</p>"
+              },
+              {
+                "title": "步驟 2：<span class=\"math\"><i>I</i><sub>in</sub> &gt; 0</span>（<span class=\"math\"><i>D</i><sub>1</sub></span> 朝下導通流入 <span class=\"math\"><i>R</i><sub>1</sub></span>）",
+                "html": "<p>正電流經 <span class=\"math\"><i>D</i><sub>1</sub></span>（壓降 0.8 V 留在左側電流源端變成 <span class=\"math\"><i>V</i><sub>out</sub> + 0.8 V</span>）全數注入 <span class=\"math\"><i>R</i><sub>1</sub></span>，因此輸出端直接滿足歐姆定律：</p><div class=\"math-block\"><i>I</i><sub>in</sub> = <span class=\"frac\"><span><i>V</i><sub>out</sub></span><span><i>R</i><sub>1</sub></span></span> （<i>V</i><sub>out</sub> &gt; 0，由原點 <b>(0, 0)</b> 出發，斜率 = <span class=\"frac\"><span>1</span><span><i>R</i><sub>1</sub></span></span>）</div>"
+              }
+            ],
+            "pitfalls": [
+              "重點再次確認：<span class=\"math\"><i>D</i><sub>1</sub></span> 的 0.8 V 壓降只增加「電流源端」電壓，而考卷標出的 <span class=\"math\"><i>V</i><sub>out</sub></span> 只量在接地電阻 <span class=\"math\"><i>R</i><sub>1</sub></span> 兩端，因此曲線必定在原點 (0, 0) 轉折！"
+            ],
+            "finalAnswer": "轉折點 (0, 0)｜I_in ≤ 0 鉛垂線 V_out = 0；V_out > 0 斜率 1/R_1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "m1.5",
+      "kind": "midterm1",
+      "number": "5",
+      "section": "midterm1",
+      "displayTitle": "期中一 第 5 題（12%）",
+      "subtitle": "115-1 國立中興大學 電子學 (I) 第一次段考｜許恒銘老師",
+      "points": 12,
+      "ready": true,
+      "essential": true,
+      "design": false,
+      "difficulty": 1,
+      "devices": [
+        "Zener Diode"
+      ],
+      "topics": [
+        "雙 Zener 穩壓器",
+        "功率計算",
+        "節點電流分析"
+      ],
+      "keywords": "midterm1 期中一 dual Zener 15V 7V 5V Vout power dissipation R1 R2 R3",
+      "enProblem": "<p>(12%) The Zener diode regulator shown in Fig. 5 is powered by a supply voltage of <span class=\"math\"><i>V</i><sub>S</sub> = 15 V</span>. The circuit components have the following values: <span class=\"math\"><i>R</i><sub>1</sub> = 10 kΩ</span>, <span class=\"math\"><i>R</i><sub>2</sub> = 100 kΩ</span> and <span class=\"math\"><i>R</i><sub>3</sub> = 100 kΩ</span>. The Zener diodes are modeled using the parameter for <span class=\"math\"><i>Z</i><sub>1</sub></span>: <span class=\"math\"><i>V</i><sub>Z1</sub> = 7 V</span>, <span class=\"math\"><i>R</i><sub>z1</sub> = 0 Ω</span>, and <span class=\"math\"><i>Z</i><sub>2</sub></span>: <span class=\"math\"><i>V</i><sub>Z2</sub> = 5 V</span>, <span class=\"math\"><i>R</i><sub>z2</sub> = 0 Ω</span>. Please find the output voltage <span class=\"math\"><i>V</i><sub>out</sub></span> and the power dissipation of all components for diodes <span class=\"math\"><i>Z</i><sub>1</sub></span>, <span class=\"math\"><i>Z</i><sub>2</sub></span>, and resistors <span class=\"math\"><i>R</i><sub>1</sub></span>, <span class=\"math\"><i>R</i><sub>2</sub></span> and <span class=\"math\"><i>R</i><sub>3</sub></span>.</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q5_fig.webp",
+          "caption": "Fig. 5 雙 Zener 串接穩壓器電路圖"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q5_raw.webp",
+          "caption": "原考卷第 5 題完整題目掃描圖"
+        }
+      ],
+      "problemImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q5_raw.webp",
+          "caption": "原考卷第 5 題完整題目掃描圖"
+        },
+        {
+          "src": "./assets/electronics-ch6/m1_q5_fig.webp",
+          "caption": "Fig. 5 雙 Zener 串接穩壓器電路圖"
+        }
+      ],
+      "solutionImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q5_sol.webp",
+          "caption": "第 5 題節點電壓、支路電流與全元件功耗解答圖"
+        }
+      ],
+      "zhTranslation": "圖 5 所示之雙稽納二極體穩壓器由 <span class=\"math\"><i>V</i><sub>S</sub> = 15 V</span> 電源供電，元件參數為 <span class=\"math\"><i>R</i><sub>1</sub> = 10 kΩ</span>、<span class=\"math\"><i>R</i><sub>2</sub> = 100 kΩ</span>、<span class=\"math\"><i>R</i><sub>3</sub> = 100 kΩ</span>；稽納二極體參數分別為 <span class=\"math\"><i>Z</i><sub>1</sub></span>（<span class=\"math\"><i>V</i><sub>Z1</sub> = 7 V, <i>R</i><sub>z1</sub> = 0 Ω</span>）與 <span class=\"math\"><i>Z</i><sub>2</sub></span>（<span class=\"math\"><i>V</i><sub>Z2</sub> = 5 V, <i>R</i><sub>z2</sub> = 0 Ω</span>）。試求輸出電壓 <span class=\"math\"><i>V</i><sub>out</sub></span> 以及所有元件（<span class=\"math\"><i>Z</i><sub>1</sub>, <i>Z</i><sub>2</sub>, <i>R</i><sub>1</sub>, <i>R</i><sub>2</sub>, <i>R</i><sub>3</sub></span>）的消耗功率。",
+      "zhHint": "先看清楚 <span class=\"math\"><i>V</i><sub>out</sub></span> 的「+」在最上側（<span class=\"math\"><i>R</i><sub>2</sub></span> 上端）、「−」在最下側（<span class=\"math\"><i>R</i><sub>3</sub></span> 下端）。若兩顆 Zener 皆崩潰，則分別把 <span class=\"math\"><i>R</i><sub>2</sub></span> 穩在 7 V、<span class=\"math\"><i>R</i><sub>3</sub></span> 穩在 5 V，算出各電流後務必驗算 <span class=\"math\"><i>I</i><sub>Z1</sub> &gt; 0</span> 且 <span class=\"math\"><i>I</i><sub>Z2</sub> &gt; 0</span>！",
+      "zhGuide": {
+        "concept": "兩顆理想 Zener 串聯後，分別並聯於 <span class=\"math\"><i>R</i><sub>2</sub></span> 與 <span class=\"math\"><i>R</i><sub>3</sub></span>，先檢驗開路分壓是否足以同時擊穿兩個 Zener（<span class=\"math\">15 × 200k / 210k = 14.29 V &gt; 12 V</span>），再用 KCL 求出每顆 Zener 各自的逆向電流即可算功率，最後可用能量守恆驗算！",
+        "steps": [
+          {
+            "title": "步驟 1：假設雙 Zener 同時崩潰並求輸出電壓 <i>V</i><sub>out</sub>",
+            "html": "<p>先檢查 <span class=\"math\"><i>D</i><sub>1</sub>, <i>D</i><sub>2</sub></span> 都不導通時右側總分壓為 <span class=\"math\">15 × 200 / (10 + 200) = 14.29 V &gt; 7 + 5 = 12 V</span>，故兩顆 Zener 皆進入逆向崩潰穩壓區：</p><div class=\"math-block\"><i>V</i><sub>mid</sub> = <i>V</i><sub>Z2</sub> = 5.00 V，　<b><i>V</i><sub>out</sub> = <i>V</i><sub>Z1</sub> + <i>V</i><sub>Z2</sub> = 7 + 5 = 12.00 V</b></div><p>（註：<span class=\"math\">+</span> 在最頂端節點、<span class=\"math\">−</span> 在最底端參考線，即橫跨整個 <span class=\"math\"><i>R</i><sub>2</sub> + <i>R</i><sub>3</sub></span> 兩端。）</p>"
+          },
+          {
+            "title": "步驟 2：求各電阻支路電流 <i>i</i><sub>1</sub>, <i>i</i><sub>2</sub>, <i>i</i><sub>3</sub> 與稽納電流 <i>I</i><sub>Z1</sub>, <i>I</i><sub>Z2</sub>",
+            "html": "<div class=\"math-block\"><i>i</i><sub>1</sub> = <span class=\"frac\"><span>15 − 12</span><span>10 kΩ</span></span> = 0.30 mA，　<i>i</i><sub>2</sub> = <span class=\"frac\"><span>7</span><span>100 kΩ</span></span> = 0.07 mA，　<i>i</i><sub>3</sub> = <span class=\"frac\"><span>5</span><span>100 kΩ</span></span> = 0.05 mA</div><p>由節點 KCL 求流經 <span class=\"math\"><i>Z</i><sub>1</sub></span> 與 <span class=\"math\"><i>Z</i><sub>2</sub></span> 的電流（並確認兩者皆大於 0）：</p><div class=\"math-block\"><i>I</i><sub>Z1</sub> = <i>i</i><sub>1</sub> − <i>i</i><sub>2</sub> = 0.30 − 0.07 = 0.23 mA (&gt; 0)</div><div class=\"math-block\"><i>I</i><sub>Z2</sub> = <i>I</i><sub>Z1</sub> + <i>i</i><sub>2</sub> − <i>i</i><sub>3</sub> = <i>i</i><sub>1</sub> − <i>i</i><sub>3</sub> = 0.30 − 0.05 = 0.25 mA (&gt; 0)</div>"
+          },
+          {
+            "title": "步驟 3：計算所有元件消耗功率並以能量守恆驗算",
+            "html": "<div class=\"formula-table-wrap\"><table class=\"formula-table\"><thead><tr><th>元件</th><th>端電壓 × 電流</th><th>消耗功率</th></tr></thead><tbody><tr><td class=\"formula-kv-name\">Zener <i>Z</i><sub>1</sub></td><td>7 V × 0.23 mA</td><td class=\"formula-kv-expr\"><b>1.61 mW</b></td></tr><tr><td class=\"formula-kv-name\">Zener <i>Z</i><sub>2</sub></td><td>5 V × 0.25 mA</td><td class=\"formula-kv-expr\"><b>1.25 mW</b></td></tr><tr><td class=\"formula-kv-name\">電阻 <i>R</i><sub>1</sub> (10 kΩ)</td><td>(15 − 12) V × 0.30 mA</td><td class=\"formula-kv-expr\"><b>0.90 mW</b></td></tr><tr><td class=\"formula-kv-name\">電阻 <i>R</i><sub>2</sub> (100 kΩ)</td><td>7 V × 0.07 mA</td><td class=\"formula-kv-expr\"><b>0.49 mW</b></td></tr><tr><td class=\"formula-kv-name\">電阻 <i>R</i><sub>3</sub> (100 kΩ)</td><td>5 V × 0.05 mA</td><td class=\"formula-kv-expr\"><b>0.25 mW</b></td></tr></tbody></table></div><p><b>總功率驗算</b>：五者總和 = <span class=\"math\">1.61 + 1.25 + 0.90 + 0.49 + 0.25 = 4.50 mW</span>，剛好等於電源供給總功率 <span class=\"math\"><i>V</i><sub>S</sub> × <i>i</i><sub>1</sub> = 15 V × 0.30 mA = 4.50 mW</span>！</p>"
+          }
+        ],
+        "pitfalls": [
+          "計算 <span class=\"math\"><i>I</i><sub>Z2</sub></span> 時不要忘了中間水平連線也會把 <span class=\"math\"><i>i</i><sub>2</sub> − <i>i</i><sub>3</sub> = 0.02 mA</span> 灌入 <span class=\"math\"><i>Z</i><sub>2</sub></span>，所以 <span class=\"math\"><i>I</i><sub>Z2</sub> = 0.25 mA</span>（不等於 <span class=\"math\"><i>I</i><sub>Z1</sub></span>）！",
+          "算完 5 個功耗記得加起來核對 <span class=\"math\"><i>V</i><sub>S</sub><i>i</i><sub>1</sub> = 4.50 mW</span>，一秒就能確定有沒有算錯。"
+        ],
+        "finalAnswer": "V_out = 12 V；P_Z1 = 1.61 mW, P_Z2 = 1.25 mW, P_R1 = 0.90 mW, P_R2 = 0.49 mW, P_R3 = 0.25 mW"
+      }
+    },
+    {
+      "id": "m1.6",
+      "kind": "midterm1",
+      "number": "6",
+      "section": "midterm1",
+      "displayTitle": "期中一 第 6 題（12%）",
+      "subtitle": "115-1 國立中興大學 電子學 (I) 第一次段考｜許恒銘老師",
+      "points": 12,
+      "ready": true,
+      "essential": true,
+      "design": false,
+      "difficulty": 1,
+      "devices": [
+        "PN Diode",
+        "定壓降模型 VD = 0.7 V"
+      ],
+      "topics": [
+        "半波整流器",
+        "三角波平均值",
+        "平均輸出電壓"
+      ],
+      "keywords": "midterm1 期中一 half wave rectifier triangular 6V peak-to-peak average 0.7V",
+      "enProblem": "<p>(12%) Consider a half wave rectifier circuit is illustrated in Fig. 6. The input voltage <i>v</i><sub>s</sub> is built a triangular-wave input of 6-V peak-to-peak amplitude and zero average. The load is connected with a <span class=\"math\"><i>R</i> = 1 kΩ</span> resistor. Assume the diode using a constant voltage drop model with <span class=\"math\"><i>V</i><sub>D</sub> = 0.7 V</span>. Please find the average value of the output voltage <span class=\"math\"><i>v</i><sub>out</sub></span>.</p>",
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q6_fig.webp",
+          "caption": "Fig. 6 半波整流器電路圖（已清除原卷手寫筆記）"
+        }
+      ],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q6_raw.webp",
+          "caption": "原考卷第 6 題完整題目掃描圖"
+        }
+      ],
+      "problemImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q6_raw.webp",
+          "caption": "原考卷第 6 題完整題目掃描圖"
+        },
+        {
+          "src": "./assets/electronics-ch6/m1_q6_fig.webp",
+          "caption": "Fig. 6 半波整流器電路圖（已清除原卷手寫筆記）"
+        }
+      ],
+      "solutionImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q6_sol.webp",
+          "caption": "第 6 題解答波形圖：三角波輸入 vs 整流輸出三角形面積積分"
+        }
+      ],
+      "zhTranslation": "考慮圖 6 所示之半波整流器電路，輸入電壓 <span class=\"math\"><i>v</i><sub>s</sub></span> 為峰對峰值 6 V 且平均值為零的三角波，負載連接 <span class=\"math\"><i>R</i> = 1 kΩ</span> 電阻。假設二極體採用定壓降模型且 <span class=\"math\"><i>V</i><sub>D</sub> = 0.7 V</span>，試求輸出電壓 <span class=\"math\"><i>v</i><sub>out</sub></span> 的平均值。",
+      "zhHint": "1. 「6 V 峰對峰值（peak-to-peak）且零平均的對稱三角波」代表波形在 <b>−3 V 到 +3 V</b> 之間線性振盪，不要誤當成峰值 ±6 V！<br>2. 輸出只有當 <span class=\"math\"><i>v</i><sub>s</sub> &gt; 0.7 V</span> 時才會形成高度為 <span class=\"math\">3 − 0.7 = 2.3 V</span> 的小三角形，直接算三角形面積除以週期 <span class=\"math\"><i>T</i></span> 最快！",
+      "zhGuide": {
+        "concept": "對稱三角波在電壓區間 <span class=\"math\">[−3 V, +3 V]</span> 上具有均勻的時間分佈，因此整流後每一週期的輸出波形是一個等腰小三角形，直接用「相似三角形底邊比例 × 三角形面積」即可一分鐘算出精確分數與小數！",
+        "steps": [
+          {
+            "title": "步驟 1：釐清輸入三角波範圍與輸出波形函數",
+            "html": "<p>因為峰對峰值（peak-to-peak）為 6 V 且平均值為 0，輸入三角波之上下峰值為：</p><div class=\"math-block\"><i>v</i><sub>s,max</sub> = +3 V，　<i>v</i><sub>s,min</sub> = −3 V　（總擺幅 Δ<i>V</i> = 6 V）</div><p>在 <span class=\"math\"><i>V</i><sub>D</sub> = 0.7 V</span> 的定壓降模型下，當 <span class=\"math\"><i>v</i><sub>s</sub> ≥ 0.7 V</span> 時二極體導通，否則截止（<span class=\"math\"><i>v</i><sub>out</sub> = 0</span>）：</p><div class=\"math-block\"><i>v</i><sub>out</sub>(<i>t</i>) = max(<i>v</i><sub>s</sub>(<i>t</i>) − 0.7 V, 0)</div><p>故輸出峰值為 <span class=\"math\">3 − 0.7 = 2.3 V</span>。</p>"
+          },
+          {
+            "title": "步驟 2：用幾何面積或積分求輸出平均電壓 <i>V</i><sub>out,avg</sub>",
+            "html": "<p>在三角波的一個完整週期 <span class=\"math\"><i>T</i></span> 內，波形從 −3 V 線性爬升到 +3 V、再線性下降到 −3 V（總垂直跨度對單側都是 6 V）。<span class=\"math\"><i>v</i><sub>s</sub> &gt; 0.7 V</span> 所佔的時間比例等於電壓比例：</p><div class=\"math-block\"><span class=\"frac\"><span><i>t</i><sub>on</sub></span><span><i>T</i></span></span> = <span class=\"frac\"><span>3 − 0.7</span><span>3 − (−3)</span></span> = <span class=\"frac\"><span>2.3</span><span>6</span></span></div><p>該導通區間之輸出 <span class=\"math\"><i>v</i><sub>out</sub>(<i>t</i>)</span> 恰好構成一個底為 <span class=\"math\"><i>t</i><sub>on</sub></span>、高為 <span class=\"math\">2.3 V</span> 的三角形，故平均值為：</p><div class=\"math-block\"><i>V</i><sub>out,avg</sub> = <span class=\"frac\"><span>1</span><span><i>T</i></span></span> ( <span class=\"frac\"><span>1</span><span>2</span></span> · <i>t</i><sub>on</sub> · 2.3 V ) = <span class=\"frac\"><span>1</span><span>2</span></span> · <span class=\"frac\"><span>2.3</span><span>6</span></span> · 2.3 = <span class=\"frac\"><span>(2.3)<sup>2</sup></span><span>12</span></span> = <span class=\"frac\"><span>529</span><span>1200</span></span> V ≈ <b>0.4408 V</b></div><p>（註：<span class=\"math\"><i>R</i> = 1 kΩ</span> 用於決定負載電流 <span class=\"math\"><i>I</i><sub>o,avg</sub> = 0.4408 mA</span>，在定壓降模型下不影響輸出電壓值。）</p>"
+          }
+        ],
+        "pitfalls": [
+          "最常見失分點：把「6-V peak-to-peak」誤看成「±6 V（12 Vpp）」，考卷上有同學在圖旁寫了 6V 要特別注意題目文字寫的是 <b>6-V peak-to-peak amplitude and zero average</b>，所以峰值是 ±3 V！",
+          "記得三角形面積還要乘 <span class=\"math\">1/2</span>，不能直接用矩形近似或忘記乘導通時間佔空比 <span class=\"math\">2.3/6</span>。"
+        ],
+        "finalAnswer": "V_out,avg = 529 / 1200 V ≈ 0.4408 V"
+      }
+    },
+    {
+      "id": "m1.7",
+      "kind": "midterm1",
+      "number": "7",
+      "section": "midterm1",
+      "displayTitle": "期中一 第 7 題（12%）",
+      "subtitle": "115-1 國立中興大學 電子學 (I) 第一次段考｜許恒銘老師",
+      "points": 12,
+      "ready": true,
+      "essential": true,
+      "design": false,
+      "difficulty": 1,
+      "devices": [
+        "PN Junction"
+      ],
+      "topics": [
+        "逆向飽和電流 IS",
+        "擴散長度 Lp/Ln",
+        "摻雜變異極值"
+      ],
+      "keywords": "midterm1 期中一 reverse saturation current IS diffusion length doping 15%",
+      "enProblem": "<p>(12%) The parameters of reverse-biased <i>pn</i> junction with uniform doping of silicon semiconductor are <span class=\"math\"><i>N</i><sub>A</sub> = 1×10<sup>16</sup> cm<sup>−3</sup></span>, <span class=\"math\"><i>N</i><sub>D</sub> = 2×10<sup>15</sup> cm<sup>−3</sup></span>, <span class=\"math\"><i>n</i><sub>i</sub> = 1.5×10<sup>10</sup> cm<sup>−3</sup></span>, <span class=\"math\"><i>D</i><sub>p</sub> = 10 cm<sup>2</sup>/s</span>, <span class=\"math\"><i>D</i><sub>n</sub> = 20 cm<sup>2</sup>/s</span>, <span class=\"math\"><i>τ</i><sub>p0</sub> = <i>τ</i><sub>n0</sub> = 8×10<sup>−6</sup> s</span> and <span class=\"math\"><i>A</i><sub>pn</sub> = 10<sup>−3</sup> cm<sup>2</sup></span>.</p><div class=\"en-subparts\"><div><b>(a)</b> Please calculate the reverse saturation current <span class=\"math\"><i>I</i><sub>S</sub></span>.</div><div><b>(b)</b> If the <span class=\"math\"><i>N</i><sub>A</sub></span> and <span class=\"math\"><i>N</i><sub>D</sub></span> are change by <span class=\"math\">±15%</span>, calculate the maximum and minimum reverse currents.</div></div>",
+      "diagramImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q7_raw.webp",
+          "caption": "原考卷第 7 題完整題目掃描圖"
+        }
+      ],
+      "problemImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q7_raw.webp",
+          "caption": "原考卷第 7 題完整題目掃描圖"
+        }
+      ],
+      "solutionImages": [
+        {
+          "src": "./assets/electronics-ch6/m1_q7_sol.webp",
+          "caption": "第 7 題完整計算推導圖解（IS 與 ±15% 極值）"
+        }
+      ],
+      "zhTranslation": "有一均勻摻雜之矽（Si）逆向偏壓 <i>pn</i> 接面，其參數如下：<span class=\"math\"><i>N</i><sub>A</sub> = 1×10<sup>16</sup> cm<sup>−3</sup></span>、<span class=\"math\"><i>N</i><sub>D</sub> = 2×10<sup>15</sup> cm<sup>−3</sup></span>、<span class=\"math\"><i>n</i><sub>i</sub> = 1.5×10<sup>10</sup> cm<sup>−3</sup></span>、<span class=\"math\"><i>D</i><sub>p</sub> = 10 cm<sup>2</sup>/s</span>、<span class=\"math\"><i>D</i><sub>n</sub> = 20 cm<sup>2</sup>/s</span>、<span class=\"math\"><i>τ</i><sub>p0</sub> = <i>τ</i><sub>n0</sub> = 8×10<sup>−6</sup> s</span>，接面截面積 <span class=\"math\"><i>A</i><sub>pn</sub> = 10<sup>−3</sup> cm<sup>2</sup></span>。<br>(a) 請計算逆向飽和電流 <span class=\"math\"><i>I</i><sub>S</sub></span>。<br>(b) 若 <span class=\"math\"><i>N</i><sub>A</sub></span> 與 <span class=\"math\"><i>N</i><sub>D</sub></span> 各自變動 <span class=\"math\">±15%</span>，試求最大與最小逆向電流。",
+      "zhHint": "(a) 先從 <span class=\"math\"><i>L</i><sub>p</sub> = √(<i>D</i><sub>p</sub><i>τ</i><sub>p0</sub>)</span> 與 <span class=\"math\"><i>L</i><sub>n</sub> = √(<i>D</i><sub>n</sub><i>τ</i><sub>n0</sub>)</span> 算出擴散長度（注意全部都使用 cm 與 s 的一貫單位就不用換算 m！），再代入 <span class=\"math\"><i>I</i><sub>S</sub> = <i>qA n</i><sub>i</sub><sup>2</sup> (<i>D</i><sub>p</sub>/(<i>L</i><sub>p</sub><i>N</i><sub>D</sub>) + <i>D</i><sub>n</sub>/(<i>L</i><sub>n</sub><i>N</i><sub>A</sub>))</span>。<br>(b) 注意 <span class=\"math\"><i>I</i><sub>S</sub></span> 和 <span class=\"math\"><i>N</i><sub>A</sub>, <i>N</i><sub>D</sub></span> 成<b>反比</b>！所以摻雜減 15%（0.85 倍）才會產生最大電流，增 15%（1.15 倍）才會產生最小電流。",
+      "zhGuide": {
+        "concept": "在充足逆偏（<span class=\"math\">−<i>V</i><sub>R</sub> ≪ −<i>V</i><sub>T</sub></span>）下，二極體逆向電流大小趨近常數 <span class=\"math\"><i>I</i><sub>S</sub></span>（由少數載子擴散決定）；由於兩項都反比於多數載子摻雜濃度 <span class=\"math\"><i>N</i><sub>D</sub></span> 與 <span class=\"math\"><i>N</i><sub>A</sub></span>，濃度同時同比例縮放時，<span class=\"math\"><i>I</i><sub>S</sub></span> 直接反比縮放。",
+        "steps": [
+          {
+            "title": "步驟 1：計算少數載子擴散長度 <i>L</i><sub>p</sub> 與 <i>L</i><sub>n</sub>",
+            "html": "<div class=\"math-block\"><i>L</i><sub>p</sub> = √(<i>D</i><sub>p</sub><i>τ</i><sub>p0</sub>) = √(10 × 8×10<sup>−6</sup>) = √(8×10<sup>−5</sup>) = 8.944×10<sup>−3</sup> cm</div><div class=\"math-block\"><i>L</i><sub>n</sub> = √(<i>D</i><sub>n</sub><i>τ</i><sub>n0</sub>) = √(20 × 8×10<sup>−6</sup>) = √(1.6×10<sup>−4</sup>) = 1.265×10<sup>−2</sup> cm</div>"
+          },
+          {
+            "title": "(a) 計算標稱逆向飽和電流 <i>I</i><sub>S</sub>",
+            "html": "<p>全部使用 cm<sup>2</sup>、cm<sup>−3</sup>、s 的一致單位，取基本電荷 <span class=\"math\"><i>q</i> = 1.602×10<sup>−19</sup> C</span>：</p><div class=\"math-block\"><span class=\"frac\"><span><i>D</i><sub>p</sub></span><span><i>L</i><sub>p</sub><i>N</i><sub>D</sub></span></span> = <span class=\"frac\"><span>10</span><span>(8.944×10<sup>−3</sup>)(2×10<sup>15</sup>)</span></span> = 5.590×10<sup>−13</sup> cm<sup>4</sup>/s</div><div class=\"math-block\"><span class=\"frac\"><span><i>D</i><sub>n</sub></span><span><i>L</i><sub>n</sub><i>N</i><sub>A</sub></span></span> = <span class=\"frac\"><span>20</span><span>(1.265×10<sup>−2</sup>)(1×10<sup>16</sup>)</span></span> = 1.581×10<sup>−13</sup> cm<sup>4</sup>/s</div><div class=\"math-block\"><i>I</i><sub>S</sub> = <i>qA</i><sub>pn</sub><i>n</i><sub>i</sub><sup>2</sup>(<span class=\"frac\"><span><i>D</i><sub>p</sub></span><span><i>L</i><sub>p</sub><i>N</i><sub>D</sub></span></span> + <span class=\"frac\"><span><i>D</i><sub>n</sub></span><span><i>L</i><sub>n</sub><i>N</i><sub>A</sub></span></span>) = (1.602×10<sup>−19</sup>)(10<sup>−3</sup>)(1.5×10<sup>10</sup>)<sup>2</sup>(7.171×10<sup>−13</sup>) = <b>2.585×10<sup>−14</sup> A</b></div><p>（註：若取 <span class=\"math\"><i>q</i> = 1.60×10<sup>−19</sup> C</span>，則得 <span class=\"math\">2.582×10<sup>−14</sup> A</span>。）</p>"
+          },
+          {
+            "title": "(b) <i>N</i><sub>A</sub> 與 <i>N</i><sub>D</sub> 變動 ±15% 時的最大與最小逆向電流",
+            "html": "<p>因為 <span class=\"math\"><i>I</i><sub>S</sub></span> 的兩項皆分別反比於 <span class=\"math\"><i>N</i><sub>D</sub></span> 與 <span class=\"math\"><i>N</i><sub>A</sub></span>：</p><ul><li><b>最大逆向電流（<span class=\"math\"><i>N</i><sub>A</sub>, <i>N</i><sub>D</sub></span> 同時減少 15% = 0.85 倍）</b>：<div class=\"math-block\"><i>I</i><sub>S,max</sub> = <span class=\"frac\"><span><i>I</i><sub>S</sub></span><span>0.85</span></span> = <b>3.041×10<sup>−14</sup> A</b>　（若 <span class=\"math\"><i>q</i> = 1.60×10<sup>−19</sup> C</span> 則為 <span class=\"math\">3.037×10<sup>−14</sup> A</span>）</div></li><li><b>最小逆向電流（<span class=\"math\"><i>N</i><sub>A</sub>, <i>N</i><sub>D</sub></span> 同時增加 15% = 1.15 倍）</b>：<div class=\"math-block\"><i>I</i><sub>S,min</sub> = <span class=\"frac\"><span><i>I</i><sub>S</sub></span><span>1.15</span></span> = <b>2.248×10<sup>−14</sup> A</b>　（若 <span class=\"math\"><i>q</i> = 1.60×10<sup>−19</sup> C</span> 則為 <span class=\"math\">2.245×10<sup>−14</sup> A</span>）</div></li></ul>"
+          }
+        ],
+        "pitfalls": [
+          "小心 <span class=\"math\"><i>D</i><sub>p</sub></span> 搭配的是 <span class=\"math\"><i>N</i><sub>D</sub></span>（n 區的少數載子電洞），<span class=\"math\"><i>D</i><sub>n</sub></span> 搭配的是 <span class=\"math\"><i>N</i><sub>A</sub></span>（p 區的少數載子電子），下標剛好交叉！",
+          "最大電流發生在分母 <span class=\"math\">0.85</span>（−15%），最小電流發生在分母 <span class=\"math\">1.15</span>（+15%），不是直接用 <span class=\"math\"><i>I</i><sub>S</sub> × 1.15</span> 或 <span class=\"math\"><i>I</i><sub>S</sub> × 0.85</span>。"
+        ],
+        "finalAnswer": "(a) I_S = 2.585×10^-14 A；(b) I_S,max = 3.041×10^-14 A, I_S,min = 2.248×10^-14 A"
+      }
+    }
+  ],
   "formulaSheet": {
     "tabs": [
       {
@@ -11327,6 +12567,59 @@ window.ELECTRONICS_CH6_DATA = {
               [
                 "雙電源固定射極電流偏壓",
                 "I_E = (V_EE − V_BE) / (R_E + R_B / (β + 1))"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "midterm1-diode",
+        "label": "期中一：二極體與 PN 接面",
+        "note": "115-1 許恒銘老師第一次段考重點：定壓降二極體截波/整流、Zener 穩壓器、PN 接面空乏/擴散電容與逆向飽和電流。",
+        "cards": [
+          {
+            "title": "二極體定壓降模型、截波與 Zener 穩壓",
+            "rows": [
+              [
+                "並聯/串聯截波導通判準",
+                "先算截止端電壓：V_A − V_K ≥ V_D (0.7 V 或 0.8 V) 則導通並鉗住"
+              ],
+              [
+                "半波整流零平均三角波（峰對峰 V_pp）",
+                "V_p = V_pp / 2 ， V_out,avg = (V_p − V_D)^2 / (4 V_p) （6 Vpp 得 529/1200 V）"
+              ],
+              [
+                "Zener 並聯穩壓操作條件",
+                "I_Z = I_S − I_L > 0 ； 臨界負載 R_L,crit = V_Z / I_S （需 R_L ≥ R_L,crit）"
+              ],
+              [
+                "Zener 含內阻 R_z 輸出電壓",
+                "V_out = V_Z0 + I_Z R_z （聯立 KCL：I_Z = (V_S − V_out)/R_S − V_out/R_L）"
+              ]
+            ]
+          },
+          {
+            "title": "PN 接面物理、小訊號電容與逆向飽和電流",
+            "rows": [
+              [
+                "愛因斯坦關係式（Einstein Relation）",
+                "D_n / μ_n = D_p / μ_p = k_B T / q = V_T"
+              ],
+              [
+                "接面內建電位（Built-in Voltage）",
+                "V_o = V_T ln(N_A N_D / n_i^2)"
+              ],
+              [
+                "空乏區兩側寬度與電荷",
+                "x_p = W N_D/(N_A+N_D) ， x_n = W N_A/(N_A+N_D) ， |Q_J| = qAW N_A N_D/(N_A+N_D)"
+              ],
+              [
+                "逆偏空乏電容與順偏擴散電容",
+                "C_j = ε_s A / W(V_R) ， C_d = τ_T I_F / (n V_T) （n=1 時為 τ_T I_F / V_T）"
+              ],
+              [
+                "逆向飽和電流（均勻摻雜）",
+                "I_S = q A_pn n_i^2 [ D_p/(L_p N_D) + D_n/(L_n N_A) ] ， L_p = √(D_p τ_p0)"
               ]
             ]
           }

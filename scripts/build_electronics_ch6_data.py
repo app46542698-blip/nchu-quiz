@@ -11,6 +11,7 @@ APP_DIR = ROOT_DIR / "electronics-ch6"
 MANIFEST_PATH = ROOT_DIR / "scripts" / "ch6_manifest.json"
 CONTENT_DIR = ROOT_DIR / "scripts" / "ch6_content"
 EN_TEXT_DIR = ROOT_DIR / "scripts" / "ch6_en_text"
+MIDTERM1_PATH = ROOT_DIR / "scripts" / "midterm1_data.json"
 OUT_JS_PATH = APP_DIR / "electronics-ch6-data.js"
 EXAMPLE_DIAGRAM_FILES = {
     "ex6_3_prob_2.webp",
@@ -133,6 +134,32 @@ FORMULA_SHEET = {
                 },
             ],
         },
+        {
+            "id": "midterm1-diode",
+            "label": "期中一：二極體與 PN 接面",
+            "note": "115-1 許恒銘老師第一次段考重點：定壓降二極體截波/整流、Zener 穩壓器、PN 接面空乏/擴散電容與逆向飽和電流。",
+            "cards": [
+                {
+                    "title": "二極體定壓降模型、截波與 Zener 穩壓",
+                    "rows": [
+                        ["並聯/串聯截波導通判準", "先算截止端電壓：V_A − V_K ≥ V_D (0.7 V 或 0.8 V) 則導通並鉗住"],
+                        ["半波整流零平均三角波（峰對峰 V_pp）", "V_p = V_pp / 2 ， V_out,avg = (V_p − V_D)^2 / (4 V_p) （6 Vpp 得 529/1200 V）"],
+                        ["Zener 並聯穩壓操作條件", "I_Z = I_S − I_L > 0 ； 臨界負載 R_L,crit = V_Z / I_S （需 R_L ≥ R_L,crit）"],
+                        ["Zener 含內阻 R_z 輸出電壓", "V_out = V_Z0 + I_Z R_z （聯立 KCL：I_Z = (V_S − V_out)/R_S − V_out/R_L）"],
+                    ],
+                },
+                {
+                    "title": "PN 接面物理、小訊號電容與逆向飽和電流",
+                    "rows": [
+                        ["愛因斯坦關係式（Einstein Relation）", "D_n / μ_n = D_p / μ_p = k_B T / q = V_T"],
+                        ["接面內建電位（Built-in Voltage）", "V_o = V_T ln(N_A N_D / n_i^2)"],
+                        ["空乏區兩側寬度與電荷", "x_p = W N_D/(N_A+N_D) ， x_n = W N_A/(N_A+N_D) ， |Q_J| = qAW N_A N_D/(N_A+N_D)"],
+                        ["逆偏空乏電容與順偏擴散電容", "C_j = ε_s A / W(V_R) ， C_d = τ_T I_F / (n V_T) （n=1 時為 τ_T I_F / V_T）"],
+                        ["逆向飽和電流（均勻摻雜）", "I_S = q A_pn n_i^2 [ D_p/(L_p N_D) + D_n/(L_n N_A) ] ， L_p = √(D_p τ_p0)"],
+                    ],
+                },
+            ],
+        },
     ]
 }
 
@@ -243,6 +270,21 @@ def main() -> None:
         assert base["id"] in en_text_map, f"Missing enProblem for {base['id']}"
         examples.append(merge_item(base, authored_map[base["id"]], en_text_map[base["id"]]))
 
+    midterm1_items = []
+    if MIDTERM1_PATH.exists():
+        m1_raw = MIDTERM1_PATH.read_text("utf-8")
+        assert "$" not in m1_raw, "Found '$' character in midterm1_data.json"
+        midterm1_items = json.loads(m1_raw)
+        for item in midterm1_items:
+            all_imgs = list(item["problemImages"] + item["diagramImages"] + item["rawProblemImages"] + item["solutionImages"])
+            for sub in item.get("subparts", []):
+                all_imgs.extend(sub.get("diagramImages", []))
+                all_imgs.extend(sub.get("solutionImages", []))
+            for img in all_imgs:
+                rel = img["src"].lstrip("./")
+                fpath = APP_DIR / rel
+                assert fpath.exists() and fpath.stat().st_size > 0, f"Missing/empty image {fpath} for {item['id']}"
+
     assert len(problems) == 137, f"Expected 137 problems, got {len(problems)}"
     assert len(examples) == 12, f"Expected 12 examples, got {len(examples)}"
 
@@ -256,11 +298,12 @@ def main() -> None:
         "sections": SECTIONS,
         "problems": problems,
         "examples": examples,
+        "midterm1": midterm1_items,
         "formulaSheet": FORMULA_SHEET,
     }
 
     js_text = (
-        "/* Sedra/Smith Microelectronic Circuits 8th Ed. — Chapter 6 Study Data (137 Problems + 12 Examples) */\n"
+        "/* Sedra/Smith Microelectronic Circuits 8th Ed. — Chapter 6 & Midterm 1 Study Data */\n"
         "window.ELECTRONICS_CH6_DATA = "
         + json.dumps(payload, ensure_ascii=False, indent=2)
         + ";\n"
@@ -269,11 +312,17 @@ def main() -> None:
 
     # Verify all referenced images in assets/electronics-ch6/
     referenced = set()
-    for item in problems + examples:
-        for img in item["problemImages"] + item["solutionImages"]:
+    for item in problems + examples + midterm1_items:
+        for img in item["problemImages"] + item["diagramImages"] + item["rawProblemImages"] + item["solutionImages"]:
             referenced.add(img["src"].split("/")[-1])
+        for sub in item.get("subparts", []):
+            for img in sub.get("diagramImages", []) + sub.get("solutionImages", []):
+                referenced.add(img["src"].split("/")[-1])
     total_bytes = sum((APP_DIR / "assets" / "electronics-ch6" / f).stat().st_size for f in referenced)
-    print(f"Built {OUT_JS_PATH.name}: {len(problems)} problems + {len(examples)} examples = {len(problems) + len(examples)} items (all ready=true).")
+    print(
+        f"Built {OUT_JS_PATH.name}: {len(problems)} problems + {len(examples)} examples + "
+        f"{len(midterm1_items)} midterm1 = {len(problems) + len(examples) + len(midterm1_items)} items (all ready=true)."
+    )
     print(f"Referenced images verified: {len(referenced)} files ({total_bytes / (1024 * 1024):.2f} MB).")
 
 
