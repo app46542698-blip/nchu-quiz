@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#1E6B52">
   <title>電子學 Ch.6 期末複習｜Transistor Amplifiers</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E6B52'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif' font-weight='800' font-size='24' fill='%23ffffff'%3ECh6%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="./electronics-ch6.css?v=20261213c">
+  <link rel="stylesheet" href="./electronics-ch6.css?v=20261213d">
 </head>
 <body>
   <div class="app-shell">
@@ -138,20 +138,21 @@
         </div>
 
         <!-- Bottom Focus Nav -->
-        <nav class="focus-nav-bar" aria-label="題目切換導覽">
-          <button id="btn-prev-item" class="btn btn-outline" type="button">
-            ← 上一題
-          </button>
+        <nav class="focus-nav-bar" aria-label="題目狀態">
           <div class="focus-nav-center">
             <span id="nav-position-label" class="nav-pos-main">Problem 6.1</span>
             <span class="nav-shortcuts">快捷鍵：<code>←</code><code>→</code> 切題 · <code>Space</code> 展開/收合解答 · <code>1</code><code>2</code><code>3</code> 熟練度</span>
           </div>
-          <button id="btn-next-item" class="btn btn-outline" type="button">
-            下一題 →
-          </button>
         </nav>
       </main>
     </div>
+
+    <button id="btn-prev-item" class="edge-nav-btn edge-nav-prev" type="button" aria-label="上一題" title="上一題（←）">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <button id="btn-next-item" class="edge-nav-btn edge-nav-next" type="button" aria-label="下一題" title="下一題（→）">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
   </div>
 
   <!-- ==================== LIGHTBOX MODAL ==================== -->
@@ -190,7 +191,7 @@
     </div>
   </div>
 
-  <script src="./electronics-ch6-data.js?v=20261213c"></script>
-  <script src="./electronics-ch6.js?v=20261213c"></script>
+  <script src="./electronics-ch6-data.js?v=20261213d"></script>
+  <script src="./electronics-ch6.js?v=20261213d"></script>
 </body>
 </html>
