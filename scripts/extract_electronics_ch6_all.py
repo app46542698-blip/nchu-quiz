@@ -336,13 +336,21 @@ def extract_textbook_problems(tb_cache: dict[int, tuple[Image.Image, float, floa
         for t_num in in_ch_targets:
             if t_num in fig_cap_locs:
                 continue
-            m = re.search(rf"Figure[ ]+6[ ]*\.[ ]*{r'[ ]*'.join(str(t_num))}\b", txt)
-            if m:
-                pre = txt[max(0, m.start() - 14) : m.start()]
-                if not re.search(r"(?:in|of|to|see|from|and|with)\s+$", pre, re.IGNORECASE):
-                    l, b, r, t = tp.get_charbox(m.start())
-                    fig_cap_locs[t_num] = (p_idx, l, h - t, h - b)
-                    in_ch_pages_needed.add(p_idx)
+            pat = rf"Figure[ ]+6[ ]*\.[ ]*{r'[ ]*'.join(str(t_num))}(?!\d)"
+            for m in re.finditer(pat, txt):
+                pre = txt[max(0, m.start() - 18) : m.start()]
+                post = txt[m.end() : min(len(txt), m.end() + 28)]
+                # Skip inline prose citations such as "in Figure 6.54", "Figure 6.54(a) shows", "Figure 6.24 also"
+                if re.search(r"(?:in|of|to|see|from|and|with)\s+$", pre, re.IGNORECASE):
+                    continue
+                if re.match(r"^\s*\([a-z]\)", post, re.IGNORECASE):
+                    continue
+                if re.match(r"^\s+(?:also|shows|illustrates|depicts|gives|is|are|presents|compares|can)\b", post, re.IGNORECASE):
+                    continue
+                l, b, r, t = tp.get_charbox(m.start())
+                fig_cap_locs[t_num] = (p_idx, l, h - t, h - b)
+                in_ch_pages_needed.add(p_idx)
+                break
         tp.close()
         page.close()
 
