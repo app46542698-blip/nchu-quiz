@@ -399,9 +399,11 @@
             const ch6Vals = entries.filter(([k]) => !k.startsWith("m1.")).map(([, v]) => v);
             const ch6Mastered = ch6Vals.filter((v) => v === "mastered").length;
             const ch6Review = ch6Vals.filter((v) => v === "review").length;
-            if (ch6Mastered > 0 || ch6Review > 0) {
+            const ch6Wtf = ch6Vals.filter((v) => v === "wtf").length;
+            if (ch6Mastered > 0 || ch6Review > 0 || ch6Wtf > 0) {
+              const wtfPart = ch6Wtf > 0 ? ` · 這三小 ${ch6Wtf}` : "";
               document.getElementById("elec-progress").textContent =
-                `進度：已精熟 ${ch6Mastered} · 待加強 ${ch6Review}`;
+                `進度：已精熟 ${ch6Mastered} · 待加強 ${ch6Review}${wtfPart}`;
             }
           }
         }

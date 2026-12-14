@@ -462,7 +462,9 @@ body.is-split-resizing {
 
 .mastery-counts {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
+  gap: 6px 10px;
   font-size: 0.78rem;
   color: var(--text-muted);
 }
@@ -482,6 +484,7 @@ body.is-split-resizing {
 
 .dot-mastered { background: var(--success); }
 .dot-review { background: #d97706; }
+.dot-wtf { background: var(--danger); }
 .dot-unseen { background: #b8c4bd; }
 
 .filter-panel {
@@ -643,6 +646,7 @@ body.is-split-resizing {
 .num-btn .status-dot.unseen { background: #cbd5cf; }
 .num-btn .status-dot.review { background: #f59e0b; }
 .num-btn .status-dot.mastered { background: #16a34a; }
+.num-btn .status-dot.wtf { background: var(--danger); }
 .num-btn.active .status-dot.unseen { background: rgba(255, 255, 255, 0.7); }
 
 /* ==================== MAIN FOCUS WORKSPACE ==================== */
@@ -772,6 +776,12 @@ body.is-split-resizing {
   background: var(--success-soft);
   color: var(--success);
   box-shadow: inset 0 0 0 1px #9ad6af;
+}
+
+.m-pick-btn.active[data-status="wtf"] {
+  background: var(--danger-soft);
+  color: var(--danger);
+  box-shadow: inset 0 0 0 1px #f3b5b5;
 }
 
 /* Statement & Solution Cards */
@@ -1872,6 +1882,10 @@ html[data-theme="dark"] .m-pick-btn.active[data-status="review"] {
 
 html[data-theme="dark"] .m-pick-btn.active[data-status="mastered"] {
   box-shadow: inset 0 0 0 1px rgba(147, 197, 253, 0.42);
+}
+
+html[data-theme="dark"] .m-pick-btn.active[data-status="wtf"] {
+  box-shadow: inset 0 0 0 1px rgba(248, 113, 113, 0.45);
 }
 
 html[data-theme="dark"] .en-problem-box,

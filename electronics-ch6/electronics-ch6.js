@@ -71,7 +71,7 @@
 
   function defaultState() {
     return {
-      statuses: {}, // { [id]: "unseen" | "review" | "mastered" }
+      statuses: {}, // { [id]: "unseen" | "review" | "mastered" | "wtf" }
       autoExpandSolImg: false,
       autoExpandSolGuide: false,
       globalShowZh: false,
@@ -91,7 +91,7 @@
       if (parsed && typeof parsed === "object") {
         if (parsed.statuses && typeof parsed.statuses === "object") {
           for (const [id, val] of Object.entries(parsed.statuses)) {
-            if (ITEM_MAP.has(id) && (val === "unseen" || val === "review" || val === "mastered")) {
+            if (ITEM_MAP.has(id) && (val === "unseen" || val === "review" || val === "mastered" || val === "wtf")) {
               st.statuses[id] = val;
             }
           }
@@ -196,6 +196,7 @@
   const elProgressFill = document.getElementById("sidebar-progress-fill");
   const elCntMastered = document.getElementById("cnt-mastered");
   const elCntReview = document.getElementById("cnt-review");
+  const elCntWtf = document.getElementById("cnt-wtf");
   const elCntUnseen = document.getElementById("cnt-unseen");
 
   const elSearchInput = document.getElementById("search-input");
@@ -276,11 +277,13 @@
     const list = ALL_BY_KIND[activeKind] || [];
     let mastered = 0;
     let review = 0;
+    let wtf = 0;
     let unseen = 0;
     for (const item of list) {
       const st = getStatus(item.id);
       if (st === "mastered") mastered++;
       else if (st === "review") review++;
+      else if (st === "wtf") wtf++;
       else unseen++;
     }
     const pct = list.length ? Math.round((mastered / list.length) * 100) : 0;
@@ -295,6 +298,7 @@
     elProgressFill.style.width = `${pct}%`;
     elCntMastered.textContent = mastered;
     elCntReview.textContent = review;
+    if (elCntWtf) elCntWtf.textContent = wtf;
     elCntUnseen.textContent = unseen;
   }
 
@@ -418,6 +422,7 @@
           <button class="m-pick-btn ${st === "unseen" ? "active" : ""}" data-status="unseen" type="button">未看</button>
           <button class="m-pick-btn ${st === "review" ? "active" : ""}" data-status="review" type="button">待加強</button>
           <button class="m-pick-btn ${st === "mastered" ? "active" : ""}" data-status="mastered" type="button">已精熟</button>
+          <button class="m-pick-btn ${st === "wtf" ? "active" : ""}" data-status="wtf" type="button">這三小</button>
         </div>
       </section>
     `;
@@ -1410,6 +1415,8 @@
       setStatus(activeId, "review");
     } else if (e.key === "3") {
       setStatus(activeId, "mastered");
+    } else if (e.key === "4") {
+      setStatus(activeId, "wtf");
     }
   });
 
