@@ -37,6 +37,7 @@
       completedIds: [],
       stats: {},
       activeSession: null,
+      studyBookmarkId: null,
     };
   }
 
@@ -104,10 +105,15 @@
       };
     }
 
+    const studyBookmarkId = typeof rawSubj.studyBookmarkId === "string" && qMap.has(rawSubj.studyBookmarkId)
+      ? rawSubj.studyBookmarkId
+      : null;
+
     return {
       completedIds: validCompleted,
       stats: validStats,
       activeSession,
+      studyBookmarkId,
     };
   }
 
@@ -1116,6 +1122,40 @@
     btn.classList.toggle("hidden", !show);
   }
 
+  function setStudyBookmark(qid) {
+    const subjState = getSubjState();
+    const qMap = getQuestionMap();
+    const nextId = qid && qMap.has(qid) ? qid : null;
+    subjState.studyBookmarkId = nextId;
+    saveState();
+    if (nextId) {
+      const q = qMap.get(nextId);
+      showToast(`已將 Week ${q.week}・Q${q.num} 設為書籤`);
+    } else {
+      showToast("已清除書籤");
+    }
+    renderStudy();
+  }
+
+  function jumpToStudyBookmark() {
+    const bookmarkId = getSubjState().studyBookmarkId;
+    if (!bookmarkId) return;
+    const listEl = document.getElementById("study-list");
+    let target = listEl ? listEl.querySelector(`[data-qid="${bookmarkId}"]`) : null;
+    if (!target) {
+      document.getElementById("study-search").value = "";
+      document.getElementById("study-week-filter").value = "all";
+      document.getElementById("study-scope-filter").value = "all";
+      renderStudy();
+      target = listEl ? listEl.querySelector(`[data-qid="${bookmarkId}"]`) : null;
+    }
+    if (!target) return;
+    target.scrollIntoView({ behavior: "smooth", block: "center" });
+    target.classList.remove("bookmark-flash");
+    void target.offsetWidth;
+    target.classList.add("bookmark-flash");
+  }
+
   function renderStudy() {
     const activeId = getSubjectId();
     const subj = getSubject();
@@ -1127,6 +1167,20 @@
       const btn = document.getElementById(`study-subj-${id}`);
       if (btn) btn.classList.toggle("active", id === activeId);
     });
+
+    const qMap = getQuestionMap();
+    const bookmarkBar = document.getElementById("study-bookmark-bar");
+    const bookmarkQ = subjState.studyBookmarkId ? qMap.get(subjState.studyBookmarkId) : null;
+    if (bookmarkBar) {
+      if (bookmarkQ) {
+        document.getElementById("study-bookmark-title").textContent =
+          `Week ${bookmarkQ.week}・Q${bookmarkQ.num}（${bookmarkQ.weekTitleZh}）`;
+        document.getElementById("study-bookmark-preview").textContent = bookmarkQ.question;
+        bookmarkBar.classList.remove("hidden");
+      } else {
+        bookmarkBar.classList.add("hidden");
+      }
+    }
 
     const showAnsBtn = document.getElementById("btn-study-show-ans");
     showAnsBtn.textContent = studyShowAns ? "顯示正解：開" : "顯示正解：關";
@@ -1195,9 +1249,11 @@
       const isDone = doneSet.has(q.id);
       const st = subjState.stats[q.id] || { correct: 0, wrong: 0 };
       const isRevealed = studyShowAns || studyRevealedIds.has(q.id);
+      const isBookmarked = subjState.studyBookmarkId === q.id;
 
       const card = document.createElement("article");
-      card.className = "study-item";
+      card.className = `study-item${isBookmarked ? " is-bookmarked" : ""}`;
+      card.dataset.qid = q.id;
 
       let bodyHtml = "";
       if (studyOnlyAns) {
@@ -1234,12 +1290,24 @@
         `<span class="pill ${isDone ? "pill-success" : "pill-amber"}">${isDone ? "已完成" : "未完成"}</span>` +
         (st.wrong > 0 ? `<span class="pill pill-danger">曾錯 ${st.wrong} 次</span>` : "") +
         `</div>` +
+        `<div class="study-item-head-right">` +
         `<span class="section-sub">${escapeHtml(q.weekTitleZh)}</span>` +
+        `<button class="btn btn-outline btn-xs study-bookmark-btn js-study-bookmark${isBookmarked ? " active" : ""}" type="button" aria-pressed="${isBookmarked}">${
+          isBookmarked ? "🔖 上次讀到這裡" : "🔖 設為書籤"
+        }</button>` +
+        `</div>` +
         `</div>` +
         `<p class="review-q-en">${escapeHtml(q.question)}</p>` +
         `<p class="review-q-zh ${studyShowZh ? "" : "hidden"}">${escapeHtml(q.questionZh)}</p>` +
         bodyHtml +
         toggleAnsHtml;
+
+      const bookmarkBtn = card.querySelector(".js-study-bookmark");
+      if (bookmarkBtn) {
+        bookmarkBtn.addEventListener("click", () => {
+          setStudyBookmark(isBookmarked ? null : q.id);
+        });
+      }
 
       const revealBtn = card.querySelector(".js-study-reveal");
       if (revealBtn) {
@@ -1265,6 +1333,7 @@
       subjectsExport[id] = {
         completedIds: s.completedIds,
         stats: s.stats,
+        studyBookmarkId: s.studyBookmarkId || null,
       };
     });
     const payload = {
@@ -1490,6 +1559,8 @@
       renderHome();
     });
     document.getElementById("btn-study-start-quiz").addEventListener("click", startNewQuiz);
+    document.getElementById("btn-study-jump-bookmark").addEventListener("click", jumpToStudyBookmark);
+    document.getElementById("btn-study-clear-bookmark").addEventListener("click", () => setStudyBookmark(null));
     document.getElementById("study-search").addEventListener("input", renderStudy);
     document.getElementById("study-week-filter").addEventListener("change", renderStudy);
     document.getElementById("study-scope-filter").addEventListener("change", renderStudy);

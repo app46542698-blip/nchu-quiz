@@ -1325,6 +1325,83 @@ button.stat-box:hover {
   padding: 16px;
 }
 
+.study-bookmark-bar {
+  border-color: #f2cf94;
+  background: #fffcf5;
+  padding: 12px 14px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.study-bookmark-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+  flex: 1;
+}
+
+.study-bookmark-text {
+  min-width: 0;
+  flex: 1;
+}
+
+.study-bookmark-title {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.study-bookmark-preview {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.study-bookmark-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.study-item.is-bookmarked {
+  border-color: #f59e0b;
+  border-left: 4px solid #d97706;
+  background: #fffdf7;
+}
+
+@keyframes bookmarkFlash {
+  0% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.55); }
+  50% { box-shadow: 0 0 0 6px rgba(245, 158, 11, 0.25); }
+  100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); }
+}
+
+.study-item.bookmark-flash {
+  animation: bookmarkFlash 1.5s ease;
+}
+
+.study-item-head-right {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.study-bookmark-btn {
+  border-radius: 999px;
+}
+
+.study-bookmark-btn.active {
+  background: var(--amber-soft);
+  border-color: #f59e0b;
+  color: #92400e;
+}
+
 .study-item-head {
   display: flex;
   align-items: center;
@@ -1619,4 +1696,21 @@ html[data-theme="dark"] .toast {
 
 html[data-theme="dark"] .fab-top {
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+}
+
+html[data-theme="dark"] .study-bookmark-bar {
+  background: #1b1812;
+  border-color: rgba(251, 191, 36, 0.36);
+}
+
+html[data-theme="dark"] .study-item.is-bookmarked {
+  background: #1a1711;
+  border-color: rgba(251, 191, 36, 0.42);
+  border-left-color: #f59e0b;
+}
+
+html[data-theme="dark"] .study-bookmark-btn.active {
+  background: rgba(245, 158, 11, 0.16);
+  border-color: rgba(251, 191, 36, 0.5);
+  color: #fcd34d;
 }

@@ -22,7 +22,7 @@
       } catch {}
     })();
   </script>
-  <link rel="stylesheet" href="./styles.css?v=20261213l">
+  <link rel="stylesheet" href="./styles.css?v=20261214a">
 </head>
 <body>
   <div id="app" class="app-shell">
@@ -326,6 +326,20 @@
           <button id="study-subj-indian" class="pool-tab" data-subject="indian" type="button">印度傳統保健法 (225)</button>
         </div>
 
+        <div id="study-bookmark-bar" class="card study-bookmark-bar hidden" role="region" aria-label="複習書籤">
+          <div class="study-bookmark-info">
+            <span class="pill pill-amber">🔖 上次讀到</span>
+            <div class="study-bookmark-text">
+              <div id="study-bookmark-title" class="study-bookmark-title"></div>
+              <div id="study-bookmark-preview" class="study-bookmark-preview"></div>
+            </div>
+          </div>
+          <div class="study-bookmark-actions">
+            <button id="btn-study-jump-bookmark" class="btn btn-primary btn-xs" type="button">跳到書籤位置</button>
+            <button id="btn-study-clear-bookmark" class="btn btn-ghost btn-xs" type="button">清除</button>
+          </div>
+        </div>
+
         <div class="card study-controls">
           <input id="study-search" class="input" type="search" placeholder="搜尋英文、中文或題號...">
           <div class="filter-row">
@@ -387,6 +401,6 @@
   </div>
 
   <script src="./questions.js"></script>
-  <script src="./app.js?v=20261213l"></script>
+  <script src="./app.js?v=20261214a"></script>
 </body>
 </html>
