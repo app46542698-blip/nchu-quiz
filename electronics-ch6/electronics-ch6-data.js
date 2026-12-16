@@ -2302,15 +2302,20 @@ window.ELECTRONICS_CH6_DATA = {
       ],
       "keywords": "BJT small-signal model hybrid-pi T-model gm rpi ro re alpha beta Early voltage 小訊號模型 參數計算",
       "enProblem": "A BJT is biased to operate in the active mode at a dc collector current of <span class=\"math\">1 mA</span>. It has a <span class=\"math\"><i>β</i></span> of 100 and <span class=\"math\"><i>V</i><sub>A</sub></span> of <span class=\"math\">100 V</span>. Give the four small-signal models (Figs. 6.26 and 6.28) of the BJT complete with the values of their parameters.",
-      "diagramImages": [],
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_26.webp",
+          "caption": "參考課本原圖 Figure 6.26"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_28.webp",
+          "caption": "參考課本原圖 Figure 6.28"
+        }
+      ],
       "rawProblemImages": [
         {
           "src": "./assets/electronics-ch6/p6_31_prob.webp",
           "caption": "課本原題 Problem 6.31"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_31_prob_2.webp",
-          "caption": "課本原題 Problem 6.31（續 2）"
         }
       ],
       "problemImages": [
@@ -2319,8 +2324,12 @@ window.ELECTRONICS_CH6_DATA = {
           "caption": "課本原題 Problem 6.31"
         },
         {
-          "src": "./assets/electronics-ch6/p6_31_prob_2.webp",
-          "caption": "課本原題 Problem 6.31（續 2）"
+          "src": "./assets/electronics-ch6/ref_fig_6_26.webp",
+          "caption": "參考課本原圖 Figure 6.26"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_28.webp",
+          "caption": "參考課本原圖 Figure 6.28"
         }
       ],
       "solutionImages": [
