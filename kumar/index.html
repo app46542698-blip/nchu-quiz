@@ -22,7 +22,8 @@
       } catch {}
     })();
   </script>
-  <link rel="stylesheet" href="./styles.css?v=20261214a">
+  <link rel="stylesheet" href="./styles.css?v=20261216c">
+  <link rel="stylesheet" href="../shared/cloud-sync.css?v=20261216c">
 </head>
 <body>
   <div id="app" class="app-shell">
@@ -45,6 +46,7 @@
             題庫分區管理
           </button>
           <button id="btn-home-theme" class="btn btn-outline btn-sm btn-icon" data-theme-toggle type="button" aria-label="切換深色模式" title="切換深色模式" aria-pressed="false">🌙</button>
+          <div data-sync-widget></div>
         </div>
       </header>
 
@@ -401,6 +403,8 @@
   </div>
 
   <script src="./questions.js?v=20261216a"></script>
-  <script src="./app.js?v=20261214a"></script>
+  <script src="../shared/firebase-config.js?v=20261216c"></script>
+  <script src="../shared/cloud-sync.js?v=20261216c"></script>
+  <script src="./app.js?v=20261216c"></script>
 </body>
 </html>

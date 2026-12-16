@@ -36,8 +36,13 @@
     return {
       completedIds: [],
       stats: {},
+      itemUpdatedAt: {},
       activeSession: null,
       studyBookmarkId: null,
+      bookmarkUpdatedAt: 0,
+      sessionUpdatedAt: 0,
+      resetAt: 0,
+      updatedAt: 0,
     };
   }
 
@@ -54,6 +59,7 @@
         lastMode: "instant",
         globalShowZh: false,
       },
+      updatedAt: 0,
     };
   }
 
@@ -109,11 +115,26 @@
       ? rawSubj.studyBookmarkId
       : null;
 
+    const itemUpdatedAt = {};
+    if (rawSubj.itemUpdatedAt && typeof rawSubj.itemUpdatedAt === "object") {
+      for (const [id, ts] of Object.entries(rawSubj.itemUpdatedAt)) {
+        const numTs = Number(ts);
+        if (qMap.has(id) && Number.isFinite(numTs) && numTs > 0) {
+          itemUpdatedAt[id] = numTs;
+        }
+      }
+    }
+
     return {
       completedIds: validCompleted,
       stats: validStats,
+      itemUpdatedAt,
       activeSession,
       studyBookmarkId,
+      bookmarkUpdatedAt: Number(rawSubj.bookmarkUpdatedAt) || 0,
+      sessionUpdatedAt: Number(rawSubj.sessionUpdatedAt) || 0,
+      resetAt: Number(rawSubj.resetAt) || 0,
+      updatedAt: Number(rawSubj.updatedAt) || 0,
     };
   }
 
@@ -134,7 +155,13 @@
             lastMode: "instant",
             globalShowZh: Boolean(parsed.prefs && parsed.prefs.globalShowZh),
           };
-          return { version: 2, currentSubject: curSubj, subjects: subjectsState, prefs };
+          return {
+            version: 2,
+            currentSubject: curSubj,
+            subjects: subjectsState,
+            prefs,
+            updatedAt: Number(parsed.updatedAt) || 0,
+          };
         }
       }
 
@@ -159,12 +186,180 @@
     }
   }
 
-  function saveState() {
+  function saveState({ touch = true } = {}) {
     try {
+      if (touch) {
+        state.updatedAt = Date.now();
+      }
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      if (touch && window.NCHUCloudSync) {
+        window.NCHUCloudSync.notifyLocalChange("kumar");
+      }
     } catch {
       showToast("瀏覽器儲存空間不足，無法自動存檔");
     }
+  }
+
+  function mergeSubjectCloud(lSubj, rSubj, qMap) {
+    const ls = lSubj ? sanitizeSubjectState(lSubj, qMap) : defaultSubjectState();
+    const rs = rSubj ? sanitizeSubjectState(rSubj, qMap) : defaultSubjectState();
+
+    const lReset = Number(ls.resetAt) || 0;
+    const rReset = Number(rs.resetAt) || 0;
+    const lUpd = Number(ls.updatedAt) || 0;
+    const rUpd = Number(rs.updatedAt) || 0;
+
+    if (rReset > 0 && rReset > lUpd) return rs;
+    if (lReset > 0 && lReset > rUpd) return ls;
+
+    const lDone = new Set(ls.completedIds);
+    const rDone = new Set(rs.completedIds);
+    const lTimes = ls.itemUpdatedAt || {};
+    const rTimes = rs.itemUpdatedAt || {};
+    const allQids = new Set([
+      ...ls.completedIds,
+      ...rs.completedIds,
+      ...Object.keys(ls.stats || {}),
+      ...Object.keys(rs.stats || {}),
+      ...Object.keys(lTimes),
+      ...Object.keys(rTimes),
+    ]);
+
+    const mergedCompleted = [];
+    const mergedStats = {};
+    const mergedTimes = {};
+
+    for (const qid of allQids) {
+      if (!qMap.has(qid)) continue;
+      const lt = Number(lTimes[qid]) || 0;
+      const rt = Number(rTimes[qid]) || 0;
+      const lHasDone = lDone.has(qid);
+      const rHasDone = rDone.has(qid);
+      const lsStat = ls.stats[qid];
+      const rsStat = rs.stats[qid];
+
+      let done = false;
+      if (lt === 0 && rt === 0) {
+        done = lHasDone || rHasDone;
+      } else if (rt > lt) {
+        done = rHasDone;
+      } else if (lt > rt) {
+        done = lHasDone;
+      } else {
+        done = lHasDone || rHasDone;
+      }
+      if (done) mergedCompleted.push(qid);
+
+      if (lsStat || rsStat) {
+        const lc = lsStat ? lsStat.correct : 0;
+        const lw = lsStat ? lsStat.wrong : 0;
+        const rc = rsStat ? rsStat.correct : 0;
+        const rw = rsStat ? rsStat.wrong : 0;
+        mergedStats[qid] = {
+          correct: Math.max(lc, rc),
+          wrong: Math.max(lw, rw),
+        };
+      }
+
+      const maxT = Math.max(lt, rt);
+      if (maxT > 0) mergedTimes[qid] = maxT;
+    }
+
+    const lBmT = Number(ls.bookmarkUpdatedAt) || 0;
+    const rBmT = Number(rs.bookmarkUpdatedAt) || 0;
+    const useRemoteBm = rBmT > lBmT || (rBmT === lBmT && !ls.studyBookmarkId && rs.studyBookmarkId);
+
+    const lSesT = Number(ls.sessionUpdatedAt) || (ls.activeSession ? ls.activeSession.startedAt || 0 : 0);
+    const rSesT = Number(rs.sessionUpdatedAt) || (rs.activeSession ? rs.activeSession.startedAt || 0 : 0);
+    const useRemoteSes = rSesT > lSesT || (rSesT === lSesT && !ls.activeSession && rs.activeSession);
+
+    return {
+      completedIds: mergedCompleted,
+      stats: mergedStats,
+      itemUpdatedAt: mergedTimes,
+      activeSession: useRemoteSes ? rs.activeSession : ls.activeSession,
+      studyBookmarkId: useRemoteBm ? rs.studyBookmarkId : ls.studyBookmarkId,
+      bookmarkUpdatedAt: Math.max(lBmT, rBmT),
+      sessionUpdatedAt: Math.max(lSesT, rSesT),
+      resetAt: Math.max(lReset, rReset),
+      updatedAt: Math.max(lUpd, rUpd),
+    };
+  }
+
+  function mergeKumarCloud(local, remote) {
+    if (!local && !remote) return JSON.parse(JSON.stringify(state));
+    if (!local) return remote;
+    if (!remote) return local;
+
+    const mergedSubjects = {};
+    SUBJECT_ORDER.forEach((id) => {
+      mergedSubjects[id] = mergeSubjectCloud(
+        local.subjects && local.subjects[id],
+        remote.subjects && remote.subjects[id],
+        QUESTION_MAPS[id]
+      );
+    });
+
+    const lUpd = Number(local.updatedAt) || 0;
+    const rUpd = Number(remote.updatedAt) || 0;
+    const prefSrc = rUpd >= lUpd ? remote : local;
+
+    return {
+      version: 2,
+      currentSubject: SUBJECTS[prefSrc.currentSubject] ? prefSrc.currentSubject : (SUBJECT_ORDER[0] || "nutrition"),
+      subjects: mergedSubjects,
+      prefs: {
+        lastMode: "instant",
+        globalShowZh: Boolean(prefSrc.prefs && prefSrc.prefs.globalShowZh),
+      },
+      updatedAt: Math.max(lUpd, rUpd),
+    };
+  }
+
+  function applyKumarCloud(merged) {
+    if (!merged || typeof merged !== "object") return;
+    const next = defaultState();
+    SUBJECT_ORDER.forEach((id) => {
+      const rawSubj = merged.subjects && merged.subjects[id];
+      next.subjects[id] = sanitizeSubjectState(rawSubj, QUESTION_MAPS[id]);
+    });
+    next.currentSubject = SUBJECTS[merged.currentSubject] ? merged.currentSubject : getSubjectId();
+    next.prefs = {
+      lastMode: "instant",
+      globalShowZh: Boolean(merged.prefs && merged.prefs.globalShowZh),
+    };
+    next.updatedAt = Number(merged.updatedAt) || 0;
+    state = next;
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch {
+      // Ignore storage errors
+    }
+    if (currentView === "quiz") {
+      if (getSubjState().activeSession) renderQuiz();
+      else {
+        switchView("home");
+        renderHome();
+      }
+    } else if (currentView === "pool") {
+      renderPool();
+    } else if (currentView === "study") {
+      renderStudy();
+    } else {
+      renderHome();
+    }
+  }
+
+  function clearKumarLocal() {
+    state = defaultState();
+    try {
+      localStorage.removeItem(STORAGE_KEY);
+      localStorage.removeItem(LEGACY_STORAGE_KEY);
+    } catch {
+      // Ignore storage errors
+    }
+    switchView("home");
+    renderHome();
   }
 
   // ==================== SUBJECT ACCESSORS ====================
@@ -242,6 +437,10 @@
       set.delete(id);
     }
     st.completedIds = Array.from(set);
+    const now = Date.now();
+    if (!st.itemUpdatedAt) st.itemUpdatedAt = {};
+    st.itemUpdatedAt[id] = now;
+    st.updatedAt = now;
   }
 
   function bumpStat(id, isCorrect, subjId) {
@@ -254,6 +453,10 @@
     } else {
       st.stats[id].wrong += 1;
     }
+    const now = Date.now();
+    if (!st.itemUpdatedAt) st.itemUpdatedAt = {};
+    st.itemUpdatedAt[id] = now;
+    st.updatedAt = now;
   }
 
   function escapeHtml(str) {
@@ -412,6 +615,7 @@
       optionOrder: shuffle(DISPLAY_LETTERS),
     }));
 
+    const now = Date.now();
     subjState.activeSession = {
       mode,
       items,
@@ -419,8 +623,10 @@
       guesses: {},
       instantOutcomes: {},
       currentIndex: 0,
-      startedAt: Date.now(),
+      startedAt: now,
     };
+    subjState.sessionUpdatedAt = now;
+    subjState.updatedAt = now;
     saveState();
     showCurrentQuestionZh = state.prefs.globalShowZh;
     switchView("quiz");
@@ -651,6 +857,8 @@
       session.instantOutcomes[idx] = { rawCorrect, isGuessed: nextGuessed, passed: nextPassed };
     }
 
+    subjState.sessionUpdatedAt = Date.now();
+    subjState.updatedAt = subjState.sessionUpdatedAt;
     saveState();
     renderQuiz();
   }
@@ -676,20 +884,27 @@
         session.instantOutcomes = {};
       }
       session.instantOutcomes[idx] = { rawCorrect, isGuessed, passed };
+      subjState.sessionUpdatedAt = Date.now();
+      subjState.updatedAt = subjState.sessionUpdatedAt;
       saveState();
       renderQuiz();
     } else {
       session.answers[idx] = origKey;
+      subjState.sessionUpdatedAt = Date.now();
+      subjState.updatedAt = subjState.sessionUpdatedAt;
       saveState();
       renderQuiz();
     }
   }
 
   function goToQuestion(newIdx) {
-    const session = getSubjState().activeSession;
+    const subjState = getSubjState();
+    const session = subjState.activeSession;
     if (!session) return;
     if (newIdx < 0 || newIdx >= session.items.length) return;
     session.currentIndex = newIdx;
+    subjState.sessionUpdatedAt = Date.now();
+    subjState.updatedAt = subjState.sessionUpdatedAt;
     showCurrentQuestionZh = false;
     saveState();
     renderQuiz();
@@ -793,6 +1008,8 @@
     };
 
     subjState.activeSession = null;
+    subjState.sessionUpdatedAt = Date.now();
+    subjState.updatedAt = subjState.sessionUpdatedAt;
     saveState();
     reviewFilter = "all";
     reviewShowAllZh = state.prefs.globalShowZh;
@@ -1127,6 +1344,8 @@
     const qMap = getQuestionMap();
     const nextId = qid && qMap.has(qid) ? qid : null;
     subjState.studyBookmarkId = nextId;
+    subjState.bookmarkUpdatedAt = Date.now();
+    subjState.updatedAt = subjState.bookmarkUpdatedAt;
     saveState();
     if (nextId) {
       const q = qMap.get(nextId);
@@ -1415,7 +1634,12 @@
       `確定要重置「${subj.nameZh}」的全部進度嗎？這會把本科全部 ${subj.totalQuestions} 題移回「未完成區」，並清除本科對錯紀錄與進行中測驗（另一科不受影響）。`
     );
     if (!ok) return;
-    state.subjects[subj.id] = defaultSubjectState();
+    const now = Date.now();
+    state.subjects[subj.id] = {
+      ...defaultSubjectState(),
+      resetAt: now,
+      updatedAt: now,
+    };
     saveState();
     showToast(`已重置「${subj.nameZh}」進度`);
     if (currentView === "pool") {
@@ -1450,7 +1674,10 @@
     document.getElementById("btn-discard-session").addEventListener("click", () => {
       const subj = getSubject();
       if (!window.confirm(`確定要放棄「${subj.nameZh}」上次未完成的測驗嗎？（即時刷題中已答完的題目分區紀錄仍會保留）`)) return;
-      getSubjState().activeSession = null;
+      const curSubjState = getSubjState();
+      curSubjState.activeSession = null;
+      curSubjState.sessionUpdatedAt = Date.now();
+      curSubjState.updatedAt = curSubjState.sessionUpdatedAt;
       saveState();
       renderHome();
       showToast("已清除未完成測驗草稿");
@@ -1639,10 +1866,23 @@
       } catch {
         // Ignore storage quota errors
       }
+      if (window.NCHUCloudSync) {
+        window.NCHUCloudSync.notifyThemeChange(isDark ? "dark" : "light");
+      }
     }
   }
 
   // ==================== INIT ====================
+  if (window.NCHUCloudSync) {
+    window.NCHUCloudSync.register({
+      appKey: "kumar",
+      storageKeys: [STORAGE_KEY, LEGACY_STORAGE_KEY],
+      readLocal: () => JSON.parse(JSON.stringify(state)),
+      merge: mergeKumarCloud,
+      applyMerged: applyKumarCloud,
+      clearLocal: clearKumarLocal,
+    });
+  }
   applyTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light", { persist: false });
   document.querySelectorAll("[data-theme-toggle]").forEach((btn) => {
     btn.addEventListener("click", () => {

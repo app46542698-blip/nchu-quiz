@@ -1,0 +1,225 @@
+/* Shared Cross-Device Cloud Sync Widget Styles (Light & Dark Mode) */
+.sync-widget {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.sync-login-btn,
+.sync-user-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border, #dfe6e1);
+  background: var(--surface, #ffffff);
+  color: var(--text, #18231e);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.sync-login-btn:hover,
+.sync-user-btn:hover {
+  border-color: var(--primary, #1e6b52);
+  color: var(--primary, #1e6b52);
+}
+
+.sync-login-btn.is-unconfigured {
+  opacity: 0.86;
+}
+
+.sync-avatar {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  background: var(--primary-solid, #1e6b52);
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sync-state-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: #16a34a;
+}
+
+.sync-state-dot.is-syncing {
+  background: #d97706;
+}
+
+.sync-state-dot.is-offline {
+  background: #9ca3af;
+}
+
+.sync-state-dot.is-error {
+  background: #dc2626;
+}
+
+.sync-state-text {
+  font-size: 0.76rem;
+}
+
+.sync-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  z-index: 90;
+  min-width: 248px;
+  max-width: min(300px, calc(100vw - 24px));
+  background: var(--surface, #ffffff);
+  color: var(--text, #18231e);
+  border: 1px solid var(--border, #dfe6e1);
+  border-radius: 12px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.16);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sync-menu.hidden {
+  display: none !important;
+}
+
+.sync-menu-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border, #dfe6e1);
+}
+
+.sync-menu-profile .sync-avatar {
+  width: 32px;
+  height: 32px;
+  font-size: 0.9rem;
+}
+
+.sync-menu-meta {
+  min-width: 0;
+  flex: 1;
+}
+
+.sync-menu-name {
+  font-size: 0.86rem;
+  font-weight: 800;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sync-menu-email {
+  font-size: 0.74rem;
+  color: var(--text-muted, #56665e);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sync-menu-status {
+  font-size: 0.76rem;
+  color: var(--text-muted, #56665e);
+  background: var(--surface-soft, #f0f4f1);
+  border-radius: 8px;
+  padding: 6px 9px;
+}
+
+.sync-menu-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sync-menu-btn {
+  width: 100%;
+  border: 1px solid var(--border, #dfe6e1);
+  background: var(--surface, #ffffff);
+  color: var(--text, #18231e);
+  border-radius: 8px;
+  padding: 7px 10px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.sync-menu-btn:hover {
+  background: var(--surface-soft, #f0f4f1);
+  border-color: var(--primary, #1e6b52);
+}
+
+.sync-menu-btn.is-danger {
+  color: var(--danger, #dc2626);
+  border-color: rgba(220, 38, 38, 0.28);
+}
+
+.sync-menu-btn.is-danger:hover {
+  background: var(--danger-soft, #fef0f0);
+  border-color: var(--danger, #dc2626);
+}
+
+.sync-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  z-index: 140;
+  background: #18231e;
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.45;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+  max-width: min(460px, calc(100vw - 28px));
+  text-align: center;
+}
+
+.sync-toast.hidden {
+  display: none !important;
+}
+
+html[data-theme="dark"] .sync-login-btn,
+html[data-theme="dark"] .sync-user-btn {
+  background: var(--surface-soft, #202023);
+  border-color: var(--border, #2e2e32);
+  color: var(--text, #ededee);
+}
+
+html[data-theme="dark"] .sync-menu {
+  background: var(--surface, #161618);
+  border-color: var(--border, #2e2e32);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+}
+
+html[data-theme="dark"] .sync-menu-btn {
+  background: var(--surface-soft, #202023);
+  border-color: var(--border, #2e2e32);
+  color: var(--text, #ededee);
+}
+
+html[data-theme="dark"] .sync-menu-btn.is-danger {
+  border-color: rgba(248, 113, 113, 0.36);
+}
+
+html[data-theme="dark"] .sync-toast {
+  background: #27272a;
+  color: #f4f4f5;
+  border: 1px solid #3f3f46;
+}

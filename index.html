@@ -20,6 +20,7 @@
       } catch {}
     })();
   </script>
+  <link rel="stylesheet" href="./shared/cloud-sync.css?v=20261216c" />
   <style>
     :root {
       --bg: #f5f7f4;
@@ -110,8 +111,15 @@
       color: #f4f4f5;
     }
 
-    .theme-btn {
+    .hero-actions {
       margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .theme-btn {
       width: 38px;
       height: 38px;
       border-radius: 10px;
@@ -297,7 +305,10 @@
         <h1 class="hero-title">大二期末急救｜考前複習總入口</h1>
         <p class="hero-sub">選擇要複習的科目，進度皆自動儲存在你的裝置瀏覽器中。</p>
       </div>
-      <button id="btn-portal-theme" class="theme-btn" type="button" aria-label="切換深色模式" title="切換深色模式" aria-pressed="false">🌙</button>
+      <div class="hero-actions">
+        <div data-sync-widget></div>
+        <button id="btn-portal-theme" class="theme-btn" type="button" aria-label="切換深色模式" title="切換深色模式" aria-pressed="false">🌙</button>
+      </div>
     </header>
 
     <section class="cards-grid" aria-label="科目複習入口">
@@ -345,6 +356,8 @@
     <p class="foot-note">所有作答紀錄與熟練度皆儲存於本機瀏覽器 <code>localStorage</code>，離線與手機皆可使用。</p>
   </main>
 
+  <script src="./shared/firebase-config.js?v=20261216c"></script>
+  <script src="./shared/cloud-sync.js?v=20261216c"></script>
   <script>
     (() => {
       const THEME_KEY = "nchu_study_theme";
@@ -362,52 +375,68 @@
         if (metaTheme) metaTheme.setAttribute("content", isDark ? "#0c0c0d" : "#1E6B52");
       }
 
+      function renderPortalProgress() {
+        const kumarEl = document.getElementById("kumar-progress");
+        const elecEl = document.getElementById("elec-progress");
+        if (kumarEl) kumarEl.textContent = "點擊進入刷題與題庫複習";
+        if (elecEl) elecEl.textContent = "點擊進入單題專注複習";
+
+        try {
+          const kRaw = localStorage.getItem("nchu_multi_quiz_v2");
+          if (kRaw) {
+            const k = JSON.parse(kRaw);
+            const nut = k.subjects && k.subjects.nutrition && Array.isArray(k.subjects.nutrition.completedIds)
+              ? k.subjects.nutrition.completedIds.length : 0;
+            const ind = k.subjects && k.subjects.indian && Array.isArray(k.subjects.indian.completedIds)
+              ? k.subjects.indian.completedIds.length : 0;
+            if ((nut > 0 || ind > 0) && kumarEl) {
+              kumarEl.textContent = `進度：營養 ${nut}/275 · 印度 ${ind}/250`;
+            }
+          }
+        } catch {}
+
+        try {
+          const eRaw = localStorage.getItem("nchu_electronics_ch6_v1");
+          if (eRaw) {
+            const e = JSON.parse(eRaw);
+            if (e && e.statuses && typeof e.statuses === "object") {
+              const entries = Object.entries(e.statuses);
+              const ch6Vals = entries.filter(([k]) => !k.startsWith("m1.")).map(([, v]) => v);
+              const ch6Mastered = ch6Vals.filter((v) => v === "mastered").length;
+              const ch6Review = ch6Vals.filter((v) => v === "review").length;
+              const ch6Wtf = ch6Vals.filter((v) => v === "wtf").length;
+              if ((ch6Mastered > 0 || ch6Review > 0 || ch6Wtf > 0) && elecEl) {
+                const wtfPart = ch6Wtf > 0 ? ` · 這三小 ${ch6Wtf}` : "";
+                elecEl.textContent = `進度：已精熟 ${ch6Mastered} · 待加強 ${ch6Review}${wtfPart}`;
+              }
+            }
+          }
+        } catch {}
+      }
+
       syncThemeBtn();
+      renderPortalProgress();
+
       if (btnTheme) {
         btnTheme.addEventListener("click", () => {
           const nextDark = document.documentElement.dataset.theme !== "dark";
+          const nextTheme = nextDark ? "dark" : "light";
           if (nextDark) document.documentElement.dataset.theme = "dark";
           else delete document.documentElement.dataset.theme;
           try {
-            localStorage.setItem(THEME_KEY, nextDark ? "dark" : "light");
+            localStorage.setItem(THEME_KEY, nextTheme);
           } catch {}
           syncThemeBtn();
+          if (window.NCHUCloudSync && typeof window.NCHUCloudSync.notifyThemeChange === "function") {
+            window.NCHUCloudSync.notifyThemeChange(nextTheme);
+          }
         });
       }
 
-      try {
-        const kRaw = localStorage.getItem("nchu_multi_quiz_v2");
-        if (kRaw) {
-          const k = JSON.parse(kRaw);
-          const nut = k.subjects && k.subjects.nutrition && Array.isArray(k.subjects.nutrition.completedIds)
-            ? k.subjects.nutrition.completedIds.length : 0;
-          const ind = k.subjects && k.subjects.indian && Array.isArray(k.subjects.indian.completedIds)
-            ? k.subjects.indian.completedIds.length : 0;
-          if (nut > 0 || ind > 0) {
-            document.getElementById("kumar-progress").textContent =
-              `進度：營養 ${nut}/275 · 印度 ${ind}/250`;
-          }
-        }
-      } catch {}
-
-      try {
-        const eRaw = localStorage.getItem("nchu_electronics_ch6_v1");
-        if (eRaw) {
-          const e = JSON.parse(eRaw);
-          if (e && e.statuses && typeof e.statuses === "object") {
-            const entries = Object.entries(e.statuses);
-            const ch6Vals = entries.filter(([k]) => !k.startsWith("m1.")).map(([, v]) => v);
-            const ch6Mastered = ch6Vals.filter((v) => v === "mastered").length;
-            const ch6Review = ch6Vals.filter((v) => v === "review").length;
-            const ch6Wtf = ch6Vals.filter((v) => v === "wtf").length;
-            if (ch6Mastered > 0 || ch6Review > 0 || ch6Wtf > 0) {
-              const wtfPart = ch6Wtf > 0 ? ` · 這三小 ${ch6Wtf}` : "";
-              document.getElementById("elec-progress").textContent =
-                `進度：已精熟 ${ch6Mastered} · 待加強 ${ch6Review}${wtfPart}`;
-            }
-          }
-        }
-      } catch {}
+      window.addEventListener("nchu-sync-updated", () => {
+        syncThemeBtn();
+        renderPortalProgress();
+      });
     })();
   </script>
 </body>

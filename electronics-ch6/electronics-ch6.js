@@ -72,6 +72,7 @@
   function defaultState() {
     return {
       statuses: {}, // { [id]: "unseen" | "review" | "mastered" | "wtf" }
+      statusUpdatedAt: {}, // { [id]: epochMs }
       autoExpandSolImg: false,
       autoExpandSolGuide: false,
       globalShowZh: false,
@@ -79,6 +80,7 @@
       solutionLayout: "side",
       splitRatio: 46,
       lastItemId: DEFAULT_ID,
+      updatedAt: 0,
     };
   }
 
@@ -96,6 +98,14 @@
             }
           }
         }
+        if (parsed.statusUpdatedAt && typeof parsed.statusUpdatedAt === "object") {
+          for (const [id, ts] of Object.entries(parsed.statusUpdatedAt)) {
+            const numTs = Number(ts);
+            if (ITEM_MAP.has(id) && Number.isFinite(numTs) && numTs > 0) {
+              st.statusUpdatedAt[id] = numTs;
+            }
+          }
+        }
         const legacyAuto = Boolean(parsed.autoExpandSolution);
         st.autoExpandSolImg = typeof parsed.autoExpandSolImg === "boolean" ? parsed.autoExpandSolImg : legacyAuto;
         st.autoExpandSolGuide = typeof parsed.autoExpandSolGuide === "boolean" ? parsed.autoExpandSolGuide : legacyAuto;
@@ -106,6 +116,7 @@
         if (typeof parsed.lastItemId === "string" && ITEM_MAP.has(parsed.lastItemId)) {
           st.lastItemId = parsed.lastItemId;
         }
+        st.updatedAt = Number(parsed.updatedAt) || 0;
       }
       return st;
     } catch {
@@ -113,13 +124,145 @@
     }
   }
 
-  function saveState() {
+  function saveState({ touch = true } = {}) {
     try {
       persisted.lastItemId = activeId;
+      if (touch) {
+        persisted.updatedAt = Date.now();
+      }
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(persisted));
+      if (touch && window.NCHUCloudSync) {
+        window.NCHUCloudSync.notifyLocalChange("electronics_ch6");
+      }
+    } catch {
+      // Ignore storage quota errors
+    }
+  }
+
+  function readCloudPayload() {
+    return {
+      statuses: { ...(persisted.statuses || {}) },
+      statusUpdatedAt: { ...(persisted.statusUpdatedAt || {}) },
+      autoExpandSolImg: Boolean(persisted.autoExpandSolImg),
+      autoExpandSolGuide: Boolean(persisted.autoExpandSolGuide),
+      globalShowZh: Boolean(persisted.globalShowZh),
+      lastItemId: ITEM_MAP.has(persisted.lastItemId) ? persisted.lastItemId : DEFAULT_ID,
+      updatedAt: Number(persisted.updatedAt) || 0,
+    };
+  }
+
+  function mergeCloudState(local, remote) {
+    if (!local && !remote) return readCloudPayload();
+    if (!local) return remote;
+    if (!remote) return local;
+
+    const lStat = local.statuses || {};
+    const rStat = remote.statuses || {};
+    const lTimes = local.statusUpdatedAt || {};
+    const rTimes = remote.statusUpdatedAt || {};
+    const allIds = new Set([
+      ...Object.keys(lStat),
+      ...Object.keys(rStat),
+      ...Object.keys(lTimes),
+      ...Object.keys(rTimes),
+    ]);
+
+    const mergedStatuses = {};
+    const mergedTimes = {};
+    for (const id of allIds) {
+      if (!ITEM_MAP.has(id)) continue;
+      const lVal = lStat[id] || "unseen";
+      const rVal = rStat[id] || "unseen";
+      const lTs = Number(lTimes[id]) || 0;
+      const rTs = Number(rTimes[id]) || 0;
+
+      let chosenVal = "unseen";
+      let chosenTs = Math.max(lTs, rTs);
+
+      if (lTs === 0 && rTs === 0) {
+        chosenVal = lVal !== "unseen" ? lVal : rVal;
+      } else if (rTs > lTs) {
+        chosenVal = rVal;
+      } else if (lTs > rTs) {
+        chosenVal = lVal;
+      } else {
+        chosenVal = lVal !== "unseen" ? lVal : rVal;
+      }
+
+      if (chosenVal !== "unseen" && (chosenVal === "review" || chosenVal === "mastered" || chosenVal === "wtf")) {
+        mergedStatuses[id] = chosenVal;
+      }
+      if (chosenTs > 0) {
+        mergedTimes[id] = chosenTs;
+      }
+    }
+
+    const lUpd = Number(local.updatedAt) || 0;
+    const rUpd = Number(remote.updatedAt) || 0;
+    const preferRemote = rUpd >= lUpd;
+    const prefSrc = preferRemote ? remote : local;
+
+    return {
+      statuses: mergedStatuses,
+      statusUpdatedAt: mergedTimes,
+      autoExpandSolImg: Boolean(prefSrc.autoExpandSolImg),
+      autoExpandSolGuide: Boolean(prefSrc.autoExpandSolGuide),
+      globalShowZh: Boolean(prefSrc.globalShowZh),
+      lastItemId: ITEM_MAP.has(prefSrc.lastItemId) ? prefSrc.lastItemId : DEFAULT_ID,
+      updatedAt: Math.max(lUpd, rUpd),
+    };
+  }
+
+  function applyCloudState(merged) {
+    if (!merged || typeof merged !== "object") return;
+    const next = defaultState();
+    next.splitRatio = persisted.splitRatio;
+    next.solutionLayout = persisted.solutionLayout;
+    next.sidebarCollapsed = persisted.sidebarCollapsed;
+
+    if (merged.statuses && typeof merged.statuses === "object") {
+      for (const [id, val] of Object.entries(merged.statuses)) {
+        if (ITEM_MAP.has(id) && (val === "review" || val === "mastered" || val === "wtf")) {
+          next.statuses[id] = val;
+        }
+      }
+    }
+    if (merged.statusUpdatedAt && typeof merged.statusUpdatedAt === "object") {
+      for (const [id, ts] of Object.entries(merged.statusUpdatedAt)) {
+        const numTs = Number(ts);
+        if (ITEM_MAP.has(id) && Number.isFinite(numTs) && numTs > 0) {
+          next.statusUpdatedAt[id] = numTs;
+        }
+      }
+    }
+    next.autoExpandSolImg = Boolean(merged.autoExpandSolImg);
+    next.autoExpandSolGuide = Boolean(merged.autoExpandSolGuide);
+    next.globalShowZh = Boolean(merged.globalShowZh);
+    next.lastItemId = ITEM_MAP.has(merged.lastItemId) ? merged.lastItemId : activeId;
+    next.updatedAt = Number(merged.updatedAt) || 0;
+
+    persisted = next;
+    try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(persisted));
     } catch {
       // Ignore storage quota errors
     }
+    renderAll();
+  }
+
+  function clearCloudLocalState() {
+    const keepLayout = {
+      splitRatio: persisted.splitRatio,
+      solutionLayout: persisted.solutionLayout,
+      sidebarCollapsed: persisted.sidebarCollapsed,
+    };
+    persisted = { ...defaultState(), ...keepLayout };
+    try {
+      localStorage.removeItem(STORAGE_KEY);
+    } catch {
+      // Ignore storage errors
+    }
+    renderAll();
   }
 
   function getStatus(id) {
@@ -162,6 +305,9 @@
       } catch {
         // Ignore storage quota errors
       }
+      if (window.NCHUCloudSync) {
+        window.NCHUCloudSync.notifyThemeChange(isDark ? "dark" : "light");
+      }
     }
   }
 
@@ -171,6 +317,7 @@
     } else {
       persisted.statuses[id] = status;
     }
+    persisted.statusUpdatedAt[id] = Date.now();
     saveState();
     renderAll();
   }
@@ -1169,7 +1316,7 @@
     if (activeSplitDrag && (!e || e.pointerId === activeSplitDrag.pointerId)) {
       document.body.classList.remove("is-split-resizing");
       activeSplitDrag = null;
-      saveState();
+      saveState({ touch: false });
     }
     if (activeFigurePan && (!e || e.pointerId === activeFigurePan.pointerId)) {
       if (activeFigurePan.moved) {
@@ -1190,7 +1337,7 @@
     persisted.splitRatio = 46;
     if (splitEl) splitEl.style.setProperty("--split-left", "46%");
     resizer.setAttribute("aria-valuenow", "46");
-    saveState();
+    saveState({ touch: false });
   });
 
   elFocusContent.addEventListener("keydown", (e) => {
@@ -1205,7 +1352,7 @@
     const splitEl = resizer.closest(".study-split");
     if (splitEl) splitEl.style.setProperty("--split-left", `${next}%`);
     resizer.setAttribute("aria-valuenow", String(Math.round(next)));
-    saveState();
+    saveState({ touch: false });
   });
 
   elFocusContent.addEventListener("click", (e) => {
@@ -1298,7 +1445,7 @@
     const solLayoutBtn = e.target.closest("#btn-toggle-sol-layout");
     if (solLayoutBtn) {
       persisted.solutionLayout = persisted.solutionLayout === "stack" ? "side" : "stack";
-      saveState();
+      saveState({ touch: false });
       renderAll();
       return;
     }
@@ -1406,7 +1553,7 @@
     } else if (e.key === "[") {
       if (window.innerWidth > 960) {
         persisted.sidebarCollapsed = !persisted.sidebarCollapsed;
-        saveState();
+        saveState({ touch: false });
         applySidebarState();
       }
     } else if (e.key === "1") {
@@ -1419,6 +1566,17 @@
       setStatus(activeId, "wtf");
     }
   });
+
+  if (window.NCHUCloudSync) {
+    window.NCHUCloudSync.register({
+      appKey: "electronics_ch6",
+      storageKeys: [STORAGE_KEY],
+      readLocal: readCloudPayload,
+      merge: mergeCloudState,
+      applyMerged: applyCloudState,
+      clearLocal: clearCloudLocalState,
+    });
+  }
 
   // Sync theme button state with <head> initializer & render initial UI
   applyTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light", { persist: false });
