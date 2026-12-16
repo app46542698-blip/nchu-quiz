@@ -378,7 +378,7 @@
       : `${label}（待批次補齊）`;
 
     return `
-      <button class="num-btn ${activeCls} ${readyCls}" data-id="${item.id}" type="button" title="${escapeHtml(titleTip)}">
+      <button class="num-btn status-${st} ${activeCls} ${readyCls}" data-id="${item.id}" data-status="${st}" type="button" title="${escapeHtml(titleTip)}">
         <span class="status-dot ${st}" aria-hidden="true"></span>
         <span>${escapeHtml(prefix + label + star)}</span>
       </button>

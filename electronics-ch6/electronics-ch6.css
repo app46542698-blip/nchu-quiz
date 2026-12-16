@@ -620,9 +620,9 @@ body.is-split-resizing {
 }
 
 .num-btn.is-ready {
-  border-color: #93c9b5;
-  background: #f2faf6;
-  color: var(--primary);
+  border-color: var(--border);
+  background: var(--surface);
+  color: var(--text);
 }
 
 .num-btn:hover {
@@ -636,6 +636,45 @@ body.is-split-resizing {
   box-shadow: 0 2px 6px rgba(30, 107, 82, 0.28);
 }
 
+.num-btn.status-review {
+  background: #fef3c7;
+  border-color: #f59e0b;
+  color: #92400e;
+}
+
+.num-btn.status-mastered {
+  background: #dcfce7;
+  border-color: #22c55e;
+  color: #166534;
+}
+
+.num-btn.status-wtf {
+  background: #fee2e2;
+  border-color: #ef4444;
+  color: #991b1b;
+}
+
+.num-btn.status-review.active {
+  background: #d97706;
+  border-color: #b45309;
+  color: #ffffff;
+  box-shadow: 0 0 0 2px rgba(217, 119, 6, 0.32);
+}
+
+.num-btn.status-mastered.active {
+  background: #15803d;
+  border-color: #166534;
+  color: #ffffff;
+  box-shadow: 0 0 0 2px rgba(21, 128, 61, 0.32);
+}
+
+.num-btn.status-wtf.active {
+  background: #dc2626;
+  border-color: #b91c1c;
+  color: #ffffff;
+  box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.32);
+}
+
 .num-btn .status-dot {
   width: 6px;
   height: 6px;
@@ -647,6 +686,7 @@ body.is-split-resizing {
 .num-btn .status-dot.review { background: #f59e0b; }
 .num-btn .status-dot.mastered { background: #16a34a; }
 .num-btn .status-dot.wtf { background: var(--danger); }
+.num-btn.active .status-dot { background: rgba(255, 255, 255, 0.9); }
 .num-btn.active .status-dot.unseen { background: rgba(255, 255, 255, 0.7); }
 
 /* ==================== MAIN FOCUS WORKSPACE ==================== */
@@ -1854,9 +1894,9 @@ html[data-theme="dark"] .num-btn.is-placeholder {
 }
 
 html[data-theme="dark"] .num-btn.is-ready {
-  border-color: rgba(124, 179, 255, 0.32);
-  background: rgba(124, 179, 255, 0.1);
-  color: var(--primary);
+  border-color: #2e2e34;
+  background: #1b1b1e;
+  color: #d4d4d8;
 }
 
 html[data-theme="dark"] .num-btn .status-dot.mastered,
@@ -1869,6 +1909,49 @@ html[data-theme="dark"] .num-btn.active {
   border-color: var(--primary-solid);
   color: #ffffff;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+html[data-theme="dark"] .num-btn.status-review {
+  background: rgba(245, 158, 11, 0.22);
+  border-color: rgba(251, 191, 36, 0.68);
+  color: #fde68a;
+}
+
+html[data-theme="dark"] .num-btn.status-mastered {
+  background: rgba(59, 130, 246, 0.24);
+  border-color: rgba(96, 165, 250, 0.72);
+  color: #bfdbfe;
+}
+
+html[data-theme="dark"] .num-btn.status-wtf {
+  background: rgba(239, 68, 68, 0.24);
+  border-color: rgba(248, 113, 113, 0.74);
+  color: #fecaca;
+}
+
+html[data-theme="dark"] .num-btn.status-review.active {
+  background: #b45309;
+  border-color: #fbbf24;
+  color: #ffffff;
+  box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.45);
+}
+
+html[data-theme="dark"] .num-btn.status-mastered.active {
+  background: #2563eb;
+  border-color: #93c5fd;
+  color: #ffffff;
+  box-shadow: 0 0 0 2px rgba(147, 197, 253, 0.45);
+}
+
+html[data-theme="dark"] .num-btn.status-wtf.active {
+  background: #b91c1c;
+  border-color: #f87171;
+  color: #ffffff;
+  box-shadow: 0 0 0 2px rgba(248, 113, 113, 0.45);
+}
+
+html[data-theme="dark"] .num-btn.active .status-dot {
+  background: rgba(255, 255, 255, 0.92);
 }
 
 html[data-theme="dark"] .m-pick-btn.active[data-status="unseen"] {
