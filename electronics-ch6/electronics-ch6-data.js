@@ -619,20 +619,12 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_8_prob.webp",
           "caption": "課本原題 Problem 6.8"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_8_prob_2.webp",
-          "caption": "課本原題 Problem 6.8（續 2）"
         }
       ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_8_prob.webp",
           "caption": "課本原題 Problem 6.8"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_8_prob_2.webp",
-          "caption": "課本原題 Problem 6.8（續 2）"
         },
         {
           "src": "./assets/electronics-ch6/ref_fig_6_2.webp",
@@ -1281,20 +1273,12 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_17_prob.webp",
           "caption": "課本原題 Problem 6.17"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_17_prob_2.webp",
-          "caption": "課本原題 Problem 6.17（續 2）"
         }
       ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_17_prob.webp",
           "caption": "課本原題 Problem 6.17"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_17_prob_2.webp",
-          "caption": "課本原題 Problem 6.17（續 2）"
         },
         {
           "src": "./assets/electronics-ch6/fig_p6_17.webp",
@@ -1555,19 +1539,16 @@ window.ELECTRONICS_CH6_DATA = {
       ],
       "keywords": "6.21 graphical analysis load line iC vCE beta swing VBB 圖解法 負載線 峰對峰值 偏壓設計",
       "enProblem": "<p>The purpose of this problem is to illustrate the application of graphical analysis to the circuit shown in Fig. P6.21. Sketch <span class=\"math\"><i>i</i><sub>C</sub>−<i>v</i><sub>CE</sub></span> characteristic curves for the BJT for <span class=\"math\"><i>i</i><sub>B</sub> = 10 μA, 20 μA, 30 μA, and 40 μA</span>. Assume the lines to be horizontal (i.e., neglect the Early effect), and let <span class=\"math\">β = 100</span>. For <span class=\"math\"><i>V</i><sub>CC</sub> = 5 V</span> and <span class=\"math\"><i>R</i><sub>C</sub> = 1 kΩ</span>, sketch the load line. What peak-to-peak collector voltage swing will result for <span class=\"math\"><i>i</i><sub>B</sub></span> varying over the range 10 μA to 40 μA? If the BJT is biased at <span class=\"math\"><i>V</i><sub>CE</sub> = <span class=\"frac\"><span>1</span><span>2</span></span><i>V</i><sub>CC</sub></span>, find the value of <span class=\"math\"><i>I</i><sub>C</sub></span> and <span class=\"math\"><i>I</i><sub>B</sub></span>. If at this current <span class=\"math\"><i>V</i><sub>BE</sub> = 0.7 V</span> and <span class=\"math\"><i>R</i><sub>B</sub> = 100 kΩ</span>, find the required value of <span class=\"math\"><i>V</i><sub>BB</sub></span>.</p>",
-      "diagramImages": [],
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_21.webp",
+          "caption": "課本原圖 Figure P6.21"
+        }
+      ],
       "rawProblemImages": [
         {
           "src": "./assets/electronics-ch6/p6_21_prob.webp",
           "caption": "課本原題 Problem 6.21"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_21_prob_2.webp",
-          "caption": "課本原題 Problem 6.21（續 2）"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_21_prob_3.webp",
-          "caption": "課本原題 Problem 6.21（續 3）"
         }
       ],
       "problemImages": [
@@ -1576,12 +1557,8 @@ window.ELECTRONICS_CH6_DATA = {
           "caption": "課本原題 Problem 6.21"
         },
         {
-          "src": "./assets/electronics-ch6/p6_21_prob_2.webp",
-          "caption": "課本原題 Problem 6.21（續 2）"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_21_prob_3.webp",
-          "caption": "課本原題 Problem 6.21（續 3）"
+          "src": "./assets/electronics-ch6/fig_p6_21.webp",
+          "caption": "課本原圖 Figure P6.21"
         }
       ],
       "solutionImages": [
@@ -2021,10 +1998,6 @@ window.ELECTRONICS_CH6_DATA = {
           "caption": "課本原題 Problem 6.27"
         },
         {
-          "src": "./assets/electronics-ch6/p6_27_prob_2.webp",
-          "caption": "課本原題 Problem 6.27（續 2）"
-        },
-        {
           "src": "./assets/electronics-ch6/p6_27_prob_3.webp",
           "caption": "課本原題 Problem 6.27（續 3）"
         }
@@ -2033,10 +2006,6 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_27_prob.webp",
           "caption": "課本原題 Problem 6.27"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_27_prob_2.webp",
-          "caption": "課本原題 Problem 6.27（續 2）"
         },
         {
           "src": "./assets/electronics-ch6/p6_27_prob_3.webp",
@@ -2239,7 +2208,12 @@ window.ELECTRONICS_CH6_DATA = {
       ],
       "keywords": "6.30 BJT table alpha beta IC IE IB gm re rpi 參數換算表 綜合練習",
       "enProblem": "<p>The table above summarizes some of the basic attributes of a number of BJTs of different types, operating as amplifiers under various conditions. Provide the missing entries.</p><div class=\"formula-table-wrap\"><table class=\"formula-table\"><thead><tr><th>Transistor</th><th>a</th><th>b</th><th>c</th><th>d</th><th>e</th><th>f</th><th>g</th></tr></thead><tbody><tr><th>α</th><td>1.000</td><td></td><td></td><td></td><td></td><td>0.90</td><td></td></tr><tr><th>β</th><td></td><td>100</td><td></td><td>∞</td><td></td><td></td><td></td></tr><tr><th><span class=\"math\"><i>I</i><sub>C</sub></span> (mA)</th><td>1.00</td><td></td><td>1.00</td><td></td><td></td><td>5</td><td></td></tr><tr><th><span class=\"math\"><i>I</i><sub>E</sub></span> (mA)</th><td></td><td>1.00</td><td></td><td></td><td></td><td></td><td>1.10</td></tr><tr><th><span class=\"math\"><i>I</i><sub>B</sub></span> (mA)</th><td></td><td></td><td>0.020</td><td></td><td></td><td></td><td></td></tr><tr><th><span class=\"math\"><i>g</i><sub>m</sub></span> (mA/V)</th><td></td><td></td><td></td><td>25</td><td></td><td></td><td></td></tr><tr><th><span class=\"math\"><i>r</i><sub>e</sub></span> (Ω)</th><td></td><td></td><td></td><td></td><td>100</td><td></td><td></td></tr><tr><th><span class=\"math\"><i>r</i><sub>π</sub></span> (Ω)</th><td></td><td></td><td></td><td></td><td>10.1 kΩ</td><td></td><td>700</td></tr></tbody></table></div>",
-      "diagramImages": [],
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_30_table.webp",
+          "caption": "課本原表（Problem 6.30 上方彙整表）"
+        }
+      ],
       "rawProblemImages": [
         {
           "src": "./assets/electronics-ch6/p6_30_prob.webp",
@@ -2250,6 +2224,10 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_30_prob.webp",
           "caption": "課本原題 Problem 6.30"
+        },
+        {
+          "src": "./assets/electronics-ch6/fig_p6_30_table.webp",
+          "caption": "課本原表（Problem 6.30 上方彙整表）"
         }
       ],
       "solutionImages": [
@@ -2659,28 +2637,12 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_35_prob.webp",
           "caption": "課本原題 Problem 6.35"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_35_prob_2.webp",
-          "caption": "課本原題 Problem 6.35（續 2）"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_35_prob_3.webp",
-          "caption": "課本原題 Problem 6.35（續 3）"
         }
       ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_35_prob.webp",
           "caption": "課本原題 Problem 6.35"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_35_prob_2.webp",
-          "caption": "課本原題 Problem 6.35（續 2）"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_35_prob_3.webp",
-          "caption": "課本原題 Problem 6.35（續 3）"
         },
         {
           "src": "./assets/electronics-ch6/fig_p6_35.webp",
@@ -2737,7 +2699,12 @@ window.ELECTRONICS_CH6_DATA = {
       ],
       "keywords": "PNP common-base design impedance matching 50 ohm RE RC active region swing 共基極設計 阻抗匹配 線性操作",
       "enProblem": "Design an amplifier using the configuration of Fig. 6.31(a). The power supplies available are <span class=\"math\">±5 V</span>. The input signal source has a resistance of <span class=\"math\">50 Ω</span>, and it is required that the amplifier input resistance match this value. (Note that <span class=\"math\"><i>R</i><sub>in</sub> = <i>r</i><sub>e</sub> ∥ <i>R</i><sub>E</sub> ≃ <i>r</i><sub>e</sub></span>.) The amplifier is to have the greatest possible voltage gain and the largest possible output signal but retain small-signal linear operation (i.e., the signal component across the base–emitter junction should be limited to no more than <span class=\"math\">10 mV</span>). Find appropriate values for <span class=\"math\"><i>R</i><sub>E</sub></span> and <span class=\"math\"><i>R</i><sub>C</sub></span>. What is the value of voltage gain realized from signal source to output?",
-      "diagramImages": [],
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_31.webp",
+          "caption": "參考課本原圖 Figure 6.31"
+        }
+      ],
       "rawProblemImages": [
         {
           "src": "./assets/electronics-ch6/p6_36_prob.webp",
@@ -2748,6 +2715,10 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_36_prob.webp",
           "caption": "課本原題 Problem 6.36"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_31.webp",
+          "caption": "參考課本原圖 Figure 6.31"
         }
       ],
       "solutionImages": [
@@ -3961,20 +3932,12 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_54_prob.webp",
           "caption": "課本原題 Problem 6.54"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_54_prob_2.webp",
-          "caption": "課本原題 Problem 6.54（續 2）"
         }
       ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_54_prob.webp",
           "caption": "課本原題 Problem 6.54"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_54_prob_2.webp",
-          "caption": "課本原題 Problem 6.54（續 2）"
         },
         {
           "src": "./assets/electronics-ch6/fig_p6_54.webp",
@@ -4111,7 +4074,12 @@ window.ELECTRONICS_CH6_DATA = {
       ],
       "keywords": "6.56 BJT Fig 6.31(a) common base grounded-base 75 ohm matching voltage gain 共基極 阻抗匹配 電阻縮放",
       "enProblem": "Redesign the circuit of Fig. 6.31(a) by raising the resistor values by a factor of <span class=\"math\"><i>n</i></span> to increase the resistance seen by the input <span class=\"math\"><i>v</i><sub><i>i</i></sub></span> to 75 Ω. What value of voltage gain results? Grounded-base circuits of this kind are used in systems such as cable TV, in which, for highest-quality signaling, load resistances need to be “matched” to the equivalent resistances of the interconnecting cables.",
-      "diagramImages": [],
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_31.webp",
+          "caption": "參考課本原圖 Figure 6.31"
+        }
+      ],
       "rawProblemImages": [
         {
           "src": "./assets/electronics-ch6/p6_56_prob.webp",
@@ -4122,6 +4090,10 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_56_prob.webp",
           "caption": "課本原題 Problem 6.56"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_31.webp",
+          "caption": "參考課本原圖 Figure 6.31"
         }
       ],
       "solutionImages": [
@@ -4271,10 +4243,6 @@ window.ELECTRONICS_CH6_DATA = {
           "caption": "課本原題 Problem 6.58"
         },
         {
-          "src": "./assets/electronics-ch6/p6_58_prob_2.webp",
-          "caption": "課本原題 Problem 6.58（續 2）"
-        },
-        {
           "src": "./assets/electronics-ch6/p6_58_prob_3.webp",
           "caption": "課本原題 Problem 6.58（續 3）"
         }
@@ -4283,10 +4251,6 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_58_prob.webp",
           "caption": "課本原題 Problem 6.58"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_58_prob_2.webp",
-          "caption": "課本原題 Problem 6.58（續 2）"
         },
         {
           "src": "./assets/electronics-ch6/p6_58_prob_3.webp",
@@ -4814,20 +4778,12 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_66_prob.webp",
           "caption": "課本原題 Problem 6.66"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_66_prob_2.webp",
-          "caption": "課本原題 Problem 6.66（續 2）"
         }
       ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_66_prob.webp",
           "caption": "課本原題 Problem 6.66"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_66_prob_2.webp",
-          "caption": "課本原題 Problem 6.66（續 2）"
         },
         {
           "src": "./assets/electronics-ch6/fig_p6_66.webp",
@@ -5097,20 +5053,12 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_70_prob.webp",
           "caption": "課本原題 Problem 6.70"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_70_prob_2.webp",
-          "caption": "課本原題 Problem 6.70（續 2）"
         }
       ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_70_prob.webp",
           "caption": "課本原題 Problem 6.70"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_70_prob_2.webp",
-          "caption": "課本原題 Problem 6.70（續 2）"
         },
         {
           "src": "./assets/electronics-ch6/fig_p6_70.webp",
@@ -5404,20 +5352,12 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_74_prob.webp",
           "caption": "課本原題 Problem 6.74"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_74_prob_2.webp",
-          "caption": "課本原題 Problem 6.74（續 2）"
         }
       ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_74_prob.webp",
           "caption": "課本原題 Problem 6.74"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_74_prob_2.webp",
-          "caption": "課本原題 Problem 6.74（續 2）"
         }
       ],
       "solutionImages": [
@@ -6420,20 +6360,12 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_90_prob.webp",
           "caption": "課本原題 Problem 6.90"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_90_prob_2.webp",
-          "caption": "課本原題 Problem 6.90（續 2）"
         }
       ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_90_prob.webp",
           "caption": "課本原題 Problem 6.90"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_90_prob_2.webp",
-          "caption": "課本原題 Problem 6.90（續 2）"
         }
       ],
       "solutionImages": [
@@ -6725,10 +6657,6 @@ window.ELECTRONICS_CH6_DATA = {
           "caption": "課本原題 Problem 6.94"
         },
         {
-          "src": "./assets/electronics-ch6/p6_94_prob_2.webp",
-          "caption": "課本原題 Problem 6.94（續 2）"
-        },
-        {
           "src": "./assets/electronics-ch6/p6_94_prob_3.webp",
           "caption": "課本原題 Problem 6.94（續 3）"
         }
@@ -6737,10 +6665,6 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_94_prob.webp",
           "caption": "課本原題 Problem 6.94"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_94_prob_2.webp",
-          "caption": "課本原題 Problem 6.94（續 2）"
         },
         {
           "src": "./assets/electronics-ch6/p6_94_prob_3.webp",
@@ -6807,6 +6731,10 @@ window.ELECTRONICS_CH6_DATA = {
       "enProblem": "<p>Fig. P6.95 shows a variation of the feedback-bias circuit of Fig. 6.52. Using a 5-V supply with an NMOS transistor for which <span class=\"math\"><i>V</i><sub>t</sub> = 0.8 V</span>, <span class=\"math\"><i>k</i><sub>n</sub> = 8 mA/V<sup>2</sup></span>, and <span class=\"math\">λ = 0</span>, provide a design that biases the transistor at <span class=\"math\"><i>I</i><sub>D</sub> = 1 mA</span> with <span class=\"math\"><i>V</i><sub>DS</sub></span> large enough to allow saturation operation for a 2-V negative signal swing at the drain. Use 22 MΩ as the largest resistor in the feedback-bias network. What values of <span class=\"math\"><i>R</i><sub>D</sub></span>, <span class=\"math\"><i>R</i><sub>G1</sub></span>, and <span class=\"math\"><i>R</i><sub>G2</sub></span> have you chosen? Specify all resistors to two significant digits.</p>",
       "diagramImages": [
         {
+          "src": "./assets/electronics-ch6/fig_p6_95.webp",
+          "caption": "課本原圖 Figure P6.95"
+        },
+        {
           "src": "./assets/electronics-ch6/ref_fig_6_52.webp",
           "caption": "參考課本原圖 Figure 6.52"
         }
@@ -6821,6 +6749,10 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_95_prob.webp",
           "caption": "課本原題 Problem 6.95"
+        },
+        {
+          "src": "./assets/electronics-ch6/fig_p6_95.webp",
+          "caption": "課本原圖 Figure P6.95"
         },
         {
           "src": "./assets/electronics-ch6/ref_fig_6_52.webp",
@@ -6962,20 +6894,12 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_97_prob.webp",
           "caption": "課本原題 Problem 6.97"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_97_prob_2.webp",
-          "caption": "課本原題 Problem 6.97（續 2）"
         }
       ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_97_prob.webp",
           "caption": "課本原題 Problem 6.97"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_97_prob_2.webp",
-          "caption": "課本原題 Problem 6.97（續 2）"
         },
         {
           "src": "./assets/electronics-ch6/ref_fig_6_55.webp",
@@ -7138,28 +7062,12 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_99_prob.webp",
           "caption": "課本原題 Problem 6.99"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_99_prob_2.webp",
-          "caption": "課本原題 Problem 6.99（續 2）"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_99_prob_3.webp",
-          "caption": "課本原題 Problem 6.99（續 3）"
         }
       ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_99_prob.webp",
           "caption": "課本原題 Problem 6.99"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_99_prob_2.webp",
-          "caption": "課本原題 Problem 6.99（續 2）"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_99_prob_3.webp",
-          "caption": "課本原題 Problem 6.99（續 3）"
         },
         {
           "src": "./assets/electronics-ch6/fig_p6_99.webp",
@@ -7587,20 +7495,12 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_105_prob.webp",
           "caption": "課本原題 Problem 6.105"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_105_prob_2.webp",
-          "caption": "課本原題 Problem 6.105（續 2）"
         }
       ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_105_prob.webp",
           "caption": "課本原題 Problem 6.105"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_105_prob_2.webp",
-          "caption": "課本原題 Problem 6.105（續 2）"
         }
       ],
       "solutionImages": [
@@ -8275,28 +8175,12 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_114_prob.webp",
           "caption": "課本原題 Problem 6.114"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_114_prob_2.webp",
-          "caption": "課本原題 Problem 6.114（續 2）"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_114_prob_3.webp",
-          "caption": "課本原題 Problem 6.114（續 3）"
         }
       ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_114_prob.webp",
           "caption": "課本原題 Problem 6.114"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_114_prob_2.webp",
-          "caption": "課本原題 Problem 6.114（續 2）"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_114_prob_3.webp",
-          "caption": "課本原題 Problem 6.114（續 3）"
         },
         {
           "src": "./assets/electronics-ch6/fig_p6_114.webp",
@@ -8851,28 +8735,12 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_121_prob.webp",
           "caption": "課本原題 Problem 6.121"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_121_prob_2.webp",
-          "caption": "課本原題 Problem 6.121（續 2）"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_121_prob_3.webp",
-          "caption": "課本原題 Problem 6.121（續 3）"
         }
       ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_121_prob.webp",
           "caption": "課本原題 Problem 6.121"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_121_prob_2.webp",
-          "caption": "課本原題 Problem 6.121（續 2）"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_121_prob_3.webp",
-          "caption": "課本原題 Problem 6.121（續 3）"
         },
         {
           "src": "./assets/electronics-ch6/fig_p6_121.webp",
@@ -9015,10 +8883,6 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_123_prob_2.webp",
           "caption": "課本原題 Problem 6.123（續 2）"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_123_prob_3.webp",
-          "caption": "課本原題 Problem 6.123（續 3）"
         }
       ],
       "problemImages": [
@@ -9029,10 +8893,6 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_123_prob_2.webp",
           "caption": "課本原題 Problem 6.123（續 2）"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_123_prob_3.webp",
-          "caption": "課本原題 Problem 6.123（續 3）"
         },
         {
           "src": "./assets/electronics-ch6/fig_p6_123.webp",
@@ -9250,28 +9110,12 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_126_prob.webp",
           "caption": "課本原題 Problem 6.126"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_126_prob_2.webp",
-          "caption": "課本原題 Problem 6.126（續 2）"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_126_prob_3.webp",
-          "caption": "課本原題 Problem 6.126（續 3）"
         }
       ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_126_prob.webp",
           "caption": "課本原題 Problem 6.126"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_126_prob_2.webp",
-          "caption": "課本原題 Problem 6.126（續 2）"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_126_prob_3.webp",
-          "caption": "課本原題 Problem 6.126（續 3）"
         },
         {
           "src": "./assets/electronics-ch6/fig_p6_126.webp",
@@ -9522,20 +9366,12 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_129_prob.webp",
           "caption": "課本原題 Problem 6.129"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_129_prob_2.webp",
-          "caption": "課本原題 Problem 6.129（續 2）"
         }
       ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_129_prob.webp",
           "caption": "課本原題 Problem 6.129"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_129_prob_2.webp",
-          "caption": "課本原題 Problem 6.129（續 2）"
         },
         {
           "src": "./assets/electronics-ch6/fig_p6_129.webp",
@@ -9600,7 +9436,12 @@ window.ELECTRONICS_CH6_DATA = {
       ],
       "keywords": "6.130 BJT CE scaling resistance 3x gain -27.5 Rin 3.5k impedance level 共射極 電阻放大 增益下降",
       "enProblem": "A designer, having examined the situation described in Problem 6.129 and estimating the available gain to be approximately −36.3 V/V, wants to explore the possibility of improvement by reducing the loading of the source by the amplifier input. As an experiment, the designer varies the resistance levels by a factor of approximately 3: <span class=\"math\"><i>R</i><sub>1</sub></span> to 82 kΩ, <span class=\"math\"><i>R</i><sub>2</sub></span> to 47 kΩ, <span class=\"math\"><i>R</i><sub>E</sub></span> to 7.2 kΩ, and <span class=\"math\"><i>R</i><sub>C</sub></span> to 12 kΩ (standard values of 5%-tolerance resistors). With <span class=\"math\"><i>V</i><sub>CC</sub> = 15 V</span>, <span class=\"math\"><i>R</i><sub>sig</sub> = 2 kΩ</span>, <span class=\"math\"><i>R</i><sub>L</sub> = 2 kΩ</span>, and <span class=\"math\">β = 100</span>, what does the gain become?",
-      "diagramImages": [],
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/fig_p6_129.webp",
+          "caption": "參考課本原圖 Figure P6.129（同習題 6.129）"
+        }
+      ],
       "rawProblemImages": [
         {
           "src": "./assets/electronics-ch6/p6_130_prob.webp",
@@ -9611,6 +9452,10 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_130_prob.webp",
           "caption": "課本原題 Problem 6.130"
+        },
+        {
+          "src": "./assets/electronics-ch6/fig_p6_129.webp",
+          "caption": "參考課本原圖 Figure P6.129（同習題 6.129）"
         }
       ],
       "solutionImages": [
@@ -9677,20 +9522,12 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_131_prob.webp",
           "caption": "課本原題 Problem 6.131"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_131_prob_2.webp",
-          "caption": "課本原題 Problem 6.131（續 2）"
         }
       ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_131_prob.webp",
           "caption": "課本原題 Problem 6.131"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_131_prob_2.webp",
-          "caption": "課本原題 Problem 6.131（續 2）"
         },
         {
           "src": "./assets/electronics-ch6/fig_p6_131.webp",
@@ -9761,20 +9598,12 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_132_prob.webp",
           "caption": "課本原題 Problem 6.132"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_132_prob_2.webp",
-          "caption": "課本原題 Problem 6.132（續 2）"
         }
       ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_132_prob.webp",
           "caption": "課本原題 Problem 6.132"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_132_prob_2.webp",
-          "caption": "課本原題 Problem 6.132（續 2）"
         },
         {
           "src": "./assets/electronics-ch6/fig_p6_132.webp",
@@ -9849,20 +9678,12 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/p6_133_prob.webp",
           "caption": "課本原題 Problem 6.133"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_133_prob_2.webp",
-          "caption": "課本原題 Problem 6.133（續 2）"
         }
       ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/p6_133_prob.webp",
           "caption": "課本原題 Problem 6.133"
-        },
-        {
-          "src": "./assets/electronics-ch6/p6_133_prob_2.webp",
-          "caption": "課本原題 Problem 6.133（續 2）"
         },
         {
           "src": "./assets/electronics-ch6/fig_p6_133.webp",
@@ -10476,14 +10297,18 @@ window.ELECTRONICS_CH6_DATA = {
       "enProblem": "Figure 6.19(a) shows a MOSFET amplifier biased by a constant-current source <span class=\"math\"><i>I</i></span>. Assume that the values of <span class=\"math\"><i>I</i></span> and <span class=\"math\"><i>R</i><sub>D</sub></span> are such that the MOSFET operates in the saturation region. The input signal <span class=\"math\"><i>v</i><sub>i</sub></span> is coupled to the source terminal by a large capacitor <span class=\"math\"><i>C</i><sub>C1</sub></span>. Similarly, the output signal at the drain is taken through a large coupling capacitor <span class=\"math\"><i>C</i><sub>C2</sub></span>. Find the input resistance <span class=\"math\"><i>R</i><sub>in</sub></span> and the voltage gain <span class=\"math\"><span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>i</sub></span></span></span>. Neglect channel-length modulation.",
       "diagramImages": [
         {
-          "src": "./assets/electronics-ch6/ex6_4_prob_2.webp",
-          "caption": "課本例題 Example 6.4（續 2）"
+          "src": "./assets/electronics-ch6/ref_fig_6_19.webp",
+          "caption": "參考課本原圖 Figure 6.19"
         }
       ],
       "rawProblemImages": [
         {
           "src": "./assets/electronics-ch6/ex6_4_prob.webp",
           "caption": "課本例題 Example 6.4"
+        },
+        {
+          "src": "./assets/electronics-ch6/ex6_4_prob_2.webp",
+          "caption": "課本原例題 Example 6.4（續 2）"
         }
       ],
       "problemImages": [
@@ -10493,7 +10318,11 @@ window.ELECTRONICS_CH6_DATA = {
         },
         {
           "src": "./assets/electronics-ch6/ex6_4_prob_2.webp",
-          "caption": "課本例題 Example 6.4（續 2）"
+          "caption": "課本原例題 Example 6.4（續 2）"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_19.webp",
+          "caption": "參考課本原圖 Figure 6.19"
         }
       ],
       "solutionImages": [
@@ -10546,8 +10375,12 @@ window.ELECTRONICS_CH6_DATA = {
       "enProblem": "We want to analyze the transistor amplifier shown in Fig. 6.29(a) to find its voltage gain <span class=\"math\"><span class=\"frac\"><span><i>v</i><sub>o</sub></span><span><i>v</i><sub>i</sub></span></span></span>. Assume <span class=\"math\">β = 100</span> and neglect the Early effect.",
       "diagramImages": [
         {
+          "src": "./assets/electronics-ch6/ref_fig_6_29_ab.webp",
+          "caption": "參考課本原圖 Figure 6.29(a)、(b)"
+        },
+        {
           "src": "./assets/electronics-ch6/ex6_5_prob_2.webp",
-          "caption": "課本例題 Example 6.5（續 2）"
+          "caption": "課本原圖 Figure 6.29(c)、(d)"
         }
       ],
       "rawProblemImages": [
@@ -10562,8 +10395,12 @@ window.ELECTRONICS_CH6_DATA = {
           "caption": "課本例題 Example 6.5"
         },
         {
+          "src": "./assets/electronics-ch6/ref_fig_6_29_ab.webp",
+          "caption": "參考課本原圖 Figure 6.29(a)、(b)"
+        },
+        {
           "src": "./assets/electronics-ch6/ex6_5_prob_2.webp",
-          "caption": "課本例題 Example 6.5（續 2）"
+          "caption": "課本原圖 Figure 6.29(c)、(d)"
         }
       ],
       "solutionImages": [
@@ -10626,7 +10463,12 @@ window.ELECTRONICS_CH6_DATA = {
       ],
       "keywords": "Example 6.6 waveforms iB vBE iC vC triangular linear limit",
       "enProblem": "To learn more about the way transistor amplifiers operate, we can consider the waveforms at various points in the circuit analyzed in the previous example. For this purpose assume that <span class=\"math\"><i>v</i><sub>i</sub></span> has a triangular waveform. First determine the maximum amplitude that <span class=\"math\"><i>v</i><sub>i</sub></span> is allowed to have. Then, with the amplitude of <span class=\"math\"><i>v</i><sub>i</sub></span> set to this value, give the waveforms of the total quantities <span class=\"math\"><i>i</i><sub>B</sub>(<i>t</i>)</span>, <span class=\"math\"><i>v</i><sub>BE</sub>(<i>t</i>)</span>, <span class=\"math\"><i>i</i><sub>C</sub>(<i>t</i>)</span>, and <span class=\"math\"><i>v</i><sub>C</sub>(<i>t</i>)</span>.",
-      "diagramImages": [],
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_29_ab.webp",
+          "caption": "參考課本原圖 Figure 6.29(a)、(b)（同例題 6.5）"
+        }
+      ],
       "rawProblemImages": [
         {
           "src": "./assets/electronics-ch6/ex6_6_prob.webp",
@@ -10637,6 +10479,10 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/ex6_6_prob.webp",
           "caption": "課本例題 Example 6.6"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_29_ab.webp",
+          "caption": "參考課本原圖 Figure 6.29(a)、(b)（同例題 6.5）"
         }
       ],
       "solutionImages": [
@@ -10693,15 +10539,24 @@ window.ELECTRONICS_CH6_DATA = {
       "enProblem": "We need to analyze the circuit of Fig. 6.31(a) to determine the voltage gain and the signal waveforms at various points. Capacitor <span class=\"math\"><i>C</i><sub>C1</sub></span> couples the signal <span class=\"math\"><i>v</i><sub>i</sub></span> to the emitter while blocking dc. In this way the dc bias established by <span class=\"math\"><i>V</i><sup>+</sup></span> and <span class=\"math\"><i>V</i><sup>−</sup></span> together with <span class=\"math\"><i>R</i><sub>E</sub></span> and <span class=\"math\"><i>R</i><sub>C</sub></span> will not be disturbed when the signal <span class=\"math\"><i>v</i><sub>i</sub></span> is connected.",
       "diagramImages": [
         {
-          "src": "./assets/electronics-ch6/ex6_7_prob.webp",
-          "caption": "課本例題 Example 6.7"
+          "src": "./assets/electronics-ch6/ref_fig_6_31.webp",
+          "caption": "參考課本原圖 Figure 6.31"
         }
       ],
-      "rawProblemImages": [],
+      "rawProblemImages": [
+        {
+          "src": "./assets/electronics-ch6/ex6_7_prob.webp",
+          "caption": "課本原例題 Example 6.7"
+        }
+      ],
       "problemImages": [
         {
           "src": "./assets/electronics-ch6/ex6_7_prob.webp",
-          "caption": "課本例題 Example 6.7"
+          "caption": "課本原例題 Example 6.7"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_31.webp",
+          "caption": "參考課本原圖 Figure 6.31"
         }
       ],
       "solutionImages": [
@@ -10900,8 +10755,8 @@ window.ELECTRONICS_CH6_DATA = {
       "enProblem": "We need to design an emitter follower to implement the buffer amplifier of Fig. 6.47(a). Specify the required bias current <span class=\"math\"><i>I</i><sub>E</sub></span> and the minimum value the transistor <span class=\"math\">β</span> must have. Determine the maximum allowed value of <span class=\"math\"><i>v</i><sub>sig</sub></span> if <span class=\"math\"><i>v̂</i><sub>π</sub></span> is to be limited to 5 mV in order to obtain reasonably linear operation. With <span class=\"math\"><i>v</i><sub>sig</sub> = 200 mV</span>, find the signal voltage at the output if <span class=\"math\"><i>R</i><sub>L</sub></span> is changed to 2 kΩ, and to 0.5 kΩ.",
       "diagramImages": [
         {
-          "src": "./assets/electronics-ch6/ex6_10_prob_3.webp",
-          "caption": "課本例題 Example 6.10（續 3）"
+          "src": "./assets/electronics-ch6/ref_fig_6_47.webp",
+          "caption": "參考課本原圖 Figure 6.47"
         }
       ],
       "rawProblemImages": [
@@ -10912,6 +10767,10 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/ex6_10_prob_2.webp",
           "caption": "課本例題 Example 6.10（續 2）"
+        },
+        {
+          "src": "./assets/electronics-ch6/ex6_10_prob_3.webp",
+          "caption": "課本原例題 Example 6.10（續 3）"
         }
       ],
       "problemImages": [
@@ -10925,7 +10784,11 @@ window.ELECTRONICS_CH6_DATA = {
         },
         {
           "src": "./assets/electronics-ch6/ex6_10_prob_3.webp",
-          "caption": "課本例題 Example 6.10（續 3）"
+          "caption": "課本原例題 Example 6.10（續 3）"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_47.webp",
+          "caption": "參考課本原圖 Figure 6.47"
         }
       ],
       "solutionImages": [
@@ -10984,7 +10847,12 @@ window.ELECTRONICS_CH6_DATA = {
       ],
       "keywords": "Example 6.11 MOSFET biasing voltage divider source resistor RS stability Vt variation",
       "enProblem": "We need to design the circuit of Fig. 6.50(c) to establish a dc drain current <span class=\"math\"><i>I</i><sub>D</sub> = 0.5 mA</span>. The MOSFET is specified to have <span class=\"math\"><i>V</i><sub>t</sub> = 1 V</span> and <span class=\"math\"><i>k</i>′<sub>n</sub><span class=\"frac\"><span><i>W</i></span><span><i>L</i></span></span> = 1 <span class=\"frac\"><span>mA</span><span>V<sup>2</sup></span></span></span>. For simplicity, neglect the Early effect (i.e., assume <span class=\"math\">λ = 0</span>). Use a power-supply <span class=\"math\"><i>V</i><sub>DD</sub> = 15 V</span>. Calculate the percentage change in the value of <span class=\"math\"><i>I</i><sub>D</sub></span> when the MOSFET is replaced with another unit having the same <span class=\"math\"><i>k</i>′<sub>n</sub><span class=\"frac\"><span><i>W</i></span><span><i>L</i></span></span></span> but <span class=\"math\"><i>V</i><sub>t</sub> = 1.5 V</span>.",
-      "diagramImages": [],
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_50.webp",
+          "caption": "參考課本原圖 Figure 6.50"
+        }
+      ],
       "rawProblemImages": [
         {
           "src": "./assets/electronics-ch6/ex6_11_prob.webp",
@@ -10995,6 +10863,10 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/ex6_11_prob.webp",
           "caption": "課本例題 Example 6.11"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_50.webp",
+          "caption": "參考課本原圖 Figure 6.50"
         }
       ],
       "solutionImages": [
@@ -11053,7 +10925,12 @@ window.ELECTRONICS_CH6_DATA = {
       ],
       "keywords": "Example 6.12 BJT classical biasing voltage divider emitter resistor RE base current compensation",
       "enProblem": "We want to design the bias circuit of the amplifier in Fig. 6.54(a) to establish a current <span class=\"math\"><i>I</i><sub>E</sub> = 1 mA</span> using a power supply <span class=\"math\"><i>V</i><sub>CC</sub> = +12 V</span>. The transistor is specified to have a nominal <span class=\"math\">β</span> value of 100.",
-      "diagramImages": [],
+      "diagramImages": [
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_54.webp",
+          "caption": "參考課本原圖 Figure 6.54"
+        }
+      ],
       "rawProblemImages": [
         {
           "src": "./assets/electronics-ch6/ex6_12_prob.webp",
@@ -11064,6 +10941,10 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/ex6_12_prob.webp",
           "caption": "課本例題 Example 6.12"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_6_54.webp",
+          "caption": "參考課本原圖 Figure 6.54"
         }
       ],
       "solutionImages": [
