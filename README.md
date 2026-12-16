@@ -3,7 +3,7 @@
 整合 NCHU 期末考複習網頁，支援電腦與手機瀏覽器直接使用：
 
 - **總入口首頁**：`https://app46542698-blip.github.io/nchu-quiz/`（[index.html](index.html)）
-- **古山吉（營養與保健 250 題・印度傳統保健法 225 題）**：`https://app46542698-blip.github.io/nchu-quiz/kumar`（[kumar/](kumar/)）
+- **古山吉（營養與保健 275 題・印度傳統保健法 250 題）**：`https://app46542698-blip.github.io/nchu-quiz/kumar`（[kumar/](kumar/)）
 - **電子學 Ch.6（Sedra/Smith 8th Ed. 137 題章末習題＋12 題課本例題）**：`https://app46542698-blip.github.io/nchu-quiz/electronics-ch6`（[electronics-ch6/](electronics-ch6/)）
 
 ## 古山吉功能特色

@@ -11,8 +11,8 @@ SUBJECT_CONFIGS = [
         "nameEn": "Nutrition & Health Care (0530)",
         "rawFile": SCRIPTS_DIR / "raw_questions.json",
         "transDir": SCRIPTS_DIR / "translations",
-        "weekOrder": [3, 4, 5, 6, 7, 9, 10, 11, 12, 14],
-        "expectedCount": 250,
+        "weekOrder": [3, 4, 5, 6, 7, 9, 10, 11, 12, 14, 15],
+        "expectedCount": 275,
     },
     {
         "id": "indian",
@@ -20,8 +20,8 @@ SUBJECT_CONFIGS = [
         "nameEn": "Indian Traditional Knowledge of Health and Healing (0517)",
         "rawFile": SCRIPTS_DIR / "raw_indian.json",
         "transDir": SCRIPTS_DIR / "translations_indian",
-        "weekOrder": [2, 3, 4, 6, 7, 9, 10, 12, 14],
-        "expectedCount": 225,
+        "weekOrder": [2, 3, 4, 6, 7, 9, 10, 12, 14, 15],
+        "expectedCount": 250,
     },
 ]
 
@@ -107,7 +107,7 @@ def main():
         "order": order,
         "subjects": subjects,
     }
-    out_path = ROOT_DIR / "questions.js"
+    out_path = ROOT_DIR / "kumar" / "questions.js"
     js_content = (
         "// Auto-generated from scripts/raw_*.json and scripts/translations*/week_*.json\n"
         f"window.QUIZ_SUBJECTS = {json.dumps(payload, ensure_ascii=False, indent=2)};\n"

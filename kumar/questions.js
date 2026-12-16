@@ -9,7 +9,7 @@ window.QUIZ_SUBJECTS = {
       "id": "nutrition",
       "nameZh": "營養與保健",
       "nameEn": "Nutrition & Health Care (0530)",
-      "totalQuestions": 250,
+      "totalQuestions": 275,
       "quizSize": 50,
       "weeks": [
         {
@@ -70,6 +70,12 @@ window.QUIZ_SUBJECTS = {
           "week": 14,
           "titleEn": "Diet & Nutrition for Healthy Heart",
           "titleZh": "護心飲食與心血管營養",
+          "count": 25
+        },
+        {
+          "week": 15,
+          "titleEn": "Insects as Future Superfoods",
+          "titleZh": "昆蟲作為未來超級食物",
           "count": 25
         }
       ],
@@ -5573,6 +5579,556 @@ window.QUIZ_SUBJECTS = {
             "D": "總膽固醇低於 200 mg/dL、LDL 低於 100 mg/dL，並搭配適當飲食、運動與醫囑治療"
           },
           "answer": "D"
+        },
+        {
+          "id": "w15_q01",
+          "week": 15,
+          "num": 1,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "Which feature of an ant identifies it as a hexapod?",
+          "questionZh": "螞蟻的哪一項特徵可將其歸類為六足昆蟲（hexapod）？",
+          "options": {
+            "A": "Two pairs of wings",
+            "B": "A hard outer covering",
+            "C": "Three pairs of legs",
+            "D": "A segmented abdomen"
+          },
+          "optionsZh": {
+            "A": "兩對翅膀",
+            "B": "堅硬的外殼",
+            "C": "三對足（六條腿）",
+            "D": "分節的腹部"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "w15_q02",
+          "week": 15,
+          "num": 2,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "Which stage appears in the butterfly life cycle but is absent from the hemimetabolous cycle shown above?",
+          "questionZh": "在蝴蝶的生活史中會出現，但在上方所示的不完全變態（hemimetabolous）週期中缺少哪一個階段？",
+          "options": {
+            "A": "Pupa",
+            "B": "Egg",
+            "C": "Adult",
+            "D": "Nymph"
+          },
+          "optionsZh": {
+            "A": "蛹期（Pupa）",
+            "B": "卵期（Egg）",
+            "C": "成蟲期（Adult）",
+            "D": "若蟲期（Nymph）"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "w15_q03",
+          "week": 15,
+          "num": 3,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "A bee carries pollen between flowers while a caterpillar eats the leaves. Which roles do they perform, respectively?",
+          "questionZh": "蜜蜂在花朵間傳播花粉，而毛毛蟲則啃食葉片。牠們分別扮演什麼角色？",
+          "options": {
+            "A": "Pest and pollinator",
+            "B": "Vector and predator",
+            "C": "Predator and vector",
+            "D": "Pollinator and pest"
+          },
+          "optionsZh": {
+            "A": "害蟲與授粉者",
+            "B": "病媒與捕食者",
+            "C": "捕食者與病媒",
+            "D": "授粉者（Pollinator）與害蟲（Pest）"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "w15_q04",
+          "week": 15,
+          "num": 4,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "What makes a plant-feeding insect a disease vector?",
+          "questionZh": "是什麼讓植食性昆蟲成為疾病病媒（disease vector）？",
+          "options": {
+            "A": "It removes sap from a stem.",
+            "B": "It transfers a pathogen between plants.",
+            "C": "It deposits eggs on a leaf.",
+            "D": "It reduces the leaf area by feeding."
+          },
+          "optionsZh": {
+            "A": "從莖部吸取汁液。",
+            "B": "在植物之間傳播病原體（pathogen）。",
+            "C": "在葉片上產卵。",
+            "D": "透過啃食減少葉片面積。"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "w15_q05",
+          "week": 15,
+          "num": 5,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "Which example illustrates the use of insects as agricultural feed?",
+          "questionZh": "哪一個例子說明了將昆蟲作為農業飼料使用？",
+          "options": {
+            "A": "A frog catches a flying insect.",
+            "B": "A pitcher plant traps an ant.",
+            "C": "A vendor sells roasted crickets to tourists.",
+            "D": "A farmer adds insect meal to fish pellets."
+          },
+          "optionsZh": {
+            "A": "青蛙捕捉飛行的昆蟲。",
+            "B": "豬籠草捕獲一隻螞蟻。",
+            "C": "攤販向觀光客販售烤蟋蟀。",
+            "D": "農民將昆蟲粉加入魚飼料顆粒中。"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "w15_q06",
+          "week": 15,
+          "num": 6,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "Which practice is an example of human entomophagy?",
+          "questionZh": "哪一項做法是人類食蟲行為（entomophagy）的例子？",
+          "options": {
+            "A": "Harvesting honey from hives",
+            "B": "Eating silkworm pupae",
+            "C": "Feeding larvae to chickens",
+            "D": "Using beeswax to coat fruit"
+          },
+          "optionsZh": {
+            "A": "從蜂箱採收蜂蜜",
+            "B": "食用蠶蛹",
+            "C": "將幼蟲餵給雞吃",
+            "D": "使用蜂蠟塗覆水果表面"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "w15_q07",
+          "week": 15,
+          "num": 7,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "Which food does the historical slide associate with ancient Rome?",
+          "questionZh": "歷史投影片中將哪一種食物與古羅馬聯繫在一起？",
+          "options": {
+            "A": "Beetle larvae",
+            "B": "Fried grasshoppers",
+            "C": "Locusts with butter",
+            "D": "Silkworm cocoons"
+          },
+          "optionsZh": {
+            "A": "甲蟲幼蟲（Beetle larvae）",
+            "B": "炸蚱蜢",
+            "C": "奶油蝗蟲",
+            "D": "蠶繭"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "w15_q08",
+          "week": 15,
+          "num": 8,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "What do the global maps and the regional maps of Latin America jointly suggest?",
+          "questionZh": "全球分布圖與拉丁美洲區域分布圖共同顯示了什麼？",
+          "options": {
+            "A": "All regions report the same mix of edible insects.",
+            "B": "Consumption is concentrated exclusively in tropical Asia.",
+            "C": "Edible insect use spans continents and varies by insect group.",
+            "D": "The maps show how often each resident eats insects."
+          },
+          "optionsZh": {
+            "A": "所有地區報告的食用昆蟲種類組合都相同。",
+            "B": "食用僅集中於熱帶亞洲地區。",
+            "C": "食用昆蟲的使用橫跨各大洲，且依昆蟲類群而異。",
+            "D": "地圖顯示了每位居民食用昆蟲的頻率。"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "w15_q09",
+          "week": 15,
+          "num": 9,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "Using the counts above, how many more beetle species than caterpillar species were recorded?",
+          "questionZh": "根據上方的數量統計，記錄到的甲蟲種類比毛毛蟲種類多出幾種？",
+          "options": {
+            "A": "297",
+            "B": "338",
+            "C": "381",
+            "D": "422"
+          },
+          "optionsZh": {
+            "A": "297 種",
+            "B": "338 種",
+            "C": "381 種",
+            "D": "422 種"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "w15_q10",
+          "week": 15,
+          "num": 10,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "What does the 31% figure for beetles represent?",
+          "questionZh": "圖表中甲蟲佔 31% 的數字代表什麼？",
+          "options": {
+            "A": "Their share of insect protein consumed worldwide",
+            "B": "The percentage of all beetle species people eat",
+            "C": "The percentage of surveyed adults who eat beetles",
+            "D": "Their share of recorded edible species in the chart"
+          },
+          "optionsZh": {
+            "A": "甲蟲佔全球人類攝取昆蟲蛋白質的比例",
+            "B": "人類所食用的所有甲蟲物種百分比",
+            "C": "受訪成年人中會吃甲蟲的比例",
+            "D": "在該圖表已記錄的可食用昆蟲物種中所佔的比例"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "w15_q11",
+          "week": 15,
+          "num": 11,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "Which proposal best reflects the FAO perspective presented in the lecture?",
+          "questionZh": "哪一項建議最符合課程中介紹的聯合國糧農組織（FAO）觀點？",
+          "options": {
+            "A": "Select edible species using protein content as the only criterion.",
+            "B": "Estimate food safety from the length of the rearing cycle.",
+            "C": "Evaluate edible insects for food security while assessing safety.",
+            "D": "Use global species counts to determine safe serving sizes."
+          },
+          "optionsZh": {
+            "A": "僅以蛋白質含量作為唯一標準來挑選可食用物種。",
+            "B": "根據飼養週期長度來推估食品安全。",
+            "C": "為糧食安全評估可食用昆蟲的同時，也進行安全性評估。",
+            "D": "使用全球物種數量來決定安全食用份量。"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "w15_q12",
+          "week": 15,
+          "num": 12,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "Two foods provide equal amounts of protein. Which additional data best help compare protein quality?",
+          "questionZh": "兩種食物提供等量的蛋白質。哪些額外數據最有助於比較兩者的蛋白質品質？",
+          "options": {
+            "A": "Calcium concentration and water use",
+            "B": "Essential amino acid profiles and digestibility",
+            "C": "Total fat and production cost",
+            "D": "Energy density and iron concentration"
+          },
+          "optionsZh": {
+            "A": "鈣濃度與用水量",
+            "B": "必需胺基酸組成與消化率",
+            "C": "總脂肪含量與生產成本",
+            "D": "能量密度與鐵濃度"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "w15_q13",
+          "week": 15,
+          "num": 13,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "Using the values above, how much more iron does 100 g of cricket provide than 100 g of beef?",
+          "questionZh": "根據上方的數值，每 100 g 蟋蟀比每 100 g 牛肉多提供多少鐵質？",
+          "options": {
+            "A": "8.6 mg",
+            "B": "9.5 mg",
+            "C": "11.5 mg",
+            "D": "7.5 mg"
+          },
+          "optionsZh": {
+            "A": "8.6 mg",
+            "B": "9.5 mg",
+            "C": "11.5 mg",
+            "D": "7.5 mg"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "w15_q14",
+          "week": 15,
+          "num": 14,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "Which food ranks second for calcium per 100 g in the chart?",
+          "questionZh": "在圖表中，每 100 g 含鈣量排名第二的食物是哪一種？",
+          "options": {
+            "A": "Beef",
+            "B": "Chicken",
+            "C": "Pork",
+            "D": "Cricket"
+          },
+          "optionsZh": {
+            "A": "牛肉",
+            "B": "雞肉",
+            "C": "豬肉",
+            "D": "蟋蟀"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "w15_q15",
+          "week": 15,
+          "num": 15,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "Which nutrient combination does the lecture highlight when discussing insects and malnutrition?",
+          "questionZh": "在討論昆蟲與營養不良時，課程特別強調哪一組營養素組合？",
+          "options": {
+            "A": "Protein, healthy fats, potassium and iron",
+            "B": "Starch, vitamin C, iodine and sodium",
+            "C": "Calcium, starch, vitamin D and folate",
+            "D": "Sugars, vitamin A, sodium and iodine"
+          },
+          "optionsZh": {
+            "A": "蛋白質、健康脂肪、鉀與鐵",
+            "B": "澱粉、維生素 C、碘與鈉",
+            "C": "鈣、澱粉、維生素 D 與葉酸",
+            "D": "糖類、維生素 A、鈉與碘"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "w15_q16",
+          "week": 15,
+          "num": 16,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "Which practice closes a resource loop in the circular economy diagram?",
+          "questionZh": "在循環經濟（circular economy）圖示中，哪一項做法能形成資源閉環（資源循環）？",
+          "options": {
+            "A": "Discarding food by-products and buying fresh grain for insect feed",
+            "B": "Separating food waste from production and sending it to landfill",
+            "C": "Rearing insects on suitable food by-products and returning insect ingredients to the food chain",
+            "D": "Replacing insect meal with grain while discarding unused larvae"
+          },
+          "optionsZh": {
+            "A": "丟棄食品副產物並購買新鮮穀物作為昆蟲飼料",
+            "B": "將食品廢棄物與生產線分離後送往掩埋場",
+            "C": "以合適的食品副產物飼養昆蟲，並將昆蟲原料送回食物鏈",
+            "D": "用穀物取代昆蟲粉，同時丟棄未使用的幼蟲"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "w15_q17",
+          "week": 15,
+          "num": 17,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "Which comparison would best test the environmental impact of producing equivalent amounts of protein?",
+          "questionZh": "哪一種比較方式最能檢驗生產等量蛋白質對環境造成的影響？",
+          "options": {
+            "A": "Water use and greenhouse gas emissions per kilogram of protein",
+            "B": "Total farm emissions without measuring output",
+            "C": "Water use per animal without accounting for animal size",
+            "D": "Annual sales and the number of workers per farm"
+          },
+          "optionsZh": {
+            "A": "每公斤蛋白質的用水量與溫室氣體排放量",
+            "B": "僅計算農場總排放量而不測量產出量",
+            "C": "僅計算每隻動物的用水量而不考慮動物體型",
+            "D": "各農場的年銷售額與員工人數"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "w15_q18",
+          "week": 15,
+          "num": 18,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "Which combination could help a producer increase output while limiting labor costs?",
+          "questionZh": "哪一種組合能幫助生產者在控制人力成本的同時提高產量？",
+          "options": {
+            "A": "Short reproductive cycles and more labor hours per kilogram of protein",
+            "B": "Short reproductive cycles and few labor hours per kilogram of protein",
+            "C": "Long reproductive cycles and frequent manual handling",
+            "D": "Long reproductive cycles and more workers per batch"
+          },
+          "optionsZh": {
+            "A": "繁殖週期短，且每公斤蛋白質需較多人工工時",
+            "B": "繁殖週期短，且每公斤蛋白質僅需極少人工工時",
+            "C": "繁殖週期長，且需頻繁手工處理",
+            "D": "繁殖週期長，且每批次需較多工人"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "w15_q19",
+          "week": 15,
+          "num": 19,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "If the illustrated yields scale proportionally, how much more grasshopper mass than cattle mass would 20 kg of feed produce?",
+          "questionZh": "若圖示的產量成比例放大，20 kg 飼料所生產的蝗蟲重量會比牛隻重量多出多少？",
+          "options": {
+            "A": "8 kg",
+            "B": "10 kg",
+            "C": "18 kg",
+            "D": "16 kg"
+          },
+          "optionsZh": {
+            "A": "8 kg",
+            "B": "10 kg",
+            "C": "18 kg",
+            "D": "16 kg"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "w15_q20",
+          "week": 15,
+          "num": 20,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "Which pair has an edible proportion of at least 80% in the diagram?",
+          "questionZh": "在圖示中，哪一組的可食用比例（edible proportion）至少達到 80%？",
+          "options": {
+            "A": "Crickets and chickens",
+            "B": "Mealworms and cattle",
+            "C": "Mealworms and crickets",
+            "D": "Chickens and cattle"
+          },
+          "optionsZh": {
+            "A": "蟋蟀與雞肉",
+            "B": "麵包蟲與牛隻",
+            "C": "麵包蟲（Mealworms）與蟋蟀（Crickets）",
+            "D": "雞肉與牛隻"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "w15_q21",
+          "week": 15,
+          "num": 21,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "In the protein isolate process, which two steps immediately follow freeze-drying?",
+          "questionZh": "在蛋白質分離（protein isolate）製程中，緊接在冷凍乾燥（freeze-drying）之後的兩個步驟是什麼？",
+          "options": {
+            "A": "Lipid extraction and crushing",
+            "B": "Crushing and dry pulverization",
+            "C": "Dry pulverization and chitin extraction",
+            "D": "Chitin extraction and pretreatment"
+          },
+          "optionsZh": {
+            "A": "脂質萃取與壓碎",
+            "B": "壓碎（Crushing）與乾式粉碎（dry pulverization）",
+            "C": "乾式粉碎與幾丁質萃取",
+            "D": "幾丁質萃取與前處理"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "w15_q22",
+          "week": 15,
+          "num": 22,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "Which product best illustrates fortification with an insect-derived ingredient?",
+          "questionZh": "哪一項產品最能說明以昆蟲來源成分進行食品強化（fortification）？",
+          "options": {
+            "A": "Cookies baked with cricket flour",
+            "B": "Whole roasted crickets sold in a pouch",
+            "C": "Plain wheat flour stored at an insect farm",
+            "D": "Vegetables grown with insect-derived fertilizer"
+          },
+          "optionsZh": {
+            "A": "以蟋蟀粉烘焙的餅乾",
+            "B": "裝袋販售的整隻烤蟋蟀",
+            "C": "儲存在昆蟲養殖場的普通小麥麵粉",
+            "D": "以昆蟲來源肥料種植的蔬菜"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "w15_q23",
+          "week": 15,
+          "num": 23,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "Which feed market shows the largest projected increase in dollar value from 2021 to 2030?",
+          "questionZh": "從 2021 年到 2030 年，哪一個飼料市場預計在美元價值上成長幅度最大？",
+          "options": {
+            "A": "Poultry feed",
+            "B": "Aquaculture",
+            "C": "Pet food",
+            "D": "Swine"
+          },
+          "optionsZh": {
+            "A": "家禽飼料",
+            "B": "水產養殖（Aquaculture）",
+            "C": "寵物食品（Pet food）",
+            "D": "豬隻飼料"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "w15_q24",
+          "week": 15,
+          "num": 24,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "By how much is the aquaculture market projected to grow over the period shown?",
+          "questionZh": "在圖示期間內，水產養殖（aquaculture）市場預計將成長多少？",
+          "options": {
+            "A": "USD 55 million",
+            "B": "USD 100 million",
+            "C": "USD 145 million",
+            "D": "USD 80 million"
+          },
+          "optionsZh": {
+            "A": "5,500 萬美元",
+            "B": "1 億美元",
+            "C": "1.45 億美元",
+            "D": "8,000 萬美元"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "w15_q25",
+          "week": 15,
+          "num": 25,
+          "weekTitleEn": "Insects as Future Superfoods",
+          "weekTitleZh": "昆蟲作為未來超級食物",
+          "question": "A Taiwanese company plans an insect-based snack. Which survey question addresses the brand concern in the international study?",
+          "questionZh": "一家台灣公司計畫推出昆蟲零食。哪一個問卷問題針對了國際研究中所關注的品牌疑慮？",
+          "options": {
+            "A": "Would this launch change your willingness to buy our other products?",
+            "B": "How much protein do you expect in one serving?",
+            "C": "Which insect species would you prefer in the snack?",
+            "D": "Which package size would you choose?"
+          },
+          "optionsZh": {
+            "A": "推出此產品是否會改變您購買我們其他產品的意願？",
+            "B": "您預期一份含有多少蛋白質？",
+            "C": "您偏好在零食中使用哪一種昆蟲？",
+            "D": "您會選擇哪一種包裝尺寸？"
+          },
+          "answer": "A"
         }
       ]
     },
@@ -5580,7 +6136,7 @@ window.QUIZ_SUBJECTS = {
       "id": "indian",
       "nameZh": "印度傳統保健法",
       "nameEn": "Indian Traditional Knowledge of Health and Healing (0517)",
-      "totalQuestions": 225,
+      "totalQuestions": 250,
       "quizSize": 50,
       "weeks": [
         {
@@ -5635,6 +6191,12 @@ window.QUIZ_SUBJECTS = {
           "week": 14,
           "titleEn": "An Introduction to Homeopathy (Part I)",
           "titleZh": "順勢療法導論（一）",
+          "count": 25
+        },
+        {
+          "week": 15,
+          "titleEn": "An Introduction to Homeopathy (Part II)",
+          "titleZh": "順勢療法導論（二）",
           "count": 25
         }
       ],
@@ -10586,6 +11148,556 @@ window.QUIZ_SUBJECTS = {
             "B": "順勢療法藥物使用；英國（15%）",
             "C": "順勢療法醫師；沙烏地阿拉伯（53%）",
             "D": "順勢療法醫院；巴西（58%）"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "ind_w15_q01",
+          "week": 15,
+          "num": 1,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "In the homeopathic model, what does the term “vital force” describe?",
+          "questionZh": "在順勢療法模型中，「生命力」（vital force）這個詞描述什麼？",
+          "options": {
+            "A": "The oxygen content of circulating blood",
+            "B": "The strength of a muscle contraction",
+            "C": "A proposed animating influence on the body",
+            "D": "The rate of energy expenditure"
+          },
+          "optionsZh": {
+            "A": "循環血液中的氧氣含量",
+            "B": "肌肉收縮的力量",
+            "C": "假說中驅動並維持身體運作的生命影響力",
+            "D": "能量消耗的速率"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "ind_w15_q02",
+          "week": 15,
+          "num": 2,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "Mild discomfort appears in a poorly ventilated room and resolves outdoors. Which lecture category best fits?",
+          "questionZh": "在通風不良的房間出現輕微不適，到戶外後便緩解。哪一個課程分類最符合這種情況？",
+          "options": {
+            "A": "Indisposition",
+            "B": "Chronic disease",
+            "C": "Epidemic disease",
+            "D": "Mechanical injury"
+          },
+          "optionsZh": {
+            "A": "暫時性不適（Indisposition）",
+            "B": "慢性病（Chronic disease）",
+            "C": "流行病（Epidemic disease）",
+            "D": "機械性損傷（Mechanical injury）"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "ind_w15_q03",
+          "week": 15,
+          "num": 3,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "Which case belongs in the same category as a fracture in the illustration above?",
+          "questionZh": "在上方圖示中，哪一個案例與骨折屬於同一類別？",
+          "options": {
+            "A": "A community outbreak of measles",
+            "B": "A slowly progressive illness",
+            "C": "Brief discomfort after an irregular meal",
+            "D": "Frostbite after prolonged cold exposure"
+          },
+          "optionsZh": {
+            "A": "社區內的麻疹爆發",
+            "B": "緩慢惡化的疾病",
+            "C": "飲食不規律後的短暫不適",
+            "D": "長時間暴露於寒冷後的凍傷"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "ind_w15_q04",
+          "week": 15,
+          "num": 4,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "Which observation distinguishes an endemic disease from an epidemic in the lecture?",
+          "questionZh": "在課程中，哪一項觀察將地方病（endemic disease）與流行病（epidemic）區分開來？",
+          "options": {
+            "A": "A sudden cluster of similar cases",
+            "B": "Persistent occurrence in a community",
+            "C": "A single illness after overeating",
+            "D": "Several unrelated cases after a storm"
+          },
+          "optionsZh": {
+            "A": "相似病例的突然群聚發生",
+            "B": "在特定社區中持續存在發生",
+            "C": "暴飲暴食後的單一不適",
+            "D": "暴風雨後數起互不相關的病例"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "ind_w15_q05",
+          "week": 15,
+          "num": 5,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "Which set names the three historical “miasms” in the lecture’s account of chronic disease?",
+          "questionZh": "在課程對慢性病的敘述中，哪一組名稱列出了歷史上的三大「病素／瘴氣」（miasms）？",
+          "options": {
+            "A": "Psora, anemia and sycosis",
+            "B": "Sycosis, measles and cholera",
+            "C": "Psora, typhoid and mumps",
+            "D": "Psora, sycosis and syphilis"
+          },
+          "optionsZh": {
+            "A": "疥癬素（Psora）、貧血與淋病素（Sycosis）",
+            "B": "淋病素（Sycosis）、麻疹與霍亂",
+            "C": "疥癬素（Psora）、傷寒與腮腺炎",
+            "D": "疥癬素（Psora）、淋病素（Sycosis）與梅毒素（Syphilis）"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "ind_w15_q06",
+          "week": 15,
+          "num": 6,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "A clinician has identified a disease and now estimates its likely course. Which task is this?",
+          "questionZh": "臨床醫師已經確認了一種疾病，現在開始評估其可能的病程發展。這是哪一項工作？",
+          "options": {
+            "A": "Diagnosis",
+            "B": "Prognosis",
+            "C": "Prevention",
+            "D": "Investigation"
+          },
+          "optionsZh": {
+            "A": "診斷（Diagnosis）",
+            "B": "預後評估（Prognosis）",
+            "C": "預防（Prevention）",
+            "D": "調查（Investigation）"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "ind_w15_q07",
+          "week": 15,
+          "num": 7,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "What is the purpose of asking about ongoing exposures during case analysis?",
+          "questionZh": "在病例分析時詢問持續暴露因素（ongoing exposures）的目的是什麼？",
+          "options": {
+            "A": "To identify factors that may hinder recovery",
+            "B": "To calculate the dilution of a remedy",
+            "C": "To determine the patient’s blood group",
+            "D": "To classify the specimen for microscopy"
+          },
+          "optionsZh": {
+            "A": "找出可能阻礙康復的因素",
+            "B": "計算順勢療法藥劑的稀釋倍數",
+            "C": "判定患者的血型",
+            "D": "為顯微鏡檢體進行分類"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "ind_w15_q08",
+          "week": 15,
+          "num": 8,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "Which pairing correctly matches two images above with their laboratory or diagnostic fields?",
+          "questionZh": "哪一組配對正確對應了上方兩張圖片與其實驗室或診斷領域？",
+          "options": {
+            "A": "Tissue sections and radiology, CT scanner and histology",
+            "B": "Blood tubes and radiology, CT scanner and microbiology",
+            "C": "Tissue sections and histology, CT scanner and radiology",
+            "D": "Tissue sections and hematology, blood tubes and imaging"
+          },
+          "optionsZh": {
+            "A": "組織切片配放射學，電腦斷層掃描儀配組織學",
+            "B": "採血管配放射學，電腦斷層掃描儀配微生物學",
+            "C": "組織切片配組織學（Histology），電腦斷層掃描儀配放射學（Radiology）",
+            "D": "組織切片配血液學，採血管配影像學"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "ind_w15_q09",
+          "week": 15,
+          "num": 9,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "Which group consists entirely of measurements included in a complete blood count?",
+          "questionZh": "哪一組項目完全屬於全血球計數（Complete Blood Count, CBC）所包含的測量指標？",
+          "options": {
+            "A": "Hemoglobin, hematocrit and platelet count",
+            "B": "Hemoglobin, blood glucose and platelet count",
+            "C": "Serum iron, hematocrit and blood glucose",
+            "D": "Platelet count, serum calcium and vitamin B12"
+          },
+          "optionsZh": {
+            "A": "血紅素（Hemoglobin）、血比容（Hematocrit）與血小板計數",
+            "B": "血紅素、血糖與血小板計數",
+            "C": "血清鐵、血比容與血糖",
+            "D": "血小板計數、血清鈣與維生素 B12"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "ind_w15_q10",
+          "week": 15,
+          "num": 10,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "A wound swab is sent to identify bacteria and assess antibiotic susceptibility. Which field handles both tasks?",
+          "questionZh": "將傷口拭子送檢以鑑定細菌並評估抗生素敏感性。哪一個領域負責處理這兩項任務？",
+          "options": {
+            "A": "Histology",
+            "B": "Radiology",
+            "C": "Hematology",
+            "D": "Microbiology"
+          },
+          "optionsZh": {
+            "A": "組織學（Histology）",
+            "B": "放射學（Radiology）",
+            "C": "血液學（Hematology）",
+            "D": "微生物學（Microbiology）"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "ind_w15_q11",
+          "week": 15,
+          "num": 11,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "Which condition is the focus of the food-selection poster above?",
+          "questionZh": "上方的食物選擇海報主要針對哪一種疾病？",
+          "options": {
+            "A": "Gastroenteritis",
+            "B": "Acid peptic disease",
+            "C": "Diabetes mellitus",
+            "D": "Iron deficiency anemia"
+          },
+          "optionsZh": {
+            "A": "腸胃炎",
+            "B": "消化性潰瘍疾病",
+            "C": "糖尿病（Diabetes mellitus）",
+            "D": "缺鐵性貧血"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "ind_w15_q12",
+          "week": 15,
+          "num": 12,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "Which pair does the lecture classify as auxiliary management?",
+          "questionZh": "課程將哪一組處置歸類為輔助處置（auxiliary management）？",
+          "options": {
+            "A": "Dietary adjustment and exercise",
+            "B": "Blood transfusion and oxygen therapy",
+            "C": "Tissue examination and blood testing",
+            "D": "Symptom matching and remedy selection"
+          },
+          "optionsZh": {
+            "A": "飲食調整與運動",
+            "B": "輸血與氧氣治療",
+            "C": "組織檢查與血液檢測",
+            "D": "症狀配對與藥劑選擇"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "ind_w15_q13",
+          "week": 15,
+          "num": 13,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "Which pairing illustrates the homeopathic law of similars?",
+          "questionZh": "哪一組配對說明了順勢療法的以同治同法則（law of similars）？",
+          "options": {
+            "A": "Patient body weight and the mass of a plant extract",
+            "B": "Disease severity and the number of ingredients",
+            "C": "Blood test values and the color of a preparation",
+            "D": "Patient symptoms and similar symptoms reported by healthy volunteers"
+          },
+          "optionsZh": {
+            "A": "患者體重與植物萃取物的質量",
+            "B": "疾病嚴重程度與成分數量",
+            "C": "血液檢驗數值與製劑顏色",
+            "D": "患者的症狀與健康受試者所回報的相似症狀"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "ind_w15_q14",
+          "week": 15,
+          "num": 14,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "What information would a homeopath look up in a materia medica when comparing candidate substances?",
+          "questionZh": "順勢療法從業者在比較候選物質時，會在藥物誌（materia medica）中查閱什麼資料？",
+          "options": {
+            "A": "Market prices of commercial preparations",
+            "B": "Symptom profiles recorded during provings",
+            "C": "Reference ranges for blood counts",
+            "D": "Community rates of infectious diseases"
+          },
+          "optionsZh": {
+            "A": "商業製劑的市場價格",
+            "B": "在藥物試驗（provings）期間記錄的症狀特徵",
+            "C": "血球計數的參考範圍",
+            "D": "傳染病的社區發生率"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "ind_w15_q15",
+          "week": 15,
+          "num": 15,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "Why did Hahnemann favor giving a single remedy at a time, according to the lecture?",
+          "questionZh": "根據課程內容，為什麼哈尼曼（Hahnemann）傾向一次只給予單一藥劑（single remedy）？",
+          "options": {
+            "A": "To avoid possible interference between remedies",
+            "B": "To increase the amount of starting material",
+            "C": "To eliminate the need for case analysis",
+            "D": "To combine several symptom profiles in one dose"
+          },
+          "optionsZh": {
+            "A": "為了避免藥劑之間可能產生的干擾",
+            "B": "為了增加起始原料的用量",
+            "C": "為了省去病例分析的步驟",
+            "D": "為了在單一劑量中結合多種症狀特徵"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "ind_w15_q16",
+          "week": 15,
+          "num": 16,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "Which term refers to vigorous shaking between dilution steps?",
+          "questionZh": "哪一個術語指的是在稀釋步驟之間進行的劇烈搖晃（震盪）？",
+          "options": {
+            "A": "Filtration",
+            "B": "Distillation",
+            "C": "Succussion",
+            "D": "Titration"
+          },
+          "optionsZh": {
+            "A": "過濾（Filtration）",
+            "B": "蒸餾（Distillation）",
+            "C": "震盪（Succussion）",
+            "D": "滴定（Titration）"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "ind_w15_q17",
+          "week": 15,
+          "num": 17,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "Which decimal dilution has the same nominal concentration as 2C?",
+          "questionZh": "哪一個十進位稀釋倍數（decimal dilution）與 2C 具有相同的標稱濃度？",
+          "options": {
+            "A": "4X",
+            "B": "2X",
+            "C": "6X",
+            "D": "8X"
+          },
+          "optionsZh": {
+            "A": "4X",
+            "B": "2X",
+            "C": "6X",
+            "D": "8X"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "ind_w15_q18",
+          "week": 15,
+          "num": 18,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "Starting at 1C, a preparation undergoes two more hundredfold dilutions. What fraction of the original concentration remains?",
+          "questionZh": "從 1C 開始，製劑再經過兩次百倍稀釋。最終保留了原始濃度的幾分之幾？",
+          "options": {
+            "A": "1/1,000",
+            "B": "1/1,000,000",
+            "C": "1/10,000",
+            "D": "1/100,000"
+          },
+          "optionsZh": {
+            "A": "1/1,000",
+            "B": "1/1,000,000",
+            "C": "1/10,000",
+            "D": "1/100,000"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "ind_w15_q19",
+          "week": 15,
+          "num": 19,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "For the marsh tea product labeled 15C, what is the nominal dilution relative to the starting preparation?",
+          "questionZh": "對於標示為 15C 的沼澤茶（marsh tea）產品，相對於起始製劑的標稱稀釋倍數為何？",
+          "options": {
+            "A": "10⁻¹⁵",
+            "B": "10⁻¹⁷",
+            "C": "10⁻¹⁰⁰",
+            "D": "10⁻³⁰"
+          },
+          "optionsZh": {
+            "A": "10⁻¹⁵",
+            "B": "10⁻¹⁷",
+            "C": "10⁻¹⁰⁰",
+            "D": "10⁻³⁰"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "ind_w15_q20",
+          "week": 15,
+          "num": 20,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "Which pair does the lecture list as potentially affecting remedies in homeopathic practice?",
+          "questionZh": "課程列出哪一對項目在順勢療法實務中可能影響藥劑效果？",
+          "options": {
+            "A": "Plain water and glass bottles",
+            "B": "Diagnostic imaging and blood sampling",
+            "C": "Coffee and strong odors",
+            "D": "Oxygen therapy and exercise"
+          },
+          "optionsZh": {
+            "A": "純水與玻璃瓶",
+            "B": "診斷影像與抽血檢查",
+            "C": "咖啡與強烈氣味",
+            "D": "氧氣治療與運動"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "ind_w15_q21",
+          "week": 15,
+          "num": 21,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "Which summary best matches the quality-of-life findings reported above?",
+          "questionZh": "哪一項摘要最符合上方報告的生活品質研究結果？",
+          "options": {
+            "A": "Mental scores increased, with no significant physical score difference.",
+            "B": "Physical scores increased, with no significant mental score difference.",
+            "C": "Both components showed significant improvement.",
+            "D": "Neither component showed any change over time."
+          },
+          "optionsZh": {
+            "A": "心理分數增加，生理分數無顯著差異。",
+            "B": "生理分數增加，心理分數無顯著差異。",
+            "C": "兩項指標皆顯示顯著改善。",
+            "D": "兩項指標隨時間均無任何變化。"
+          },
+          "answer": "B"
+        },
+        {
+          "id": "ind_w15_q22",
+          "week": 15,
+          "num": 22,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "Why is the reported comparison with conventional care insufficient by itself to rule out placebo effects?",
+          "questionZh": "為什麼僅憑報告中與傳統醫療的比較，不足以排除安慰劑效應（placebo effects）？",
+          "options": {
+            "A": "It does not show a comparison with a matched placebo.",
+            "B": "It includes assessments from both patients and physicians.",
+            "C": "It reports separate physical and mental scores.",
+            "D": "It describes outcomes in children as well as adults."
+          },
+          "optionsZh": {
+            "A": "因為未顯示與配對安慰劑（matched placebo）的比較。",
+            "B": "因為包含了來自患者與醫師雙方的評估。",
+            "C": "因為分別報告了生理與心理分數。",
+            "D": "因為同時描述了兒童與成人的結果。"
+          },
+          "answer": "A"
+        },
+        {
+          "id": "ind_w15_q23",
+          "week": 15,
+          "num": 23,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "Which observation in the side-effects slide limits the general claim that all preparations are harmless?",
+          "questionZh": "副作用投影片中的哪一項觀察限制了「所有製劑都無害」的一般說法？",
+          "options": {
+            "A": "Some preparations are easy to administer.",
+            "B": "Some practitioners recommend a single remedy.",
+            "C": "Some may retain active ingredients capable of causing allergies.",
+            "D": "Some substances are derived from plants."
+          },
+          "optionsZh": {
+            "A": "某些製劑容易服用。",
+            "B": "某些從業者建議使用單一藥劑。",
+            "C": "某些製劑仍可能含有能引起過敏的活性成分。",
+            "D": "某些物質萃取自植物。"
+          },
+          "answer": "C"
+        },
+        {
+          "id": "ind_w15_q24",
+          "week": 15,
+          "num": 24,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "Which substance does the lecture cite when discussing overlap with conventional medicine?",
+          "questionZh": "在討論與現代傳統醫學的重疊之處時，課程引用了哪一種物質？",
+          "options": {
+            "A": "Marsh tea",
+            "B": "Oral rehydration salts",
+            "C": "Coffee",
+            "D": "Nitroglycerin"
+          },
+          "optionsZh": {
+            "A": "沼澤茶（Marsh tea）",
+            "B": "口服補液鹽",
+            "C": "咖啡",
+            "D": "硝化甘油（Nitroglycerin）"
+          },
+          "answer": "D"
+        },
+        {
+          "id": "ind_w15_q25",
+          "week": 15,
+          "num": 25,
+          "weekTitleEn": "An Introduction to Homeopathy (Part II)",
+          "weekTitleZh": "順勢療法導論（二）",
+          "question": "What can the account of the Queen traveling with 60 vials establish about homeopathy?",
+          "questionZh": "關於英國女王隨身攜帶 60 瓶順勢療法藥劑的記述，能證明關於順勢療法的什麼事實？",
+          "options": {
+            "A": "It illustrates personal use by a prominent individual.",
+            "B": "It establishes superiority over herbal preparations.",
+            "C": "It measures the frequency of adverse reactions.",
+            "D": "It confirms the effectiveness of serial dilution."
+          },
+          "optionsZh": {
+            "A": "它說明了一位著名人物的個人使用情形。",
+            "B": "它確立了順勢療法優於草藥製劑。",
+            "C": "它衡量了不良反應的發生頻率。",
+            "D": "它證實了連續稀釋法的療效。"
           },
           "answer": "A"
         }

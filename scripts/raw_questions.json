@@ -3748,5 +3748,380 @@
       "D": "Total cholesterol below 200 mg/dL, LDL below 100 mg/dL, and appropriate diet, exercise and prescribed treatment"
     },
     "answer": "D"
+  },
+  {
+    "id": "w15_q01",
+    "week": 15,
+    "num": 1,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "Which feature of an ant identifies it as a hexapod?",
+    "options": {
+      "A": "Two pairs of wings",
+      "B": "A hard outer covering",
+      "C": "Three pairs of legs",
+      "D": "A segmented abdomen"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w15_q02",
+    "week": 15,
+    "num": 2,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "Which stage appears in the butterfly life cycle but is absent from the hemimetabolous cycle shown above?",
+    "options": {
+      "A": "Pupa",
+      "B": "Egg",
+      "C": "Adult",
+      "D": "Nymph"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w15_q03",
+    "week": 15,
+    "num": 3,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "A bee carries pollen between flowers while a caterpillar eats the leaves. Which roles do they perform, respectively?",
+    "options": {
+      "A": "Pest and pollinator",
+      "B": "Vector and predator",
+      "C": "Predator and vector",
+      "D": "Pollinator and pest"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w15_q04",
+    "week": 15,
+    "num": 4,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "What makes a plant-feeding insect a disease vector?",
+    "options": {
+      "A": "It removes sap from a stem.",
+      "B": "It transfers a pathogen between plants.",
+      "C": "It deposits eggs on a leaf.",
+      "D": "It reduces the leaf area by feeding."
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w15_q05",
+    "week": 15,
+    "num": 5,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "Which example illustrates the use of insects as agricultural feed?",
+    "options": {
+      "A": "A frog catches a flying insect.",
+      "B": "A pitcher plant traps an ant.",
+      "C": "A vendor sells roasted crickets to tourists.",
+      "D": "A farmer adds insect meal to fish pellets."
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w15_q06",
+    "week": 15,
+    "num": 6,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "Which practice is an example of human entomophagy?",
+    "options": {
+      "A": "Harvesting honey from hives",
+      "B": "Eating silkworm pupae",
+      "C": "Feeding larvae to chickens",
+      "D": "Using beeswax to coat fruit"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w15_q07",
+    "week": 15,
+    "num": 7,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "Which food does the historical slide associate with ancient Rome?",
+    "options": {
+      "A": "Beetle larvae",
+      "B": "Fried grasshoppers",
+      "C": "Locusts with butter",
+      "D": "Silkworm cocoons"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w15_q08",
+    "week": 15,
+    "num": 8,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "What do the global maps and the regional maps of Latin America jointly suggest?",
+    "options": {
+      "A": "All regions report the same mix of edible insects.",
+      "B": "Consumption is concentrated exclusively in tropical Asia.",
+      "C": "Edible insect use spans continents and varies by insect group.",
+      "D": "The maps show how often each resident eats insects."
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w15_q09",
+    "week": 15,
+    "num": 9,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "Using the counts above, how many more beetle species than caterpillar species were recorded?",
+    "options": {
+      "A": "297",
+      "B": "338",
+      "C": "381",
+      "D": "422"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w15_q10",
+    "week": 15,
+    "num": 10,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "What does the 31% figure for beetles represent?",
+    "options": {
+      "A": "Their share of insect protein consumed worldwide",
+      "B": "The percentage of all beetle species people eat",
+      "C": "The percentage of surveyed adults who eat beetles",
+      "D": "Their share of recorded edible species in the chart"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w15_q11",
+    "week": 15,
+    "num": 11,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "Which proposal best reflects the FAO perspective presented in the lecture?",
+    "options": {
+      "A": "Select edible species using protein content as the only criterion.",
+      "B": "Estimate food safety from the length of the rearing cycle.",
+      "C": "Evaluate edible insects for food security while assessing safety.",
+      "D": "Use global species counts to determine safe serving sizes."
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w15_q12",
+    "week": 15,
+    "num": 12,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "Two foods provide equal amounts of protein. Which additional data best help compare protein quality?",
+    "options": {
+      "A": "Calcium concentration and water use",
+      "B": "Essential amino acid profiles and digestibility",
+      "C": "Total fat and production cost",
+      "D": "Energy density and iron concentration"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w15_q13",
+    "week": 15,
+    "num": 13,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "Using the values above, how much more iron does 100 g of cricket provide than 100 g of beef?",
+    "options": {
+      "A": "8.6 mg",
+      "B": "9.5 mg",
+      "C": "11.5 mg",
+      "D": "7.5 mg"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w15_q14",
+    "week": 15,
+    "num": 14,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "Which food ranks second for calcium per 100 g in the chart?",
+    "options": {
+      "A": "Beef",
+      "B": "Chicken",
+      "C": "Pork",
+      "D": "Cricket"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w15_q15",
+    "week": 15,
+    "num": 15,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "Which nutrient combination does the lecture highlight when discussing insects and malnutrition?",
+    "options": {
+      "A": "Protein, healthy fats, potassium and iron",
+      "B": "Starch, vitamin C, iodine and sodium",
+      "C": "Calcium, starch, vitamin D and folate",
+      "D": "Sugars, vitamin A, sodium and iodine"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w15_q16",
+    "week": 15,
+    "num": 16,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "Which practice closes a resource loop in the circular economy diagram?",
+    "options": {
+      "A": "Discarding food by-products and buying fresh grain for insect feed",
+      "B": "Separating food waste from production and sending it to landfill",
+      "C": "Rearing insects on suitable food by-products and returning insect ingredients to the food chain",
+      "D": "Replacing insect meal with grain while discarding unused larvae"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w15_q17",
+    "week": 15,
+    "num": 17,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "Which comparison would best test the environmental impact of producing equivalent amounts of protein?",
+    "options": {
+      "A": "Water use and greenhouse gas emissions per kilogram of protein",
+      "B": "Total farm emissions without measuring output",
+      "C": "Water use per animal without accounting for animal size",
+      "D": "Annual sales and the number of workers per farm"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w15_q18",
+    "week": 15,
+    "num": 18,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "Which combination could help a producer increase output while limiting labor costs?",
+    "options": {
+      "A": "Short reproductive cycles and more labor hours per kilogram of protein",
+      "B": "Short reproductive cycles and few labor hours per kilogram of protein",
+      "C": "Long reproductive cycles and frequent manual handling",
+      "D": "Long reproductive cycles and more workers per batch"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w15_q19",
+    "week": 15,
+    "num": 19,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "If the illustrated yields scale proportionally, how much more grasshopper mass than cattle mass would 20 kg of feed produce?",
+    "options": {
+      "A": "8 kg",
+      "B": "10 kg",
+      "C": "18 kg",
+      "D": "16 kg"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w15_q20",
+    "week": 15,
+    "num": 20,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "Which pair has an edible proportion of at least 80% in the diagram?",
+    "options": {
+      "A": "Crickets and chickens",
+      "B": "Mealworms and cattle",
+      "C": "Mealworms and crickets",
+      "D": "Chickens and cattle"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w15_q21",
+    "week": 15,
+    "num": 21,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "In the protein isolate process, which two steps immediately follow freeze-drying?",
+    "options": {
+      "A": "Lipid extraction and crushing",
+      "B": "Crushing and dry pulverization",
+      "C": "Dry pulverization and chitin extraction",
+      "D": "Chitin extraction and pretreatment"
+    },
+    "answer": "B"
+  },
+  {
+    "id": "w15_q22",
+    "week": 15,
+    "num": 22,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "Which product best illustrates fortification with an insect-derived ingredient?",
+    "options": {
+      "A": "Cookies baked with cricket flour",
+      "B": "Whole roasted crickets sold in a pouch",
+      "C": "Plain wheat flour stored at an insect farm",
+      "D": "Vegetables grown with insect-derived fertilizer"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "w15_q23",
+    "week": 15,
+    "num": 23,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "Which feed market shows the largest projected increase in dollar value from 2021 to 2030?",
+    "options": {
+      "A": "Poultry feed",
+      "B": "Aquaculture",
+      "C": "Pet food",
+      "D": "Swine"
+    },
+    "answer": "C"
+  },
+  {
+    "id": "w15_q24",
+    "week": 15,
+    "num": 24,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "By how much is the aquaculture market projected to grow over the period shown?",
+    "options": {
+      "A": "USD 55 million",
+      "B": "USD 100 million",
+      "C": "USD 145 million",
+      "D": "USD 80 million"
+    },
+    "answer": "D"
+  },
+  {
+    "id": "w15_q25",
+    "week": 15,
+    "num": 25,
+    "weekTitleEn": "Insects as Future Superfoods",
+    "weekTitleZh": "昆蟲作為未來超級食物",
+    "question": "A Taiwanese company plans an insect-based snack. Which survey question addresses the brand concern in the international study?",
+    "options": {
+      "A": "Would this launch change your willingness to buy our other products?",
+      "B": "How much protein do you expect in one serving?",
+      "C": "Which insect species would you prefer in the snack?",
+      "D": "Which package size would you choose?"
+    },
+    "answer": "A"
   }
 ]
