@@ -3638,6 +3638,10 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/ref_fig_6_25.webp",
           "caption": "參考課本原圖 Figure 6.25"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_4_5.webp",
+          "caption": "參考課本原圖 Figure 4.5"
         }
       ],
       "rawProblemImages": [
@@ -3654,6 +3658,10 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/ref_fig_6_25.webp",
           "caption": "參考課本原圖 Figure 6.25"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_4_5.webp",
+          "caption": "參考課本原圖 Figure 4.5"
         }
       ],
       "solutionImages": [
@@ -3706,6 +3714,10 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/ref_fig_6_27.webp",
           "caption": "參考課本原圖 Figure 6.27"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_4_5.webp",
+          "caption": "參考課本原圖 Figure 4.5"
         }
       ],
       "rawProblemImages": [
@@ -3722,6 +3734,10 @@ window.ELECTRONICS_CH6_DATA = {
         {
           "src": "./assets/electronics-ch6/ref_fig_6_27.webp",
           "caption": "參考課本原圖 Figure 6.27"
+        },
+        {
+          "src": "./assets/electronics-ch6/ref_fig_4_5.webp",
+          "caption": "參考課本原圖 Figure 4.5"
         }
       ],
       "solutionImages": [
