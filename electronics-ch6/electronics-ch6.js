@@ -614,7 +614,7 @@
         .map(
           (img) => `
           <figure class="figure-frame" data-zoom="1">
-            <div class="figure-viewport" title="點擊放大／縮小，放大後可拖曳移動">
+            <div class="figure-viewport" title="點擊放大 +20%（達 180% 再點回 100%），放大後可拖曳移動">
               <img src="${escapeHtml(img.src)}" alt="${escapeHtml(img.caption)}" draggable="false">
             </div>
             <figcaption class="figure-caption">
@@ -1375,7 +1375,8 @@
       }
       const frame = viewport.closest(".figure-frame");
       const current = Number((frame && frame.dataset.zoom) || "1");
-      setFigureZoom(frame, current > 1.05 ? 1 : 1.8, { clientX: e.clientX, clientY: e.clientY });
+      const nextScale = current >= 1.799 ? 1 : Math.min(1.8, Math.round((current + 0.2) * 100) / 100);
+      setFigureZoom(frame, nextScale, { clientX: e.clientX, clientY: e.clientY });
       return;
     }
 
