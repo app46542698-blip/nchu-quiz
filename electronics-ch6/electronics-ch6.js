@@ -1361,8 +1361,8 @@
       const frame = figZoomBtn.closest(".figure-frame");
       const current = Number((frame && frame.dataset.zoom) || "1");
       const action = figZoomBtn.dataset.figZoom;
-      if (action === "in") setFigureZoom(frame, current + 0.4);
-      else if (action === "out") setFigureZoom(frame, current - 0.4);
+      if (action === "in") setFigureZoom(frame, current + 0.2);
+      else if (action === "out") setFigureZoom(frame, current - 0.2);
       else setFigureZoom(frame, 1);
       return;
     }
@@ -1467,12 +1467,12 @@
 
   // Lightbox controls
   elLbZoomIn.addEventListener("click", () => {
-    lbZoomScale = Math.min(3, +(lbZoomScale === 1 ? 1.5 : lbZoomScale + 0.35).toFixed(2));
+    lbZoomScale = Math.min(3, +(lbZoomScale + 0.2).toFixed(2));
     applyLightboxZoom();
   });
 
   elLbZoomOut.addEventListener("click", () => {
-    lbZoomScale = Math.max(1, +(lbZoomScale - 0.35).toFixed(2));
+    lbZoomScale = Math.max(1, +(lbZoomScale - 0.2).toFixed(2));
     applyLightboxZoom();
   });
 
@@ -1482,7 +1482,7 @@
   });
 
   elLightboxImg.addEventListener("dblclick", () => {
-    lbZoomScale = lbZoomScale > 1 ? 1 : 1.75;
+    lbZoomScale = lbZoomScale > 1 ? 1 : 1.8;
     applyLightboxZoom();
   });
 
