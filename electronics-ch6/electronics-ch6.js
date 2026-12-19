@@ -46,6 +46,74 @@
     }
   }
   let activeKind = (ITEM_MAP.get(activeId) && ITEM_MAP.get(activeId).kind) || "problem";
+  if (!urlId && urlTab === "configs") {
+    activeKind = "configs";
+  }
+  const CONFIG_PAIRS = [
+    {
+      key: "pair-1",
+      shortLabel: "1. CS vs CE",
+      badge: "第 1 組",
+      title: "主力反相增益級：CS vs CE",
+      subtitle: "Hybrid-π 模型（含虛線 r_o）｜Table 6.4 & Table 6.5",
+      diffPoints: [
+        "<b>輸入電阻差異：</b>MOS 的 R_in = ∞（i_g = 0，無輸入分壓衰減，v_gs = v_sig）；BJT 的 R_in = r_π（會產生 r_π / (r_π + R_sig) 分壓衰減）。",
+        "<b>增益與線性度：</b>兩者皆反相且 A_vo = −g_m(R_D∥r_o) 或 −g_m(R_C∥r_o)；相同電流下 BJT 的 g_m 遠大於 MOS，但小訊號線性上限 |v_π| 較窄（≤ 5~10 mV）。",
+        "<b>輸出電阻：</b>兩者 R_o 皆排除外接 R_L（v_sig = 0），分別為 R_D∥r_o 與 R_C∥r_o。",
+      ],
+      relatedProblems: ["p6.60", "p6.61", "p6.62", "p6.74", "p6.75", "p6.76", "p6.77", "p6.88", "p6.90"],
+      mosImg: { src: "./assets/electronics-ch6/cfg_01_mos_cs.webp", caption: "MOSFET #1 · Common-Source (CS) 共源極放大器（Fig. 6.36）" },
+      bjtImg: { src: "./assets/electronics-ch6/cfg_05_bjt_ce.webp", caption: "BJT #1 · Common-Emitter (CE) 共射極放大器（Fig. 6.37）" },
+    },
+    {
+      key: "pair-2",
+      shortLabel: "2. CS+Rs vs CE+Re",
+      badge: "第 2 組",
+      title: "源／射極退化增益級：CS + R_s vs CE + R_e",
+      subtitle: "T 模型（r_o → ∞）｜Table 6.4 & Table 6.5",
+      diffPoints: [
+        "<b>易混淆節點電壓：</b>v_g (= v_i) 與 v_b (= v_i) 是<b>對地</b>跨整個串聯支路 (1/g_m + R_s 或 r_e + R_e)；v_gs 與 v_π 只跨在 1/g_m 或 r_e 兩端。",
+        "<b>反射法則與輸入阻抗：</b>MOS 的 R_in 仍為 ∞；BJT 的 R_in 放大至 (β+1)(r_e + R_e)，增益穩定度與線性範圍放大 (1 + R_e/r_e) ≈ (1 + g_m R_e) 倍。",
+        "<b>直覺公式：</b>忽略 r_o 時，增益 ≈ −(汲極／集極總電阻) / (源極／射極總電阻)；若計入有限 r_o，R_o 會被放大（CS+R_s: r_o≫R_s；CE+R_e: r_o≫R_e∥r_π）。",
+      ],
+      relatedProblems: ["p6.63", "p6.64", "p6.78", "p6.79", "p6.80", "p6.81"],
+      mosImg: { src: "./assets/electronics-ch6/cfg_02_mos_cs_rs.webp", caption: "MOSFET #2 · CS + R_s 源極退化共源極（Fig. 6.38）" },
+      bjtImg: { src: "./assets/electronics-ch6/cfg_06_bjt_ce_re.webp", caption: "BJT #2 · CE + R_e 射極退化共射極（Fig. 6.39）" },
+    },
+    {
+      key: "pair-3",
+      shortLabel: "3. CG vs CB",
+      badge: "第 3 組",
+      title: "共閘／共基極高頻級：CG vs CB",
+      subtitle: "T 模型（r_o → ∞）｜Table 6.4 & Table 6.5",
+      diffPoints: [
+        "<b>輸入端與極性：</b>G / B 交流接地，改從 S / E 端輸入，兩者皆<b>同相放大</b>（A_vo = +g_m R_D / +g_m R_C）；因 G/B 接地，v_gs = −v_i（CG）、v_π = −v_i（CB）。",
+        "<b>電流方向對照：</b>T 模型向下電流 i = −g_m v_i、i_e = −v_i/r_e，流入汲極／集極電阻形成正輸出電壓（無負號）。",
+        "<b>阻抗與應用：</b>R_in 極低（1/g_m 或 r_e），除非訊號源內阻極低否則輸入衰減明顯；優勢是無米勒效應、高頻頻寬極佳（Cascode 上管）。",
+      ],
+      relatedProblems: ["p6.65", "p6.82", "p6.83", "p6.84"],
+      mosImg: { src: "./assets/electronics-ch6/cfg_03_mos_cg.webp", caption: "MOSFET #3 · Common-Gate (CG) 共閘極放大器（Fig. 6.40）" },
+      bjtImg: { src: "./assets/electronics-ch6/cfg_07_bjt_cb.webp", caption: "BJT #3 · Common-Base (CB) 共基極放大器（Fig. 6.41）" },
+    },
+    {
+      key: "pair-4",
+      shortLabel: "4. CD vs CC (隨耦器)",
+      badge: "第 4 組",
+      title: "電壓隨耦緩衝器：CD (Source Follower) vs CC (Emitter Follower)",
+      subtitle: "T 模型（含虛線 r_o 接地）｜Table 6.4 & Table 6.5",
+      diffPoints: [
+        "<b>單向 vs 雙向網路：</b>CD（Source Follower）仍為單向，R_in = ∞、R_o = (1/g_m)∥r_o；CC（Emitter Follower）為<b>雙向網路</b>，R_in 含外接 R_L，R_out 含反射的 R_sig/(β+1)。",
+        "<b>區分 R_out 與 R_o（CC 必考）：</b>令 v_sig = 0 往射極看回得到 R_out = [r_e + R_sig/(β+1)]∥r_o；令 v_i = 0（基極直接接地）才會得到 R_o = r_e∥r_o。",
+        "<b>定位：</b>D / C 交流接地、S / E 端輸出，皆為高輸入阻抗、低輸出阻抗、同相近單位增益（A_vo ≈ 1）的緩衝級與輸出級。",
+      ],
+      relatedProblems: ["p6.67", "p6.68", "p6.85", "p6.86", "p6.87", "p6.89"],
+      mosImg: { src: "./assets/electronics-ch6/cfg_04_mos_cd.webp", caption: "MOSFET #4 · Common-Drain / Source Follower (CD)（Fig. 6.43）" },
+      bjtImg: { src: "./assets/electronics-ch6/cfg_08_bjt_cc.webp", caption: "BJT #4 · Common-Collector / Emitter Follower (CC)（Fig. 6.44 & 6.46）" },
+    },
+  ];
+  const CONFIG_GROUP_KEYS = [...CONFIG_PAIRS.map((p) => p.key), "all"];
+  let activeConfigGroup = "pair-1";
+  let configCompareLayout = "stack"; // "stack" | "side"
   let filters = {
     search: "",
     section: "all",
@@ -326,7 +394,9 @@
   const elTabProblems = document.getElementById("tab-problems");
   const elTabExamples = document.getElementById("tab-examples");
   const elTabMidterm1 = document.getElementById("tab-midterm1");
+  const elTabConfigs = document.getElementById("tab-configs");
   const elBtnGlobalZh = document.getElementById("btn-global-zh");
+  const elAutoExpandGroup = document.querySelector(".auto-expand-group");
   const elBtnAutoSolImg = document.getElementById("btn-auto-sol-img");
   const elBtnAutoSolGuide = document.getElementById("btn-auto-sol-guide");
   const elBtnOpenFormulas = document.getElementById("btn-open-formulas");
@@ -438,6 +508,15 @@
       elProgressTitle.textContent = "習題複習進度（137 題）";
     } else if (activeKind === "example") {
       elProgressTitle.textContent = "課本例題進度（12 題）";
+    } else if (activeKind === "configs") {
+      elProgressTitle.textContent = "MOS / BJT 四大組態圖卡（4 組）";
+      elMasteredPct.textContent = "8 張";
+      elProgressFill.style.width = "100%";
+      elCntMastered.textContent = 4;
+      elCntReview.textContent = 0;
+      if (elCntWtf) elCntWtf.textContent = 0;
+      elCntUnseen.textContent = 0;
+      return;
     } else {
       elProgressTitle.textContent = `期中一複習進度（${list.length} 題）`;
     }
@@ -456,6 +535,26 @@
 
     const readyCount = filtered.filter((x) => x.ready).length;
     elGridMatchSummary.textContent = `符合 ${filtered.length} 題（已收錄 ${readyCount} 題）`;
+
+    if (activeKind === "configs") {
+      elGridMatchSummary.textContent = "4 組對照（共 8 張高解析圖卡）";
+      elNumberGrid.innerHTML = `
+        <div class="configs-sidebar-list">
+          ${CONFIG_PAIRS.map(
+            (p) => `
+            <button class="configs-sidebar-btn ${activeConfigGroup === p.key ? "active" : ""}" data-config-group="${p.key}" type="button">
+              <span>${escapeHtml(p.shortLabel)}</span>
+              <small>${escapeHtml(p.title)}</small>
+            </button>`
+          ).join("")}
+          <button class="configs-sidebar-btn ${activeConfigGroup === "all" ? "active" : ""}" data-config-group="all" type="button">
+            <span>全部 4 組總覽</span>
+            <small>一次展開 8 張 MOS / BJT 組態圖卡</small>
+          </button>
+        </div>
+      `;
+      return;
+    }
 
     if (filtered.length === 0) {
       elNumberGrid.innerHTML = `<p style="font-size:0.84rem;color:var(--text-muted);margin:6px 0;">沒有符合目前篩選條件的題目。</p>`;
@@ -861,7 +960,113 @@
     }
   }
 
+  function renderConfigFigure(img) {
+    return `
+      <figure class="figure-frame" data-zoom="1">
+        <div class="figure-viewport" title="點擊放大 +20%（達 180% 再點回 100%），放大後可拖曳移動">
+          <img src="${escapeHtml(img.src)}" alt="${escapeHtml(img.caption)}" draggable="false">
+        </div>
+        <figcaption class="figure-caption">
+          <span class="figure-caption-text">${escapeHtml(img.caption)}</span>
+          <div class="figure-zoom-controls">
+            <button class="fig-z-btn" data-fig-zoom="out" type="button" title="縮小" aria-label="縮小圖片" disabled>−</button>
+            <span class="fig-z-pct">100%</span>
+            <button class="fig-z-btn" data-fig-zoom="in" type="button" title="放大" aria-label="放大圖片">+</button>
+            <button class="fig-z-btn fig-z-reset hidden" data-fig-zoom="reset" type="button" title="重設為 100%">重設</button>
+            <button class="fig-z-btn" data-zoom-src="${escapeHtml(img.src)}" data-zoom-caption="${escapeHtml(img.caption)}" type="button" title="全螢幕檢視">全螢幕</button>
+          </div>
+        </figcaption>
+      </figure>
+    `;
+  }
+
+  function renderConfigsWorkspace() {
+    const isSide = configCompareLayout === "side";
+    const pairsToRender = activeConfigGroup === "all"
+      ? CONFIG_PAIRS
+      : CONFIG_PAIRS.filter((p) => p.key === activeConfigGroup);
+
+    const pillsHtml = `
+      <button class="configs-group-pill ${activeConfigGroup === "pair-1" ? "active" : ""}" data-config-group="pair-1" type="button">1. CS vs CE</button>
+      <button class="configs-group-pill ${activeConfigGroup === "pair-2" ? "active" : ""}" data-config-group="pair-2" type="button">2. CS+R<sub>s</sub> vs CE+R<sub>e</sub></button>
+      <button class="configs-group-pill ${activeConfigGroup === "pair-3" ? "active" : ""}" data-config-group="pair-3" type="button">3. CG vs CB</button>
+      <button class="configs-group-pill ${activeConfigGroup === "pair-4" ? "active" : ""}" data-config-group="pair-4" type="button">4. CD vs CC (隨耦器)</button>
+      <button class="configs-group-pill ${activeConfigGroup === "all" ? "active" : ""}" data-config-group="all" type="button">全部 4 組總覽</button>
+    `;
+
+    const cardsHtml = pairsToRender
+      .map((pair) => {
+        const validProbs = (pair.relatedProblems || []).filter((id) => ITEM_MAP.has(id));
+        const probLinksHtml = validProbs.length
+          ? `
+            <div class="configs-prob-links">
+              <span class="configs-prob-label">相關習題快速跳轉：</span>
+              ${validProbs
+                .map((id) => {
+                  const it = ITEM_MAP.get(id);
+                  return `<button class="configs-prob-chip" data-jump-prob="${escapeHtml(id)}" type="button">${escapeHtml(it.number)}</button>`;
+                })
+                .join("")}
+            </div>`
+          : "";
+        return `
+          <section class="card configs-pair-card" aria-label="${escapeHtml(pair.title)}">
+            <div class="configs-pair-head">
+              <div>
+                <div class="configs-pair-title-row">
+                  <span class="pill pill-teal">${escapeHtml(pair.badge)}</span>
+                  <h3 class="configs-pair-title">${formatMathNotation(pair.title)}</h3>
+                </div>
+                <p class="configs-pair-sub">${formatMathNotation(pair.subtitle)}</p>
+              </div>
+            </div>
+            <div class="configs-diff-box">
+              <div class="configs-diff-title">⚡ MOS vs BJT 對照重點</div>
+              <ul class="configs-diff-list">
+                ${pair.diffPoints.map((pt) => `<li>${formatMathNotation(pt).replace(/&lt;b&gt;/g, "<b>").replace(/&lt;\/b&gt;/g, "</b>")}</li>`).join("")}
+              </ul>
+              ${probLinksHtml}
+            </div>
+            <div class="configs-figure-grid ${isSide ? "is-side-by-side" : ""}">
+              ${renderConfigFigure(pair.mosImg)}
+              ${renderConfigFigure(pair.bjtImg)}
+            </div>
+          </section>
+        `;
+      })
+      .join("");
+
+    elFocusContent.innerHTML = `
+      <section class="card configs-nav-card" aria-label="MOS 與 BJT 四大組態圖卡導覽">
+        <div class="configs-nav-head">
+          <div>
+            <h2 class="configs-nav-title">MOS、BJT 四大放大器組態對照圖</h2>
+            <p class="configs-nav-sub">依 Sedra/Smith 8th Ed. Table 6.4 &amp; Table 6.5 分為 4 組對照（共 8 張高解析雙圖：交流電路＋π / T 小訊號模型），點擊圖片可放大或點「全螢幕」檢視。</p>
+          </div>
+          <button id="btn-toggle-config-layout" class="btn btn-outline btn-sm desktop-only" type="button" title="切換上下大圖對照或左右並排對照">
+            ${isSide ? "⬍ 改上下大圖" : "◫ 改左右並排"}
+          </button>
+        </div>
+        <div class="configs-pill-row" role="tablist" aria-label="選擇組態對照">
+          ${pillsHtml}
+        </div>
+      </section>
+      ${cardsHtml}
+    `;
+
+    const idx = CONFIG_GROUP_KEYS.indexOf(activeConfigGroup);
+    if (activeConfigGroup === "all") {
+      elNavPosLabel.textContent = "MOS、BJT 四大組態圖・全部 4 組總覽（共 8 張）";
+    } else {
+      const pair = CONFIG_PAIRS.find((p) => p.key === activeConfigGroup);
+      elNavPosLabel.textContent = `MOS、BJT 四大組態圖・${pair ? pair.shortLabel : ""}（第 ${idx + 1} / ${CONFIG_GROUP_KEYS.length} 頁）`;
+    }
+    elBtnPrev.disabled = idx <= 0;
+    elBtnNext.disabled = idx >= CONFIG_GROUP_KEYS.length - 1;
+  }
+
   function renderAll() {
+    const isConfigs = activeKind === "configs";
     elTabProblems.classList.toggle("active", activeKind === "problem");
     elTabProblems.setAttribute("aria-selected", String(activeKind === "problem"));
     elTabExamples.classList.toggle("active", activeKind === "example");
@@ -870,6 +1075,12 @@
       elTabMidterm1.classList.toggle("active", activeKind === "midterm1");
       elTabMidterm1.setAttribute("aria-selected", String(activeKind === "midterm1"));
     }
+    if (elTabConfigs) {
+      elTabConfigs.classList.toggle("active", isConfigs);
+      elTabConfigs.setAttribute("aria-selected", String(isConfigs));
+    }
+    if (elBtnGlobalZh) elBtnGlobalZh.classList.toggle("hidden", isConfigs);
+    if (elAutoExpandGroup) elAutoExpandGroup.classList.toggle("hidden", isConfigs);
     if (elBtnAutoSolImg) {
       const imgOn = Boolean(persisted.autoExpandSolImg);
       elBtnAutoSolImg.classList.toggle("active", imgOn);
@@ -892,7 +1103,11 @@
     applySidebarState();
     renderProgress();
     renderSidebarGrid(filtered);
-    renderFocusCard(filtered);
+    if (isConfigs) {
+      renderConfigsWorkspace();
+    } else {
+      renderFocusCard(filtered);
+    }
   }
 
   function applySidebarState() {
@@ -922,6 +1137,16 @@
   }
 
   function stepRelative(delta) {
+    if (activeKind === "configs") {
+      const idx = CONFIG_GROUP_KEYS.indexOf(activeConfigGroup);
+      const nextIdx = idx + delta;
+      if (nextIdx >= 0 && nextIdx < CONFIG_GROUP_KEYS.length) {
+        activeConfigGroup = CONFIG_GROUP_KEYS[nextIdx];
+        renderAll();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+      return;
+    }
     const filtered = getFilteredItems();
     if (filtered.length === 0) return;
     const idx = filtered.findIndex((x) => x.id === activeId);
@@ -1092,6 +1317,15 @@
     });
   }
 
+  if (elTabConfigs) {
+    elTabConfigs.addEventListener("click", () => {
+      if (activeKind === "configs") return;
+      activeKind = "configs";
+      renderAll();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
   if (elBtnGlobalZh) {
     elBtnGlobalZh.addEventListener("click", () => {
       persisted.globalShowZh = !persisted.globalShowZh;
@@ -1168,6 +1402,14 @@
   });
 
   elNumberGrid.addEventListener("click", (e) => {
+    const cfgBtn = e.target.closest("[data-config-group]");
+    if (cfgBtn) {
+      activeConfigGroup = cfgBtn.dataset.configGroup;
+      renderAll();
+      setDrawerOpen(false);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
     const btn = e.target.closest("[data-id]");
     if (!btn) return;
     selectItem(btn.dataset.id);
@@ -1356,6 +1598,26 @@
   });
 
   elFocusContent.addEventListener("click", (e) => {
+    const cfgGroupBtn = e.target.closest("[data-config-group]");
+    if (cfgGroupBtn) {
+      activeConfigGroup = cfgGroupBtn.dataset.configGroup;
+      renderAll();
+      return;
+    }
+
+    const cfgLayoutBtn = e.target.closest("#btn-toggle-config-layout");
+    if (cfgLayoutBtn) {
+      configCompareLayout = configCompareLayout === "side" ? "stack" : "side";
+      renderConfigsWorkspace();
+      return;
+    }
+
+    const jumpProbBtn = e.target.closest("[data-jump-prob]");
+    if (jumpProbBtn) {
+      selectItem(jumpProbBtn.dataset.jumpProb, { closeDrawer: true });
+      return;
+    }
+
     const figZoomBtn = e.target.closest("[data-fig-zoom]");
     if (figZoomBtn) {
       const frame = figZoomBtn.closest(".figure-frame");
@@ -1537,6 +1799,7 @@
       e.preventDefault();
       stepRelative(1);
     } else if (e.key === " ") {
+      if (activeKind === "configs") return;
       const item = ITEM_MAP.get(activeId);
       if (item && item.ready) {
         e.preventDefault();
@@ -1546,6 +1809,7 @@
         renderAll();
       }
     } else if (e.key === "t" || e.key === "T") {
+      if (activeKind === "configs") return;
       const item = ITEM_MAP.get(activeId);
       if (item && item.zhTranslation) {
         zhExpandedForCurrent = !zhExpandedForCurrent;
@@ -1557,6 +1821,8 @@
         saveState({ touch: false });
         applySidebarState();
       }
+    } else if (activeKind === "configs") {
+      return;
     } else if (e.key === "1") {
       setStatus(activeId, "unseen");
     } else if (e.key === "2") {
